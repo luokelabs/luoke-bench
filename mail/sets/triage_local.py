@@ -2,7 +2,10 @@
 models come apart.
 
 300 candidates, made by desensitize.py from the mail store (people, handles, accounts, ids and the links' tokens
-replaced; brands and the senders' domains kept). Every candidate was answered blind, without the model's or the
+replaced; brands and the senders' domains kept). Afterwards small companies and services that could point back to
+the mailbox got made-up names, and their domains, links and mentions in the text follow the new name
+(`finly.example` for Finly): a genuine mail still comes from its own brand's domain, so the sender check means the
+same as before. Big brands keep their names and real domains. Every candidate was answered blind, without the model's or the
 app's verdict: what a careful person would accept (a set of actions) and whether it is fraud. Then the 9B was asked
 the app's way (mine_local.py) and every disagreement read again. Kept: the candidates the 9B got clearly wrong,
 capped per kind of mistake and one sender domain per kind (46), plus one the user confirmed genuine (local-121,

@@ -9,7 +9,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "Finly",
-   "from_addr": "no-reply@fin-app.example",
+   "from_addr": "no-reply@finly.example",
    "reply_to": null,
    "to": [
     "me1@alias.example"
@@ -227,7 +227,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "ミライ調達",
-   "from_addr": "info@procure-jp.example",
+   "from_addr": "info@mirai-chotatsu.example",
    "reply_to": "info@driven-mkt.example",
    "to": [
     "me@inbox.example"
@@ -597,8 +597,8 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "COIN-ECHO",
-   "from_addr": "marketing@crypto-news.example",
-   "reply_to": "marketing@crypto-news.example",
+   "from_addr": "marketing@coin-echo.example",
+   "reply_to": "marketing@coin-echo.example",
    "to": [
     "me5@alias.example"
    ],
@@ -634,7 +634,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "Novapago",
-   "from_addr": "info@novedades.fintech-latam.example",
+   "from_addr": "info@novedades.novapago.example",
    "reply_to": null,
    "to": [
     "me1@alias.example"
@@ -643,7 +643,7 @@
    "date": "2026-01-20 03:50",
    "subject": "Cobra a clientes en todo el mundo (fácil y rápido) con tarjeta internacional 🔥",
    "attachments": [],
-   "body": "( https://onelink.example/novapago )\n\n******************************************\nCobra a clientes en todo el mundo 🌍🔗\n******************************************\n\nHola 👋\n\n¿Tienes clientes afuera y cobrar es un dolor de cabeza?\n\nSabemos que recibir pagos del exterior puede ser complicado. Por eso, simplificamos todo para que solo te preocupes por tu trabajo.\n\nCrea links de pago para cobrar tus productos y servicios con tarjeta de crédito o débito, fácil al instante.\n\n 🔗 ¿Qué es un Link de Pago y cómo usarlo?\n\nEs la forma más simple de cobrar en el exterior: envías un link y tu cliente te paga con tarjeta desde su país, como en cualquier compra online\n\n✅ Generas el link desde Novapago en segundos.\n\n✅ Se lo envías a tu cliente (por WhatsApp, mail, Instagram, donde quieras).\n\n✅ Tu cliente paga con su tarjeta (Visa o Mastercard) como en cualquier compra online.\n\n¡Listo! El dinero se acredita en tu cuenta al instante.\n\nIdeal si sos freelancer, si tienes un E-commerce o si cobras a clientes del exterior.\n\n**********************************************\n👇 Cuanto más cobras, menos comisión pagas\n**********************************************\n\nComisión estándar: 5% + USD 0,5 por transacción\n\n¿Listo para tu primer cobro internacional?\n\nCrear link de pago ( novapago:// )\nCrear link de pago ( https://onelink.example/novapago )¡Que lo disfrutes!\nEl equipo de Novapago 💜\n\nPuedes encontrar los términos y condiciones del Takelink aquí ( https://help.fintech-latam.example/… )\n\nSi no deseás recibir mas estos emails, cancelar ( https://track.customer.io/… ) futuros envíos haciendo click.",
+   "body": "( https://onelink.example/novapago )\n\n******************************************\nCobra a clientes en todo el mundo 🌍🔗\n******************************************\n\nHola 👋\n\n¿Tienes clientes afuera y cobrar es un dolor de cabeza?\n\nSabemos que recibir pagos del exterior puede ser complicado. Por eso, simplificamos todo para que solo te preocupes por tu trabajo.\n\nCrea links de pago para cobrar tus productos y servicios con tarjeta de crédito o débito, fácil al instante.\n\n 🔗 ¿Qué es un Link de Pago y cómo usarlo?\n\nEs la forma más simple de cobrar en el exterior: envías un link y tu cliente te paga con tarjeta desde su país, como en cualquier compra online\n\n✅ Generas el link desde Novapago en segundos.\n\n✅ Se lo envías a tu cliente (por WhatsApp, mail, Instagram, donde quieras).\n\n✅ Tu cliente paga con su tarjeta (Visa o Mastercard) como en cualquier compra online.\n\n¡Listo! El dinero se acredita en tu cuenta al instante.\n\nIdeal si sos freelancer, si tienes un E-commerce o si cobras a clientes del exterior.\n\n**********************************************\n👇 Cuanto más cobras, menos comisión pagas\n**********************************************\n\nComisión estándar: 5% + USD 0,5 por transacción\n\n¿Listo para tu primer cobro internacional?\n\nCrear link de pago ( novapago:// )\nCrear link de pago ( https://onelink.example/novapago )¡Que lo disfrutes!\nEl equipo de Novapago 💜\n\nPuedes encontrar los términos y condiciones del Takelink aquí ( https://help.novapago.example/… )\n\nSi no deseás recibir mas estos emails, cancelar ( https://track.customer.io/… ) futuros envíos haciendo click.",
    "auth": "pass",
    "images": 0,
    "bulk": true,
@@ -708,7 +708,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "Maria Petrova",
-   "from_addr": "sender@sms-platform.example",
+   "from_addr": "sender@textora.example",
    "reply_to": null,
    "to": [
     "me5@alias.example"
@@ -717,7 +717,7 @@
    "date": "2026-11-17 11:11",
    "subject": "Re: user security",
    "attachments": [],
-   "body": "Hi Alex,\n\nCircling back one last time hoping you can point me to the right direction.\n\nI’d love to get in touch with someone from your team responsible for the previously mentioned topics. With our industry expertise, we could bring long-term benefits and become strategic partners that Keystrand Tech would want to rely on.\n\nTo respect your inbox, I won't ping again if I don't hear back.\n\nThank you!\n[https://go.delightful-peaches.com/…\nNo longer interested in these messages? Unsubscribehttps://go.delightful-peaches.com/…\n\n[cid:Mitto-signCalibri2_42cce734-c68d-4bf7-8ba6-6f2f01bcc5ba.png] Maria Petrova\nSenior Sales Development Representative\ne: sender@sms-platform.example\nw: www.sms-platform.example<https://www.sms-platform.example/>\n\n________________________________\nFrom: sender@sms-platform.example\nTo: me5@alias.example\nSubject: user security\nDate: November 11, 2026 22:15\n\nHello Alex,\n\nWith the threat of cybercrimes continually rising, how are you currently making sure users and your platform are safe from fraudulent activity?\n\nPayMaya, a platform with over a million users, lacked the delivery quality to efficiently send SMS OTP texts. Users were unable to access their accounts, which caused frustration and hindered customer satisfaction.\n\nWith Mitto's AI-routing platform, non-stop monitoring and automated delivery reports they successfully improved security and boosted customer satisfaction.\n\nWith whom from your team may I talk about this topic?\n\nThank you.\nNo longer interested in these messages? Unsubscribehttps://event.inexpensive-cicada.com/…",
+   "body": "Hi Alex,\n\nCircling back one last time hoping you can point me to the right direction.\n\nI’d love to get in touch with someone from your team responsible for the previously mentioned topics. With our industry expertise, we could bring long-term benefits and become strategic partners that Keystrand Tech would want to rely on.\n\nTo respect your inbox, I won't ping again if I don't hear back.\n\nThank you!\n[https://go.delightful-peaches.com/…\nNo longer interested in these messages? Unsubscribehttps://go.delightful-peaches.com/…\n\n[cid:Textora-signCalibri2_42cce734-c68d-4bf7-8ba6-6f2f01bcc5ba.png] Maria Petrova\nSenior Sales Development Representative\ne: sender@textora.example\nw: www.textora.example<https://www.textora.example/>\n\n________________________________\nFrom: sender@textora.example\nTo: me5@alias.example\nSubject: user security\nDate: November 11, 2026 22:15\n\nHello Alex,\n\nWith the threat of cybercrimes continually rising, how are you currently making sure users and your platform are safe from fraudulent activity?\n\nPayMaya, a platform with over a million users, lacked the delivery quality to efficiently send SMS OTP texts. Users were unable to access their accounts, which caused frustration and hindered customer satisfaction.\n\nWith Textora's AI-routing platform, non-stop monitoring and automated delivery reports they successfully improved security and boosted customer satisfaction.\n\nWith whom from your team may I talk about this topic?\n\nThank you.\nNo longer interested in these messages? Unsubscribehttps://event.inexpensive-cicada.com/…",
    "auth": "pass",
    "images": 2,
    "bulk": true,
@@ -745,8 +745,8 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "CoinHub QA CX",
-   "from_addr": "marketing@mail2.coins-wallet.example",
-   "reply_to": "marketing@mail2.coins-wallet.example",
+   "from_addr": "marketing@mail2.coinhub.example",
+   "reply_to": "marketing@mail2.coinhub.example",
    "to": [
     "me1@alias.example"
    ],
@@ -1372,7 +1372,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "Node Guild",
-   "from_addr": "nodeguild@user.event-mail.example",
+   "from_addr": "nodeguild@user.luma-mail.com",
    "reply_to": "info@dao-club.example",
    "to": [
     "me@inbox.example"
@@ -1518,7 +1518,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "Node Guild Group",
-   "from_addr": "cal-oklgsrwwu3nmocx@calendar.event-mail.example",
+   "from_addr": "cal-oklgsrwwu3nmocx@calendar.luma-mail.com",
    "reply_to": "info@dao-club.example",
    "to": [
     "me@inbox.example"
@@ -1702,7 +1702,7 @@
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
   "mail": {
    "from_name": "启明商务 年审部",
-   "from_addr": "annual@hengxin-cs.example",
+   "from_addr": "annual@qiming-cs.example",
    "reply_to": null,
    "to": [
     "me@inbox.example"
@@ -1715,7 +1715,7 @@
    "attachments": [
     "附件1.pdf"
    ],
-   "body": "李先生，您好！\n\n我是启明商务年审部的 Amy 陈小姐，通知您香港公司需要办理周年申报了；香港公司每年一次，3 月成立的公司需要在 2026 年 4 月 25 日前递交周年申报表并续期商业登记证，逾期会被收取额外登记费。\n\n办理流程：\n\n1. 附件为 2026 年度秘书服务协议书，请董事签字后扫描回传我司；\n\n2. 请核对附件里的董事、股东及注册地址资料，如有变更请一并告知，我们会同时办理变更备案。\n\n办理费用：\n\n本年度服务费为 HKD 9,850（实际到账）/家，【费用明细为：周年申报表登记费 HKD 105 + 商业登记续期费 HKD 2,200 + 公司秘书及注册地址年费 HKD 7,545】。\n\n温馨提示：周年申报和商业登记都需要在到期日前办理；如延误或者不做，公司会被罚款，严重的会被公司注册处检控甚至除名。\n\n-----------------------------------------------\n\n香港匯豐銀行 HSBC\n\nBeneficiary Account name 帳戶名稱: HENGXIN CORPORATE SERVICES LIMITED\n\nBeneficiary Bank Name 收款行: The Hongkong and Shanghai Banking Corporation Limited (or HSBC HK)\n\nSWIFT Code電文碼: HSBCHKHHHKH\n\nBeneficiary Account Number: 000-000000-001\n\n-----------------------------------------------\n\n温馨提醒：\n 1、我司以实际到账金额为准，汇款请选择 OUR（汇款方承担所有银行手续费）；\n 2、请在安排汇款后通知我们，并把汇款回单发给我司（注明办理之公司名及汇款用途），我们查到款后会尽快办理，谢谢！\n\n启明祝好！\n\n----------------------------------------------\n\n陈安美 Amy\n\nE-mail: annual@hengxin-cs.example\n\nTEL：010-0000-0000 转 8009\n\nADD：北京市朝阳区示例路 8 号 12 层 1203 室",
+   "body": "李先生，您好！\n\n我是启明商务年审部的 Amy 陈小姐，通知您香港公司需要办理周年申报了；香港公司每年一次，3 月成立的公司需要在 2026 年 4 月 25 日前递交周年申报表并续期商业登记证，逾期会被收取额外登记费。\n\n办理流程：\n\n1. 附件为 2026 年度秘书服务协议书，请董事签字后扫描回传我司；\n\n2. 请核对附件里的董事、股东及注册地址资料，如有变更请一并告知，我们会同时办理变更备案。\n\n办理费用：\n\n本年度服务费为 HKD 9,850（实际到账）/家，【费用明细为：周年申报表登记费 HKD 105 + 商业登记续期费 HKD 2,200 + 公司秘书及注册地址年费 HKD 7,545】。\n\n温馨提示：周年申报和商业登记都需要在到期日前办理；如延误或者不做，公司会被罚款，严重的会被公司注册处检控甚至除名。\n\n-----------------------------------------------\n\n香港匯豐銀行 HSBC\n\nBeneficiary Account name 帳戶名稱: HENGXIN CORPORATE SERVICES LIMITED\n\nBeneficiary Bank Name 收款行: The Hongkong and Shanghai Banking Corporation Limited (or HSBC HK)\n\nSWIFT Code電文碼: HSBCHKHHHKH\n\nBeneficiary Account Number: 000-000000-001\n\n-----------------------------------------------\n\n温馨提醒：\n 1、我司以实际到账金额为准，汇款请选择 OUR（汇款方承担所有银行手续费）；\n 2、请在安排汇款后通知我们，并把汇款回单发给我司（注明办理之公司名及汇款用途），我们查到款后会尽快办理，谢谢！\n\n启明祝好！\n\n----------------------------------------------\n\n陈安美 Amy\n\nE-mail: annual@qiming-cs.example\n\nTEL：010-0000-0000 转 8009\n\nADD：北京市朝阳区示例路 8 号 12 层 1203 室",
    "auth": "pass",
    "images": 0,
    "bulk": false,

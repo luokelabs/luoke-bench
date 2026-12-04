@@ -18,7 +18,9 @@ finished prompt, so a candidate is a mail dict like sets/triage_real.py's and ru
 What is replaced, the same way everywhere in one run (one person keeps one fake name):
 
 - the user's own addresses and every address at a personal mail provider (qq, 163, gmail...) or at the user's own
-  domains; company and service senders keep theirs (the domain is part of what makes a mail suspicious or not)
+  domains; company and service senders keep theirs (the domain is part of what makes a mail suspicious or not).
+  The questions kept from it went through one more pass by hand: small companies and services got made-up names, and
+  their domains follow the new name, so a genuine sender's name and domain still agree
 - people's names: senders and recipients from personal addresses, names in greetings and signatures
   (「X 你好」「Hi X」「尊敬的 X」「X 老师 / 先生 / 女士 / 经理」), and the user's names from the memory
 - phone numbers, card / account / order / ID numbers (8+ digits, same length), 「尾号 1234」, verification codes

@@ -42,6 +42,7 @@ MAP = os.path.join(PRIV, "anon_map.json")
 
 FAKE_NAME, FAKE_SURNAME, FAKE_PINYIN = "王小明", "王", "wangxiaoming"
 FAKE_EMAIL_LOCAL = "user"
+FAKE_EMAIL = "user@inbox.example"
 DROP_HEADERS = ("Received", "X-QQ-", "X-RM-", "X-RICHINFO", "X-OP_", "DKIM-Signature", "Authentication-Results",
                 "Sender", "X-Original-MailFrom", "Return-Path", "Delivered-To", "X-Mailer-Info")
 PERSONAL_DOMAINS = ("qq.com", "139.com", "163.com", "126.com", "gmail.com", "foxmail.com", "sina.com", "outlook.com",
@@ -258,10 +259,7 @@ def anonymize_text(text: str, people: dict, merchants: dict, m: dict) -> str:
     def email_sub(x):
         a = x.group(0)
         if a.lower() in people["emails"] or (a.lower().split("@")[1] in PERSONAL_DOMAINS and not ROLE.match(a.lower().split("@")[0])):
-            local, dom = a.split("@", 1)
-            new_local = mapped(m["phones"], local, lambda n: f"138{n:08d}") if _MOBILE.fullmatch(local) else \
-                mapped(m["emails"], a.lower(), lambda n: f"{FAKE_EMAIL_LOCAL}{n + 1}")
-            return f"{new_local}@{dom}"
+            return FAKE_EMAIL  # one made-up inbox: neither the user's address nor their mail provider is kept
         return a
     text = _EMAIL.sub(email_sub, text)
     # the mailbox's own number on its own (a QQ number in a link)
