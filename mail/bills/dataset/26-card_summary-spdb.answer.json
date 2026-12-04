@@ -1,0 +1,18 @@
+{
+ "question": "26-card_summary-spdb.eml",
+ "tests": "浦发 汇总",
+ "issuer": "浦发银行",
+ "kind": "card_summary",
+ "sender": "estmtservice@eb.spdbccc.com.cn",
+ "received": "11-Apr-2024 14:32:25 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2024-04",
+  "due": "2024-04-30",
+  "currency": "CNY",
+  "balance": 44.0,
+  "minimum": 28.8,
+  "transactions": []
+ },
+ "chars": 660
+}

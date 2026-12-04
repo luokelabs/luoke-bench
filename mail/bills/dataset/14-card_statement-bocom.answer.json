@@ -1,0 +1,29 @@
+{
+ "question": "14-card_statement-bocom.eml",
+ "tests": "交行 2025 起白金版",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "14-Mar-2025 04:17:35 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2025-03",
+  "due": "2025-04-07",
+  "currency": "CNY",
+  "balance": 0.0,
+  "minimum": 0.0,
+  "last": 938.02,
+  "credits": 938.02,
+  "transactions": [
+   {
+    "date": "2025-02-16",
+    "desc": "信用卡还款 转账还款-银联-某某 0003",
+    "currency": "CNY",
+    "amount": -938.02,
+    "type": "还款或退款",
+    "printed": 938.02
+   }
+  ]
+ },
+ "chars": 3024
+}

@@ -1,0 +1,79 @@
+{
+ "question": "07-phone_bill-cmcc.eml",
+ "tests": "移动 2019 版",
+ "issuer": "中国移动",
+ "kind": "phone_bill",
+ "sender": "10086@139.com",
+ "received": "7-Jun-2020 16:40:22 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2020-05",
+  "layout": "2019",
+  "spend": 38.7,
+  "total": 38.7,
+  "items": [
+   {
+    "name": "套餐及固定费",
+    "paid": 188.0
+   },
+   {
+    "name": "语音通信费",
+    "paid": 7.6
+   },
+   {
+    "name": "短彩信费",
+    "paid": 0.1
+   },
+   {
+    "name": "上网费",
+    "paid": 0.0
+   },
+   {
+    "name": "增值业务费",
+    "paid": 3.0
+   },
+   {
+    "name": "代收费",
+    "paid": 0.0
+   },
+   {
+    "name": "补收费",
+    "paid": 0.0
+   },
+   {
+    "name": "优惠费",
+    "paid": -160.0
+   }
+  ],
+  "account": {
+   "balance": -18.17,
+   "last": 0.0,
+   "income": 60.0,
+   "spending": 59.0,
+   "arrears": 19.17
+  },
+  "topups": [
+   {
+    "date": "2020-05-02",
+    "amount": 0.06,
+    "account": "cash"
+   },
+   {
+    "date": "2020-05-02",
+    "amount": 29.94,
+    "account": "cash"
+   },
+   {
+    "date": "2020-05-17",
+    "amount": 0.06,
+    "account": "cash"
+   },
+   {
+    "date": "2020-05-17",
+    "amount": 29.94,
+    "account": "cash"
+   }
+  ]
+ },
+ "chars": 2722
+}

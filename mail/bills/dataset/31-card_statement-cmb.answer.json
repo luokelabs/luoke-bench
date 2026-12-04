@@ -1,0 +1,164 @@
+{
+ "question": "31-card_statement-cmb.eml",
+ "tests": "招行 账单",
+ "issuer": "招商银行",
+ "kind": "card_statement",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Oct-2026 09:26:12 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-10",
+  "due": "2026-11-02",
+  "currency": "CNY",
+  "balance": 310.68,
+  "minimum": 34.86,
+  "last": 533.49,
+  "credits": 533.49,
+  "transactions": [
+   {
+    "date": "2026-10-06",
+    "desc": "银联转账还款",
+    "currency": "CNY",
+    "amount": -533.49,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2026-10-02",
+    "desc": "违约金",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-10-14",
+    "desc": "循环利息",
+    "currency": "CNY",
+    "amount": 10.34,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-17",
+    "desc": "财付通-青禾咖啡CJ",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "财付通-水果CK",
+    "currency": "CNY",
+    "amount": 39.9,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "财付通-星巴克",
+    "currency": "CNY",
+    "amount": 27.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-19",
+    "desc": "财付通-物业CL",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-09-21",
+    "desc": "财付通-瑞幸店CF",
+    "currency": "CNY",
+    "amount": 10.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-22",
+    "desc": "财付通-瑞幸店CF",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-22",
+    "desc": "财付通-便利CM",
+    "currency": "CNY",
+    "amount": 4.5,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-09-22",
+    "desc": "财付通-叮咚买菜",
+    "currency": "CNY",
+    "amount": 56.94,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-09-23",
+    "desc": "财付通-瑞幸店CF",
+    "currency": "CNY",
+    "amount": 22.8,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-28",
+    "desc": "财付通-牛肉CN",
+    "currency": "CNY",
+    "amount": 17.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-29",
+    "desc": "财付通-烧鸟CP",
+    "currency": "CNY",
+    "amount": 30.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-30",
+    "desc": "财付通-瑞幸店CF",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-10-04",
+    "desc": "财付通-瑞幸店CF",
+    "currency": "CNY",
+    "amount": 15.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-10-05",
+    "desc": "财付通-瑞幸店CF",
+    "currency": "CNY",
+    "amount": 16.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-10-09",
+    "desc": "财付通-商户CQ",
+    "currency": "CNY",
+    "amount": 14.8,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 1523
+}

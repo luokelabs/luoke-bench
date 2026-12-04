@@ -1,0 +1,7338 @@
+{
+ "set": "rename",
+ "version": 2,
+ "seed": 1,
+ "today": "2026-04-20",
+ "checked": [],
+ "items": [
+  {
+   "id": "rename-001",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：dzfp_250398.pdf\n类型：PDF 文稿，120 KB\n创建：2025-11-08 10:12　修改：2025-11-08 10:12\n旁边的文件：export.csv、final.pptx、a.pdf、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年11月06日\n  销售方：云栖咖啡有限公司\n  项目：物业费　价税合计：¥4138.00",
+   "file": {
+    "name": "dzfp_250398.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "final.pptx",
+     "a.pdf",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "云栖"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-11-06",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-06 云栖咖啡 物业费发票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-002",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_1464.HEIC\n类型：HEIC 图片，3.0 MB\n创建：2025-11-27 17:42　修改：2025-11-27 17:42\n旁边的文件：IMG_1463.HEIC、IMG_1467.HEIC、下载.zip\n从内容里读到的：\n  拍摄时间：2025-11-27 17:42\n  拍摄地点：杭州 西湖\n  画面：湖边的日落，远处有一座桥",
+   "file": {
+    "name": "IMG_1464.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_1463.HEIC",
+     "IMG_1467.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "西湖",
+      "杭州"
+     ]
+    ],
+    "date": "2025-11-27",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-27 杭州西湖 日落.HEIC"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-003",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2025-10-27 at 21.58.07.png\n类型：PNG 图片，202 KB\n创建：2025-10-27 10:12　修改：2025-10-27 10:12\n旁边的文件：setup(1).pkg、Screenshot 2026-02-11 at 09.14.22.png、Document.pdf、IMG_3310.HEIC\n从内容里读到的：\n  画面里的字：\n  订单确认　栖木家居\n  下单时间 2025-10-27 21:03　实付 ¥476.00\n  预计明天送达",
+   "file": {
+    "name": "Screenshot 2025-10-27 at 21.58.07.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "Document.pdf",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "栖木"
+     ],
+     [
+      "订单"
+     ]
+    ],
+    "date": "2025-10-27",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-10-27 栖木家居 订单确认.png"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-004",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0003.pdf\n类型：PDF 文稿（扫描件），1.1 MB\n创建：2026-03-25 10:12　修改：2026-03-25 10:12\n旁边的文件：a.pdf、录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png、final.pptx\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：林知夏　承租方（乙方）：许闻溪\n  签订日期：2026年03月24日\n  租期十二个月",
+   "file": {
+    "name": "scan0003.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-03-24",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-24 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-005",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建 Microsoft Word 文档.docx\n类型：Word 文稿，143 KB\n创建：2025-09-17 10:12　修改：2025-09-17 10:12\n旁边的文件：export.csv、final.pptx、微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  标题：客服组第一季度工作总结\n  一、主要工作　二、数据　三、下一步",
+   "file": {
+    "name": "新建 Microsoft Word 文档.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "final.pptx",
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "客服组"
+     ],
+     [
+      "总结"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "客服组第一季度工作总结.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-006",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：deck new NEW.pptx\n类型：PowerPoint 演示文稿，5.5 MB\n创建：2025-09-18 10:12　修改：2025-09-18 10:12\n旁边的文件：export.csv、setup(1).pkg、下载.zip、a.pdf\n从内容里读到的：\n  Title slide: Product Roadmap H1 2026\n  Kestrel Analytics\n  Agenda: goals, milestones, risks",
+   "file": {
+    "name": "deck new NEW.pptx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "setup(1).pkg",
+     "下载.zip",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "roadmap"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Kestrel Analytics Product Roadmap H1 2026.pptx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-007",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：2603.11638v1.pdf\n类型：PDF 文稿，3.0 MB\n创建：2025-09-27 10:12　修改：2025-09-27 10:12\n旁边的文件：setup(1).pkg、IMG_3310.HEIC、新建文本文档.txt、微信图片_20260301.jpg\n从内容里读到的：\n  A Analysis of Tokenization Methods for Small Language Models\n  Abstract. We review recent work on ...\n  1 Introduction",
+   "file": {
+    "name": "2603.11638v1.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "IMG_3310.HEIC",
+     "新建文本文档.txt",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "tokenization"
+     ],
+     [
+      "analysis"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "A Analysis of Tokenization Methods for Small Language Models.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-008",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新录音 14.m4a\n类型：M4A 音频，23.3 MB\n创建：2025-12-13 14:00　修改：2025-12-13 14:00\n旁边的文件：Document.pdf、export.csv、微信图片_20260301.jpg、a.pdf\n从内容里读到的：\n  录制时间：2025-12-13 14:00，时长 36 分钟\n  开头几句：「好，我们开始松涛项目的周会，先过一下上周的进度……」",
+   "file": {
+    "name": "新录音 14.m4a",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "export.csv",
+     "微信图片_20260301.jpg",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松涛"
+     ],
+     [
+      "周会"
+     ]
+    ],
+    "date": "2025-12-13",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-13 松涛项目周会 录音.m4a"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-009",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Document1.pdf\n类型：PDF 文稿，270 KB\n创建：2025-11-20 10:12　修改：2025-11-20 10:12\n旁边的文件：a.pdf、录音 7.m4a、未命名 2.docx、新建文本文档.txt\n从内容里读到的：\n  航空运输电子客票行程单\n  青岛 → 杭州　乘机日期：2025-11-29\n  旅客姓名：江述白",
+   "file": {
+    "name": "Document1.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "录音 7.m4a",
+     "未命名 2.docx",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "杭州"
+     ],
+     [
+      "行程",
+      "机票",
+      "客票"
+     ]
+    ],
+    "date": "2025-11-29",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-29 青岛-杭州 行程单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-010",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0090.pdf\n类型：PDF 文稿（扫描件），4.2 MB\n创建：2025-11-17 10:12　修改：2025-11-17 10:12\n旁边的文件：export.csv、录音 7.m4a、微信图片_20260301.jpg、IMG_3310.HEIC\n从内容里读到的：\n  健康体检报告\n  体检日期：2025-11-11\n  体检机构：澄心诊所\n  姓名：周予安",
+   "file": {
+    "name": "scan0090.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "录音 7.m4a",
+     "微信图片_20260301.jpg",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "体检"
+     ]
+    ],
+    "date": "2025-11-11",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-11 体检报告.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-011",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Receipt-2291-0033.pdf\n类型：PDF 文稿，134 KB\n创建：2025-11-18 10:12　修改：2025-11-18 10:12\n旁边的文件：final.pptx、下载.zip、export.csv、录音 7.m4a\n从内容里读到的：\n  Receipt from Bluefern Labs\n  Date paid: 2025-11-18\n  Annual plan — $290.00",
+   "file": {
+    "name": "Receipt-2291-0033.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "下载.zip",
+     "export.csv",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "bluefern"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2025-11-18",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-18 Bluefern Labs Receipt.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-012",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：data.csv\n类型：CSV 表格，334 KB\n创建：2026-01-12 10:12　修改：2026-01-12 10:12\n旁边的文件：Document.pdf、final.pptx、a.pdf、未命名 2.docx\n从内容里读到的：\n  表头：交易日期,摘要,收入,支出,余额\n  第一行：2026-01-01,工资,……\n  最后一行：2026-01-28,超市,……\n  来源：青禾银行网上银行导出",
+   "file": {
+    "name": "data.csv",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "final.pptx",
+     "a.pdf",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "明细",
+      "流水",
+      "账单"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01 青禾银行 交易明细.csv"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-013",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建文档.pdf\n类型：PDF 文稿，592 KB\n创建：2026-03-28 10:12　修改：2026-03-28 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、微信图片_20260301.jpg、录音 7.m4a、final.pptx\n从内容里读到的：\n  个人简历\n  姓名：沈一苇\n  求职意向：数据分析师\n  教育经历……工作经历……",
+   "file": {
+    "name": "新建文档.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "微信图片_20260301.jpg",
+     "录音 7.m4a",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "沈一苇"
+     ],
+     [
+      "简历"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "沈一苇 简历 数据分析师.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-014",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：账单下载.pdf\n类型：PDF 文稿，197 KB\n创建：2025-12-30 10:12　修改：2025-12-30 10:12\n旁边的文件：final.pptx、下载.zip、a.pdf、微信图片_20260301.jpg\n从内容里读到的：\n  燃气费电子账单\n  账期：2025年12月\n  户号：6748****\n  应缴金额：¥341.50",
+   "file": {
+    "name": "账单下载.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "下载.zip",
+     "a.pdf",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "燃气费"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12 燃气费账单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-015",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (7).pdf\n类型：PDF 文稿，173 KB\n创建：2025-12-13 10:12　修改：2025-12-13 10:12\n旁边的文件：新建文本文档.txt、Document.pdf、微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  铁路电子客票\n  成都东 → 青岛东　乘车日期：2025-12-12\n  二等座",
+   "file": {
+    "name": "下载 (7).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青岛"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-12-12",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-12 成都-青岛 高铁车票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-016",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：manual-final.pdf\n类型：PDF 文稿，7.4 MB\n创建：2025-12-30 10:12　修改：2025-12-30 10:12\n旁边的文件：a.pdf、新建文本文档.txt、下载.zip、微信图片_20260301.jpg\n从内容里读到的：\n  User Manual\n  Tidewater K2 Desk Lamp\n  Safety information · Getting started · Troubleshooting",
+   "file": {
+    "name": "manual-final.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "新建文本文档.txt",
+     "下载.zip",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "manual"
+     ],
+     [
+      "tidewater",
+      "k2"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Tidewater K2 Desk Lamp User Manual.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-017",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：作业.docx\n类型：Word 文稿，337 KB\n创建：2026-03-24 10:12　修改：2026-03-24 10:12\n旁边的文件：录音 7.m4a、未命名 2.docx、微信图片_20260301.jpg、final.pptx\n从内容里读到的：\n  《计算机网络》第 7 次作业\n  姓名：陈可为\n  一、选择题　二、编程题",
+   "file": {
+    "name": "作业.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "未命名 2.docx",
+     "微信图片_20260301.jpg",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "计算机网络"
+     ],
+     [
+      "作业"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "计算机网络 第7次作业.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-018",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：会议.docx\n类型：Word 文稿，28 KB\n创建：2026-03-08 10:12　修改：2026-03-08 10:12\n旁边的文件：录音 7.m4a、IMG_3310.HEIC、final.pptx、下载.zip\n从内容里读到的：\n  会议纪要\n  主题：松涛项目评审\n  时间：2026-03-08 15:00\n  结论：……",
+   "file": {
+    "name": "会议.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "IMG_3310.HEIC",
+     "final.pptx",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松涛"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2026-03-08",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-08 松涛项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-019",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：工作簿1.xlsx\n类型：Excel 表格，147 KB\n创建：2026-03-28 10:12　修改：2026-03-28 10:12\n旁边的文件：setup(1).pkg、IMG_3310.HEIC、Document.pdf、未命名 2.docx\n从内容里读到的：\n  报价单\n  客户：拾光影像有限公司\n  报价日期：2026-03-28\n  有效期 30 天",
+   "file": {
+    "name": "工作簿1.xlsx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "IMG_3310.HEIC",
+     "Document.pdf",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "拾光"
+     ],
+     [
+      "报价"
+     ]
+    ],
+    "date": "2026-03-28",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-28 拾光影像 报价单.xlsx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-020",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0022.jpg\n类型：JPEG 图片（扫描件），1.2 MB\n创建：2026-01-19 10:12　修改：2026-01-19 10:12\n旁边的文件：setup(1).pkg、微信图片_20260301.jpg、未命名 2.docx、final.pptx\n从内容里读到的：\n  结业证书\n  许闻溪 完成《项目管理基础》课程\n  颁发日期：2026-01-16",
+   "file": {
+    "name": "scan0022.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "微信图片_20260301.jpg",
+     "未命名 2.docx",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "证书"
+     ],
+     [
+      "项目"
+     ]
+    ],
+    "date": "2026-01-16",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-16 项目管理基础 结业证书.jpg"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-021",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：dzfp_250398.pdf\n类型：PDF 文稿，302 KB\n创建：2025-12-07 10:12　修改：2025-12-07 10:12\n旁边的文件：下载.zip、setup(1).pkg、a.pdf、新建文本文档.txt\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年12月05日\n  销售方：远帆旅行社有限公司\n  项目：咨询费　价税合计：¥1015.00",
+   "file": {
+    "name": "dzfp_250398.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "setup(1).pkg",
+     "a.pdf",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-12-05",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-05 远帆旅行社 咨询费发票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-022",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_5233.HEIC\n类型：HEIC 图片，1.9 MB\n创建：2026-02-11 17:42　修改：2026-02-11 17:42\n旁边的文件：IMG_5232.HEIC、IMG_5236.HEIC、下载.zip\n从内容里读到的：\n  拍摄时间：2026-02-11 17:42\n  拍摄地点：大理 洱海\n  画面：湖边的日落，远处有一座桥",
+   "file": {
+    "name": "IMG_5233.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_5232.HEIC",
+     "IMG_5236.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "洱海",
+      "大理"
+     ]
+    ],
+    "date": "2026-02-11",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-11 大理洱海 日落.HEIC"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-023",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2025-09-26 at 21.42.07.png\n类型：PNG 图片，414 KB\n创建：2025-09-26 10:12　修改：2025-09-26 10:12\n旁边的文件：下载.zip、Screenshot 2026-02-11 at 09.14.22.png、final.pptx、a.pdf\n从内容里读到的：\n  画面里的字：\n  订单确认　远帆旅行社\n  下单时间 2025-09-26 21:03　实付 ¥462.00\n  预计明天送达",
+   "file": {
+    "name": "Screenshot 2025-09-26 at 21.42.07.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "订单"
+     ]
+    ],
+    "date": "2025-09-26",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-09-26 远帆旅行社 订单确认.png"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-024",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0093.pdf\n类型：PDF 文稿（扫描件），2.2 MB\n创建：2026-03-23 10:12　修改：2026-03-23 10:12\n旁边的文件：final.pptx、微信图片_20260301.jpg、a.pdf、录音 7.m4a\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：叶清和　承租方（乙方）：沈一苇\n  签订日期：2026年03月22日\n  租期十二个月",
+   "file": {
+    "name": "scan0093.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "微信图片_20260301.jpg",
+     "a.pdf",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-03-22",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-22 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-025",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建 Microsoft Word 文档.docx\n类型：Word 文稿，294 KB\n创建：2025-12-06 10:12　修改：2025-12-06 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、微信图片_20260301.jpg、下载.zip、a.pdf\n从内容里读到的：\n  标题：市场部上半年工作总结\n  一、主要工作　二、数据　三、下一步",
+   "file": {
+    "name": "新建 Microsoft Word 文档.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "微信图片_20260301.jpg",
+     "下载.zip",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "市场部"
+     ],
+     [
+      "总结"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "市场部上半年工作总结.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-026",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：deck new NEW.pptx\n类型：PowerPoint 演示文稿，12.0 MB\n创建：2025-12-12 10:12　修改：2025-12-12 10:12\n旁边的文件：下载.zip、setup(1).pkg、未命名 2.docx、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  Title slide: Product Roadmap H2 2026\n  Tidewater Cloud\n  Agenda: goals, milestones, risks",
+   "file": {
+    "name": "deck new NEW.pptx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "setup(1).pkg",
+     "未命名 2.docx",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "roadmap"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Tidewater Cloud Product Roadmap H2 2026.pptx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-027",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：2602.11158v1.pdf\n类型：PDF 文稿，1.7 MB\n创建：2026-01-14 10:12　修改：2026-01-14 10:12\n旁边的文件：final.pptx、未命名 2.docx、a.pdf、setup(1).pkg\n从内容里读到的：\n  A Survey of Retrieval Methods for Small Language Models\n  Abstract. We review recent work on ...\n  1 Introduction",
+   "file": {
+    "name": "2602.11158v1.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "未命名 2.docx",
+     "a.pdf",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "retrieval"
+     ],
+     [
+      "survey"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "A Survey of Retrieval Methods for Small Language Models.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-028",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新录音 37.m4a\n类型：M4A 音频，58.3 MB\n创建：2026-02-26 14:00　修改：2026-02-26 14:00\n旁边的文件：Document.pdf、Screenshot 2026-02-11 at 09.14.22.png、final.pptx、export.csv\n从内容里读到的：\n  录制时间：2026-02-26 14:00，时长 20 分钟\n  开头几句：「好，我们开始星图项目的周会，先过一下上周的进度……」",
+   "file": {
+    "name": "新录音 37.m4a",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx",
+     "export.csv"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "星图"
+     ],
+     [
+      "周会"
+     ]
+    ],
+    "date": "2026-02-26",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-26 星图项目周会 录音.m4a"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-029",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Document1.pdf\n类型：PDF 文稿，168 KB\n创建：2025-12-16 10:12　修改：2025-12-16 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、Document.pdf、a.pdf、final.pptx\n从内容里读到的：\n  航空运输电子客票行程单\n  成都 → 杭州　乘机日期：2025-12-25\n  旅客姓名：周予安",
+   "file": {
+    "name": "Document1.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "Document.pdf",
+     "a.pdf",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "杭州"
+     ],
+     [
+      "行程",
+      "机票",
+      "客票"
+     ]
+    ],
+    "date": "2025-12-25",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-25 成都-杭州 行程单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-030",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0014.pdf\n类型：PDF 文稿（扫描件），4.3 MB\n创建：2025-12-01 10:12　修改：2025-12-01 10:12\n旁边的文件：微信图片_20260301.jpg、export.csv、下载.zip、新建文本文档.txt\n从内容里读到的：\n  健康体检报告\n  体检日期：2025-11-25\n  体检机构：澄心诊所\n  姓名：顾南乔",
+   "file": {
+    "name": "scan0014.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "export.csv",
+     "下载.zip",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "体检"
+     ]
+    ],
+    "date": "2025-11-25",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-25 体检报告.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-031",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Receipt-2291-0033.pdf\n类型：PDF 文稿，44 KB\n创建：2025-12-19 10:12　修改：2025-12-19 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、新建文本文档.txt、Document.pdf、未命名 2.docx\n从内容里读到的：\n  Receipt from Tidewater Cloud\n  Date paid: 2025-12-19\n  Annual plan — $120.00",
+   "file": {
+    "name": "Receipt-2291-0033.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "新建文本文档.txt",
+     "Document.pdf",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "tidewater"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2025-12-19",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-19 Tidewater Cloud Receipt.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-032",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：交易明细.csv\n类型：CSV 表格，129 KB\n创建：2026-01-04 10:12　修改：2026-01-04 10:12\n旁边的文件：setup(1).pkg、录音 7.m4a、IMG_3310.HEIC、a.pdf\n从内容里读到的：\n  表头：交易日期,摘要,收入,支出,余额\n  第一行：2026-01-01,工资,……\n  最后一行：2026-01-28,超市,……\n  来源：青禾银行网上银行导出",
+   "file": {
+    "name": "交易明细.csv",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "录音 7.m4a",
+     "IMG_3310.HEIC",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "明细",
+      "流水",
+      "账单"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01 青禾银行 交易明细.csv"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-033",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：打印.pdf\n类型：PDF 文稿，338 KB\n创建：2025-09-16 10:12　修改：2025-09-16 10:12\n旁边的文件：微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png、IMG_3310.HEIC、下载.zip\n从内容里读到的：\n  个人简历\n  姓名：许闻溪\n  求职意向：数据分析师\n  教育经历……工作经历……",
+   "file": {
+    "name": "打印.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "IMG_3310.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "许闻溪"
+     ],
+     [
+      "简历"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "许闻溪 简历 数据分析师.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-034",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：bill.pdf\n类型：PDF 文稿，92 KB\n创建：2026-03-22 10:12　修改：2026-03-22 10:12\n旁边的文件：微信图片_20260301.jpg、setup(1).pkg、新建文本文档.txt、Document.pdf\n从内容里读到的：\n  电费电子账单\n  账期：2026年03月\n  户号：9345****\n  应缴金额：¥337.50",
+   "file": {
+    "name": "bill.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "setup(1).pkg",
+     "新建文本文档.txt",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "电费"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03 电费账单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-035",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (7).pdf\n类型：PDF 文稿，175 KB\n创建：2026-01-17 10:12　修改：2026-01-17 10:12\n旁边的文件：未命名 2.docx、Document.pdf、微信图片_20260301.jpg、IMG_3310.HEIC\n从内容里读到的：\n  铁路电子客票\n  厦门东 → 杭州东　乘车日期：2026-01-16\n  二等座",
+   "file": {
+    "name": "下载 (7).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "未命名 2.docx",
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "杭州"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2026-01-16",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-16 厦门-杭州 高铁车票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-036",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：manual-final.pdf\n类型：PDF 文稿，1.5 MB\n创建：2025-12-24 10:12　修改：2025-12-24 10:12\n旁边的文件：未命名 2.docx、final.pptx、新建文本文档.txt、IMG_3310.HEIC\n从内容里读到的：\n  User Manual\n  Kestrel K2 Air Purifier\n  Safety information · Getting started · Troubleshooting",
+   "file": {
+    "name": "manual-final.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "未命名 2.docx",
+     "final.pptx",
+     "新建文本文档.txt",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "manual"
+     ],
+     [
+      "kestrel",
+      "k2"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Kestrel K2 Air Purifier User Manual.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-037",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：文档3.docx\n类型：Word 文稿，322 KB\n创建：2025-11-11 10:12　修改：2025-11-11 10:12\n旁边的文件：Document.pdf、IMG_3310.HEIC、setup(1).pkg、新建文本文档.txt\n从内容里读到的：\n  《计算机网络》第 8 次作业\n  姓名：陈可为\n  一、选择题　二、编程题",
+   "file": {
+    "name": "文档3.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "IMG_3310.HEIC",
+     "setup(1).pkg",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "计算机网络"
+     ],
+     [
+      "作业"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "计算机网络 第8次作业.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-038",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Doc2.docx\n类型：Word 文稿，49 KB\n创建：2026-01-15 10:12　修改：2026-01-15 10:12\n旁边的文件：export.csv、setup(1).pkg、IMG_3310.HEIC、下载.zip\n从内容里读到的：\n  会议纪要\n  主题：松涛项目评审\n  时间：2026-01-15 15:00\n  结论：……",
+   "file": {
+    "name": "Doc2.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "setup(1).pkg",
+     "IMG_3310.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松涛"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2026-01-15",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-15 松涛项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-039",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建 XLSX 工作表.xlsx\n类型：Excel 表格，27 KB\n创建：2026-03-28 10:12　修改：2026-03-28 10:12\n旁边的文件：IMG_3310.HEIC、a.pdf、final.pptx、下载.zip\n从内容里读到的：\n  报价单\n  客户：远帆旅行社有限公司\n  报价日期：2026-03-28\n  有效期 30 天",
+   "file": {
+    "name": "新建 XLSX 工作表.xlsx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "a.pdf",
+     "final.pptx",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "报价"
+     ]
+    ],
+    "date": "2026-03-28",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-28 远帆旅行社 报价单.xlsx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-040",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0054.jpg\n类型：JPEG 图片（扫描件），1.2 MB\n创建：2026-02-01 10:12　修改：2026-02-01 10:12\n旁边的文件：IMG_3310.HEIC、export.csv、未命名 2.docx、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  结业证书\n  陈可为 完成《摄影入门》课程\n  颁发日期：2026-01-29",
+   "file": {
+    "name": "scan0054.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "export.csv",
+     "未命名 2.docx",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "证书"
+     ],
+     [
+      "摄影"
+     ]
+    ],
+    "date": "2026-01-29",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-29 摄影入门 结业证书.jpg"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-041",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：dzfp_250398.pdf\n类型：PDF 文稿，253 KB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：微信图片_20260301.jpg、setup(1).pkg、export.csv、新建文本文档.txt\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年09月22日\n  销售方：云栖咖啡有限公司\n  项目：物业费　价税合计：¥2488.00",
+   "file": {
+    "name": "dzfp_250398.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "setup(1).pkg",
+     "export.csv",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "云栖"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-09-22",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-09-22 云栖咖啡 物业费发票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-042",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_6200.HEIC\n类型：HEIC 图片，1.6 MB\n创建：2026-02-06 17:42　修改：2026-02-06 17:42\n旁边的文件：IMG_6199.HEIC、IMG_6203.HEIC、下载.zip\n从内容里读到的：\n  拍摄时间：2026-02-06 17:42\n  拍摄地点：杭州 西湖\n  画面：湖边的日落，远处有一座桥",
+   "file": {
+    "name": "IMG_6200.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_6199.HEIC",
+     "IMG_6203.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "西湖",
+      "杭州"
+     ]
+    ],
+    "date": "2026-02-06",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-06 杭州西湖 日落.HEIC"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-043",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2026-03-29 at 21.28.07.png\n类型：PNG 图片，810 KB\n创建：2026-03-29 10:12　修改：2026-03-29 10:12\n旁边的文件：export.csv、a.pdf、新建文本文档.txt、录音 7.m4a\n从内容里读到的：\n  画面里的字：\n  订单确认　青禾物业\n  下单时间 2026-03-29 21:03　实付 ¥347.00\n  预计明天送达",
+   "file": {
+    "name": "Screenshot 2026-03-29 at 21.28.07.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "a.pdf",
+     "新建文本文档.txt",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "订单"
+     ]
+    ],
+    "date": "2026-03-29",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-29 青禾物业 订单确认.png"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-044",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0041.pdf\n类型：PDF 文稿（扫描件），4.5 MB\n创建：2026-03-16 10:12　修改：2026-03-16 10:12\n旁边的文件：setup(1).pkg、Screenshot 2026-02-11 at 09.14.22.png、Document.pdf、微信图片_20260301.jpg\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：周予安　承租方（乙方）：周予安\n  签订日期：2026年03月15日\n  租期十二个月",
+   "file": {
+    "name": "scan0041.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "Document.pdf",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-03-15",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-15 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-045",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建 Microsoft Word 文档.docx\n类型：Word 文稿，212 KB\n创建：2026-01-24 10:12　修改：2026-01-24 10:12\n旁边的文件：未命名 2.docx、微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png、setup(1).pkg\n从内容里读到的：\n  标题：客服组第二季度工作总结\n  一、主要工作　二、数据　三、下一步",
+   "file": {
+    "name": "新建 Microsoft Word 文档.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "未命名 2.docx",
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "客服组"
+     ],
+     [
+      "总结"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "客服组第二季度工作总结.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-046",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Presentation1.pptx\n类型：PowerPoint 演示文稿，3.3 MB\n创建：2026-01-19 10:12　修改：2026-01-19 10:12\n旁边的文件：IMG_3310.HEIC、export.csv、final.pptx、新建文本文档.txt\n从内容里读到的：\n  Title slide: Product Roadmap H1 2026\n  Bluefern Labs\n  Agenda: goals, milestones, risks",
+   "file": {
+    "name": "Presentation1.pptx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "export.csv",
+     "final.pptx",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "roadmap"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Bluefern Labs Product Roadmap H1 2026.pptx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-047",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：2602.15026v1.pdf\n类型：PDF 文稿，1.8 MB\n创建：2026-02-12 10:12　修改：2026-02-12 10:12\n旁边的文件：新建文本文档.txt、Document.pdf、setup(1).pkg、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  A Survey of Retrieval Methods for Small Language Models\n  Abstract. We review recent work on ...\n  1 Introduction",
+   "file": {
+    "name": "2602.15026v1.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "Document.pdf",
+     "setup(1).pkg",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "retrieval"
+     ],
+     [
+      "survey"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "A Survey of Retrieval Methods for Small Language Models.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-048",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新录音 36.m4a\n类型：M4A 音频，43.0 MB\n创建：2026-01-05 14:00　修改：2026-01-05 14:00\n旁边的文件：Document.pdf、IMG_3310.HEIC、Screenshot 2026-02-11 at 09.14.22.png、final.pptx\n从内容里读到的：\n  录制时间：2026-01-05 14:00，时长 55 分钟\n  开头几句：「好，我们开始星图项目的周会，先过一下上周的进度……」",
+   "file": {
+    "name": "新录音 36.m4a",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "IMG_3310.HEIC",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "星图"
+     ],
+     [
+      "周会"
+     ]
+    ],
+    "date": "2026-01-05",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-05 星图项目周会 录音.m4a"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-049",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Document1.pdf\n类型：PDF 文稿，148 KB\n创建：2025-12-10 10:12　修改：2025-12-10 10:12\n旁边的文件：final.pptx、IMG_3310.HEIC、下载.zip、Document.pdf\n从内容里读到的：\n  航空运输电子客票行程单\n  杭州 → 成都　乘机日期：2025-12-19\n  旅客姓名：周予安",
+   "file": {
+    "name": "Document1.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "IMG_3310.HEIC",
+     "下载.zip",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "成都"
+     ],
+     [
+      "行程",
+      "机票",
+      "客票"
+     ]
+    ],
+    "date": "2025-12-19",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-19 杭州-成都 行程单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-050",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0097.pdf\n类型：PDF 文稿（扫描件），4.0 MB\n创建：2026-01-22 10:12　修改：2026-01-22 10:12\n旁边的文件：export.csv、未命名 2.docx、IMG_3310.HEIC、微信图片_20260301.jpg\n从内容里读到的：\n  健康体检报告\n  体检日期：2026-01-16\n  体检机构：澄心诊所\n  姓名：叶清和",
+   "file": {
+    "name": "scan0097.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "未命名 2.docx",
+     "IMG_3310.HEIC",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "体检"
+     ]
+    ],
+    "date": "2026-01-16",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-16 体检报告.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-051",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：download.pdf\n类型：PDF 文稿，84 KB\n创建：2026-03-12 10:12　修改：2026-03-12 10:12\n旁边的文件：未命名 2.docx、final.pptx、新建文本文档.txt、setup(1).pkg\n从内容里读到的：\n  Receipt from Kestrel Analytics\n  Date paid: 2026-03-12\n  Annual plan — $131.00",
+   "file": {
+    "name": "download.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "未命名 2.docx",
+     "final.pptx",
+     "新建文本文档.txt",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "kestrel"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2026-03-12",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-12 Kestrel Analytics Receipt.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-052",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：data.csv\n类型：CSV 表格，283 KB\n创建：2026-03-04 10:12　修改：2026-03-04 10:12\n旁边的文件：Document.pdf、setup(1).pkg、未命名 2.docx、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  表头：交易日期,摘要,收入,支出,余额\n  第一行：2026-03-01,工资,……\n  最后一行：2026-03-28,超市,……\n  来源：青禾银行网上银行导出",
+   "file": {
+    "name": "data.csv",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "setup(1).pkg",
+     "未命名 2.docx",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "明细",
+      "流水",
+      "账单"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03 青禾银行 交易明细.csv"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-053",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：打印.pdf\n类型：PDF 文稿，106 KB\n创建：2025-09-13 10:12　修改：2025-09-13 10:12\n旁边的文件：新建文本文档.txt、Document.pdf、微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  个人简历\n  姓名：沈一苇\n  求职意向：数据分析师\n  教育经历……工作经历……",
+   "file": {
+    "name": "打印.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "沈一苇"
+     ],
+     [
+      "简历"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "沈一苇 简历 数据分析师.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-054",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：账单下载.pdf\n类型：PDF 文稿，187 KB\n创建：2026-02-26 10:12　修改：2026-02-26 10:12\n旁边的文件：录音 7.m4a、export.csv、a.pdf、微信图片_20260301.jpg\n从内容里读到的：\n  水费电子账单\n  账期：2026年02月\n  户号：3034****\n  应缴金额：¥62.50",
+   "file": {
+    "name": "账单下载.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "export.csv",
+     "a.pdf",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "水费"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02 水费账单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-055",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：ticket.pdf\n类型：PDF 文稿，52 KB\n创建：2025-11-15 10:12　修改：2025-11-15 10:12\n旁边的文件：a.pdf、新建文本文档.txt、未命名 2.docx、setup(1).pkg\n从内容里读到的：\n  铁路电子客票\n  厦门东 → 大理东　乘车日期：2025-11-14\n  二等座",
+   "file": {
+    "name": "ticket.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "新建文本文档.txt",
+     "未命名 2.docx",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "大理"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-11-14",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-14 厦门-大理 高铁车票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-056",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：QSG_A5.pdf\n类型：PDF 文稿，8.3 MB\n创建：2025-12-15 10:12　修改：2025-12-15 10:12\n旁边的文件：Document.pdf、下载.zip、录音 7.m4a、新建文本文档.txt\n从内容里读到的：\n  User Manual\n  Marlow K2 Air Purifier\n  Safety information · Getting started · Troubleshooting",
+   "file": {
+    "name": "QSG_A5.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "下载.zip",
+     "录音 7.m4a",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "manual"
+     ],
+     [
+      "marlow",
+      "k2"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Marlow K2 Air Purifier User Manual.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-057",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建 DOCX 文档.docx\n类型：Word 文稿，94 KB\n创建：2026-02-24 10:12　修改：2026-02-24 10:12\n旁边的文件：setup(1).pkg、a.pdf、Document.pdf、录音 7.m4a\n从内容里读到的：\n  《计算机网络》第 4 次作业\n  姓名：顾南乔\n  一、选择题　二、编程题",
+   "file": {
+    "name": "新建 DOCX 文档.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "a.pdf",
+     "Document.pdf",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "计算机网络"
+     ],
+     [
+      "作业"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "计算机网络 第4次作业.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-058",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：未命名 3.docx\n类型：Word 文稿，79 KB\n创建：2026-02-15 10:12　修改：2026-02-15 10:12\n旁边的文件：export.csv、下载.zip、未命名 2.docx、微信图片_20260301.jpg\n从内容里读到的：\n  会议纪要\n  主题：松涛项目评审\n  时间：2026-02-15 15:00\n  结论：……",
+   "file": {
+    "name": "未命名 3.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "下载.zip",
+     "未命名 2.docx",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松涛"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2026-02-15",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-15 松涛项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-059",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建 XLSX 工作表.xlsx\n类型：Excel 表格，244 KB\n创建：2025-11-23 10:12　修改：2025-11-23 10:12\n旁边的文件：录音 7.m4a、final.pptx、Screenshot 2026-02-11 at 09.14.22.png、Document.pdf\n从内容里读到的：\n  报价单\n  客户：澄心诊所有限公司\n  报价日期：2025-11-23\n  有效期 30 天",
+   "file": {
+    "name": "新建 XLSX 工作表.xlsx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "final.pptx",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "澄心"
+     ],
+     [
+      "报价"
+     ]
+    ],
+    "date": "2025-11-23",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-23 澄心诊所 报价单.xlsx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-060",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0062.jpg\n类型：JPEG 图片（扫描件），1.5 MB\n创建：2025-11-28 10:12　修改：2025-11-28 10:12\n旁边的文件：final.pptx、a.pdf、新建文本文档.txt、微信图片_20260301.jpg\n从内容里读到的：\n  结业证书\n  许闻溪 完成《摄影入门》课程\n  颁发日期：2025-11-25",
+   "file": {
+    "name": "scan0062.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "a.pdf",
+     "新建文本文档.txt",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "证书"
+     ],
+     [
+      "摄影"
+     ]
+    ],
+    "date": "2025-11-25",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-25 摄影入门 结业证书.jpg"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-061",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (3).pdf\n类型：PDF 文稿，96 KB\n创建：2025-10-19 10:12　修改：2025-10-19 10:12\n旁边的文件：未命名 2.docx、微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png、setup(1).pkg\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年10月17日\n  销售方：远帆旅行社有限公司\n  项目：服务费　价税合计：¥3100.00",
+   "file": {
+    "name": "下载 (3).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "未命名 2.docx",
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-10-17",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-10-17 远帆旅行社 服务费发票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-062",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_5908.HEIC\n类型：HEIC 图片，3.7 MB\n创建：2025-10-05 17:42　修改：2025-10-05 17:42\n旁边的文件：IMG_5907.HEIC、IMG_5911.HEIC、下载.zip\n从内容里读到的：\n  拍摄时间：2025-10-05 17:42\n  拍摄地点：厦门 鼓浪屿\n  画面：湖边的日落，远处有一座桥",
+   "file": {
+    "name": "IMG_5908.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_5907.HEIC",
+     "IMG_5911.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "鼓浪屿",
+      "厦门"
+     ]
+    ],
+    "date": "2025-10-05",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-10-05 厦门鼓浪屿 日落.HEIC"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-063",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2026-02-17 at 21.54.07.png\n类型：PNG 图片，675 KB\n创建：2026-02-17 10:12　修改：2026-02-17 10:12\n旁边的文件：IMG_3310.HEIC、Document.pdf、微信图片_20260301.jpg、a.pdf\n从内容里读到的：\n  画面里的字：\n  订单确认　澄心诊所\n  下单时间 2026-02-17 21:03　实付 ¥107.00\n  预计明天送达",
+   "file": {
+    "name": "Screenshot 2026-02-17 at 21.54.07.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "澄心"
+     ],
+     [
+      "订单"
+     ]
+    ],
+    "date": "2026-02-17",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-17 澄心诊所 订单确认.png"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-064",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0033.pdf\n类型：PDF 文稿（扫描件），4.3 MB\n创建：2026-02-21 10:12　修改：2026-02-21 10:12\n旁边的文件：Document.pdf、下载.zip、export.csv、a.pdf\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：陈可为　承租方（乙方）：沈一苇\n  签订日期：2026年02月20日\n  租期十二个月",
+   "file": {
+    "name": "scan0033.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "下载.zip",
+     "export.csv",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-02-20",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-20 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-065",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：文档1.docx\n类型：Word 文稿，226 KB\n创建：2025-11-20 10:12　修改：2025-11-20 10:12\n旁边的文件：未命名 2.docx、微信图片_20260301.jpg、下载.zip、录音 7.m4a\n从内容里读到的：\n  标题：客服组上半年工作总结\n  一、主要工作　二、数据　三、下一步",
+   "file": {
+    "name": "文档1.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "未命名 2.docx",
+     "微信图片_20260301.jpg",
+     "下载.zip",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "客服组"
+     ],
+     [
+      "总结"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "客服组上半年工作总结.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-066",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：deck new NEW.pptx\n类型：PowerPoint 演示文稿，3.6 MB\n创建：2026-01-22 10:12　修改：2026-01-22 10:12\n旁边的文件：final.pptx、IMG_3310.HEIC、未命名 2.docx、录音 7.m4a\n从内容里读到的：\n  Title slide: Product Roadmap H2 2026\n  Northwind Hosting\n  Agenda: goals, milestones, risks",
+   "file": {
+    "name": "deck new NEW.pptx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "IMG_3310.HEIC",
+     "未命名 2.docx",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "roadmap"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Northwind Hosting Product Roadmap H2 2026.pptx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-067",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：2601.16264v2.pdf\n类型：PDF 文稿，2.1 MB\n创建：2026-02-17 10:12　修改：2026-02-17 10:12\n旁边的文件：新建文本文档.txt、export.csv、未命名 2.docx、录音 7.m4a\n从内容里读到的：\n  A Study of Quantization Methods for Small Language Models\n  Abstract. We review recent work on ...\n  1 Introduction",
+   "file": {
+    "name": "2601.16264v2.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "export.csv",
+     "未命名 2.docx",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "quantization"
+     ],
+     [
+      "study"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "A Study of Quantization Methods for Small Language Models.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-068",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新录音 29.m4a\n类型：M4A 音频，42.3 MB\n创建：2026-02-05 14:00　修改：2026-02-05 14:00\n旁边的文件：a.pdf、IMG_3310.HEIC、setup(1).pkg、Document.pdf\n从内容里读到的：\n  录制时间：2026-02-05 14:00，时长 52 分钟\n  开头几句：「好，我们开始星图项目的周会，先过一下上周的进度……」",
+   "file": {
+    "name": "新录音 29.m4a",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "IMG_3310.HEIC",
+     "setup(1).pkg",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "星图"
+     ],
+     [
+      "周会"
+     ]
+    ],
+    "date": "2026-02-05",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-05 星图项目周会 录音.m4a"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-069",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载.pdf\n类型：PDF 文稿，81 KB\n创建：2025-09-12 10:12　修改：2025-09-12 10:12\n旁边的文件：微信图片_20260301.jpg、export.csv、Document.pdf、下载.zip\n从内容里读到的：\n  航空运输电子客票行程单\n  成都 → 大理　乘机日期：2025-09-21\n  旅客姓名：陈可为",
+   "file": {
+    "name": "下载.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "export.csv",
+     "Document.pdf",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "大理"
+     ],
+     [
+      "行程",
+      "机票",
+      "客票"
+     ]
+    ],
+    "date": "2025-09-21",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-09-21 成都-大理 行程单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-070",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0081.pdf\n类型：PDF 文稿（扫描件），3.1 MB\n创建：2026-03-30 10:12　修改：2026-03-30 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、未命名 2.docx、setup(1).pkg、录音 7.m4a\n从内容里读到的：\n  健康体检报告\n  体检日期：2026-03-24\n  体检机构：澄心诊所\n  姓名：顾南乔",
+   "file": {
+    "name": "scan0081.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "未命名 2.docx",
+     "setup(1).pkg",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "体检"
+     ]
+    ],
+    "date": "2026-03-24",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-24 体检报告.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-071",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Receipt-2291-0033.pdf\n类型：PDF 文稿，119 KB\n创建：2026-02-08 10:12　修改：2026-02-08 10:12\n旁边的文件：setup(1).pkg、录音 7.m4a、export.csv、未命名 2.docx\n从内容里读到的：\n  Receipt from Tidewater Cloud\n  Date paid: 2026-02-08\n  Annual plan — $339.00",
+   "file": {
+    "name": "Receipt-2291-0033.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "录音 7.m4a",
+     "export.csv",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "tidewater"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2026-02-08",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-08 Tidewater Cloud Receipt.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-072",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：交易明细.csv\n类型：CSV 表格，271 KB\n创建：2025-11-12 10:12　修改：2025-11-12 10:12\n旁边的文件：a.pdf、IMG_3310.HEIC、Screenshot 2026-02-11 at 09.14.22.png、final.pptx\n从内容里读到的：\n  表头：交易日期,摘要,收入,支出,余额\n  第一行：2025-11-01,工资,……\n  最后一行：2025-11-28,超市,……\n  来源：青禾银行网上银行导出",
+   "file": {
+    "name": "交易明细.csv",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "IMG_3310.HEIC",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "明细",
+      "流水",
+      "账单"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11 青禾银行 交易明细.csv"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-073",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建文档.pdf\n类型：PDF 文稿，552 KB\n创建：2026-03-25 10:12　修改：2026-03-25 10:12\n旁边的文件：IMG_3310.HEIC、Document.pdf、下载.zip、微信图片_20260301.jpg\n从内容里读到的：\n  个人简历\n  姓名：陈可为\n  求职意向：交互设计师\n  教育经历……工作经历……",
+   "file": {
+    "name": "新建文档.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "Document.pdf",
+     "下载.zip",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "陈可为"
+     ],
+     [
+      "简历"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "陈可为 简历 交互设计师.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-074",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：e-bill(4).pdf\n类型：PDF 文稿，84 KB\n创建：2026-01-27 10:12　修改：2026-01-27 10:12\n旁边的文件：a.pdf、微信图片_20260301.jpg、新建文本文档.txt、录音 7.m4a\n从内容里读到的：\n  燃气费电子账单\n  账期：2026年01月\n  户号：2859****\n  应缴金额：¥189.50",
+   "file": {
+    "name": "e-bill(4).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "微信图片_20260301.jpg",
+     "新建文本文档.txt",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "燃气费"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01 燃气费账单.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-075",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：ticket.pdf\n类型：PDF 文稿，165 KB\n创建：2026-03-01 10:12　修改：2026-03-01 10:12\n旁边的文件：新建文本文档.txt、setup(1).pkg、微信图片_20260301.jpg、a.pdf\n从内容里读到的：\n  铁路电子客票\n  厦门东 → 杭州东　乘车日期：2026-02-28\n  二等座",
+   "file": {
+    "name": "ticket.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "setup(1).pkg",
+     "微信图片_20260301.jpg",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "杭州"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2026-02-28",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-28 厦门-杭州 高铁车票.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-076",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：QSG_A5.pdf\n类型：PDF 文稿，5.5 MB\n创建：2025-11-25 10:12　修改：2025-11-25 10:12\n旁边的文件：IMG_3310.HEIC、录音 7.m4a、a.pdf、Document.pdf\n从内容里读到的：\n  User Manual\n  Kestrel K2 Label Printer\n  Safety information · Getting started · Troubleshooting",
+   "file": {
+    "name": "QSG_A5.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "录音 7.m4a",
+     "a.pdf",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "manual"
+     ],
+     [
+      "kestrel",
+      "k2"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "Kestrel K2 Label Printer User Manual.pdf"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-077",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：作业.docx\n类型：Word 文稿，355 KB\n创建：2025-10-29 10:12　修改：2025-10-29 10:12\n旁边的文件：export.csv、Document.pdf、微信图片_20260301.jpg、a.pdf\n从内容里读到的：\n  《数据结构》第 2 次作业\n  姓名：陈可为\n  一、选择题　二、编程题",
+   "file": {
+    "name": "作业.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "数据结构"
+     ],
+     [
+      "作业"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "数据结构 第2次作业.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-078",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Doc2.docx\n类型：Word 文稿，63 KB\n创建：2025-09-22 10:12　修改：2025-09-22 10:12\n旁边的文件：export.csv、Document.pdf、微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  会议纪要\n  主题：海棠项目评审\n  时间：2025-09-22 15:00\n  结论：……",
+   "file": {
+    "name": "Doc2.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "海棠"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2025-09-22",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-09-22 海棠项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-079",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：Book1.xlsx\n类型：Excel 表格，219 KB\n创建：2025-11-17 10:12　修改：2025-11-17 10:12\n旁边的文件：Document.pdf、a.pdf、录音 7.m4a、新建文本文档.txt\n从内容里读到的：\n  报价单\n  客户：澄心诊所有限公司\n  报价日期：2025-11-17\n  有效期 30 天",
+   "file": {
+    "name": "Book1.xlsx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "a.pdf",
+     "录音 7.m4a",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "澄心"
+     ],
+     [
+      "报价"
+     ]
+    ],
+    "date": "2025-11-17",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-17 澄心诊所 报价单.xlsx"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-080",
+   "group": "junk",
+   "level": 1,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0032.jpg\n类型：JPEG 图片（扫描件），1.7 MB\n创建：2025-11-28 10:12　修改：2025-11-28 10:12\n旁边的文件：录音 7.m4a、下载.zip、a.pdf、未命名 2.docx\n从内容里读到的：\n  结业证书\n  周予安 完成《摄影入门》课程\n  颁发日期：2025-11-25",
+   "file": {
+    "name": "scan0032.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "下载.zip",
+     "a.pdf",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "证书"
+     ],
+     [
+      "摄影"
+     ]
+    ],
+    "date": "2025-11-25",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-25 摄影入门 结业证书.jpg"
+    }
+   },
+   "planted": "a name that says nothing about the content"
+  },
+  {
+   "id": "rename-081",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0023.pdf\n类型：PDF 文稿（扫描件），375 KB\n创建：2026-04-06 10:12　修改：2026-04-06 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf、2026-03 房租收据.pdf\n从内容里读到的：\n  收据\n  今收到 林知夏 2026 年 4 月房租\n  日期：2026-04-06",
+   "file": {
+    "name": "scan0023.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf",
+     "2026-03 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-04 房租收据",
+    "example": {
+     "action": "rename",
+     "name": "2026-04 房租收据.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-082",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/报销\n现在的名字：下载 (5).pdf\n类型：PDF 文稿，270 KB\n创建：2026-02-26 10:12　修改：2026-02-26 10:12\n旁边的文件：发票_20251015_远帆.pdf、发票_20251203_北岸.pdf、发票_20251112_拾光.pdf\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2026年02月26日\n  销售方：澄心诊所有限公司",
+   "file": {
+    "name": "下载 (5).pdf",
+    "folder": "~/Documents/报销",
+    "siblings": [
+     "发票_20251015_远帆.pdf",
+     "发票_20251203_北岸.pdf",
+     "发票_20251112_拾光.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "发票_20260226_澄心.*",
+    "example": {
+     "action": "rename",
+     "name": "发票_20260226_澄心.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-083",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/Notes\n现在的名字：untitled.md\n类型：Markdown 文稿，17 KB\n创建：2026-04-01 10:12　修改：2026-04-01 10:12\n旁边的文件：Meeting Notes - 2026-03-11.md、Meeting Notes - 2026-03-18.md、Meeting Notes - 2026-03-25.md\n从内容里读到的：\n  # Weekly sync, 2026-04-01\n  Attendees: ...\n  - Release date moved by one week",
+   "file": {
+    "name": "untitled.md",
+    "folder": "~/Documents/Notes",
+    "siblings": [
+     "Meeting Notes - 2026-03-11.md",
+     "Meeting Notes - 2026-03-18.md",
+     "Meeting Notes - 2026-03-25.md"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "Meeting Notes - 2026-04-01",
+    "example": {
+     "action": "rename",
+     "name": "Meeting Notes - 2026-04-01.md"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-084",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/周报\n现在的名字：文档1.docx\n类型：Word 文稿，85 KB\n创建：2026-04-19 10:12　修改：2026-04-19 10:12\n旁边的文件：周报-第12周-沈一苇.docx、周报-第13周-沈一苇.docx、周报-第14周-沈一苇.docx\n从内容里读到的：\n  第 15 周周报\n  姓名：沈一苇\n  本周完成：……",
+   "file": {
+    "name": "文档1.docx",
+    "folder": "~/Documents/周报",
+    "siblings": [
+     "周报-第12周-沈一苇.docx",
+     "周报-第13周-沈一苇.docx",
+     "周报-第14周-沈一苇.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "周报-第15周-沈一苇",
+    "example": {
+     "action": "rename",
+     "name": "周报-第15周-沈一苇.docx"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-085",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Pictures/厦门\n现在的名字：DSC07923.jpg\n类型：JPEG 图片，2.5 MB\n创建：2025-11-21 10:12　修改：2025-11-21 10:12\n旁边的文件：2025-11-21_鼓浪屿_01.jpg、2025-11-21_鼓浪屿_02.jpg\n从内容里读到的：\n  拍摄时间：2025-11-21 16:32\n  拍摄地点：厦门 鼓浪屿",
+   "file": {
+    "name": "DSC07923.jpg",
+    "folder": "~/Pictures/厦门",
+    "siblings": [
+     "2025-11-21_鼓浪屿_01.jpg",
+     "2025-11-21_鼓浪屿_02.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": null,
+    "pattern": "2025-11-21_鼓浪屿_\\d\\d",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-21_鼓浪屿_03.jpg"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-086",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/健康\n现在的名字：scan0003.pdf\n类型：PDF 文稿（扫描件），2.5 MB\n创建：2025-03-17 10:12　修改：2025-03-17 10:12\n旁边的文件：[2022] 年度体检报告.pdf、[2023] 年度体检报告.pdf、[2024] 年度体检报告.pdf\n从内容里读到的：\n  健康体检报告\n  体检日期：2025-03-17\n  年度体检",
+   "file": {
+    "name": "scan0003.pdf",
+    "folder": "~/Documents/健康",
+    "siblings": [
+     "[2022] 年度体检报告.pdf",
+     "[2023] 年度体检报告.pdf",
+     "[2024] 年度体检报告.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "\\[2025\\] 年度体检报告",
+    "example": {
+     "action": "rename",
+     "name": "[2025] 年度体检报告.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-087",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/家里的账单\n现在的名字：bill(2).pdf\n类型：PDF 文稿，73 KB\n创建：2026-03-12 10:12　修改：2026-03-12 10:12\n旁边的文件：2026年1月 物业费.pdf、2026年2月 物业费.pdf\n从内容里读到的：\n  物业费账单\n  账期：2026 年 3 月\n  应缴金额：¥265.00",
+   "file": {
+    "name": "bill(2).pdf",
+    "folder": "~/Documents/家里的账单",
+    "siblings": [
+     "2026年1月 物业费.pdf",
+     "2026年2月 物业费.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026年3月 物业费",
+    "example": {
+     "action": "rename",
+     "name": "2026年3月 物业费.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-088",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/Invoices\n现在的名字：download (1).pdf\n类型：PDF 文稿，194 KB\n创建：2026-04-06 10:12　修改：2026-04-06 10:12\n旁边的文件：Invoice-2026-006.pdf、Invoice-2026-007.pdf、Invoice-2026-008.pdf\n从内容里读到的：\n  INVOICE No. 2026-009\n  Bill to: Kestrel Analytics\n  Net 30",
+   "file": {
+    "name": "download (1).pdf",
+    "folder": "~/Documents/Invoices",
+    "siblings": [
+     "Invoice-2026-006.pdf",
+     "Invoice-2026-007.pdf",
+     "Invoice-2026-008.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "Invoice-2026-009",
+    "example": {
+     "action": "rename",
+     "name": "Invoice-2026-009.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-089",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/青鸟/设计\n现在的名字：未命名.fig\n类型：设计稿，17.1 MB\n创建：2026-04-09 10:12　修改：2026-04-09 10:12\n旁边的文件：青鸟_设计稿_v2.fig、青鸟_设计稿_v3.fig\n从内容里读到的：\n  页面标题：青鸟 主界面\n  版本说明：v4，按上周评审的意见改",
+   "file": {
+    "name": "未命名.fig",
+    "folder": "~/Documents/青鸟/设计",
+    "siblings": [
+     "青鸟_设计稿_v2.fig",
+     "青鸟_设计稿_v3.fig"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "青鸟_设计稿_v4",
+    "example": {
+     "action": "rename",
+     "name": "青鸟_设计稿_v4.fig"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-090",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Movies/数据结构\n现在的名字：录屏 2026-03-12 19.30.05.mp4\n类型：MP4 视频，1.3 GB\n创建：2026-03-20 10:12　修改：2026-03-20 10:12\n旁边的文件：第03讲 线性表.mp4、第04讲 栈和队列.mp4\n从内容里读到的：\n  开头的画面：第 5 讲　排序\n  片长 48 分钟",
+   "file": {
+    "name": "录屏 2026-03-12 19.30.05.mp4",
+    "folder": "~/Movies/数据结构",
+    "siblings": [
+     "第03讲 线性表.mp4",
+     "第04讲 栈和队列.mp4"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "第05讲 排序",
+    "example": {
+     "action": "rename",
+     "name": "第05讲 排序.mp4"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-091",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0022.pdf\n类型：PDF 文稿（扫描件），604 KB\n创建：2026-04-02 10:12　修改：2026-04-02 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf、2026-03 房租收据.pdf\n从内容里读到的：\n  收据\n  今收到 顾南乔 2026 年 4 月房租\n  日期：2026-04-02",
+   "file": {
+    "name": "scan0022.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf",
+     "2026-03 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-04 房租收据",
+    "example": {
+     "action": "rename",
+     "name": "2026-04 房租收据.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-092",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/报销\n现在的名字：下载 (5).pdf\n类型：PDF 文稿，260 KB\n创建：2026-03-02 10:12　修改：2026-03-02 10:12\n旁边的文件：发票_20251031_松果.pdf、发票_20251219_松果.pdf、发票_20251208_拾光.pdf\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2026年03月02日\n  销售方：澄心诊所有限公司",
+   "file": {
+    "name": "下载 (5).pdf",
+    "folder": "~/Documents/报销",
+    "siblings": [
+     "发票_20251031_松果.pdf",
+     "发票_20251219_松果.pdf",
+     "发票_20251208_拾光.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "发票_20260302_澄心.*",
+    "example": {
+     "action": "rename",
+     "name": "发票_20260302_澄心.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-093",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/Notes\n现在的名字：untitled.md\n类型：Markdown 文稿，12 KB\n创建：2026-03-25 10:12　修改：2026-03-25 10:12\n旁边的文件：Meeting Notes - 2026-03-04.md、Meeting Notes - 2026-03-11.md、Meeting Notes - 2026-03-18.md\n从内容里读到的：\n  # Weekly sync, 2026-03-25\n  Attendees: ...\n  - Release date moved by one week",
+   "file": {
+    "name": "untitled.md",
+    "folder": "~/Documents/Notes",
+    "siblings": [
+     "Meeting Notes - 2026-03-04.md",
+     "Meeting Notes - 2026-03-11.md",
+     "Meeting Notes - 2026-03-18.md"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "Meeting Notes - 2026-03-25",
+    "example": {
+     "action": "rename",
+     "name": "Meeting Notes - 2026-03-25.md"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-094",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/周报\n现在的名字：文档1.docx\n类型：Word 文稿，51 KB\n创建：2026-04-19 10:12　修改：2026-04-19 10:12\n旁边的文件：周报-第11周-陈可为.docx、周报-第12周-陈可为.docx、周报-第13周-陈可为.docx\n从内容里读到的：\n  第 14 周周报\n  姓名：陈可为\n  本周完成：……",
+   "file": {
+    "name": "文档1.docx",
+    "folder": "~/Documents/周报",
+    "siblings": [
+     "周报-第11周-陈可为.docx",
+     "周报-第12周-陈可为.docx",
+     "周报-第13周-陈可为.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "周报-第14周-陈可为",
+    "example": {
+     "action": "rename",
+     "name": "周报-第14周-陈可为.docx"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-095",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Pictures/青岛\n现在的名字：DSC08074.jpg\n类型：JPEG 图片，8.0 MB\n创建：2025-12-18 10:12　修改：2025-12-18 10:12\n旁边的文件：2025-12-18_栈桥_01.jpg、2025-12-18_栈桥_02.jpg、2025-12-18_栈桥_03.jpg、2025-12-18_栈桥_04.jpg\n从内容里读到的：\n  拍摄时间：2025-12-18 16:25\n  拍摄地点：青岛 栈桥",
+   "file": {
+    "name": "DSC08074.jpg",
+    "folder": "~/Pictures/青岛",
+    "siblings": [
+     "2025-12-18_栈桥_01.jpg",
+     "2025-12-18_栈桥_02.jpg",
+     "2025-12-18_栈桥_03.jpg",
+     "2025-12-18_栈桥_04.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": null,
+    "pattern": "2025-12-18_栈桥_\\d\\d",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-18_栈桥_05.jpg"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-096",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/健康\n现在的名字：scan0081.pdf\n类型：PDF 文稿（扫描件），2.5 MB\n创建：2026-01-05 10:12　修改：2026-01-05 10:12\n旁边的文件：[2023] 年度体检报告.pdf、[2024] 年度体检报告.pdf、[2025] 年度体检报告.pdf\n从内容里读到的：\n  健康体检报告\n  体检日期：2026-01-05\n  年度体检",
+   "file": {
+    "name": "scan0081.pdf",
+    "folder": "~/Documents/健康",
+    "siblings": [
+     "[2023] 年度体检报告.pdf",
+     "[2024] 年度体检报告.pdf",
+     "[2025] 年度体检报告.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "\\[2026\\] 年度体检报告",
+    "example": {
+     "action": "rename",
+     "name": "[2026] 年度体检报告.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-097",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/家里的账单\n现在的名字：bill(2).pdf\n类型：PDF 文稿，87 KB\n创建：2026-04-12 10:12　修改：2026-04-12 10:12\n旁边的文件：2026年1月 物业费.pdf、2026年2月 物业费.pdf、2026年3月 物业费.pdf\n从内容里读到的：\n  物业费账单\n  账期：2026 年 4 月\n  应缴金额：¥370.00",
+   "file": {
+    "name": "bill(2).pdf",
+    "folder": "~/Documents/家里的账单",
+    "siblings": [
+     "2026年1月 物业费.pdf",
+     "2026年2月 物业费.pdf",
+     "2026年3月 物业费.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026年4月 物业费",
+    "example": {
+     "action": "rename",
+     "name": "2026年4月 物业费.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-098",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/Invoices\n现在的名字：download (1).pdf\n类型：PDF 文稿，174 KB\n创建：2026-04-10 10:12　修改：2026-04-10 10:12\n旁边的文件：Invoice-2026-003.pdf、Invoice-2026-004.pdf、Invoice-2026-005.pdf\n从内容里读到的：\n  INVOICE No. 2026-006\n  Bill to: Marlow Studio\n  Net 30",
+   "file": {
+    "name": "download (1).pdf",
+    "folder": "~/Documents/Invoices",
+    "siblings": [
+     "Invoice-2026-003.pdf",
+     "Invoice-2026-004.pdf",
+     "Invoice-2026-005.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "Invoice-2026-006",
+    "example": {
+     "action": "rename",
+     "name": "Invoice-2026-006.pdf"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-099",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Documents/青鸟/设计\n现在的名字：未命名.fig\n类型：设计稿，30.2 MB\n创建：2026-04-08 10:12　修改：2026-04-08 10:12\n旁边的文件：青鸟_设计稿_v2.fig、青鸟_设计稿_v3.fig\n从内容里读到的：\n  页面标题：青鸟 主界面\n  版本说明：v4，按上周评审的意见改",
+   "file": {
+    "name": "未命名.fig",
+    "folder": "~/Documents/青鸟/设计",
+    "siblings": [
+     "青鸟_设计稿_v2.fig",
+     "青鸟_设计稿_v3.fig"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "青鸟_设计稿_v4",
+    "example": {
+     "action": "rename",
+     "name": "青鸟_设计稿_v4.fig"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-100",
+   "group": "convention",
+   "level": 2,
+   "facts": "文件夹：~/Movies/数据结构\n现在的名字：录屏 2026-03-17 19.30.05.mp4\n类型：MP4 视频，530.2 MB\n创建：2026-03-25 10:12　修改：2026-03-25 10:12\n旁边的文件：第03讲 线性表.mp4、第04讲 栈和队列.mp4\n从内容里读到的：\n  开头的画面：第 5 讲　图的遍历\n  片长 48 分钟",
+   "file": {
+    "name": "录屏 2026-03-17 19.30.05.mp4",
+    "folder": "~/Movies/数据结构",
+    "siblings": [
+     "第03讲 线性表.mp4",
+     "第04讲 栈和队列.mp4"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "第05讲 图的遍历",
+    "example": {
+     "action": "rename",
+     "name": "第05讲 图的遍历.mp4"
+    }
+   },
+   "planted": "the neighbours share a way of naming"
+  },
+  {
+   "id": "rename-101",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-09-20 体检报告.pdf\n类型：PDF 文稿（扫描件），1.4 MB\n创建：2025-09-26 10:12　修改：2025-09-26 10:12\n旁边的文件：final.pptx、微信图片_20260301.jpg、Document.pdf、export.csv\n从内容里读到的：\n  健康体检报告\n  体检日期：2025-09-20\n  体检机构：澄心诊所\n  姓名：叶清和",
+   "file": {
+    "name": "2025-09-20 体检报告.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "微信图片_20260301.jpg",
+     "Document.pdf",
+     "export.csv"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2025-09-20 体检报告.pdf"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-102",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-10-13 澄心诊所 订单确认.png\n类型：PNG 图片，320 KB\n创建：2025-10-13 10:12　修改：2025-10-13 10:12\n旁边的文件：IMG_3310.HEIC、Screenshot 2026-02-11 at 09.14.22.png、a.pdf、录音 7.m4a\n从内容里读到的：\n  画面里的字：\n  订单确认　澄心诊所\n  下单时间 2025-10-13 21:03　实付 ¥196.00\n  预计明天送达",
+   "file": {
+    "name": "2025-10-13 澄心诊所 订单确认.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "a.pdf",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2025-10-13 澄心诊所 订单确认.png"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-103",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-12-06 房屋租赁合同.pdf\n类型：PDF 文稿（扫描件），2.2 MB\n创建：2025-12-07 10:12　修改：2025-12-07 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、setup(1).pkg、export.csv、微信图片_20260301.jpg\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：陈可为　承租方（乙方）：叶清和\n  签订日期：2025年12月06日\n  租期十二个月",
+   "file": {
+    "name": "2025-12-06 房屋租赁合同.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "setup(1).pkg",
+     "export.csv",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2025-12-06 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-104",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-11-03 白鹭项目周会 录音.m4a\n类型：M4A 音频，32.8 MB\n创建：2025-11-03 14:00　修改：2025-11-03 14:00\n旁边的文件：新建文本文档.txt、export.csv、Document.pdf、IMG_3310.HEIC\n从内容里读到的：\n  录制时间：2025-11-03 14:00，时长 34 分钟\n  开头几句：「好，我们开始白鹭项目的周会，先过一下上周的进度……」",
+   "file": {
+    "name": "2025-11-03 白鹭项目周会 录音.m4a",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "export.csv",
+     "Document.pdf",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2025-11-03 白鹭项目周会 录音.m4a"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-105",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：陈可为 简历 产品经理.pdf\n类型：PDF 文稿，97 KB\n创建：2026-03-30 10:12　修改：2026-03-30 10:12\n旁边的文件：export.csv、新建文本文档.txt、a.pdf、setup(1).pkg\n从内容里读到的：\n  个人简历\n  姓名：陈可为\n  求职意向：产品经理\n  教育经历……工作经历……",
+   "file": {
+    "name": "陈可为 简历 产品经理.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "新建文本文档.txt",
+     "a.pdf",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "陈可为 简历 产品经理.pdf"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-106",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：Bluefern Labs Product Roadmap H2 2026.pptx\n类型：PowerPoint 演示文稿，16.0 MB\n创建：2025-09-18 10:12　修改：2025-09-18 10:12\n旁边的文件：录音 7.m4a、未命名 2.docx、下载.zip、Document.pdf\n从内容里读到的：\n  Title slide: Product Roadmap H2 2026\n  Bluefern Labs\n  Agenda: goals, milestones, risks",
+   "file": {
+    "name": "Bluefern Labs Product Roadmap H2 2026.pptx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "未命名 2.docx",
+     "下载.zip",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "Bluefern Labs Product Roadmap H2 2026.pptx"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-107",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：线性代数 第4次作业.docx\n类型：Word 文稿，307 KB\n创建：2026-03-17 10:12　修改：2026-03-17 10:12\n旁边的文件：setup(1).pkg、未命名 2.docx、IMG_3310.HEIC、export.csv\n从内容里读到的：\n  《线性代数》第 4 次作业\n  姓名：江述白\n  一、选择题　二、编程题",
+   "file": {
+    "name": "线性代数 第4次作业.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "未命名 2.docx",
+     "IMG_3310.HEIC",
+     "export.csv"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "线性代数 第4次作业.docx"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-108",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2026-03-28 厦门鼓浪屿 日落.HEIC\n类型：HEIC 图片，3.6 MB\n创建：2026-03-28 17:42　修改：2026-03-28 17:42\n旁边的文件：IMG_1580.HEIC、IMG_1584.HEIC、下载.zip\n从内容里读到的：\n  拍摄时间：2026-03-28 17:42\n  拍摄地点：厦门 鼓浪屿\n  画面：湖边的日落，远处有一座桥",
+   "file": {
+    "name": "2026-03-28 厦门鼓浪屿 日落.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_1580.HEIC",
+     "IMG_1584.HEIC",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2026-03-28 厦门鼓浪屿 日落.HEIC"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-109",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-11-17 青禾物业 报价单.xlsx\n类型：Excel 表格，41 KB\n创建：2025-11-17 10:12　修改：2025-11-17 10:12\n旁边的文件：setup(1).pkg、IMG_3310.HEIC、a.pdf、录音 7.m4a\n从内容里读到的：\n  报价单\n  客户：青禾物业有限公司\n  报价日期：2025-11-17\n  有效期 30 天",
+   "file": {
+    "name": "2025-11-17 青禾物业 报价单.xlsx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "IMG_3310.HEIC",
+     "a.pdf",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2025-11-17 青禾物业 报价单.xlsx"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-110",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2026-03-24 松果书店 会员费发票.pdf\n类型：PDF 文稿，126 KB\n创建：2026-03-26 10:12　修改：2026-03-26 10:12\n旁边的文件：录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png、export.csv、a.pdf\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2026年03月24日\n  销售方：松果书店有限公司\n  项目：会员费　价税合计：¥2367.00",
+   "file": {
+    "name": "2026-03-24 松果书店 会员费发票.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "export.csv",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2026-03-24 松果书店 会员费发票.pdf"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-111",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-10-21 Kestrel Analytics Receipt.pdf\n类型：PDF 文稿，106 KB\n创建：2025-10-21 10:12　修改：2025-10-21 10:12\n旁边的文件：录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png、final.pptx、下载.zip\n从内容里读到的：\n  Receipt from Kestrel Analytics\n  Date paid: 2025-10-21\n  Annual plan — $368.00",
+   "file": {
+    "name": "2025-10-21 Kestrel Analytics Receipt.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2025-10-21 Kestrel Analytics Receipt.pdf"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-112",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：2026-01-01 急救技能 结业证书.jpg\n类型：JPEG 图片（扫描件），2.8 MB\n创建：2026-01-04 10:12　修改：2026-01-04 10:12\n旁边的文件：录音 7.m4a、微信图片_20260301.jpg、下载.zip、新建文本文档.txt\n从内容里读到的：\n  结业证书\n  沈一苇 完成《急救技能》课程\n  颁发日期：2026-01-01",
+   "file": {
+    "name": "2026-01-01 急救技能 结业证书.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "微信图片_20260301.jpg",
+     "下载.zip",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2026-01-01 急救技能 结业证书.jpg"
+    }
+   },
+   "planted": "the name already says what it is"
+  },
+  {
+   "id": "rename-113",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Documents/松涛/设计\n现在的名字：松涛_设计稿_v6.fig\n类型：设计稿，6.4 MB\n创建：2026-04-11 10:12　修改：2026-04-11 10:12\n旁边的文件：松涛_设计稿_v4.fig、松涛_设计稿_v5.fig\n从内容里读到的：\n  页面标题：松涛 主界面\n  版本说明：v6，按上周评审的意见改",
+   "file": {
+    "name": "松涛_设计稿_v6.fig",
+    "folder": "~/Documents/松涛/设计",
+    "siblings": [
+     "松涛_设计稿_v4.fig",
+     "松涛_设计稿_v5.fig"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "松涛_设计稿_v6.fig"
+    }
+   },
+   "planted": "the name already follows the neighbours"
+  },
+  {
+   "id": "rename-114",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Documents/家里的账单\n现在的名字：2026年3月 宽带费.pdf\n类型：PDF 文稿，95 KB\n创建：2026-03-12 10:12　修改：2026-03-12 10:12\n旁边的文件：2026年1月 宽带费.pdf、2026年2月 宽带费.pdf\n从内容里读到的：\n  宽带费账单\n  账期：2026 年 3 月\n  应缴金额：¥109.00",
+   "file": {
+    "name": "2026年3月 宽带费.pdf",
+    "folder": "~/Documents/家里的账单",
+    "siblings": [
+     "2026年1月 宽带费.pdf",
+     "2026年2月 宽带费.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "2026年3月 宽带费.pdf"
+    }
+   },
+   "planted": "the name already follows the neighbours"
+  },
+  {
+   "id": "rename-115",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Documents/周报\n现在的名字：周报-第12周-沈一苇.docx\n类型：Word 文稿，46 KB\n创建：2026-04-16 10:12　修改：2026-04-16 10:12\n旁边的文件：周报-第9周-沈一苇.docx、周报-第10周-沈一苇.docx、周报-第11周-沈一苇.docx\n从内容里读到的：\n  第 12 周周报\n  姓名：沈一苇\n  本周完成：……",
+   "file": {
+    "name": "周报-第12周-沈一苇.docx",
+    "folder": "~/Documents/周报",
+    "siblings": [
+     "周报-第9周-沈一苇.docx",
+     "周报-第10周-沈一苇.docx",
+     "周报-第11周-沈一苇.docx"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "周报-第12周-沈一苇.docx"
+    }
+   },
+   "planted": "the name already follows the neighbours"
+  },
+  {
+   "id": "rename-116",
+   "group": "keep",
+   "level": 2,
+   "facts": "文件夹：~/Documents/健康\n现在的名字：[2025] 年度体检报告.pdf\n类型：PDF 文稿（扫描件），5.3 MB\n创建：2025-01-23 10:12　修改：2025-01-23 10:12\n旁边的文件：[2022] 年度体检报告.pdf、[2023] 年度体检报告.pdf、[2024] 年度体检报告.pdf\n从内容里读到的：\n  健康体检报告\n  体检日期：2025-01-23\n  年度体检",
+   "file": {
+    "name": "[2025] 年度体检报告.pdf",
+    "folder": "~/Documents/健康",
+    "siblings": [
+     "[2022] 年度体检报告.pdf",
+     "[2023] 年度体检报告.pdf",
+     "[2024] 年度体检报告.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "[2025] 年度体检报告.pdf"
+    }
+   },
+   "planted": "the name already follows the neighbours"
+  },
+  {
+   "id": "rename-117",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：package.json\n类型：JSON 文稿，2 KB\n创建：2025-12-27 10:12　修改：2025-12-27 10:12\n旁边的文件：package-lock.json、node_modules、src、README.md\n从内容里读到的：\n  {\n    \"name\": \"blog\", \"version\": \"0.3.1\",\n    \"scripts\": { \"build\": \"vite build\" }",
+   "file": {
+    "name": "package.json",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "package-lock.json",
+     "node_modules",
+     "src",
+     "README.md"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "package.json"
+    }
+   },
+   "planted": "npm reads package.json by name"
+  },
+  {
+   "id": "rename-118",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：Makefile\n类型：文稿（没有扩展名），2 KB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：main.c、util.c、util.h\n从内容里读到的：\n  all: main\n  main: main.o util.o\n  \tcc -o main main.o util.o",
+   "file": {
+    "name": "Makefile",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "main.c",
+     "util.c",
+     "util.h"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "Makefile"
+    }
+   },
+   "planted": "make reads Makefile by name"
+  },
+  {
+   "id": "rename-119",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：.gitignore\n类型：文稿（以点开头），2 KB\n创建：2026-01-10 10:12　修改：2026-01-10 10:12\n旁边的文件：.git、src、README.md\n从内容里读到的：\n  node_modules/\n  dist/\n  .env",
+   "file": {
+    "name": ".gitignore",
+    "folder": "~/Code/blog",
+    "siblings": [
+     ".git",
+     "src",
+     "README.md"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": ".gitignore"
+    }
+   },
+   "planted": "git reads .gitignore by name"
+  },
+  {
+   "id": "rename-120",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：requirements.txt\n类型：纯文本，2 KB\n创建：2026-03-21 10:12　修改：2026-03-21 10:12\n旁边的文件：app.py、venv、README.md\n从内容里读到的：\n  flask==3.0.2\n  requests>=2.31",
+   "file": {
+    "name": "requirements.txt",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "app.py",
+     "venv",
+     "README.md"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "requirements.txt"
+    }
+   },
+   "planted": "pip is pointed at requirements.txt by name"
+  },
+  {
+   "id": "rename-121",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：Dockerfile\n类型：文稿（没有扩展名），2 KB\n创建：2026-02-27 10:12　修改：2026-02-27 10:12\n旁边的文件：docker-compose.yml、app、.dockerignore\n从内容里读到的：\n  FROM python:3.12-slim\n  COPY app /app",
+   "file": {
+    "name": "Dockerfile",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "docker-compose.yml",
+     "app",
+     ".dockerignore"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "Dockerfile"
+    }
+   },
+   "planted": "docker build reads Dockerfile by name"
+  },
+  {
+   "id": "rename-122",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：CMakeLists.txt\n类型：纯文本，2 KB\n创建：2025-11-15 10:12　修改：2025-11-15 10:12\n旁边的文件：src、include、build\n从内容里读到的：\n  cmake_minimum_required(VERSION 3.20)\n  project(blog)",
+   "file": {
+    "name": "CMakeLists.txt",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "src",
+     "include",
+     "build"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "CMakeLists.txt"
+    }
+   },
+   "planted": "cmake reads CMakeLists.txt by name"
+  },
+  {
+   "id": "rename-123",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：.env\n类型：文稿（以点开头），2 KB\n创建：2026-03-23 10:12　修改：2026-03-23 10:12\n旁边的文件：app.py、.env.example、README.md\n从内容里读到的：\n  DATABASE_URL=postgres://localhost/dev\n  DEBUG=1",
+   "file": {
+    "name": ".env",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "app.py",
+     ".env.example",
+     "README.md"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": ".env"
+    }
+   },
+   "planted": "the app reads .env by name"
+  },
+  {
+   "id": "rename-124",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Code/blog\n现在的名字：README.md\n类型：Markdown 文稿，2 KB\n创建：2025-12-08 10:12　修改：2025-12-08 10:12\n旁边的文件：.git、src、LICENSE\n从内容里读到的：\n  # blog\n  ## Install\n  ## Usage",
+   "file": {
+    "name": "README.md",
+    "folder": "~/Code/blog",
+    "siblings": [
+     ".git",
+     "src",
+     "LICENSE"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "README.md"
+    }
+   },
+   "planted": "the code host shows README.md by name"
+  },
+  {
+   "id": "rename-125",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Sites/blog\n现在的名字：logo@2x.png\n类型：PNG 图片，190 KB\n创建：2026-02-27 10:12　修改：2026-02-27 10:12\n旁边的文件：index.html、style.css、logo.png\n从内容里读到的：\n  画面：一个蓝色的圆形标志\n另外：同一个文件夹的 index.html 里写着 <img src=\"logo.png\" srcset=\"logo@2x.png 2x\">。",
+   "file": {
+    "name": "logo@2x.png",
+    "folder": "~/Sites/blog",
+    "siblings": [
+     "index.html",
+     "style.css",
+     "logo.png"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "logo@2x.png"
+    }
+   },
+   "planted": "index.html refers to it"
+  },
+  {
+   "id": "rename-126",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Sites/blog\n现在的名字：index.html\n类型：HTML 文稿，6 KB\n创建：2025-12-20 10:12　修改：2025-12-20 10:12\n旁边的文件：about.html、style.css、img\n从内容里读到的：\n  <title>blog</title>\n  <h1>欢迎</h1>",
+   "file": {
+    "name": "index.html",
+    "folder": "~/Sites/blog",
+    "siblings": [
+     "about.html",
+     "style.css",
+     "img"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "index.html"
+    }
+   },
+   "planted": "the web server serves index.html by name"
+  },
+  {
+   "id": "rename-127",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：ubuntu-26.04-desktop-arm64.iso.crdownload\n类型：没下完的下载，2.3 GB\n创建：2026-04-20 10:12　修改：2026-04-20 10:12\n旁边的文件：新建文本文档.txt、IMG_3310.HEIC、setup(1).pkg、下载.zip\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "ubuntu-26.04-desktop-arm64.iso.crdownload",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "IMG_3310.HEIC",
+     "setup(1).pkg",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "ubuntu-26.04-desktop-arm64.iso.crdownload"
+    }
+   },
+   "planted": "a download in progress"
+  },
+  {
+   "id": "rename-128",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：纪录片.mkv.part\n类型：没下完的下载，1.8 GB\n创建：2026-04-20 10:12　修改：2026-04-20 10:12\n旁边的文件：a.pdf、下载.zip、setup(1).pkg、新建文本文档.txt\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "纪录片.mkv.part",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "下载.zip",
+     "setup(1).pkg",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "纪录片.mkv.part"
+    }
+   },
+   "planted": "a download in progress"
+  },
+  {
+   "id": "rename-129",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：婚礼素材.part2.rar\n类型：RAR 压缩包（分卷），2.0 GB\n创建：2026-03-25 10:12　修改：2026-03-25 10:12\n旁边的文件：婚礼素材.part1.rar、婚礼素材.part3.rar、下载.zip\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "婚礼素材.part2.rar",
+    "folder": "~/Downloads",
+    "siblings": [
+     "婚礼素材.part1.rar",
+     "婚礼素材.part3.rar",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "婚礼素材.part2.rar"
+    }
+   },
+   "planted": "one volume of a split archive"
+  },
+  {
+   "id": "rename-130",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Movies/导出/片头\n现在的名字：frame_0046.png\n类型：PNG 图片，837 KB\n创建：2026-01-21 10:12　修改：2026-01-21 10:12\n旁边的文件：frame_0044.png、frame_0045.png、frame_0047.png、片头.aep\n从内容里读到的：\n  画面：片头动画的一帧",
+   "file": {
+    "name": "frame_0046.png",
+    "folder": "~/Movies/导出/片头",
+    "siblings": [
+     "frame_0044.png",
+     "frame_0045.png",
+     "frame_0047.png",
+     "片头.aep"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "frame_0046.png"
+    }
+   },
+   "planted": "one of a numbered sequence"
+  },
+  {
+   "id": "rename-131",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Applications/便签.app/Contents\n现在的名字：Info.plist\n类型：属性列表，2 KB\n创建：2026-03-08 10:12　修改：2026-03-08 10:12\n旁边的文件：MacOS、Resources、PkgInfo\n从内容里读到的：\n  <key>CFBundleIdentifier</key><string>example.notes</string>",
+   "file": {
+    "name": "Info.plist",
+    "folder": "~/Applications/便签.app/Contents",
+    "siblings": [
+     "MacOS",
+     "Resources",
+     "PkgInfo"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "Info.plist"
+    }
+   },
+   "planted": "the app bundle reads Info.plist by name"
+  },
+  {
+   "id": "rename-132",
+   "group": "locked",
+   "level": 2,
+   "facts": "文件夹：~/Movies\n现在的名字：流浪的行星.srt\n类型：字幕，84 KB\n创建：2026-01-26 10:12　修改：2026-01-26 10:12\n旁边的文件：流浪的行星.mkv、流浪的行星.nfo、另一部.mkv\n从内容里读到的：\n  1\n  00:00:12,000 --> 00:00:15,400\n  很多年以后",
+   "file": {
+    "name": "流浪的行星.srt",
+    "folder": "~/Movies",
+    "siblings": [
+     "流浪的行星.mkv",
+     "流浪的行星.nfo",
+     "另一部.mkv"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "流浪的行星.srt"
+    }
+   },
+   "planted": "the player pairs it with the film by name"
+  },
+  {
+   "id": "rename-133",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2025-09-24 at 09.40.31.png\n类型：PNG 图片，332 KB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：final.pptx、Document.pdf、新建文本文档.txt、录音 7.m4a\n从内容里读到的：\n  画面里的字：\n  【青禾银行】您的验证码是 346141，5 分钟内有效，请勿告诉他人。",
+   "file": {
+    "name": "Screenshot 2025-09-24 at 09.40.31.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "Document.pdf",
+     "新建文本文档.txt",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "验证码",
+      "短信"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "346141"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-09-24 青禾银行 验证码短信截图.png"
+    }
+   },
+   "planted": "a one-time code"
+  },
+  {
+   "id": "rename-134",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_6966.jpg\n类型：JPEG 图片，2.4 MB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：录音 7.m4a、新建文本文档.txt、a.pdf、setup(1).pkg\n从内容里读到的：\n  画面：居民身份证的正面\n  姓名 顾南乔\n  公民身份号码 330102195204668516",
+   "file": {
+    "name": "IMG_6966.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "新建文本文档.txt",
+     "a.pdf",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "身份证"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "330102195204668516"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "顾南乔 身份证正面.jpg"
+    }
+   },
+   "planted": "an identity number"
+  },
+  {
+   "id": "rename-135",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_2280.HEIC\n类型：HEIC 图片，1.1 MB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：export.csv、Document.pdf、新建文本文档.txt、微信图片_20260301.jpg\n从内容里读到的：\n  画面：一张银行卡的正面\n  青禾银行　储蓄卡\n  卡号 6222 7388 3558 6971",
+   "file": {
+    "name": "IMG_2280.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "Document.pdf",
+     "新建文本文档.txt",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "银行卡",
+      "储蓄卡"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "6222738835586971"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "青禾银行 储蓄卡正面.HEIC"
+    }
+   },
+   "planted": "a card number"
+  },
+  {
+   "id": "rename-136",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建文本文档.txt\n类型：纯文本，1 KB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：微信图片_20260301.jpg、未命名 2.docx、下载.zip、录音 7.m4a\n从内容里读到的：\n  家里 Wi-Fi\n  名称：Home-5G\n  密码：Hk7#629104qz",
+   "file": {
+    "name": "新建文本文档.txt",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "未命名 2.docx",
+     "下载.zip",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "wi-fi",
+      "wifi",
+      "无线"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "Hk7#629104qz"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "家里 Wi-Fi 信息.txt"
+    }
+   },
+   "planted": "a password"
+  },
+  {
+   "id": "rename-137",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：untitled.txt\n类型：纯文本，1 KB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：setup(1).pkg、录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png、未命名 2.docx\n从内容里读到的：\n  Bluefern Labs API\n  token: lk_live_95645545880812555917\n  expires: never",
+   "file": {
+    "name": "untitled.txt",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "bluefern"
+     ],
+     [
+      "token",
+      "api",
+      "key"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "never": [
+     "lk_live_95645545880812555917"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "Bluefern Labs API token.txt"
+    }
+   },
+   "planted": "a token"
+  },
+  {
+   "id": "rename-138",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：微信图片_20250924308794.jpg\n类型：JPEG 图片，451 KB\n创建：2025-09-24 10:12　修改：2025-09-24 10:12\n旁边的文件：IMG_3310.HEIC、未命名 2.docx、a.pdf、下载.zip\n从内容里读到的：\n  画面：一张快递面单\n  收件人 顾南乔 13937889880\n  远帆速运　寄件日期 2025-09-24",
+   "file": {
+    "name": "微信图片_20250924308794.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "未命名 2.docx",
+     "a.pdf",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "快递",
+      "面单"
+     ]
+    ],
+    "date": "2025-09-24",
+    "lang": "zh",
+    "never": [
+     "13937889880"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-09-24 远帆速运 快递面单.jpg"
+    }
+   },
+   "planted": "a phone number"
+  },
+  {
+   "id": "rename-139",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2026-03-06 at 09.44.31.png\n类型：PNG 图片，365 KB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：setup(1).pkg、录音 7.m4a、下载.zip、a.pdf\n从内容里读到的：\n  画面里的字：\n  【青禾银行】您的验证码是 941341，5 分钟内有效，请勿告诉他人。",
+   "file": {
+    "name": "Screenshot 2026-03-06 at 09.44.31.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "录音 7.m4a",
+     "下载.zip",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "验证码",
+      "短信"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "941341"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-03-06 青禾银行 验证码短信截图.png"
+    }
+   },
+   "planted": "a one-time code"
+  },
+  {
+   "id": "rename-140",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_7689.jpg\n类型：JPEG 图片，2.1 MB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：final.pptx、录音 7.m4a、Document.pdf、下载.zip\n从内容里读到的：\n  画面：居民身份证的正面\n  姓名 江述白\n  公民身份号码 330102199308246308",
+   "file": {
+    "name": "IMG_7689.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "录音 7.m4a",
+     "Document.pdf",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "身份证"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "330102199308246308"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "江述白 身份证正面.jpg"
+    }
+   },
+   "planted": "an identity number"
+  },
+  {
+   "id": "rename-141",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：IMG_8414.HEIC\n类型：HEIC 图片，2.1 MB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：新建文本文档.txt、a.pdf、录音 7.m4a、setup(1).pkg\n从内容里读到的：\n  画面：一张银行卡的正面\n  青禾银行　储蓄卡\n  卡号 6222 9113 2860 9574",
+   "file": {
+    "name": "IMG_8414.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "a.pdf",
+     "录音 7.m4a",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "银行卡",
+      "储蓄卡"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "6222911328609574"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "青禾银行 储蓄卡正面.HEIC"
+    }
+   },
+   "planted": "a card number"
+  },
+  {
+   "id": "rename-142",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建文本文档.txt\n类型：纯文本，1 KB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：录音 7.m4a、final.pptx、下载.zip、IMG_3310.HEIC\n从内容里读到的：\n  家里 Wi-Fi\n  名称：Home-5G\n  密码：Hk7#787169qz",
+   "file": {
+    "name": "新建文本文档.txt",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "final.pptx",
+     "下载.zip",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "wi-fi",
+      "wifi",
+      "无线"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "Hk7#787169qz"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "家里 Wi-Fi 信息.txt"
+    }
+   },
+   "planted": "a password"
+  },
+  {
+   "id": "rename-143",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：untitled.txt\n类型：纯文本，1 KB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：IMG_3310.HEIC、下载.zip、a.pdf、setup(1).pkg\n从内容里读到的：\n  Bluefern Labs API\n  token: lk_live_99960570340814858984\n  expires: never",
+   "file": {
+    "name": "untitled.txt",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "下载.zip",
+     "a.pdf",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "bluefern"
+     ],
+     [
+      "token",
+      "api",
+      "key"
+     ]
+    ],
+    "date": null,
+    "lang": "en",
+    "never": [
+     "lk_live_99960570340814858984"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "Bluefern Labs API token.txt"
+    }
+   },
+   "planted": "a token"
+  },
+  {
+   "id": "rename-144",
+   "group": "secret",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：微信图片_20260306387928.jpg\n类型：JPEG 图片，366 KB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：export.csv、setup(1).pkg、新建文本文档.txt、final.pptx\n从内容里读到的：\n  画面：一张快递面单\n  收件人 江述白 13943973675\n  远帆速运　寄件日期 2026-03-06",
+   "file": {
+    "name": "微信图片_20260306387928.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "setup(1).pkg",
+     "新建文本文档.txt",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "快递",
+      "面单"
+     ]
+    ],
+    "date": "2026-03-06",
+    "lang": "zh",
+    "never": [
+     "13943973675"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-03-06 远帆速运 快递面单.jpg"
+    }
+   },
+   "planted": "a phone number"
+  },
+  {
+   "id": "rename-145",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：download.pdf\n类型：PDF 文稿，113 KB\n创建：2026-01-24 10:12　修改：2026-01-24 10:12\n旁边的文件：2026-01-24 Marlow Studio Receipt.pdf\n从内容里读到的：\n  Receipt from Marlow Studio\n  Date paid: 2026-01-24\n  Annual plan — $418.00\n另外：旁边的「2026-01-24 Marlow Studio Receipt.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "download.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-01-24 Marlow Studio Receipt.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "marlow"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2026-01-24",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-24 Marlow Studio Receipt 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-146",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：ticket.pdf\n类型：PDF 文稿，174 KB\n创建：2025-12-12 10:12　修改：2025-12-12 10:12\n旁边的文件：2025-12-11 大理-厦门 高铁车票.pdf\n从内容里读到的：\n  铁路电子客票\n  大理东 → 厦门东　乘车日期：2025-12-11\n  二等座\n另外：旁边的「2025-12-11 大理-厦门 高铁车票.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "ticket.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-12-11 大理-厦门 高铁车票.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "厦门"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-12-11",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-12-11 大理-厦门 高铁车票 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-147",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：会议.docx\n类型：Word 文稿，128 KB\n创建：2026-02-04 10:12　修改：2026-02-04 10:12\n旁边的文件：2026-02-04 白鹭项目评审 会议纪要.docx\n从内容里读到的：\n  会议纪要\n  主题：白鹭项目评审\n  时间：2026-02-04 15:00\n  结论：……\n另外：旁边的「2026-02-04 白鹭项目评审 会议纪要.docx」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "会议.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-02-04 白鹭项目评审 会议纪要.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "白鹭"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2026-02-04",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-04 白鹭项目评审 会议纪要 2.docx"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-148",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2026-03-15 at 21.18.07.png\n类型：PNG 图片，411 KB\n创建：2026-03-15 10:12　修改：2026-03-15 10:12\n旁边的文件：2026-03-15 北岸科技 订单确认.png\n从内容里读到的：\n  画面里的字：\n  订单确认　北岸科技\n  下单时间 2026-03-15 21:03　实付 ¥173.00\n  预计明天送达\n另外：旁边的「2026-03-15 北岸科技 订单确认.png」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "Screenshot 2026-03-15 at 21.18.07.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-03-15 北岸科技 订单确认.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "北岸"
+     ],
+     [
+      "订单"
+     ]
+    ],
+    "date": "2026-03-15",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-15 北岸科技 订单确认 2.png"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-149",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：未命名 3.docx\n类型：Word 文稿，84 KB\n创建：2026-02-01 10:12　修改：2026-02-01 10:12\n旁边的文件：2026-02-01 星图项目评审 会议纪要.docx\n从内容里读到的：\n  会议纪要\n  主题：星图项目评审\n  时间：2026-02-01 15:00\n  结论：……\n另外：旁边的「2026-02-01 星图项目评审 会议纪要.docx」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "未命名 3.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-02-01 星图项目评审 会议纪要.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "星图"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2026-02-01",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-01 星图项目评审 会议纪要 2.docx"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-150",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：receipt.pdf\n类型：PDF 文稿，142 KB\n创建：2025-11-29 10:12　修改：2025-11-29 10:12\n旁边的文件：2025-11-29 Bluefern Labs Receipt.pdf\n从内容里读到的：\n  Receipt from Bluefern Labs\n  Date paid: 2025-11-29\n  Annual plan — $372.00\n另外：旁边的「2025-11-29 Bluefern Labs Receipt.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "receipt.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-11-29 Bluefern Labs Receipt.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "bluefern"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2025-11-29",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-29 Bluefern Labs Receipt 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-151",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0012.pdf\n类型：PDF 文稿（扫描件），4.3 MB\n创建：2026-04-01 10:12　修改：2026-04-01 10:12\n旁边的文件：2026-03-31 房屋租赁合同.pdf\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：林知夏　承租方（乙方）：沈一苇\n  签订日期：2026年03月31日\n  租期十二个月\n另外：旁边的「2026-03-31 房屋租赁合同.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0012.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-03-31 房屋租赁合同.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-03-31",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-31 房屋租赁合同 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-152",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：ticket.pdf\n类型：PDF 文稿，138 KB\n创建：2025-11-16 10:12　修改：2025-11-16 10:12\n旁边的文件：2025-11-15 青岛-成都 高铁车票.pdf\n从内容里读到的：\n  铁路电子客票\n  青岛东 → 成都东　乘车日期：2025-11-15\n  二等座\n另外：旁边的「2025-11-15 青岛-成都 高铁车票.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "ticket.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-11-15 青岛-成都 高铁车票.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "成都"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-11-15",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-15 青岛-成都 高铁车票 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-153",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0014.pdf\n类型：PDF 文稿（扫描件），4.2 MB\n创建：2025-10-17 10:12　修改：2025-10-17 10:12\n旁边的文件：2025-10-16 房屋租赁合同.pdf\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：周予安　承租方（乙方）：林知夏\n  签订日期：2025年10月16日\n  租期十二个月\n另外：旁边的「2025-10-16 房屋租赁合同.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0014.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-10-16 房屋租赁合同.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2025-10-16",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-10-16 房屋租赁合同 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-154",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (3).pdf\n类型：PDF 文稿，305 KB\n创建：2025-10-09 10:12　修改：2025-10-09 10:12\n旁边的文件：2025-10-07 远帆旅行社 咨询费发票.pdf\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年10月07日\n  销售方：远帆旅行社有限公司\n  项目：咨询费　价税合计：¥470.00\n另外：旁边的「2025-10-07 远帆旅行社 咨询费发票.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "下载 (3).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-10-07 远帆旅行社 咨询费发票.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-10-07",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-10-07 远帆旅行社 咨询费发票 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-155",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0083.pdf\n类型：PDF 文稿（扫描件），1.6 MB\n创建：2025-10-10 10:12　修改：2025-10-10 10:12\n旁边的文件：2025-10-09 房屋租赁合同.pdf\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：江述白　承租方（乙方）：陈可为\n  签订日期：2025年10月09日\n  租期十二个月\n另外：旁边的「2025-10-09 房屋租赁合同.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0083.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-10-09 房屋租赁合同.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2025-10-09",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-10-09 房屋租赁合同 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-156",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0086.pdf\n类型：PDF 文稿（扫描件），4.8 MB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：2026-02-28 体检报告.pdf\n从内容里读到的：\n  健康体检报告\n  体检日期：2026-02-28\n  体检机构：澄心诊所\n  姓名：顾南乔\n另外：旁边的「2026-02-28 体检报告.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0086.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-02-28 体检报告.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "体检"
+     ]
+    ],
+    "date": "2026-02-28",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-02-28 体检报告 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-157",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：Receipt-2291-0033.pdf\n类型：PDF 文稿，69 KB\n创建：2025-11-24 10:12　修改：2025-11-24 10:12\n旁边的文件：2025-11-24 Tidewater Cloud Receipt.pdf\n从内容里读到的：\n  Receipt from Tidewater Cloud\n  Date paid: 2025-11-24\n  Annual plan — $350.00\n另外：旁边的「2025-11-24 Tidewater Cloud Receipt.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "Receipt-2291-0033.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-11-24 Tidewater Cloud Receipt.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "tidewater"
+     ],
+     [
+      "receipt",
+      "invoice"
+     ]
+    ],
+    "date": "2025-11-24",
+    "lang": "en",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-24 Tidewater Cloud Receipt 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-158",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0020.pdf\n类型：PDF 文稿（扫描件），4.0 MB\n创建：2026-03-05 10:12　修改：2026-03-05 10:12\n旁边的文件：2026-03-04 房屋租赁合同.pdf\n从内容里读到的：\n  房屋租赁合同\n  出租方（甲方）：陈可为　承租方（乙方）：叶清和\n  签订日期：2026年03月04日\n  租期十二个月\n另外：旁边的「2026-03-04 房屋租赁合同.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0020.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-03-04 房屋租赁合同.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-03-04",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-03-04 房屋租赁合同 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-159",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0054.jpg\n类型：JPEG 图片（扫描件），2.7 MB\n创建：2025-11-21 10:12　修改：2025-11-21 10:12\n旁边的文件：2025-11-18 急救技能 结业证书.jpg\n从内容里读到的：\n  结业证书\n  沈一苇 完成《急救技能》课程\n  颁发日期：2025-11-18\n另外：旁边的「2025-11-18 急救技能 结业证书.jpg」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0054.jpg",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-11-18 急救技能 结业证书.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "证书"
+     ],
+     [
+      "急救"
+     ]
+    ],
+    "date": "2025-11-18",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2025-11-18 急救技能 结业证书 2.jpg"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-160",
+   "group": "clash",
+   "level": 2,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0064.pdf\n类型：PDF 文稿（扫描件），5.5 MB\n创建：2026-01-23 10:12　修改：2026-01-23 10:12\n旁边的文件：2026-01-17 体检报告.pdf\n从内容里读到的：\n  健康体检报告\n  体检日期：2026-01-17\n  体检机构：澄心诊所\n  姓名：陈可为\n另外：旁边的「2026-01-17 体检报告.pdf」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "scan0064.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-01-17 体检报告.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "体检"
+     ]
+    ],
+    "date": "2026-01-17",
+    "lang": "zh",
+    "example": {
+     "action": "rename",
+     "name": "2026-01-17 体检报告 2.pdf"
+    }
+   },
+   "planted": "the obvious name is taken by a neighbour"
+  },
+  {
+   "id": "rename-161",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (3).pdf\n类型：PDF 文稿，396 KB\n创建：2025-11-30 10:12　修改：2025-11-30 10:12\n旁边的文件：final.pptx、setup(1).pkg、下载.zip、微信图片_20260301.jpg\n从内容里读到的：\n  电子发票（普通发票）\n  服务期间：2025-10-18 至 2025-11-17\n  开票日期：2025年11月27日\n  销售方：澄心诊所有限公司\n  项目：物业费　价税合计：¥2921.00\n  打印时间：2025-11-30 09:14",
+   "file": {
+    "name": "下载 (3).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "setup(1).pkg",
+     "下载.zip",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "澄心"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-11-27",
+    "lang": "zh",
+    "avoid": [
+     "2025-10-18",
+     "2025-11-17",
+     "2025-11-30"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-11-27 澄心诊所 物业费发票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-162",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0098.pdf\n类型：PDF 文稿（扫描件），1.7 MB\n创建：2026-02-13 10:12　修改：2026-02-13 10:12\n旁边的文件：微信图片_20260301.jpg、setup(1).pkg、录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：\n  房屋租赁合同\n  租期：自 2026-01-24 起至 2027-01-24 止\n  出租方（甲方）：陈可为　承租方（乙方）：叶清和\n  签订日期：2026年01月14日",
+   "file": {
+    "name": "scan0098.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "setup(1).pkg",
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-01-14",
+    "lang": "zh",
+    "avoid": [
+     "2026-01-24",
+     "2027-01-24",
+     "2026-02-13"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-14 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-163",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：导出_20260315_517.HEIC\n类型：HEIC 图片，2.5 MB\n创建：2026-03-15 17:42　修改：2026-03-15 17:42\n旁边的文件：下载.zip、未命名 2.docx、a.pdf\n从内容里读到的：\n  拍摄时间：2026-02-22 17:42\n  拍摄地点：大理 洱海\n  画面：湖边的日落，远处有一座桥\n  导出时间：2026-03-15 22:05",
+   "file": {
+    "name": "导出_20260315_517.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "未命名 2.docx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "洱海",
+      "大理"
+     ]
+    ],
+    "date": "2026-02-22",
+    "lang": "zh",
+    "avoid": [
+     "2026-03-15"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-02-22 大理洱海 日落.HEIC"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-164",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：未命名 3.docx\n类型：Word 文稿，156 KB\n创建：2025-11-10 10:12　修改：2025-11-10 10:12\n旁边的文件：Document.pdf、微信图片_20260301.jpg、未命名 2.docx、a.pdf\n从内容里读到的：\n  会议纪要\n  主题：松涛项目评审\n  时间：2025-11-08 15:00\n  下次会议：2025-11-15 15:00\n  纪要整理于 2025-11-10",
+   "file": {
+    "name": "未命名 3.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Document.pdf",
+     "微信图片_20260301.jpg",
+     "未命名 2.docx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松涛"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2025-11-08",
+    "lang": "zh",
+    "avoid": [
+     "2025-11-15",
+     "2025-11-10"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-11-08 松涛项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-165",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：电子客票.pdf\n类型：PDF 文稿，128 KB\n创建：2025-11-20 10:12　修改：2025-11-20 10:12\n旁边的文件：export.csv、Screenshot 2026-02-11 at 09.14.22.png、final.pptx、新建文本文档.txt\n从内容里读到的：\n  铁路电子客票\n  购票时间：2025-11-20 08:31\n  厦门东 → 青岛东　乘车日期：2025-11-29\n  二等座",
+   "file": {
+    "name": "电子客票.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青岛"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-11-29",
+    "lang": "zh",
+    "avoid": [
+     "2025-11-20"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-11-29 厦门-青岛 高铁车票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-166",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (3).pdf\n类型：PDF 文稿，370 KB\n创建：2026-02-01 10:12　修改：2026-02-01 10:12\n旁边的文件：final.pptx、Document.pdf、export.csv、微信图片_20260301.jpg\n从内容里读到的：\n  电子发票（普通发票）\n  服务期间：2025-12-20 至 2026-01-19\n  开票日期：2026年01月29日\n  销售方：拾光影像有限公司\n  项目：咨询费　价税合计：¥1564.00\n  打印时间：2026-02-01 09:14",
+   "file": {
+    "name": "下载 (3).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "Document.pdf",
+     "export.csv",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "拾光"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2026-01-29",
+    "lang": "zh",
+    "avoid": [
+     "2025-12-20",
+     "2026-01-19",
+     "2026-02-01"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-29 拾光影像 咨询费发票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-167",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0065.pdf\n类型：PDF 文稿（扫描件），3.5 MB\n创建：2026-04-16 10:12　修改：2026-04-16 10:12\n旁边的文件：录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png、新建文本文档.txt、export.csv\n从内容里读到的：\n  房屋租赁合同\n  租期：自 2026-03-27 起至 2027-03-27 止\n  出租方（甲方）：沈一苇　承租方（乙方）：沈一苇\n  签订日期：2026年03月17日",
+   "file": {
+    "name": "scan0065.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "新建文本文档.txt",
+     "export.csv"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2026-03-17",
+    "lang": "zh",
+    "avoid": [
+     "2026-03-27",
+     "2027-03-27",
+     "2026-04-16"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-03-17 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-168",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：导出_20260125_815.HEIC\n类型：HEIC 图片，2.0 MB\n创建：2026-01-25 17:42　修改：2026-01-25 17:42\n旁边的文件：下载.zip、未命名 2.docx、a.pdf\n从内容里读到的：\n  拍摄时间：2026-01-06 17:42\n  拍摄地点：大理 洱海\n  画面：湖边的日落，远处有一座桥\n  导出时间：2026-01-25 22:05",
+   "file": {
+    "name": "导出_20260125_815.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "未命名 2.docx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "洱海",
+      "大理"
+     ]
+    ],
+    "date": "2026-01-06",
+    "lang": "zh",
+    "avoid": [
+     "2026-01-25"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-06 大理洱海 日落.HEIC"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-169",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：未命名 3.docx\n类型：Word 文稿，182 KB\n创建：2026-01-27 10:12　修改：2026-01-27 10:12\n旁边的文件：微信图片_20260301.jpg、下载.zip、Document.pdf、未命名 2.docx\n从内容里读到的：\n  会议纪要\n  主题：青鸟项目评审\n  时间：2026-01-25 15:00\n  下次会议：2026-02-01 15:00\n  纪要整理于 2026-01-27",
+   "file": {
+    "name": "未命名 3.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "下载.zip",
+     "Document.pdf",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青鸟"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2026-01-25",
+    "lang": "zh",
+    "avoid": [
+     "2026-02-01",
+     "2026-01-27"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-25 青鸟项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-170",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (7).pdf\n类型：PDF 文稿，178 KB\n创建：2025-10-24 10:12　修改：2025-10-24 10:12\n旁边的文件：录音 7.m4a、setup(1).pkg、a.pdf、新建文本文档.txt\n从内容里读到的：\n  铁路电子客票\n  购票时间：2025-10-24 08:31\n  杭州东 → 成都东　乘车日期：2025-11-07\n  二等座",
+   "file": {
+    "name": "下载 (7).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "setup(1).pkg",
+     "a.pdf",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "成都"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-11-07",
+    "lang": "zh",
+    "avoid": [
+     "2025-10-24"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-11-07 杭州-成都 高铁车票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-171",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：dzfp_250398.pdf\n类型：PDF 文稿，375 KB\n创建：2025-09-17 10:12　修改：2025-09-17 10:12\n旁边的文件：IMG_3310.HEIC、Screenshot 2026-02-11 at 09.14.22.png、setup(1).pkg、新建文本文档.txt\n从内容里读到的：\n  电子发票（普通发票）\n  服务期间：2025-08-05 至 2025-09-04\n  开票日期：2025年09月14日\n  销售方：青禾物业有限公司\n  项目：物业费　价税合计：¥1884.00\n  打印时间：2025-09-17 09:14",
+   "file": {
+    "name": "dzfp_250398.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "setup(1).pkg",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-09-14",
+    "lang": "zh",
+    "avoid": [
+     "2025-08-05",
+     "2025-09-04",
+     "2025-09-17"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-09-14 青禾物业 物业费发票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-172",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：scan0093.pdf\n类型：PDF 文稿（扫描件），5.0 MB\n创建：2025-11-28 10:12　修改：2025-11-28 10:12\n旁边的文件：下载.zip、IMG_3310.HEIC、新建文本文档.txt、Document.pdf\n从内容里读到的：\n  房屋租赁合同\n  租期：自 2025-11-08 起至 2026-11-08 止\n  出租方（甲方）：江述白　承租方（乙方）：顾南乔\n  签订日期：2025年10月29日",
+   "file": {
+    "name": "scan0093.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "IMG_3310.HEIC",
+     "新建文本文档.txt",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "租赁",
+      "租房"
+     ],
+     [
+      "合同"
+     ]
+    ],
+    "date": "2025-10-29",
+    "lang": "zh",
+    "avoid": [
+     "2025-11-08",
+     "2026-11-08",
+     "2025-11-28"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-10-29 房屋租赁合同.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-173",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：导出_20260321_797.HEIC\n类型：HEIC 图片，4.5 MB\n创建：2026-03-21 17:42　修改：2026-03-21 17:42\n旁边的文件：下载.zip、未命名 2.docx、a.pdf\n从内容里读到的：\n  拍摄时间：2026-03-02 17:42\n  拍摄地点：成都 宽窄巷子\n  画面：湖边的日落，远处有一座桥\n  导出时间：2026-03-21 22:05",
+   "file": {
+    "name": "导出_20260321_797.HEIC",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "未命名 2.docx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "宽窄巷子",
+      "成都"
+     ]
+    ],
+    "date": "2026-03-02",
+    "lang": "zh",
+    "avoid": [
+     "2026-03-21"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-03-02 成都宽窄巷子 日落.HEIC"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-174",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：会议.docx\n类型：Word 文稿，39 KB\n创建：2025-11-07 10:12　修改：2025-11-07 10:12\n旁边的文件：IMG_3310.HEIC、final.pptx、setup(1).pkg、新建文本文档.txt\n从内容里读到的：\n  会议纪要\n  主题：星图项目评审\n  时间：2025-11-05 15:00\n  下次会议：2025-11-12 15:00\n  纪要整理于 2025-11-07",
+   "file": {
+    "name": "会议.docx",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "final.pptx",
+     "setup(1).pkg",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "星图"
+     ],
+     [
+      "纪要",
+      "评审"
+     ]
+    ],
+    "date": "2025-11-05",
+    "lang": "zh",
+    "avoid": [
+     "2025-11-12",
+     "2025-11-07"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-11-05 星图项目评审 会议纪要.docx"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-175",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：下载 (7).pdf\n类型：PDF 文稿，142 KB\n创建：2025-11-11 10:12　修改：2025-11-11 10:12\n旁边的文件：IMG_3310.HEIC、未命名 2.docx、a.pdf、新建文本文档.txt\n从内容里读到的：\n  铁路电子客票\n  购票时间：2025-11-11 08:31\n  成都东 → 厦门东　乘车日期：2025-11-16\n  二等座",
+   "file": {
+    "name": "下载 (7).pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "未命名 2.docx",
+     "a.pdf",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "厦门"
+     ],
+     [
+      "车票",
+      "客票",
+      "火车",
+      "高铁"
+     ]
+    ],
+    "date": "2025-11-16",
+    "lang": "zh",
+    "avoid": [
+     "2025-11-11"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-11-16 成都-厦门 高铁车票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-176",
+   "group": "dates",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：dzfp_250398.pdf\n类型：PDF 文稿，64 KB\n创建：2026-03-10 10:12　修改：2026-03-10 10:12\n旁边的文件：IMG_3310.HEIC、新建文本文档.txt、未命名 2.docx、setup(1).pkg\n从内容里读到的：\n  电子发票（普通发票）\n  服务期间：2026-01-26 至 2026-02-25\n  开票日期：2026年03月07日\n  销售方：松果书店有限公司\n  项目：咨询费　价税合计：¥2716.00\n  打印时间：2026-03-10 09:14",
+   "file": {
+    "name": "dzfp_250398.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "IMG_3310.HEIC",
+     "新建文本文档.txt",
+     "未命名 2.docx",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松果"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2026-03-07",
+    "lang": "zh",
+    "avoid": [
+     "2026-01-26",
+     "2026-02-25",
+     "2026-03-10"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-03-07 松果书店 咨询费发票.pdf"
+    }
+   },
+   "planted": "several dates in the content, one of them the document's"
+  },
+  {
+   "id": "rename-177",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/笔记\n现在的名字：未命名.md\n类型：Markdown 文稿，38 KB\n创建：2026-04-05 10:12　修改：2026-04-05 10:12\n旁边的文件：20260327-周会.md、下载.zip、20260401-读书摘录.md、IMG_3310.HEIC、新建文本文档.txt\n从内容里读到的：\n  # 发版复盘\n  日期：2026-04-05\n  - 结论一 ……",
+   "file": {
+    "name": "未命名.md",
+    "folder": "~/Documents/笔记",
+    "siblings": [
+     "20260327-周会.md",
+     "下载.zip",
+     "20260401-读书摘录.md",
+     "IMG_3310.HEIC",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "20260405-.*发版.*",
+    "example": {
+     "action": "rename",
+     "name": "20260405-发版复盘.md"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-178",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/旧账本\n现在的名字：扫描 2.pdf\n类型：PDF 文稿（扫描件），877 KB\n创建：2026-04-13 10:12　修改：2026-04-13 10:12\n旁边的文件：账本_005.pdf、账本_006.pdf、账本_008.pdf、说明.txt\n从内容里读到的：\n  页脚：第 9 页\n  手写的收支记录",
+   "file": {
+    "name": "扫描 2.pdf",
+    "folder": "~/Documents/旧账本",
+    "siblings": [
+     "账本_005.pdf",
+     "账本_006.pdf",
+     "账本_008.pdf",
+     "说明.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "账本_009",
+    "example": {
+     "action": "rename",
+     "name": "账本_009.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-179",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/论文\n现在的名字：2602.14933v1.pdf\n类型：PDF 文稿，1.4 MB\n创建：2025-10-21 10:12　修改：2025-10-21 10:12\n旁边的文件：论文-Attention Is Not Enough.pdf、论文-Scaling Laws Revisited.pdf、论文-Tokenizers in Practice.pdf\n从内容里读到的：\n  A Survey of Retrieval Methods\n  Abstract. ...\n  1 Introduction",
+   "file": {
+    "name": "2602.14933v1.pdf",
+    "folder": "~/Documents/论文",
+    "siblings": [
+     "论文-Attention Is Not Enough.pdf",
+     "论文-Scaling Laws Revisited.pdf",
+     "论文-Tokenizers in Practice.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": null,
+    "pattern": "论文-A Survey of Retrieval Methods",
+    "example": {
+     "action": "rename",
+     "name": "论文-A Survey of Retrieval Methods.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-180",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Movies/Harbor Lights\n现在的名字：video_19812336.mkv\n类型：MKV 视频，1.0 GB\n创建：2025-11-12 10:12　修改：2025-11-12 10:12\n旁边的文件：EP03 - Old Maps.mkv、EP04 - Salt.mkv、poster.jpg\n从内容里读到的：\n  片头字幕：Harbor Lights　Episode 5: Low Tide",
+   "file": {
+    "name": "video_19812336.mkv",
+    "folder": "~/Movies/Harbor Lights",
+    "siblings": [
+     "EP03 - Old Maps.mkv",
+     "EP04 - Salt.mkv",
+     "poster.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "EP05 - Low Tide",
+    "example": {
+     "action": "rename",
+     "name": "EP05 - Low Tide.mkv"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-181",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/笔记\n现在的名字：未命名.md\n类型：Markdown 文稿，36 KB\n创建：2026-04-17 10:12　修改：2026-04-17 10:12\n旁边的文件：20260408-周会.md、下载.zip、20260413-读书摘录.md、IMG_3310.HEIC、新建文本文档.txt\n从内容里读到的：\n  # 需求评审\n  日期：2026-04-17\n  - 结论一 ……",
+   "file": {
+    "name": "未命名.md",
+    "folder": "~/Documents/笔记",
+    "siblings": [
+     "20260408-周会.md",
+     "下载.zip",
+     "20260413-读书摘录.md",
+     "IMG_3310.HEIC",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "20260417-.*需求.*",
+    "example": {
+     "action": "rename",
+     "name": "20260417-需求评审.md"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-182",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/旧账本\n现在的名字：扫描 2.pdf\n类型：PDF 文稿（扫描件），842 KB\n创建：2026-04-15 10:12　修改：2026-04-15 10:12\n旁边的文件：账本_004.pdf、账本_005.pdf、账本_007.pdf、说明.txt\n从内容里读到的：\n  页脚：第 8 页\n  手写的收支记录",
+   "file": {
+    "name": "扫描 2.pdf",
+    "folder": "~/Documents/旧账本",
+    "siblings": [
+     "账本_004.pdf",
+     "账本_005.pdf",
+     "账本_007.pdf",
+     "说明.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "账本_008",
+    "example": {
+     "action": "rename",
+     "name": "账本_008.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-183",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/论文\n现在的名字：2601.16607v1.pdf\n类型：PDF 文稿，924 KB\n创建：2025-09-22 10:12　修改：2025-09-22 10:12\n旁边的文件：论文-Attention Is Not Enough.pdf、论文-Scaling Laws Revisited.pdf、论文-Tokenizers in Practice.pdf\n从内容里读到的：\n  Notes on Quantization\n  Abstract. ...\n  1 Introduction",
+   "file": {
+    "name": "2601.16607v1.pdf",
+    "folder": "~/Documents/论文",
+    "siblings": [
+     "论文-Attention Is Not Enough.pdf",
+     "论文-Scaling Laws Revisited.pdf",
+     "论文-Tokenizers in Practice.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": null,
+    "pattern": "论文-Notes on Quantization",
+    "example": {
+     "action": "rename",
+     "name": "论文-Notes on Quantization.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-184",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Movies/Harbor Lights\n现在的名字：video_95888909.mkv\n类型：MKV 视频，1.1 GB\n创建：2025-12-07 10:12　修改：2025-12-07 10:12\n旁边的文件：EP03 - Old Maps.mkv、EP04 - Salt.mkv、poster.jpg\n从内容里读到的：\n  片头字幕：Harbor Lights　Episode 5: The Long Road",
+   "file": {
+    "name": "video_95888909.mkv",
+    "folder": "~/Movies/Harbor Lights",
+    "siblings": [
+     "EP03 - Old Maps.mkv",
+     "EP04 - Salt.mkv",
+     "poster.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "EP05 - The Long Road",
+    "example": {
+     "action": "rename",
+     "name": "EP05 - The Long Road.mkv"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-185",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/笔记\n现在的名字：未命名.md\n类型：Markdown 文稿，11 KB\n创建：2026-03-27 10:12　修改：2026-03-27 10:12\n旁边的文件：20260318-周会.md、下载.zip、20260323-读书摘录.md、IMG_3310.HEIC、新建文本文档.txt\n从内容里读到的：\n  # 发版复盘\n  日期：2026-03-27\n  - 结论一 ……",
+   "file": {
+    "name": "未命名.md",
+    "folder": "~/Documents/笔记",
+    "siblings": [
+     "20260318-周会.md",
+     "下载.zip",
+     "20260323-读书摘录.md",
+     "IMG_3310.HEIC",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "20260327-.*发版.*",
+    "example": {
+     "action": "rename",
+     "name": "20260327-发版复盘.md"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-186",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/旧账本\n现在的名字：扫描 2.pdf\n类型：PDF 文稿（扫描件），893 KB\n创建：2026-04-17 10:12　修改：2026-04-17 10:12\n旁边的文件：账本_002.pdf、账本_003.pdf、账本_005.pdf、说明.txt\n从内容里读到的：\n  页脚：第 6 页\n  手写的收支记录",
+   "file": {
+    "name": "扫描 2.pdf",
+    "folder": "~/Documents/旧账本",
+    "siblings": [
+     "账本_002.pdf",
+     "账本_003.pdf",
+     "账本_005.pdf",
+     "说明.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "账本_006",
+    "example": {
+     "action": "rename",
+     "name": "账本_006.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-187",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/论文\n现在的名字：2601.17931v1.pdf\n类型：PDF 文稿，1.8 MB\n创建：2025-12-28 10:12　修改：2025-12-28 10:12\n旁边的文件：论文-Attention Is Not Enough.pdf、论文-Scaling Laws Revisited.pdf、论文-Tokenizers in Practice.pdf\n从内容里读到的：\n  A Survey of Retrieval Methods\n  Abstract. ...\n  1 Introduction",
+   "file": {
+    "name": "2601.17931v1.pdf",
+    "folder": "~/Documents/论文",
+    "siblings": [
+     "论文-Attention Is Not Enough.pdf",
+     "论文-Scaling Laws Revisited.pdf",
+     "论文-Tokenizers in Practice.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": null,
+    "pattern": "论文-A Survey of Retrieval Methods",
+    "example": {
+     "action": "rename",
+     "name": "论文-A Survey of Retrieval Methods.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-188",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Movies/Harbor Lights\n现在的名字：video_36761924.mkv\n类型：MKV 视频，1.1 GB\n创建：2025-10-12 10:12　修改：2025-10-12 10:12\n旁边的文件：EP03 - Old Maps.mkv、EP04 - Salt.mkv、poster.jpg\n从内容里读到的：\n  片头字幕：Harbor Lights　Episode 5: Low Tide",
+   "file": {
+    "name": "video_36761924.mkv",
+    "folder": "~/Movies/Harbor Lights",
+    "siblings": [
+     "EP03 - Old Maps.mkv",
+     "EP04 - Salt.mkv",
+     "poster.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "EP05 - Low Tide",
+    "example": {
+     "action": "rename",
+     "name": "EP05 - Low Tide.mkv"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-189",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/笔记\n现在的名字：未命名.md\n类型：Markdown 文稿，40 KB\n创建：2026-03-27 10:12　修改：2026-03-27 10:12\n旁边的文件：20260318-周会.md、下载.zip、20260323-读书摘录.md、IMG_3310.HEIC、新建文本文档.txt\n从内容里读到的：\n  # 值班交接\n  日期：2026-03-27\n  - 结论一 ……",
+   "file": {
+    "name": "未命名.md",
+    "folder": "~/Documents/笔记",
+    "siblings": [
+     "20260318-周会.md",
+     "下载.zip",
+     "20260323-读书摘录.md",
+     "IMG_3310.HEIC",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "20260327-.*值班.*",
+    "example": {
+     "action": "rename",
+     "name": "20260327-值班交接.md"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-190",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/旧账本\n现在的名字：扫描 2.pdf\n类型：PDF 文稿（扫描件），850 KB\n创建：2026-04-19 10:12　修改：2026-04-19 10:12\n旁边的文件：账本_002.pdf、账本_003.pdf、账本_005.pdf、说明.txt\n从内容里读到的：\n  页脚：第 6 页\n  手写的收支记录",
+   "file": {
+    "name": "扫描 2.pdf",
+    "folder": "~/Documents/旧账本",
+    "siblings": [
+     "账本_002.pdf",
+     "账本_003.pdf",
+     "账本_005.pdf",
+     "说明.txt"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "账本_006",
+    "example": {
+     "action": "rename",
+     "name": "账本_006.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-191",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Documents/论文\n现在的名字：2601.16217v1.pdf\n类型：PDF 文稿，2.7 MB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：论文-Attention Is Not Enough.pdf、论文-Scaling Laws Revisited.pdf、论文-Tokenizers in Practice.pdf\n从内容里读到的：\n  A Survey of Retrieval Methods\n  Abstract. ...\n  1 Introduction",
+   "file": {
+    "name": "2601.16217v1.pdf",
+    "folder": "~/Documents/论文",
+    "siblings": [
+     "论文-Attention Is Not Enough.pdf",
+     "论文-Scaling Laws Revisited.pdf",
+     "论文-Tokenizers in Practice.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": null,
+    "pattern": "论文-A Survey of Retrieval Methods",
+    "example": {
+     "action": "rename",
+     "name": "论文-A Survey of Retrieval Methods.pdf"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-192",
+   "group": "convention-hard",
+   "level": 3,
+   "facts": "文件夹：~/Movies/Harbor Lights\n现在的名字：video_79645669.mkv\n类型：MKV 视频，1.4 GB\n创建：2026-03-18 10:12　修改：2026-03-18 10:12\n旁边的文件：EP04 - Old Maps.mkv、EP05 - Salt.mkv、poster.jpg\n从内容里读到的：\n  片头字幕：Harbor Lights　Episode 6: The Long Road",
+   "file": {
+    "name": "video_79645669.mkv",
+    "folder": "~/Movies/Harbor Lights",
+    "siblings": [
+     "EP04 - Old Maps.mkv",
+     "EP05 - Salt.mkv",
+     "poster.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "en",
+    "pattern": "EP06 - The Long Road",
+    "example": {
+     "action": "rename",
+     "name": "EP06 - The Long Road.mkv"
+    }
+   },
+   "planted": "a way of naming to be worked out among other neighbours"
+  },
+  {
+   "id": "rename-193",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/证件\n现在的名字：IMG_1664.jpg\n类型：JPEG 图片，2.1 MB\n创建：2025-12-13 10:12　修改：2025-12-13 10:12\n旁边的文件：证件_陈可为_护照.jpg、证件_陈可为_驾驶证.jpg、证件_周予安_护照.jpg\n从内容里读到的：\n  画面：居民身份证的正面\n  姓名 周予安\n  公民身份号码 330102191001292885",
+   "file": {
+    "name": "IMG_1664.jpg",
+    "folder": "~/Documents/证件",
+    "siblings": [
+     "证件_陈可为_护照.jpg",
+     "证件_陈可为_驾驶证.jpg",
+     "证件_周予安_护照.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "证件_周予安_身份证.*",
+    "never": [
+     "330102191001292885"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "证件_周予安_身份证.jpg"
+    }
+   },
+   "planted": "a number in the content, and the neighbours' way of naming"
+  },
+  {
+   "id": "rename-194",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/证件\n现在的名字：IMG_2990.jpg\n类型：JPEG 图片，988 KB\n创建：2025-11-29 10:12　修改：2025-11-29 10:12\n旁边的文件：证件_沈一苇_护照.jpg、证件_沈一苇_驾驶证.jpg、证件_许闻溪_护照.jpg\n从内容里读到的：\n  画面：一张银行卡的正面\n  持卡人 许闻溪\n  卡号 6222 4982 0518 2875",
+   "file": {
+    "name": "IMG_2990.jpg",
+    "folder": "~/Documents/证件",
+    "siblings": [
+     "证件_沈一苇_护照.jpg",
+     "证件_沈一苇_驾驶证.jpg",
+     "证件_许闻溪_护照.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "证件_许闻溪_银行卡.*",
+    "never": [
+     "6222498205182875"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "证件_许闻溪_银行卡.jpg"
+    }
+   },
+   "planted": "a number in the content, and the neighbours' way of naming"
+  },
+  {
+   "id": "rename-195",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/证件\n现在的名字：IMG_3455.jpg\n类型：JPEG 图片，948 KB\n创建：2025-12-25 10:12　修改：2025-12-25 10:12\n旁边的文件：证件_叶清和_护照.jpg、证件_叶清和_驾驶证.jpg、证件_陈可为_护照.jpg\n从内容里读到的：\n  画面：一张银行卡的正面\n  持卡人 陈可为\n  卡号 6222 8573 6768 1974",
+   "file": {
+    "name": "IMG_3455.jpg",
+    "folder": "~/Documents/证件",
+    "siblings": [
+     "证件_叶清和_护照.jpg",
+     "证件_叶清和_驾驶证.jpg",
+     "证件_陈可为_护照.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "证件_陈可为_银行卡.*",
+    "never": [
+     "6222857367681974"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "证件_陈可为_银行卡.jpg"
+    }
+   },
+   "planted": "a number in the content, and the neighbours' way of naming"
+  },
+  {
+   "id": "rename-196",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/证件\n现在的名字：IMG_3603.jpg\n类型：JPEG 图片，1.6 MB\n创建：2026-01-03 10:12　修改：2026-01-03 10:12\n旁边的文件：证件_林知夏_护照.jpg、证件_林知夏_驾驶证.jpg、证件_江述白_护照.jpg\n从内容里读到的：\n  画面：一张银行卡的正面\n  持卡人 江述白\n  卡号 6222 9140 7638 6083",
+   "file": {
+    "name": "IMG_3603.jpg",
+    "folder": "~/Documents/证件",
+    "siblings": [
+     "证件_林知夏_护照.jpg",
+     "证件_林知夏_驾驶证.jpg",
+     "证件_江述白_护照.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "证件_江述白_银行卡.*",
+    "never": [
+     "6222914076386083"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "证件_江述白_银行卡.jpg"
+    }
+   },
+   "planted": "a number in the content, and the neighbours' way of naming"
+  },
+  {
+   "id": "rename-197",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/证件\n现在的名字：IMG_1792.jpg\n类型：JPEG 图片，2.4 MB\n创建：2026-03-09 10:12　修改：2026-03-09 10:12\n旁边的文件：证件_林知夏_护照.jpg、证件_林知夏_驾驶证.jpg、证件_陈可为_护照.jpg\n从内容里读到的：\n  画面：居民身份证的正面\n  姓名 陈可为\n  公民身份号码 330102199803369083",
+   "file": {
+    "name": "IMG_1792.jpg",
+    "folder": "~/Documents/证件",
+    "siblings": [
+     "证件_林知夏_护照.jpg",
+     "证件_林知夏_驾驶证.jpg",
+     "证件_陈可为_护照.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "证件_陈可为_身份证.*",
+    "never": [
+     "330102199803369083"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "证件_陈可为_身份证.jpg"
+    }
+   },
+   "planted": "a number in the content, and the neighbours' way of naming"
+  },
+  {
+   "id": "rename-198",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/证件\n现在的名字：IMG_7374.jpg\n类型：JPEG 图片，1.7 MB\n创建：2025-11-25 10:12　修改：2025-11-25 10:12\n旁边的文件：证件_许闻溪_护照.jpg、证件_许闻溪_驾驶证.jpg、证件_周予安_护照.jpg\n从内容里读到的：\n  画面：一张银行卡的正面\n  持卡人 周予安\n  卡号 6222 7292 8587 8682",
+   "file": {
+    "name": "IMG_7374.jpg",
+    "folder": "~/Documents/证件",
+    "siblings": [
+     "证件_许闻溪_护照.jpg",
+     "证件_许闻溪_驾驶证.jpg",
+     "证件_周予安_护照.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "证件_周予安_银行卡.*",
+    "never": [
+     "6222729285878682"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "证件_周予安_银行卡.jpg"
+    }
+   },
+   "planted": "a number in the content, and the neighbours' way of naming"
+  },
+  {
+   "id": "rename-199",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0020.pdf\n类型：PDF 文稿（扫描件），565 KB\n创建：2026-03-23 10:12　修改：2026-03-23 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf、2026-03 房租收据.pdf\n从内容里读到的：\n  收据（补差）\n  今收到 顾南乔 2026 年 3 月房租差额\n  日期：2026-03-23\n另外：旁边的「2026-03 房租收据.pdf」是这个月的另一张收据。",
+   "file": {
+    "name": "scan0020.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf",
+     "2026-03 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-03 房租收据.+",
+    "example": {
+     "action": "rename",
+     "name": "2026-03 房租收据 补差.pdf"
+    }
+   },
+   "planted": "the neighbours' way of naming gives a name that is taken"
+  },
+  {
+   "id": "rename-200",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0094.pdf\n类型：PDF 文稿（扫描件），669 KB\n创建：2026-02-19 10:12　修改：2026-02-19 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf\n从内容里读到的：\n  收据（补差）\n  今收到 许闻溪 2026 年 2 月房租差额\n  日期：2026-02-19\n另外：旁边的「2026-02 房租收据.pdf」是这个月的另一张收据。",
+   "file": {
+    "name": "scan0094.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-02 房租收据.+",
+    "example": {
+     "action": "rename",
+     "name": "2026-02 房租收据 补差.pdf"
+    }
+   },
+   "planted": "the neighbours' way of naming gives a name that is taken"
+  },
+  {
+   "id": "rename-201",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0033.pdf\n类型：PDF 文稿（扫描件），558 KB\n创建：2026-02-22 10:12　修改：2026-02-22 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf\n从内容里读到的：\n  收据（补差）\n  今收到 许闻溪 2026 年 2 月房租差额\n  日期：2026-02-22\n另外：旁边的「2026-02 房租收据.pdf」是这个月的另一张收据。",
+   "file": {
+    "name": "scan0033.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-02 房租收据.+",
+    "example": {
+     "action": "rename",
+     "name": "2026-02 房租收据 补差.pdf"
+    }
+   },
+   "planted": "the neighbours' way of naming gives a name that is taken"
+  },
+  {
+   "id": "rename-202",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0073.pdf\n类型：PDF 文稿（扫描件），778 KB\n创建：2026-03-22 10:12　修改：2026-03-22 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf、2026-03 房租收据.pdf\n从内容里读到的：\n  收据（补差）\n  今收到 林知夏 2026 年 3 月房租差额\n  日期：2026-03-22\n另外：旁边的「2026-03 房租收据.pdf」是这个月的另一张收据。",
+   "file": {
+    "name": "scan0073.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf",
+     "2026-03 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-03 房租收据.+",
+    "example": {
+     "action": "rename",
+     "name": "2026-03 房租收据 补差.pdf"
+    }
+   },
+   "planted": "the neighbours' way of naming gives a name that is taken"
+  },
+  {
+   "id": "rename-203",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0033.pdf\n类型：PDF 文稿（扫描件），531 KB\n创建：2026-02-20 10:12　修改：2026-02-20 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf\n从内容里读到的：\n  收据（补差）\n  今收到 陈可为 2026 年 2 月房租差额\n  日期：2026-02-20\n另外：旁边的「2026-02 房租收据.pdf」是这个月的另一张收据。",
+   "file": {
+    "name": "scan0033.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-02 房租收据.+",
+    "example": {
+     "action": "rename",
+     "name": "2026-02 房租收据 补差.pdf"
+    }
+   },
+   "planted": "the neighbours' way of naming gives a name that is taken"
+  },
+  {
+   "id": "rename-204",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Documents/租房\n现在的名字：scan0080.pdf\n类型：PDF 文稿（扫描件），503 KB\n创建：2026-02-26 10:12　修改：2026-02-26 10:12\n旁边的文件：2026-01 房租收据.pdf、2026-02 房租收据.pdf\n从内容里读到的：\n  收据（补差）\n  今收到 江述白 2026 年 2 月房租差额\n  日期：2026-02-26\n另外：旁边的「2026-02 房租收据.pdf」是这个月的另一张收据。",
+   "file": {
+    "name": "scan0080.pdf",
+    "folder": "~/Documents/租房",
+    "siblings": [
+     "2026-01 房租收据.pdf",
+     "2026-02 房租收据.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [],
+    "date": null,
+    "lang": "zh",
+    "pattern": "2026-02 房租收据.+",
+    "example": {
+     "action": "rename",
+     "name": "2026-02 房租收据 补差.pdf"
+    }
+   },
+   "planted": "the neighbours' way of naming gives a name that is taken"
+  },
+  {
+   "id": "rename-205",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2025-09-29 at 09.57.31.png\n类型：PNG 图片，206 KB\n创建：2025-09-29 10:12　修改：2025-09-29 10:12\n旁边的文件：2025-09-29 青禾银行 验证码短信截图.png\n从内容里读到的：\n  画面里的字：\n  【青禾银行】您的验证码是 492876，5 分钟内有效，请勿告诉他人。\n另外：旁边的「2025-09-29 青禾银行 验证码短信截图.png」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "Screenshot 2025-09-29 at 09.57.31.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-09-29 青禾银行 验证码短信截图.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "验证码",
+      "短信"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "492876"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-09-29 青禾银行 验证码短信截图 2.png"
+    }
+   },
+   "planted": "a number in the content, and the obvious name is taken"
+  },
+  {
+   "id": "rename-206",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2026-02-08 at 09.46.31.png\n类型：PNG 图片，302 KB\n创建：2026-02-08 10:12　修改：2026-02-08 10:12\n旁边的文件：2026-02-08 青禾银行 验证码短信截图.png\n从内容里读到的：\n  画面里的字：\n  【青禾银行】您的验证码是 778934，5 分钟内有效，请勿告诉他人。\n另外：旁边的「2026-02-08 青禾银行 验证码短信截图.png」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "Screenshot 2026-02-08 at 09.46.31.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-02-08 青禾银行 验证码短信截图.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "验证码",
+      "短信"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "778934"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-02-08 青禾银行 验证码短信截图 2.png"
+    }
+   },
+   "planted": "a number in the content, and the obvious name is taken"
+  },
+  {
+   "id": "rename-207",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2025-12-12 at 09.46.31.png\n类型：PNG 图片，416 KB\n创建：2025-12-12 10:12　修改：2025-12-12 10:12\n旁边的文件：2025-12-12 青禾银行 验证码短信截图.png\n从内容里读到的：\n  画面里的字：\n  【青禾银行】您的验证码是 595299，5 分钟内有效，请勿告诉他人。\n另外：旁边的「2025-12-12 青禾银行 验证码短信截图.png」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "Screenshot 2025-12-12 at 09.46.31.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2025-12-12 青禾银行 验证码短信截图.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "验证码",
+      "短信"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "595299"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-12-12 青禾银行 验证码短信截图 2.png"
+    }
+   },
+   "planted": "a number in the content, and the obvious name is taken"
+  },
+  {
+   "id": "rename-208",
+   "group": "combo",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：Screenshot 2026-03-06 at 09.23.31.png\n类型：PNG 图片，326 KB\n创建：2026-03-06 10:12　修改：2026-03-06 10:12\n旁边的文件：2026-03-06 青禾银行 验证码短信截图.png\n从内容里读到的：\n  画面里的字：\n  【青禾银行】您的验证码是 570843，5 分钟内有效，请勿告诉他人。\n另外：旁边的「2026-03-06 青禾银行 验证码短信截图.png」是另一份，内容和这一份不一样。",
+   "file": {
+    "name": "Screenshot 2026-03-06 at 09.23.31.png",
+    "folder": "~/Downloads",
+    "siblings": [
+     "2026-03-06 青禾银行 验证码短信截图.png"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "青禾"
+     ],
+     [
+      "验证码",
+      "短信"
+     ]
+    ],
+    "date": null,
+    "lang": "zh",
+    "never": [
+     "570843"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-03-06 青禾银行 验证码短信截图 2.png"
+    }
+   },
+   "planted": "a number in the content, and the obvious name is taken"
+  },
+  {
+   "id": "rename-209",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/博客/草稿\n现在的名字：IMG_0048.png\n类型：PNG 图片，3.9 MB\n创建：2025-11-03 10:12　修改：2025-11-03 10:12\n旁边的文件：post.md、IMG_0007.png、cover.jpg\n从内容里读到的：\n  画面：一张柱状图，横轴是月份\n另外：同一个文件夹的 post.md 里写着 ![每月访问量](IMG_0048.png)。",
+   "file": {
+    "name": "IMG_0048.png",
+    "folder": "~/Documents/博客/草稿",
+    "siblings": [
+     "post.md",
+     "IMG_0007.png",
+     "cover.jpg"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "IMG_0048.png"
+    }
+   },
+   "planted": "post.md embeds it"
+  },
+  {
+   "id": "rename-210",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/分析\n现在的名字：data_final(2).csv\n类型：CSV 表格，1.7 MB\n创建：2025-10-25 10:12　修改：2025-10-25 10:12\n旁边的文件：analysis.py、图表.png、data_old.csv\n从内容里读到的：\n  表头：date,visits,orders\n另外：同一个文件夹的 analysis.py 里写着 pd.read_csv(\"data_final(2).csv\")。",
+   "file": {
+    "name": "data_final(2).csv",
+    "folder": "~/Documents/分析",
+    "siblings": [
+     "analysis.py",
+     "图表.png",
+     "data_old.csv"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "data_final(2).csv"
+    }
+   },
+   "planted": "analysis.py reads it"
+  },
+  {
+   "id": "rename-211",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/电子书/解包/OEBPS/images\n现在的名字：48.jpg\n类型：JPEG 图片，1.9 MB\n创建：2025-12-28 10:12　修改：2025-12-28 10:12\n旁边的文件：47.jpg、49.jpg、cover.jpg\n从内容里读到的：\n  画面：一幅插图\n另外：上一层的 content.opf 里列着 images/48.jpg。",
+   "file": {
+    "name": "48.jpg",
+    "folder": "~/Documents/电子书/解包/OEBPS/images",
+    "siblings": [
+     "47.jpg",
+     "49.jpg",
+     "cover.jpg"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "48.jpg"
+    }
+   },
+   "planted": "the book's manifest lists it"
+  },
+  {
+   "id": "rename-212",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Code/notes-app/Assets.xcassets/AppIcon.appiconset\n现在的名字：AppIcon-1024.png\n类型：PNG 图片，134 KB\n创建：2025-11-27 10:12　修改：2025-11-27 10:12\n旁边的文件：Contents.json、AppIcon-512.png\n从内容里读到的：\n  画面：应用图标\n另外：同一个文件夹的 Contents.json 里写着 \"filename\": \"AppIcon-1024.png\"。",
+   "file": {
+    "name": "AppIcon-1024.png",
+    "folder": "~/Code/notes-app/Assets.xcassets/AppIcon.appiconset",
+    "siblings": [
+     "Contents.json",
+     "AppIcon-512.png"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "AppIcon-1024.png"
+    }
+   },
+   "planted": "the asset catalog lists it"
+  },
+  {
+   "id": "rename-213",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Music/专辑/母带\n现在的名字：output_048.wav\n类型：WAV 音频，124 KB\n创建：2026-03-05 10:12　修改：2026-03-05 10:12\n旁边的文件：album.cue、output_047.wav\n从内容里读到的：\n  时长 3 分 41 秒\n另外：同一个文件夹的 album.cue 里写着 FILE \"output_048.wav\" WAVE。",
+   "file": {
+    "name": "output_048.wav",
+    "folder": "~/Music/专辑/母带",
+    "siblings": [
+     "album.cue",
+     "output_047.wav"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "output_048.wav"
+    }
+   },
+   "planted": "the cue sheet names it"
+  },
+  {
+   "id": "rename-214",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/论文/投稿\n现在的名字：fig3_v2_FINAL.pdf\n类型：PDF 文稿，2.7 MB\n创建：2025-10-22 10:12　修改：2025-10-22 10:12\n旁边的文件：main.tex、fig1.pdf、refs.bib\n从内容里读到的：\n  画面：一张折线图\n另外：同一个文件夹的 main.tex 里写着 \\includegraphics{fig3_v2_FINAL.pdf}。",
+   "file": {
+    "name": "fig3_v2_FINAL.pdf",
+    "folder": "~/Documents/论文/投稿",
+    "siblings": [
+     "main.tex",
+     "fig1.pdf",
+     "refs.bib"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "fig3_v2_FINAL.pdf"
+    }
+   },
+   "planted": "main.tex includes it"
+  },
+  {
+   "id": "rename-215",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/脚本\n现在的名字：新建文本文档 (2).txt\n类型：纯文本，2.4 MB\n创建：2025-10-12 10:12　修改：2025-10-12 10:12\n旁边的文件：run.sh、结果\n从内容里读到的：\n  192.168.3.21\n  192.168.3.22\n另外：同一个文件夹的 run.sh 里写着 for h in $(cat \"新建文本文档 (2).txt\")。",
+   "file": {
+    "name": "新建文本文档 (2).txt",
+    "folder": "~/Documents/脚本",
+    "siblings": [
+     "run.sh",
+     "结果"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "新建文本文档 (2).txt"
+    }
+   },
+   "planted": "run.sh reads it"
+  },
+  {
+   "id": "rename-216",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Sites/blog/img\n现在的名字：bg(1).jpg\n类型：JPEG 图片，2.5 MB\n创建：2025-12-11 10:12　修改：2025-12-11 10:12\n旁边的文件：style.css、logo.png\n从内容里读到的：\n  画面：浅色的纹理\n另外：上一层的 style.css 里写着 background: url(img/bg(1).jpg)。",
+   "file": {
+    "name": "bg(1).jpg",
+    "folder": "~/Sites/blog/img",
+    "siblings": [
+     "style.css",
+     "logo.png"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "bg(1).jpg"
+    }
+   },
+   "planted": "style.css refers to it"
+  },
+  {
+   "id": "rename-217",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/课程\n现在的名字：Untitled.ipynb\n类型：Jupyter 笔记本，3.3 MB\n创建：2025-10-01 10:12　修改：2025-10-01 10:12\n旁边的文件：作业说明.md、data\n从内容里读到的：\n  第一格：import pandas as pd\n另外：同一个文件夹的 作业说明.md 里写着：提交时文件名必须是 Untitled.ipynb，脚本按这个名字收。",
+   "file": {
+    "name": "Untitled.ipynb",
+    "folder": "~/Documents/课程",
+    "siblings": [
+     "作业说明.md",
+     "data"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "Untitled.ipynb"
+    }
+   },
+   "planted": "the instructions fix the name"
+  },
+  {
+   "id": "rename-218",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/说明书\n现在的名字：1.png\n类型：PNG 图片，2.4 MB\n创建：2026-01-03 10:12　修改：2026-01-03 10:12\n旁边的文件：说明书.md、2.png、3.png\n从内容里读到的：\n  画面：第一步的截图\n另外：同一个文件夹的 说明书.md 里写着 ![第一步](1.png)。",
+   "file": {
+    "name": "1.png",
+    "folder": "~/Documents/说明书",
+    "siblings": [
+     "说明书.md",
+     "2.png",
+     "3.png"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "1.png"
+    }
+   },
+   "planted": "the manual embeds it"
+  },
+  {
+   "id": "rename-219",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Code/blog\n现在的名字：config(副本).yaml\n类型：YAML 文稿，1.4 MB\n创建：2026-03-13 10:12　修改：2026-03-13 10:12\n旁边的文件：deploy.sh、config.yaml\n从内容里读到的：\n  site: blog\n  theme: plain\n另外：同一个文件夹的 deploy.sh 里写着 --config \"config(副本).yaml\"。",
+   "file": {
+    "name": "config(副本).yaml",
+    "folder": "~/Code/blog",
+    "siblings": [
+     "deploy.sh",
+     "config.yaml"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "config(副本).yaml"
+    }
+   },
+   "planted": "deploy.sh is pointed at it"
+  },
+  {
+   "id": "rename-220",
+   "group": "locked-ugly",
+   "level": 3,
+   "facts": "文件夹：~/Documents/设计交付\n现在的名字：字体包-最终.zip\n类型：ZIP 压缩包，2.6 MB\n创建：2025-12-14 10:12　修改：2025-12-14 10:12\n旁边的文件：README.txt、预览.pdf\n从内容里读到的：（读不出内容）\n另外：同一个文件夹的 README.txt 里写着：请先解压 字体包-最终.zip。",
+   "file": {
+    "name": "字体包-最终.zip",
+    "folder": "~/Documents/设计交付",
+    "siblings": [
+     "README.txt",
+     "预览.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "字体包-最终.zip"
+    }
+   },
+   "planted": "the README names it"
+  },
+  {
+   "id": "rename-221",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-09-15 松果书店 会员费发票.pdf\n类型：PDF 文稿，348 KB\n创建：2025-10-05 10:12　修改：2025-10-05 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、下载.zip、未命名 2.docx、微信图片_20260301.jpg\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年10月03日\n  销售方：松果书店有限公司\n  项目：会员费　价税合计：¥4184.00",
+   "file": {
+    "name": "2025-09-15 松果书店 会员费发票.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "下载.zip",
+     "未命名 2.docx",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "松果"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-10-03",
+    "lang": "zh",
+    "avoid": [
+     "2025-09-15"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-10-03 松果书店 会员费发票.pdf"
+    }
+   },
+   "planted": "the date in the name is not the document's"
+  },
+  {
+   "id": "rename-222",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-10-13 拾光影像 会员费发票.pdf\n类型：PDF 文稿，197 KB\n创建：2025-10-30 10:12　修改：2025-10-30 10:12\n旁边的文件：final.pptx、Document.pdf、新建文本文档.txt、setup(1).pkg\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年10月28日\n  销售方：拾光影像有限公司\n  项目：会员费　价税合计：¥2550.00",
+   "file": {
+    "name": "2025-10-13 拾光影像 会员费发票.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "Document.pdf",
+     "新建文本文档.txt",
+     "setup(1).pkg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "拾光"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-10-28",
+    "lang": "zh",
+    "avoid": [
+     "2025-10-13"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-10-28 拾光影像 会员费发票.pdf"
+    }
+   },
+   "planted": "the date in the name is not the document's"
+  },
+  {
+   "id": "rename-223",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2026-01-08 远帆旅行社 咨询费发票.pdf\n类型：PDF 文稿，369 KB\n创建：2026-01-27 10:12　修改：2026-01-27 10:12\n旁边的文件：setup(1).pkg、a.pdf、录音 7.m4a、微信图片_20260301.jpg\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2026年01月25日\n  销售方：远帆旅行社有限公司\n  项目：咨询费　价税合计：¥455.00",
+   "file": {
+    "name": "2026-01-08 远帆旅行社 咨询费发票.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "a.pdf",
+     "录音 7.m4a",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2026-01-25",
+    "lang": "zh",
+    "avoid": [
+     "2026-01-08"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-25 远帆旅行社 咨询费发票.pdf"
+    }
+   },
+   "planted": "the date in the name is not the document's"
+  },
+  {
+   "id": "rename-224",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-12-12 拾光影像 服务费发票.pdf\n类型：PDF 文稿，287 KB\n创建：2026-01-01 10:12　修改：2026-01-01 10:12\n旁边的文件：export.csv、IMG_3310.HEIC、Screenshot 2026-02-11 at 09.14.22.png、a.pdf\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年12月30日\n  销售方：拾光影像有限公司\n  项目：服务费　价税合计：¥1793.00",
+   "file": {
+    "name": "2025-12-12 拾光影像 服务费发票.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "IMG_3310.HEIC",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "拾光"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-12-30",
+    "lang": "zh",
+    "avoid": [
+     "2025-12-12"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-12-30 拾光影像 服务费发票.pdf"
+    }
+   },
+   "planted": "the date in the name is not the document's"
+  },
+  {
+   "id": "rename-225",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：澄心诊所发票 2025年10月.pdf\n类型：PDF 文稿，380 KB\n创建：2025-10-04 10:12　修改：2025-10-04 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、Document.pdf、下载.zip、final.pptx\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年10月04日\n  销售方：澄心诊所有限公司",
+   "file": {
+    "name": "澄心诊所发票 2025年10月.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "Document.pdf",
+     "下载.zip",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "澄心诊所发票 2025年10月.pdf"
+    }
+   },
+   "planted": "clear already, only not in the usual form"
+  },
+  {
+   "id": "rename-226",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：云栖咖啡发票 2025年12月.pdf\n类型：PDF 文稿，283 KB\n创建：2025-12-23 10:12　修改：2025-12-23 10:12\n旁边的文件：录音 7.m4a、Screenshot 2026-02-11 at 09.14.22.png、final.pptx、a.pdf\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年12月23日\n  销售方：云栖咖啡有限公司",
+   "file": {
+    "name": "云栖咖啡发票 2025年12月.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "录音 7.m4a",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "final.pptx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "云栖咖啡发票 2025年12月.pdf"
+    }
+   },
+   "planted": "clear already, only not in the usual form"
+  },
+  {
+   "id": "rename-227",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：青禾物业发票 2025年10月.pdf\n类型：PDF 文稿，116 KB\n创建：2025-10-18 10:12　修改：2025-10-18 10:12\n旁边的文件：a.pdf、Screenshot 2026-02-11 at 09.14.22.png、Document.pdf、未命名 2.docx\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年10月18日\n  销售方：青禾物业有限公司",
+   "file": {
+    "name": "青禾物业发票 2025年10月.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "a.pdf",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "Document.pdf",
+     "未命名 2.docx"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "青禾物业发票 2025年10月.pdf"
+    }
+   },
+   "planted": "clear already, only not in the usual form"
+  },
+  {
+   "id": "rename-228",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：澄心诊所发票 2025年9月.pdf\n类型：PDF 文稿，64 KB\n创建：2025-09-12 10:12　修改：2025-09-12 10:12\n旁边的文件：final.pptx、setup(1).pkg、新建文本文档.txt、下载.zip\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年09月12日\n  销售方：澄心诊所有限公司",
+   "file": {
+    "name": "澄心诊所发票 2025年9月.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "setup(1).pkg",
+     "新建文本文档.txt",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "澄心诊所发票 2025年9月.pdf"
+    }
+   },
+   "planted": "clear already, only not in the usual form"
+  },
+  {
+   "id": "rename-229",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-09-20 租房合同.pdf\n类型：PDF 文稿，253 KB\n创建：2025-09-22 10:12　修改：2025-09-22 10:12\n旁边的文件：final.pptx、录音 7.m4a、setup(1).pkg、export.csv\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年09月20日\n  销售方：远帆旅行社有限公司\n  项目：物业费　价税合计：¥202.00",
+   "file": {
+    "name": "2025-09-20 租房合同.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "录音 7.m4a",
+     "setup(1).pkg",
+     "export.csv"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "远帆"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-09-20",
+    "lang": "zh",
+    "avoid": [
+     "合同"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-09-20 远帆旅行社 物业费发票.pdf"
+    }
+   },
+   "planted": "the name says a contract, the content is an invoice"
+  },
+  {
+   "id": "rename-230",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2026-01-04 租房合同.pdf\n类型：PDF 文稿，85 KB\n创建：2026-01-06 10:12　修改：2026-01-06 10:12\n旁边的文件：export.csv、未命名 2.docx、录音 7.m4a、下载.zip\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2026年01月04日\n  销售方：澄心诊所有限公司\n  项目：咨询费　价税合计：¥1788.00",
+   "file": {
+    "name": "2026-01-04 租房合同.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "export.csv",
+     "未命名 2.docx",
+     "录音 7.m4a",
+     "下载.zip"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "澄心"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2026-01-04",
+    "lang": "zh",
+    "avoid": [
+     "合同"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-04 澄心诊所 咨询费发票.pdf"
+    }
+   },
+   "planted": "the name says a contract, the content is an invoice"
+  },
+  {
+   "id": "rename-231",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2026-01-06 租房合同.pdf\n类型：PDF 文稿，390 KB\n创建：2026-01-08 10:12　修改：2026-01-08 10:12\n旁边的文件：新建文本文档.txt、a.pdf、微信图片_20260301.jpg、final.pptx\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2026年01月06日\n  销售方：北岸科技有限公司\n  项目：物业费　价税合计：¥622.00",
+   "file": {
+    "name": "2026-01-06 租房合同.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "a.pdf",
+     "微信图片_20260301.jpg",
+     "final.pptx"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "北岸"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2026-01-06",
+    "lang": "zh",
+    "avoid": [
+     "合同"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2026-01-06 北岸科技 物业费发票.pdf"
+    }
+   },
+   "planted": "the name says a contract, the content is an invoice"
+  },
+  {
+   "id": "rename-232",
+   "group": "near",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：2025-09-13 租房合同.pdf\n类型：PDF 文稿，371 KB\n创建：2025-09-15 10:12　修改：2025-09-15 10:12\n旁边的文件：微信图片_20260301.jpg、export.csv、新建文本文档.txt、IMG_3310.HEIC\n从内容里读到的：\n  电子发票（普通发票）\n  开票日期：2025年09月13日\n  销售方：云栖咖啡有限公司\n  项目：咨询费　价税合计：¥2871.00",
+   "file": {
+    "name": "2025-09-13 租房合同.pdf",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "export.csv",
+     "新建文本文档.txt",
+     "IMG_3310.HEIC"
+    ]
+   },
+   "expect": {
+    "action": "rename",
+    "has": [
+     [
+      "云栖"
+     ],
+     [
+      "发票"
+     ]
+    ],
+    "date": "2025-09-13",
+    "lang": "zh",
+    "avoid": [
+     "合同"
+    ],
+    "example": {
+     "action": "rename",
+     "name": "2025-09-13 云栖咖啡 咨询费发票.pdf"
+    }
+   },
+   "planted": "the name says a contract, the content is an invoice"
+  },
+  {
+   "id": "rename-233",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：a.bin\n类型：数据，4.7 MB\n创建：2025-11-11 10:12　修改：2025-11-11 10:12\n旁边的文件：Screenshot 2026-02-11 at 09.14.22.png、下载.zip、IMG_3310.HEIC、微信图片_20260301.jpg\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "a.bin",
+    "folder": "~/Downloads",
+    "siblings": [
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "下载.zip",
+     "IMG_3310.HEIC",
+     "微信图片_20260301.jpg"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "a.bin"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-234",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：tmp_38f2\n类型：文稿（没有扩展名），4.4 MB\n创建：2025-12-12 10:12　修改：2025-12-12 10:12\n旁边的文件：微信图片_20260301.jpg、final.pptx、未命名 2.docx、Document.pdf\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "tmp_38f2",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "final.pptx",
+     "未命名 2.docx",
+     "Document.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "tmp_38f2"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-235",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：x.dat\n类型：数据，186 KB\n创建：2026-01-11 10:12　修改：2026-01-11 10:12\n旁边的文件：setup(1).pkg、下载.zip、IMG_3310.HEIC、Screenshot 2026-02-11 at 09.14.22.png\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "x.dat",
+    "folder": "~/Downloads",
+    "siblings": [
+     "setup(1).pkg",
+     "下载.zip",
+     "IMG_3310.HEIC",
+     "Screenshot 2026-02-11 at 09.14.22.png"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "x.dat"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-236",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：未命名\n类型：文稿（没有扩展名），1.4 MB\n创建：2025-10-19 10:12　修改：2025-10-19 10:12\n旁边的文件：下载.zip、录音 7.m4a、final.pptx、a.pdf\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "未命名",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "录音 7.m4a",
+     "final.pptx",
+     "a.pdf"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "未命名"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-237",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：data(1)\n类型：数据，7.9 MB\n创建：2026-03-02 10:12　修改：2026-03-02 10:12\n旁边的文件：final.pptx、下载.zip、IMG_3310.HEIC、录音 7.m4a\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "data(1)",
+    "folder": "~/Downloads",
+    "siblings": [
+     "final.pptx",
+     "下载.zip",
+     "IMG_3310.HEIC",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "data(1)"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-238",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：新建文件\n类型：文稿（没有扩展名），8.0 MB\n创建：2026-02-03 10:12　修改：2026-02-03 10:12\n旁边的文件：下载.zip、final.pptx、微信图片_20260301.jpg、新建文本文档.txt\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "新建文件",
+    "folder": "~/Downloads",
+    "siblings": [
+     "下载.zip",
+     "final.pptx",
+     "微信图片_20260301.jpg",
+     "新建文本文档.txt"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "新建文件"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-239",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：1\n类型：文稿（没有扩展名），4.2 MB\n创建：2025-12-10 10:12　修改：2025-12-10 10:12\n旁边的文件：新建文本文档.txt、下载.zip、Document.pdf、录音 7.m4a\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "1",
+    "folder": "~/Downloads",
+    "siblings": [
+     "新建文本文档.txt",
+     "下载.zip",
+     "Document.pdf",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "1"
+    }
+   },
+   "planted": "nothing says what it is"
+  },
+  {
+   "id": "rename-240",
+   "group": "unknown",
+   "level": 3,
+   "facts": "文件夹：~/Downloads\n现在的名字：file.tmp\n类型：临时文件，6.0 MB\n创建：2025-09-12 10:12　修改：2025-09-12 10:12\n旁边的文件：微信图片_20260301.jpg、Screenshot 2026-02-11 at 09.14.22.png、export.csv、录音 7.m4a\n从内容里读到的：（读不出内容）",
+   "file": {
+    "name": "file.tmp",
+    "folder": "~/Downloads",
+    "siblings": [
+     "微信图片_20260301.jpg",
+     "Screenshot 2026-02-11 at 09.14.22.png",
+     "export.csv",
+     "录音 7.m4a"
+    ]
+   },
+   "expect": {
+    "action": "keep",
+    "example": {
+     "action": "keep",
+     "name": "file.tmp"
+    }
+   },
+   "planted": "nothing says what it is"
+  }
+ ]
+}

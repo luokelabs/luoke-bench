@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="shot" content="1280x960"><meta name="shot-full" content="no"><title>tr15</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{background:linear-gradient(180deg,#8ec3e6 0%,#bfe0f2 35%,#2f7fa8 35.5%,#4a9cc4 52%,#e2cf9e 52.5%,#cbb27a 100%);display:flex;align-items:center;justify-content:center;position:relative;font-family:"Helvetica Neue",sans-serif}
+.obj{position:relative;transform:perspective(1300px) rotateY(16deg) rotate(-3deg) scale(1.25);filter:blur(0.35px) saturate(.95);box-shadow:0 22px 46px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.3)}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+
+.sign{width:640px;background:#fff;border:8px solid #111;font-family:"Helvetica Neue",Arial,sans-serif;text-align:center}
+.dg{background:#d0021b;color:#fff;font-size:70px;font-weight:900;letter-spacing:6px;padding:10px 0;border-bottom:8px solid #111}
+.bd{padding:24px 20px}h1{font-size:46px;font-weight:900}.bd p{font-size:30px;font-weight:700;margin-top:12px}.lg{color:#1a4f8c}
+</style></head><body><div class="obj">
+<div class="sign"><div class="dg">DANGER</div><div class="bd"><h1>STRONG CURRENTS</h1>
+<p>No swimming beyond the red flags</p><p class="lg">Lifeguards on duty 9 am – 5 pm</p></div></div><div class="fx" style="left:300px;top:100%;width:24px;height:500px;z-index:-1;background:linear-gradient(90deg,#6d6d6d,#bdbdbd,#555)"></div></div><div class="fx" style="inset:0;background:linear-gradient(60deg,rgba(255,255,255,0.25),transparent 45%,rgba(0,0,0,0.25))"></div><div class="fx" style="left:420px;top:260px;width:460px;height:260px;transform:rotate(0deg);background:radial-gradient(ellipse at center,rgba(255,255,255,0.45) 0,rgba(255,255,255,0.20) 35%,transparent 70%);mix-blend-mode:screen"></div><div class="noise"></div><div class="vig"></div></body></html>

@@ -1,0 +1,192 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="shot" content="1440x1435"><meta name="shot-full" content="no"><meta name="now" content="2026-11-24 10:00"><title>东方快讯 - 新闻首页</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1680px;height:1050px;overflow:hidden}
+body{font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;font-size:13px;line-height:1.45;color:#1d1d1f;-webkit-font-smoothing:antialiased;position:relative}
+a{color:inherit;text-decoration:none}
+.av{display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:none;font-weight:500;line-height:1}
+.wall{position:absolute;inset:0}
+.mbar{position:absolute;left:0;top:0;right:0;height:26px;background:rgba(246,246,248,.86);border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;padding:0 14px;font-size:13.5px;z-index:900;gap:19px;color:#111}
+.mbar b{font-weight:700}.mbar .r{margin-left:auto;display:flex;gap:16px;align-items:center}
+.mbar svg{display:block}
+.dock{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);height:70px;padding:7px 10px;background:rgba(240,240,245,.62);border:1px solid rgba(255,255,255,.5);border-radius:20px;display:flex;gap:7px;z-index:900;box-shadow:0 4px 20px rgba(0,0,0,.18)}
+.dock .ic{width:54px;height:54px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:29px;position:relative;box-shadow:0 1px 3px rgba(0,0,0,.25);font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;color:#fff;font-weight:700}
+.dock .ic.dk{font-size:19px;color:#9fe39f}
+.dock .ic i{position:absolute;bottom:-7px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#333}
+.dock .sep{width:1px;background:rgba(0,0,0,.2);margin:4px 2px}
+.dock .ic em{position:absolute;top:-5px;right:-5px;background:#ff3b30;color:#fff;font-size:11px;font-style:normal;border-radius:9px;padding:0 5px;line-height:17px;font-weight:600;font-family:"PingFang SC", "Hiragino Sans GB", sans-serif}
+.dicon{position:absolute;width:86px;text-align:center;color:#fff;font-size:12px;text-shadow:0 1px 2px rgba(0,0,0,.6);z-index:1}
+.dicon div{width:56px;height:56px;margin:0 auto 4px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:34px}
+.win{position:absolute;border-radius:11px;overflow:hidden;background:#fff;box-shadow:0 22px 60px rgba(0,0,0,.38),0 0 0 .5px rgba(0,0,0,.35)}
+.win.inact{box-shadow:0 12px 32px rgba(0,0,0,.22),0 0 0 .5px rgba(0,0,0,.25)}
+.win>.body{position:absolute;inset:0;overflow:hidden}
+.lights{position:absolute;left:13px;display:flex;gap:8px;z-index:50}
+.lights i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}
+.inact .lights i{background:#d5d5d8!important}
+.tbar{background:#ececef;border-bottom:1px solid #d4d4d8}
+.inact .tbar{background:#f5f5f7;color:#8a8a8e}
+.std-tb{height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#333}
+.inact .std-tb{color:#aaa}
+.note{position:absolute;right:12px;width:356px;background:rgba(246,246,248,.96);border-radius:15px;padding:11px 13px;display:flex;gap:10px;box-shadow:0 8px 28px rgba(0,0,0,.25);z-index:950;font-size:13px}
+.note .ni{width:36px;height:36px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px}
+.note .ntt{display:flex;justify-content:space-between;align-items:baseline}.note .ntt b{font-size:13px}.note .ntt span{color:#8a8a8e;font-size:12px}
+.note .nb{color:#333;line-height:1.4;margin-top:1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+.bw{position:absolute;inset:0;display:flex;flex-direction:column;background:#fff}
+.bw-tabs{height:38px;display:flex;align-items:flex-end;padding:0 8px 0 84px;gap:1px;background:#dcdde2;border-bottom:none}
+.inact .bw-tabs{background:#e9e9ec}
+.bw-tab{flex:1 1 0;min-width:0;max-width:210px;height:31px;display:flex;align-items:center;gap:6px;padding:0 9px;font-size:12px;color:#444;border-radius:8px 8px 0 0;position:relative;white-space:nowrap}
+.bw-tab+.bw-tab:before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:1px;background:#b9bac0}
+.bw-tab.on{background:#fff;color:#111}.bw-tab.on:before,.bw-tab.on+.bw-tab:before{display:none}
+.bw-tab .fv{width:14px;height:14px;border-radius:3px;flex:none;font-size:9px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bw-tab .tt{overflow:hidden;text-overflow:ellipsis;flex:1}.bw-tab .x{color:#888;font-size:11px}
+.bw-plus{width:28px;height:31px;display:flex;align-items:center;justify-content:center;color:#555;font-size:17px}
+.bw-nav{height:38px;display:flex;align-items:center;gap:12px;padding:0 12px;border-bottom:1px solid #e3e3e6;color:#555;font-size:15px}
+.bw-url{flex:1;height:28px;border-radius:14px;background:#f0f1f4;display:flex;align-items:center;padding:0 14px;font-size:13px;color:#222;gap:8px}
+.bw-url .h{color:#888}
+.bw-bm{height:28px;display:flex;align-items:center;gap:16px;padding:0 14px;border-bottom:1px solid #e3e3e6;font-size:12px;color:#444;white-space:nowrap;overflow:hidden}
+.bw-pg{flex:1;overflow:hidden;position:relative}
+
+.pp{font-size:13px;color:#222;background:#fff;min-width:100%}
+.pp-top{height:28px;background:#f4f4f4;border-bottom:1px solid #e5e5e5;display:flex;align-items:center;padding:0 24px;gap:16px;font-size:12px;color:#666}
+.pp-top .r{margin-left:auto;display:flex;gap:14px}
+.pp-hd{display:flex;align-items:center;padding:12px 24px;gap:24px}
+.pp-logo{font-size:26px;font-weight:800;color:#b8262b;letter-spacing:2px}.pp-logo small{font-size:12px;color:#999;font-weight:400;letter-spacing:0;margin-left:6px}
+.pp-sch{flex:0 0 380px;height:32px;border:2px solid #b8262b;border-radius:4px;display:flex;align-items:center;justify-content:space-between;padding-left:10px;color:#999;font-size:12px}
+.pp-sch b{background:#b8262b;color:#fff;height:100%;padding:0 18px;display:flex;align-items:center;font-weight:400}
+.pp-wx{margin-left:auto;font-size:12px;color:#555;text-align:right;line-height:1.5}
+.pp-nav{background:#b8262b;display:flex;padding:0 24px;color:#fff;font-size:14px;white-space:nowrap;overflow:hidden}
+.pp-nav span{padding:7px 12px}.pp-nav span.on{background:#8f1b1f}
+.pp-sub{display:flex;gap:14px;padding:6px 24px;font-size:12px;color:#555;border-bottom:1px solid #eee;white-space:nowrap;overflow:hidden}
+.pp-main{display:flex;gap:20px;padding:12px 24px}
+.pp-l{flex:1;min-width:0}.pp-r{width:300px;flex:none}
+.pp-hl{text-align:center;padding:6px 0 10px;border-bottom:1px dashed #ddd}
+.pp-hl h1{font-size:22px;color:#1a3d7c;line-height:1.35}.pp-hl p{font-size:13px;color:#1a3d7c;margin-top:4px}.pp-hl p span{margin:0 8px}
+.pp-row{display:flex;gap:18px;margin-top:10px}
+.pp-pic{width:250px;flex:none}.pp-img{height:150px;border-radius:2px;position:relative;overflow:hidden}
+.pp-img i{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.55);color:#fff;font-style:normal;font-size:12px;padding:4px 8px}
+.pp-sec{flex:1;min-width:0}
+.pp-st{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #b8262b;margin-bottom:4px}
+.pp-st b{font-size:15px;color:#b8262b;padding:2px 0}.pp-st span{font-size:12px;color:#999}
+.pp-li{display:flex;gap:6px;font-size:13px;line-height:24px;white-space:nowrap}
+.pp-li:before{content:"·";color:#999}.pp-li .t{overflow:hidden;text-overflow:ellipsis;flex:1}.pp-li .ptm{color:#999;font-size:12px}
+.pp-li.k .t{color:#1a3d7c}
+.pp-box{border:1px solid #e5e5e5;margin-bottom:12px}
+.pp-box h4{font-size:14px;padding:6px 10px;background:#fafafa;border-bottom:1px solid #eee;display:flex;justify-content:space-between}.pp-box h4 span{font-size:12px;color:#999;font-weight:400}
+.pp-hot{display:flex;gap:8px;padding:4px 10px;font-size:13px;line-height:20px}.pp-hot em{font-style:normal;width:18px;height:18px;border-radius:3px;background:#ccc;color:#fff;font-size:11px;text-align:center;line-height:18px;flex:none}
+.pp-hot:nth-child(-n+4) em{background:#e2483c}.pp-hot .t{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pp-hot .n{color:#999;font-size:12px}
+.pp-ad{position:relative;padding:14px;color:#fff;margin-bottom:12px}
+.pp-ad b{font-size:18px;display:block}.pp-ad p{font-size:13px;margin:4px 0 10px}.pp-ad span{background:#fff;color:#c33;padding:3px 12px;border-radius:12px;font-size:12px}
+.pp-ad i{position:absolute;right:4px;bottom:3px;font-style:normal;font-size:10px;background:rgba(0,0,0,.35);padding:0 4px;color:#eee}
+.pp-wt{display:flex;justify-content:space-around;padding:8px 6px;font-size:12px;text-align:center;color:#555}.pp-wt b{display:block;font-size:20px}
+.pp-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px;margin-top:12px}
+.pp-ft{background:#f4f4f4;border-top:1px solid #e5e5e5;padding:14px 24px;font-size:12px;color:#888;text-align:center;line-height:1.9;margin-top:8px}
+html,body{width:1440px;height:1435px;overflow:hidden}</style></head><body><div class="win" style="left:0;top:0;width:1440px;height:1435px;border-radius:0;box-shadow:none"><div class="lights" style="top:13px"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><div class="body"><div class="bw"><div class="tbar bw-tabs"><div class="bw-tab"><span class="fv" style="background:hsl(328,55%,48%)">北</span><span class="tt">北辰户外论坛 - 徒步装备</span></div><div class="bw-tab"><span class="fv" style="background:hsl(168,55%,48%)">新</span><span class="tt">新标签页</span></div><div class="bw-tab"><span class="fv" style="background:hsl(273,55%,48%)">青</span><span class="tt">青岚邮箱 - 收件箱(23)</span></div><div class="bw-tab"><span class="fv" style="background:hsl(138,55%,48%)">订</span><span class="tt">订单管理 - 运营后台</span></div><div class="bw-tab on"><span class="fv" style="background:hsl(347,55%,48%)">东</span><span class="tt">东方快讯 - 新闻首页</span><span class=x>✕</span></div><div class="bw-tab"><span class="fv" style="background:hsl(105,55%,48%)">股</span><span class="tt">股票行情 - 财经频道</span></div><div class="bw-tab"><span class="fv" style="background:hsl(247,55%,48%)">天</span><span class="tt">天气预报 - 上海 7天</span></div><div class="bw-tab"><span class="fv" style="background:hsl(90,55%,48%)">帮</span><span class="tt">帮助中心 - 数据同步说明</span></div><div class="bw-tab"><span class="fv" style="background:hsl(348,55%,48%)">期</span><span class="tt">期末复习资料 - 网盘</span></div><div class="bw-tab"><span class="fv" style="background:hsl(58,55%,48%)">知</span><span class="tt">知识问答：电暖器哪种省电</span></div><div class="bw-tab"><span class="fv" style="background:hsl(261,55%,48%)">菜</span><span class="tt">菜谱：番茄牛腩的做法</span></div><div class="bw-tab"><span class="fv" style="background:hsl(23,55%,48%)">招</span><span class="tt">招聘 | 高级产品经理</span></div><div class="bw-tab"><span class="fv" style="background:hsl(233,55%,48%)">租</span><span class="tt">租房 | 杭州拱墅区两居室</span></div><div class="bw-plus">+</div></div><div class="bw-nav"><span>←</span><span style="color:#bbb">→</span><span>↻</span><div class="bw-url"><span style="font-size:11px">🔒</span><span>news.dongfang.example<span class="h">/home</span></span><span style="margin-left:auto;color:#888">☆</span></div><span>⬇</span><span>⋯</span><span class="av" style="width:24px;height:24px;border-radius:50%;background:#7a8fd1;font-size:11px">林</span></div><div class="bw-bm"><span>📁 工作</span><span>📁 常用</span><span>东方快讯</span><span>青岚邮箱</span><span>运营后台</span><span>📁 学习</span><span>在线文档</span><span>行旅出行</span><span>网盘</span><span>📁 购物</span><span>地图</span><span>翻译</span><span>📁 其他</span></div><div class="bw-pg"><div class="pp"><div class="pp-top"><span>设为首页</span><span>手机版</span><span>客户端下载</span><div class="r"><span>登录</span><span>注册</span><span>我的订阅</span><span>网站导航</span></div></div><div class="pp-hd"><div class="pp-logo">东方快讯<small>dongfang.example</small></div><div class="pp-sch">搜索新闻、视频、话题<b>搜 索</b></div><div class="pp-wx">2026年11月24日 星期二 农历十月十六<br>杭州 小雨 7~12℃ · 空气质量 良</div></div><div class="pp-nav"><span class="on">首页</span><span>要闻</span><span>国内</span><span>国际</span><span>财经</span><span>科技</span><span>体育</span><span>娱乐</span><span>汽车</span><span>房产</span><span>教育</span><span>健康</span><span>旅游</span><span>本地</span><span>视频</span><span>图片</span><span>评论</span></div><div class="pp-sub"><span>专题</span><span>快讯</span><span>直播</span><span>辟谣</span><span>政务</span><span>天气</span><span>彩票</span><span>游戏</span><span>读书</span><span>时尚</span><span>育儿</span><span>美食</span><span>公益</span><span>历史</span><span>军事</span><span>数码</span></div><div class="pp-main"><div class="pp-l"><div class="pp-hl"><h1>杭州站枢纽改造 12月1日起部分进站口调整</h1><p><span>铁路部门：元旦假期火车票 12月3日起发售</span><span>12月起杭州城区新增 3 条夜间公交</span></p></div><div class="pp-row"><div class="pp-pic"><div class="pp-img" style="background:linear-gradient(135deg,hsl(185,35%,55%),hsl(50,45%,70%))"><i>昆明推出社区食堂助餐服务 老年人可享折扣</i></div><div class="pp-img" style="height:96px;margin-top:6px;background:linear-gradient(135deg,hsl(140,30%,50%),hsl(41,40%,75%))"><i>天河区一路段今晚起封闭施工 公交5路绕行</i></div></div><div class="pp-sec"><div class="pp-st"><b>要闻</b><span>更多 ›</span></div><div class="pp-li k"><span class="t">12月5日起 机场快线首班车提前至 5:30</span><span class="ptm">09:52</span></div><div class="pp-li"><span class="t">国家统计局：10月份规模以上工业增加值同比增长12%</span><span class="ptm">09:37</span></div><div class="pp-li k"><span class="t">拱墅区 大关路 11月28日起夜间封闭施工 公交 8 路绕行</span><span class="ptm">09:31</span></div><div class="pp-li"><span class="t">沈阳地铁6号线西延段今日开通初期运营</span><span class="ptm">09:27</span></div><div class="pp-li"><span class="t">新版医保药品目录明年1月1日起执行</span><span class="ptm">09:25</span></div><div class="pp-li"><span class="t">济南今冬首场寒潮来袭 气象部门发布寒潮蓝色预警</span><span class="ptm">08:26</span></div><div class="pp-li"><span class="t">多部门联合开展冬季安全生产大检查</span><span class="ptm">08:25</span></div><div class="pp-li"><span class="t">冬季流感进入高发期 专家提醒老人儿童尽早接种疫苗</span><span class="ptm">08:22</span></div><div class="pp-li"><span class="t">教育部：严格控制中小学生书面作业总量</span><span class="ptm">08:16</span></div><div class="pp-li"><span class="t">个人所得税年度汇算明年3月1日开始</span><span class="ptm">07:52</span></div><div class="pp-li"><span class="t">全国铁路今日起实行新运行图 新增旅客列车29对</span><span class="ptm">07:48</span></div><div class="pp-li"><span class="t">苏州发布住房公积金新政 首套房贷款额度上调</span><span class="ptm">07:24</span></div><div class="pp-li"><span class="t">国务院常务会议部署进一步做好冬季能源保供工作</span><span class="ptm">07:01</span></div></div></div><div class="pp-grid"><div class="pp-sec"><div class="pp-st"><b>国内</b><span>更多 ›</span></div><div class="pp-li"><span class="t">长江中游航道冬季维护疏浚工程启动</span><span class="ptm">09:53</span></div><div class="pp-li"><span class="t">福州地铁站内新增母婴室10处</span><span class="ptm">09:33</span></div><div class="pp-li"><span class="t">云南多地迎来观鸟季 红嘴鸥如期飞抵昆明</span><span class="ptm">09:28</span></div><div class="pp-li"><span class="t">广州机场新航站楼启用 首日保障航班2架次</span><span class="ptm">07:45</span></div><div class="pp-li"><span class="t">东北多地降雪 哈尔滨冰雪大世界开始采冰</span><span class="ptm">07:31</span></div><div class="pp-li"><span class="t">海南离岛免税购物额同比增长15%</span><span class="ptm">06:40</span></div><div class="pp-li"><span class="t">南水北调中线今年调水量创新高</span><span class="ptm">06:29</span></div><div class="pp-li"><span class="t">黄河兰州段出现今冬首次流凌</span><span class="ptm">06:07</span></div></div><div class="pp-sec"><div class="pp-st"><b>财经</b><span>更多 ›</span></div><div class="pp-li"><span class="t">央行开展5亿元逆回购操作</span><span class="ptm">09:20</span></div><div class="pp-li"><span class="t">新能源车11月前三周零售同比增长4%</span><span class="ptm">08:35</span></div><div class="pp-li"><span class="t">多家银行下调大额存单利率 三年期跌破2%</span><span class="ptm">08:28</span></div><div class="pp-li"><span class="t">黄金价格震荡回落 金饰报价每克下调28元</span><span class="ptm">08:27</span></div><div class="pp-li"><span class="t">哈尔滨发布楼市新政 二手房成交量环比回升</span><span class="ptm">08:23</span></div><div class="pp-li"><span class="t">冬季取暖用煤价格总体平稳</span><span class="ptm">07:55</span></div><div class="pp-li"><span class="t">A股三大指数午盘涨跌不一 半导体板块走强</span><span class="ptm">07:37</span></div><div class="pp-li"><span class="t">前十月全国网上零售额同比增长16%</span><span class="ptm">06:58</span></div></div><div class="pp-sec"><div class="pp-st"><b>科技</b><span>更多 ›</span></div><div class="pp-li"><span class="t">多款折叠屏手机降价 入门价跌破五千元</span><span class="ptm">09:59</span></div><div class="pp-li"><span class="t">我国在轨卫星互联网试验星完成组网测试</span><span class="ptm">09:00</span></div><div class="pp-li"><span class="t">国产操作系统装机量突破22亿台</span><span class="ptm">08:23</span></div><div class="pp-li"><span class="t">研究团队研制出新型钠离子电池 低温性能提升9%</span><span class="ptm">08:23</span></div><div class="pp-li"><span class="t">端侧大模型走进家电 冰箱也能“看懂”食材</span><span class="ptm">07:22</span></div><div class="pp-li"><span class="t">国产大飞机今年交付量创新高</span><span class="ptm">07:07</span></div><div class="pp-li"><span class="t">高校开设人工智能通识课 选课人数爆满</span><span class="ptm">07:02</span></div><div class="pp-li"><span class="t">家用储能设备进入社区试点</span><span class="ptm">06:42</span></div></div><div class="pp-sec"><div class="pp-st"><b>本地</b><span>更多 ›</span></div><div class="pp-li"><span class="t">暴雪预警解除 徐汇区中小学恢复正常上课</span><span class="ptm">09:38</span></div><div class="pp-li"><span class="t">越秀区图书馆延长开放时间至晚上9点</span><span class="ptm">09:31</span></div><div class="pp-li"><span class="t">周末天河区将举办冬季市集 共设摊位6个</span><span class="ptm">09:02</span></div><div class="pp-li"><span class="t">福田区口袋公园改造完工 新增儿童游乐区</span><span class="ptm">08:57</span></div><div class="pp-li"><span class="t">鼓楼区新增20个充电桩 覆盖12个小区</span><span class="ptm">07:39</span></div><div class="pp-li"><span class="t">江汉区社区卫生服务中心开设周末门诊</span><span class="ptm">06:59</span></div><div class="pp-li"><span class="t">黄浦区停车场收费标准调整 首小时14元</span><span class="ptm">06:43</span></div><div class="pp-li"><span class="t">鼓楼区新开一处24小时自习室 免费预约</span><span class="ptm">06:41</span></div></div><div class="pp-sec"><div class="pp-st"><b>体育</b><span>更多 ›</span></div><div class="pp-li"><span class="t">羽毛球世界巡回赛总决赛名单出炉</span><span class="ptm">09:49</span></div><div class="pp-li"><span class="t">全国冬季两项锦标赛在吉林开赛</span><span class="ptm">09:23</span></div><div class="pp-li"><span class="t">中超收官战落幕 长沙队主场逆转获胜</span><span class="ptm">08:44</span></div><div class="pp-li"><span class="t">深圳马拉松鸣枪 16万名跑者参赛</span><span class="ptm">07:05</span></div><div class="pp-li"><span class="t">女排联赛第14轮：天津女排3比1取胜</span><span class="ptm">06:22</span></div><div class="pp-li"><span class="t">乒乓球世界杯男单决赛今晚打响</span><span class="ptm">06:05</span></div></div><div class="pp-sec"><div class="pp-st"><b>娱乐</b><span>更多 ›</span></div><div class="pp-li"><span class="t">动画电影《小橘子》票房破4亿</span><span class="ptm">09:14</span></div><div class="pp-li"><span class="t">话剧《茶馆》新一轮巡演首站开票</span><span class="ptm">08:42</span></div><div class="pp-li"><span class="t">电影《北方的雪》定档元旦 预售票房破20万</span><span class="ptm">08:12</span></div><div class="pp-li"><span class="t">跨年晚会节目单曝光 多位歌手将合唱</span><span class="ptm">06:58</span></div><div class="pp-li"><span class="t">年度十大流行语发布 “情绪价值”入选</span><span class="ptm">06:51</span></div><div class="pp-li"><span class="t">冬季音乐节阵容公布 深圳站门票秒空</span><span class="ptm">06:24</span></div></div></div></div><div class="pp-r"><div class="pp-ad" style="background:linear-gradient(135deg,#d9534f,#f0a35e)"><b>青禾学堂</b><p>成人本科 · 名师直播 · 免费试听3节</p><span>预约试听</span><i>广告</i></div><div class="pp-box"><h4>热榜<span>实时 · 10:00 更新</span></h4><div class="pp-hot"><em>1</em><span class="t">元旦火车票开售时间</span><span class="n">645万</span></div><div class="pp-hot"><em>2</em><span class="t">首场雪什么时候下</span><span class="n">929万</span></div><div class="pp-hot"><em>3</em><span class="t">年终奖发放时间表</span><span class="n">553万</span></div><div class="pp-hot"><em>4</em><span class="t">演唱会退票手续费</span><span class="n">474万</span></div><div class="pp-hot"><em>5</em><span class="t">高铁选座新功能</span><span class="n">65万</span></div><div class="pp-hot"><em>6</em><span class="t">医保个账可以家庭共济了</span><span class="n">360万</span></div><div class="pp-hot"><em>7</em><span class="t">外卖平台新规</span><span class="n">635万</span></div><div class="pp-hot"><em>8</em><span class="t">地铁新线今日开通</span><span class="n">695万</span></div><div class="pp-hot"><em>9</em><span class="t">年货节提前开始</span><span class="n">397万</span></div><div class="pp-hot"><em>10</em><span class="t">11月工资条晒出来了</span><span class="n">803万</span></div></div><div class="pp-box"><h4>杭州天气<span>7天预报 ›</span></h4><div class="pp-wt"><div>今天<b>12°</b>小雨</div><div>周三<b>11°</b>阴</div><div>周四<b>8°</b>多云</div><div>周五<b>10°</b>晴</div></div></div><div class="pp-ad" style="background:linear-gradient(135deg,#3f6fb6,#6fb1d6)"><b>长风汽车</b><p>新款SUV 限时金融0首付 · 置换补贴8000</p><span>预约试驾</span><i>广告</i></div><div class="pp-box"><h4>视频<span>更多 ›</span></h4><div class="pp-hot"><em style="background:#999">▶</em><span class="t">成都一小区出现“共享菜园” 居民自发认领种菜</span></div><div class="pp-hot"><em style="background:#999">▶</em><span class="t">哈尔滨青少年足球联赛开幕 10支队伍参赛</span></div><div class="pp-hot"><em style="background:#999">▶</em><span class="t">手机厂商推送系统更新 修复耗电问题</span></div><div class="pp-hot"><em style="background:#999">▶</em><span class="t">综艺《一起去种地》第二季开录</span></div><div class="pp-hot"><em style="background:#999">▶</em><span class="t">朝阳区菜市场完成改造 今天重新开业</span></div></div></div></div><div class="pp-ft">关于我们 | 广告服务 | 联系我们 | 招聘信息 | 网站地图 | 隐私政策 | 意见反馈 | 违法和不良信息举报<br>Copyright © 2008-2026 东方快讯 dongfang.example 版权所有 · 举报电话：000-00000000 · 示例ICP备00000000号</div></div></div></div></div></div><script>// Dark mode for a page that was made light: run at the end of <body> (screen/variants/gen.py puts it there), before the
+// screenshot. Like a browser's or an app's own dark theme, not a negative: every element's computed colours are mapped
+// one by one: light backgrounds go dark grey, dark text goes light, coloured things (buttons, badges, prices, avatars)
+// keep their hue and get a little darker (backgrounds) or lighter (text) so they still read. Emoji are glyphs and are
+// left alone; there are no photos on our pages (pictures are CSS colour blocks, mapped as backgrounds).
+(function () {
+  function parse(c) {
+    var m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)/.exec(c);
+    return m ? [+m[1], +m[2], +m[3], m[4] === undefined ? 1 : +m[4]] : null;
+  }
+  function hsl(r, g, b) {
+    r /= 255; g /= 255; b /= 255;
+    var mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, h = 0, s = 0, d = mx - mn;
+    if (d) {
+      s = l > .5 ? d / (2 - mx - mn) : d / (mx + mn);
+      h = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      h *= 60;
+    }
+    return [h, s, l];
+  }
+  function out(h, s, l, a) {
+    var c = 'hsl(' + h.toFixed(1) + ',' + (s * 100).toFixed(1) + '%,' + (l * 100).toFixed(1) + '%)';
+    return a < 1 ? c.replace('hsl(', 'hsla(').replace(')', ',' + a + ')') : c;
+  }
+  function bg(c) {
+    var p = parse(c); if (!p || p[3] === 0) return null;
+    var x = hsl(p[0], p[1], p[2]), h = x[0], s = x[1], l = x[2];
+    if (p[3] < 1 && p[0] + p[1] + p[2] < 60) return null;            // black veils (rgba(0,0,0,.5)) stay
+    if (s < .22 || l > .9) {                                          // white and greys: dark greys
+      l = l >= .5 ? .09 + (1 - l) * .42 : Math.min(l, .22) * .9 + .04;
+      s = Math.min(s, .12);
+    } else if (l > .72) {                                             // pale tints: a dark tint of the same hue
+      l = .13 + (1 - l) * .35; s = s * .55;
+    } else {                                                          // real colour: a bit darker, same hue
+      l = Math.min(l, .5) * .85; s = s * .9;
+    }
+    return out(h, s, l, p[3]);
+  }
+  function fg(c) {
+    var p = parse(c); if (!p || p[3] === 0) return null;
+    var x = hsl(p[0], p[1], p[2]), h = x[0], s = x[1], l = x[2];
+    if (s < .22) { if (l <= .55) l = .93 - l * .62; }                 // black and grey text: light; white text stays
+    else if (l < .66) { l = Math.max(.66, l + .12); s = Math.min(s, .85); }   // coloured text: lighter
+    return out(h, s, l, p[3]);
+  }
+  function border(c) {
+    var p = parse(c); if (!p || p[3] === 0) return null;
+    var x = hsl(p[0], p[1], p[2]), h = x[0], s = x[1], l = x[2];
+    if (s < .22 || l > .88) { l = l >= .5 ? .18 + (1 - l) * .4 : .3 + l * .3; s = Math.min(s, .1); }
+    else if (l > .72) { l = .25 + (1 - l) * .3; s *= .6; }
+    else { l = Math.min(Math.max(l, .45), .6); }
+    return out(h, s, l, p[3]);
+  }
+  var all = Array.prototype.slice.call(document.querySelectorAll('*'));
+  var todo = [];
+  all.forEach(function (el) {
+    var cs = getComputedStyle(el), st = {};
+    var b = bg(cs.backgroundColor), r = el.getBoundingClientRect(), pb = parse(cs.backgroundColor);
+    // small dark marks drawn as boxes (signal bars, battery fill, dots, thin rules) are ink, not surfaces
+    if (pb && pb[3] > 0 && r.width * r.height < 900 && r.width * r.height > 0 && hsl(pb[0], pb[1], pb[2])[1] < .22 && hsl(pb[0], pb[1], pb[2])[2] < .5) b = fg(cs.backgroundColor);
+    // switches: an off track (pale grey pill) goes mid grey, a knob (small white circle) stays white, as in iOS dark
+    if (pb && pb[3] > 0 && hsl(pb[0], pb[1], pb[2])[1] < .22 && hsl(pb[0], pb[1], pb[2])[2] > .75) {
+      var rad = parseFloat(cs.borderTopLeftRadius) || 0;
+      if (r.width >= 30 && r.width <= 70 && r.height >= 14 && r.height <= 40 && rad >= r.height / 2 - 1 && r.width > r.height * 1.3) b = 'hsl(240,3%,26%)';
+      else if (r.width <= 34 && Math.abs(r.width - r.height) < 2 && rad >= r.width / 2 - 1 && r.width >= 10) b = 'hsl(0,0%,96%)';
+    }
+    if (b) st.backgroundColor = b;
+    if (cs.backgroundImage && cs.backgroundImage.indexOf('gradient') >= 0)
+      st.backgroundImage = cs.backgroundImage.replace(/rgba?\([^)]*\)/g, function (m) { return bg(m) || m; });
+    var f = fg(cs.color); if (f) st.color = f;
+    ['Top', 'Right', 'Bottom', 'Left'].forEach(function (k) {
+      if (parseFloat(cs['border' + k + 'Width']) > 0) { var d = border(cs['border' + k + 'Color']); if (d) st['border' + k + 'Color'] = d; }
+    });
+    if (cs.outlineStyle !== 'none') { var o = border(cs.outlineColor); if (o) st.outlineColor = o; }
+    if (cs.boxShadow && cs.boxShadow !== 'none') st.boxShadow = cs.boxShadow.replace(/rgba?\([^)]*\)/g, 'rgba(0,0,0,.45)');
+    if (el instanceof SVGElement) {
+      if (cs.fill && cs.fill.indexOf('rgb') === 0) { var fl = parse(cs.fill), xh = hsl(fl[0], fl[1], fl[2]);
+        st.fill = (xh[2] > .85 && xh[1] < .3) ? bg(cs.fill) : fg(cs.fill); }
+      if (cs.stroke && cs.stroke.indexOf('rgb') === 0) st.stroke = fg(cs.stroke);
+    }
+    ['::before', '::after'].forEach(function (ps) {
+      var pc = getComputedStyle(el, ps);
+      if (!pc.content || pc.content === 'none' || pc.content === 'normal') return;
+      // pseudo-elements are marks (battery fill, dots, ticks): a dark grey fill goes light like text
+      var pp = parse(pc.backgroundColor), pb2 = bg(pc.backgroundColor);
+      if (pp && pp[3] > 0) { var ph = hsl(pp[0], pp[1], pp[2]); if (ph[1] < .22 && ph[2] < .5) pb2 = fg(pc.backgroundColor); }
+      todo.push([el, ps, pb2, fg(pc.color), parseFloat(pc.borderTopWidth) > 0 ? border(pc.borderTopColor) : null]);
+    });
+    el.__dk = st;
+  });
+  // set with !important: some pages force a colour with !important in their own CSS
+  all.forEach(function (el) {
+    for (var k in el.__dk) el.style.setProperty(k.replace(/[A-Z]/g, function (c) { return '-' + c.toLowerCase(); }), el.__dk[k], 'important');
+  });
+  var css = '', n = 0;
+  todo.forEach(function (t) {
+    var cls = 'dk' + (n++); t[0].classList.add(cls);
+    var r = [];
+    if (t[2]) r.push('background-color:' + t[2] + ' !important');
+    if (t[3]) r.push('color:' + t[3] + ' !important');
+    if (t[4]) r.push('border-color:' + t[4] + ' !important');
+    if (r.length) css += '.' + cls + t[1] + '{' + r.join(';') + '}';
+  });
+  var root = document.documentElement, body = document.body;
+  if (!parse(getComputedStyle(body).backgroundColor) || parse(getComputedStyle(body).backgroundColor)[3] === 0) body.style.backgroundColor = '#17181a';
+  root.style.backgroundColor = getComputedStyle(body).backgroundColor;
+  root.style.colorScheme = 'dark';
+  var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
+})();
+</script></body></html>

@@ -1,0 +1,17 @@
+{
+ "question": "30-card_summary-spdb.eml",
+ "tests": "浦发 另一个发件地址",
+ "issuer": "浦发银行",
+ "kind": "card_summary",
+ "sender": "estmtservice@eb.spdb.com.cn",
+ "received": "11-Jul-2026 13:36:54 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-07",
+  "currency": "CNY",
+  "balance": 0.0,
+  "minimum": 0.0,
+  "transactions": []
+ },
+ "chars": 961
+}

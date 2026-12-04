@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="shot" content="1440x1875"><meta name="shot-full" content="no"><title>油汀、暖风机、踢脚线、碳纤维：4种电暖器实测，哪种最省电？</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1680px;height:1050px;overflow:hidden}
+body{font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;font-size:13px;line-height:1.45;color:#1d1d1f;-webkit-font-smoothing:antialiased;position:relative}
+a{color:inherit;text-decoration:none}
+.av{display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:none;font-weight:500;line-height:1}
+.wall{position:absolute;inset:0}
+.mbar{position:absolute;left:0;top:0;right:0;height:26px;background:rgba(246,246,248,.86);border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;padding:0 14px;font-size:13.5px;z-index:900;gap:19px;color:#111}
+.mbar b{font-weight:700}.mbar .r{margin-left:auto;display:flex;gap:16px;align-items:center}
+.mbar svg{display:block}
+.dock{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);height:70px;padding:7px 10px;background:rgba(240,240,245,.62);border:1px solid rgba(255,255,255,.5);border-radius:20px;display:flex;gap:7px;z-index:900;box-shadow:0 4px 20px rgba(0,0,0,.18)}
+.dock .ic{width:54px;height:54px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:29px;position:relative;box-shadow:0 1px 3px rgba(0,0,0,.25);font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;color:#fff;font-weight:700}
+.dock .ic.dk{font-size:19px;color:#9fe39f}
+.dock .ic i{position:absolute;bottom:-7px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#333}
+.dock .sep{width:1px;background:rgba(0,0,0,.2);margin:4px 2px}
+.dock .ic em{position:absolute;top:-5px;right:-5px;background:#ff3b30;color:#fff;font-size:11px;font-style:normal;border-radius:9px;padding:0 5px;line-height:17px;font-weight:600;font-family:"PingFang SC", "Hiragino Sans GB", sans-serif}
+.dicon{position:absolute;width:86px;text-align:center;color:#fff;font-size:12px;text-shadow:0 1px 2px rgba(0,0,0,.6);z-index:1}
+.dicon div{width:56px;height:56px;margin:0 auto 4px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:34px}
+.win{position:absolute;border-radius:11px;overflow:hidden;background:#fff;box-shadow:0 22px 60px rgba(0,0,0,.38),0 0 0 .5px rgba(0,0,0,.35)}
+.win.inact{box-shadow:0 12px 32px rgba(0,0,0,.22),0 0 0 .5px rgba(0,0,0,.25)}
+.win>.body{position:absolute;inset:0;overflow:hidden}
+.lights{position:absolute;left:13px;display:flex;gap:8px;z-index:50}
+.lights i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}
+.inact .lights i{background:#d5d5d8!important}
+.tbar{background:#ececef;border-bottom:1px solid #d4d4d8}
+.inact .tbar{background:#f5f5f7;color:#8a8a8e}
+.std-tb{height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#333}
+.inact .std-tb{color:#aaa}
+.note{position:absolute;right:12px;width:356px;background:rgba(246,246,248,.96);border-radius:15px;padding:11px 13px;display:flex;gap:10px;box-shadow:0 8px 28px rgba(0,0,0,.25);z-index:950;font-size:13px}
+.note .ni{width:36px;height:36px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px}
+.note .ntt{display:flex;justify-content:space-between;align-items:baseline}.note .ntt b{font-size:13px}.note .ntt span{color:#8a8a8e;font-size:12px}
+.note .nb{color:#333;line-height:1.4;margin-top:1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+.bw{position:absolute;inset:0;display:flex;flex-direction:column;background:#fff}
+.bw-tabs{height:38px;display:flex;align-items:flex-end;padding:0 8px 0 84px;gap:1px;background:#dcdde2;border-bottom:none}
+.inact .bw-tabs{background:#e9e9ec}
+.bw-tab{flex:1 1 0;min-width:0;max-width:210px;height:31px;display:flex;align-items:center;gap:6px;padding:0 9px;font-size:12px;color:#444;border-radius:8px 8px 0 0;position:relative;white-space:nowrap}
+.bw-tab+.bw-tab:before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:1px;background:#b9bac0}
+.bw-tab.on{background:#fff;color:#111}.bw-tab.on:before,.bw-tab.on+.bw-tab:before{display:none}
+.bw-tab .fv{width:14px;height:14px;border-radius:3px;flex:none;font-size:9px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bw-tab .tt{overflow:hidden;text-overflow:ellipsis;flex:1}.bw-tab .x{color:#888;font-size:11px}
+.bw-plus{width:28px;height:31px;display:flex;align-items:center;justify-content:center;color:#555;font-size:17px}
+.bw-nav{height:38px;display:flex;align-items:center;gap:12px;padding:0 12px;border-bottom:1px solid #e3e3e6;color:#555;font-size:15px}
+.bw-url{flex:1;height:28px;border-radius:14px;background:#f0f1f4;display:flex;align-items:center;padding:0 14px;font-size:13px;color:#222;gap:8px}
+.bw-url .h{color:#888}
+.bw-bm{height:28px;display:flex;align-items:center;gap:16px;padding:0 14px;border-bottom:1px solid #e3e3e6;font-size:12px;color:#444;white-space:nowrap;overflow:hidden}
+.bw-pg{flex:1;overflow:hidden;position:relative}
+
+.art{font-size:16px;line-height:1.8;color:#262626}
+.art p{margin:0 0 14px;text-align:justify}.art h2{font-size:19px;margin:22px 0 10px;color:#111}.art h3{font-size:17px;margin:16px 0 8px}
+.art ul{margin:0 0 14px 22px}.art li{margin:3px 0}
+.art .tb{border-collapse:collapse;width:100%;margin:6px 0 16px;font-size:14px;line-height:1.6}
+.art .tb th,.art .tb td{border:1px solid #dcdcdc;padding:6px 10px;text-align:left}.art .tb th{background:#f3f4f6}
+.art .tip{background:#f6f8fb;border-left:4px solid #8aa6cf;padding:10px 14px;margin:0 0 14px;font-size:15px;color:#333}
+.art figure{margin:4px 0 16px}.art figure div{border-radius:4px}.art figcaption{font-size:13px;color:#888;text-align:center;margin-top:6px}
+.inad{border:1px solid #eee;background:#fffaf3;display:flex;gap:14px;align-items:center;padding:12px 14px;margin:0 0 16px;border-radius:4px;position:relative}
+.inad .pic{width:96px;height:64px;border-radius:4px;flex:none}.inad b{font-size:15px;display:block}.inad span{font-size:13px;color:#777}
+.inad i{position:absolute;right:6px;top:4px;font-style:normal;font-size:11px;color:#aaa;border:1px solid #ddd;padding:0 4px;border-radius:2px}
+
+.cm{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #f0f0f0;font-size:14px}.cm .cb{flex:1;min-width:0}
+.cm .cu{display:flex;gap:10px;align-items:baseline}.cm .cu b{font-size:13px;color:#4a6a9b;font-weight:500}.cm .cu span{font-size:12px;color:#aaa}
+.cm .ct{margin:4px 0;line-height:1.65;color:#222}.cm .cr{background:#f6f6f6;padding:6px 10px;font-size:13px;color:#555;border-radius:3px;margin:4px 0}
+.cm .cl{font-size:12px;color:#999}
+
+.rv{background:#f4f5f7;font-size:13px;color:#222;padding-bottom:30px}
+.rv-hd{background:#fff;height:58px;display:flex;align-items:center;gap:24px;padding:0 100px;border-bottom:1px solid #e6e6e6;font-size:15px;color:#444}
+.rv-hd .lg{font-size:24px;font-weight:800;margin-right:16px}.rv-hd .sch{margin-left:auto;width:300px;height:34px;border-radius:17px;background:#f0f1f3;color:#999;font-size:13px;display:flex;align-items:center;padding-left:16px}
+.rv-hd .btn{color:#fff;padding:6px 16px;border-radius:16px;font-size:13px}
+.rv-in{display:flex;gap:24px;padding:18px 100px 0}.rv-m{flex:1;min-width:0;background:#fff;padding:24px 36px;border-radius:6px}.rv-s{width:300px;flex:none}
+.crumb{font-size:12px;color:#999;margin-bottom:10px}.rv h1{font-size:27px;line-height:1.4;margin-bottom:14px}
+.au{display:flex;gap:10px;align-items:center;padding-bottom:16px;border-bottom:1px solid #eee;margin-bottom:18px}.au b{display:block;font-size:14px}.au span{font-size:12px;color:#999}.au .tm{margin-left:auto;color:#999;font-size:12px}
+.tags{display:flex;gap:10px;margin:10px 0}.tags span{background:#f1f3f6;color:#4b5f80;padding:3px 10px;border-radius:12px;font-size:12px}
+.acts{display:flex;gap:12px;justify-content:center;padding:14px 0}.acts span{border:1px solid #ddd;border-radius:18px;padding:6px 18px;font-size:14px;color:#555}
+.sec{font-size:17px;font-weight:600;border-left:4px solid #b45309;padding-left:10px;margin:20px 0 10px}.sec span{font-size:13px;color:#999;font-weight:400}
+.rcs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.rc .rp{height:90px;border-radius:4px}.rc b{display:block;font-size:13px;font-weight:500;margin-top:6px;line-height:1.5}
+.sad2{background:#fff;border-radius:6px;padding:14px;margin-bottom:14px;position:relative}.sad2 .pic{height:130px;border-radius:4px;margin-bottom:8px}.sad2 b{font-size:15px}.sad2 p{font-size:13px;color:#777;margin:4px 0 8px}
+.sad2 span{color:#e4572e;font-size:13px}.sad2 i{position:absolute;right:20px;top:20px;font-style:normal;font-size:11px;color:#fff;background:rgba(0,0,0,.35);padding:0 5px}
+.bx2{background:#fff;border-radius:6px;padding:12px 14px}.bx2 h4{font-size:15px;margin-bottom:6px}.hr{font-size:13px;line-height:1.5;padding:6px 0;display:flex;gap:8px;border-bottom:1px dashed #eee}.hr .n{color:#e4572e;font-weight:700;width:14px;flex:none}
+html,body{width:1440px;height:1875px;overflow:hidden}</style></head><body><div class="win" style="left:0;top:0;width:1440px;height:1875px;border-radius:0;box-shadow:none"><div class="lights" style="top:13px"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><div class="body"><div class="bw"><div class="tbar bw-tabs"><div class="bw-tab"><span class="fv" style="background:hsl(247,55%,48%)">天</span><span class="tt">天气预报 - 上海 7天</span></div><div class="bw-tab"><span class="fv" style="background:hsl(321,55%,48%)">冬</span><span class="tt">冬季羽绒服 - 禾木优选</span></div><div class="bw-tab"><span class="fv" style="background:hsl(348,55%,48%)">期</span><span class="tt">期末复习资料 - 网盘</span></div><div class="bw-tab"><span class="fv" style="background:hsl(328,55%,48%)">北</span><span class="tt">北辰户外论坛 - 徒步装备</span></div><div class="bw-tab"><span class="fv" style="background:hsl(261,55%,48%)">菜</span><span class="tt">菜谱：番茄牛腩的做法</span></div><div class="bw-tab on"><span class="fv" style="background:hsl(353,55%,48%)">油</span><span class="tt">油汀、暖风机、踢脚线、碳纤维：4种电 - 科技前哨</span><span class=x>✕</span></div><div class="bw-tab"><span class="fv" style="background:hsl(193,55%,48%)">会</span><span class="tt">会员中心 - 回声音乐</span></div><div class="bw-tab"><span class="fv" style="background:hsl(168,55%,48%)">新</span><span class="tt">新标签页</span></div><div class="bw-tab"><span class="fv" style="background:hsl(189,55%,48%)">社</span><span class="tt">社区 - 前端技术交流</span></div><div class="bw-tab"><span class="fv" style="background:hsl(105,55%,48%)">股</span><span class="tt">股票行情 - 财经频道</span></div><div class="bw-tab"><span class="fv" style="background:hsl(23,55%,48%)">招</span><span class="tt">招聘 | 高级产品经理</span></div><div class="bw-tab"><span class="fv" style="background:hsl(58,55%,48%)">知</span><span class="tt">知识问答：电暖器哪种省电</span></div><div class="bw-plus">+</div></div><div class="bw-nav"><span>←</span><span style="color:#bbb">→</span><span>↻</span><div class="bw-url"><span style="font-size:11px">🔒</span><span>www.qianshao-tech.example<span class="h">/guide/heater-types</span></span><span style="margin-left:auto;color:#888">☆</span></div><span>⬇</span><span>⋯</span><span class="av" style="width:24px;height:24px;border-radius:50%;background:#7a8fd1;font-size:11px">林</span></div><div class="bw-bm"><span>📁 工作</span><span>📁 常用</span><span>东方快讯</span><span>青岚邮箱</span><span>运营后台</span><span>📁 学习</span><span>在线文档</span><span>行旅出行</span><span>网盘</span><span>📁 购物</span><span>地图</span><span>翻译</span><span>📁 其他</span></div><div class="bw-pg"><div style="transform:translateY(-1610px)"><div id="pg"><div class="rv"><div class="rv-hd"><span class="lg" style="color:#b45309">科技前哨</span><span>首页</span><span>手机</span><span>电脑</span><span>智能家居</span><span>家电</span><span>导购</span><span>排行</span>
+<div class="sch">搜索产品、评测</div><span class="btn" style="background:#b45309">写评测</span></div>
+<div class="rv-in"><div class="rv-m"><div class="crumb">科技前哨 › 导购 › 正文</div><h1>油汀、暖风机、踢脚线、碳纤维：4种电暖器实测，哪种最省电？</h1>
+<div class="au"><span class="av" style="width:40px;height:40px;border-radius:50%;font-size:18px;background:hsl(87,42%,58%)">省</span><div><b>省电研究员</b><span>家电节能 · 粉丝 1.1万</span></div><div class="tm">2026-11-12 20:15 · 阅读 7.2万 · 收藏 447</div></div>
+<div class="art"><p>南方没有暖气，一到冬天电暖器就成了刚需。但电暖器种类太多：油汀、暖风机、踢脚线、碳纤维……到底哪种好？哪种省电？我们在一间15平方米的卧室里，把4种常见的电暖器各测了3天。</p><h2>先说一个常识：功率一样，耗电就一样</h2><p>很多商家宣传“省电50%”，其实电暖器把电变成热，效率都接近100%。<b>同样2000瓦的电暖器，开一小时都用2度电</b>，没有哪种能凭空省电。</p><p>所谓“省电”，区别在于：热量能不能送到人身上，房间暖了以后能不能少开一会儿。</p><h2>4种电暖器对比</h2><table class="tb"><thead><tr><th>类型</th><th>测试功率</th><th>室温从10℃升到18℃</th><th>噪音</th><th>适合</th></tr></thead><tbody><tr><td>暖风机</td><td>2000瓦</td><td>18分钟</td><td>较大</td><td>浴室、临时取暖</td></tr><tr><td>油汀</td><td>2200瓦</td><td>55分钟</td><td>几乎没有</td><td>卧室、整晚开</td></tr><tr><td>踢脚线</td><td>2200瓦</td><td>35分钟</td><td>很小</td><td>客厅、卧室</td></tr><tr><td>碳纤维</td><td>1200瓦</td><td>房间升温不明显</td><td>没有</td><td>办公桌下、局部</td></tr></tbody></table><h2>暖风机：最快，但最干、最吵</h2><p>暖风机靠风扇把热风吹出来，升温最快，18分钟房间就从10℃升到18℃。缺点是吹得空气很干，噪音也比较大，晚上开着睡觉不舒服。适合洗澡前开一会儿，或者短时间取暖。</p><h2>油汀：慢热，但适合整晚开</h2><p>油汀加热里面的导热油，再慢慢散热。升温最慢，要55分钟，但关掉以后还能热一段时间，而且没有噪音、不太干燥。<b>适合卧室整晚开</b>，可以开低档（1000瓦左右）加定时。</p><h2>踢脚线：比较均衡</h2><p>踢脚线取暖器放在墙边，升温速度和噪音都不错，35分钟能升到18℃，适合客厅这样的大空间。缺点是有些产品外壳温度高，家里有小孩要注意防烫。</p><h2>碳纤维：只暖人，不暖房间</h2><p>碳纤维取暖器靠红外线直接照到人身上，开机几秒就能感到热，但房间整体温度上不去。适合放在书桌下暖腿，或者在办公室局部用。</p><div class="inad"><div class="pic" style="background:linear-gradient(135deg,hsl(305,60%,70%),hsl(355,55%,50%))"></div><div><b>暖橙取暖器 · 冬季爆款</b><span>踢脚线取暖器299元，晒单返20元</span></div><i>广告</i></div><h2>一个冬天要花多少电费</h2><p>以油汀为例：开低档1000瓦，每晚开8小时，一个月（30天）用电240度。按一度电0.6元计算，一个月电费约144元。如果开高档2200瓦，电费要翻一倍多。</p><p><b>省钱的关键是选合适的功率和档位</b>，再配合关好门窗、拉上窗帘、加一床电热毯。</p><h2>安全提醒</h2><ul><li>电暖器要单独插在墙上的插座，不要用插线板，尤其是功率超过2000瓦的；</li><li>离窗帘、床单、衣物至少1米；</li><li>选有倾倒断电和过热保护的产品；</li><li>不要在电暖器上烘衣服。</li></ul><h2>用电暖器的几个误区</h2><p><b>误区一：开最高档升温更快、更省钱。</b>高档确实升温快，但房间暖和以后如果不调低，就会一直以最大功率工作。正确做法是先开高档，房间暖了再调到低档或者恒温档。</p><p><b>误区二：开着门窗也没关系。</b>门窗缝隙漏风，热量很快就散掉了。我们测试时，同一个房间开一条10厘米的窗缝，油汀升温到18℃的时间从55分钟变成了一个半小时以上。</p><p><b>误区三：越大的房间买越大功率的。</b>一台电暖器适合的面积是有限的，30平方米以上的大客厅，用一台电暖器很难暖起来，要么用空调，要么分区取暖，只暖人待的地方。</p><h2>怎么看功率</h2><p>一般来说，每平方米需要100到150瓦的取暖功率：</p><ul><li>10平方米左右的小卧室：1000到1500瓦；</li><li>15平方米左右的卧室：1500到2200瓦；</li><li>20平方米以上的房间：2200瓦以上，或者配合空调使用。</li></ul><h2>家里有老人孩子</h2><p>家里有老人、小孩的，优先选外壳温度低的产品，比如油汀和有防烫外罩的踢脚线。暖风机的出风口温度高，要放在孩子够不着的地方。碳纤维取暖器不要对着人近距离直照，老人感觉迟钝，长时间照射容易低温烫伤。</p><p>另外，电暖器用完要及时拔掉插头，长时间不用的话，收起来之前要擦干净、晾干，放在干燥的地方。</p><h2>一个冬天的总电费</h2><p>我们按南方一个普通家庭的使用习惯，算了一笔账（电价按0.6元/度）：</p><ul><li>卧室油汀：低档1000瓦，每晚8小时，每月约144元；</li><li>客厅踢脚线：2200瓦，晚上开3小时，每月约119元；</li><li>浴室暖风机：2000瓦，每天开20分钟，每月约12元；</li><li>书桌下碳纤维：1200瓦，每天开4小时，每月约86元。</li></ul><p>四种全用，一个月电费约360元，一个冬天（按3个月算）一千元出头。如果家里的电价是阶梯电价，用电量超过一定档位后电价会上涨，实际电费会更高一些。</p><p>总结：<b>卧室整晚开选油汀，客厅选踢脚线，浴室选暖风机，书桌下选碳纤维</b>。</p></div>
+<div class="tags"><span>#电暖器</span><span>#取暖</span><span>#省电</span></div>
+<div class="acts"><span style="border-color:#b45309;color:#b45309">👍 值 141</span><span>👎 不值 79</span><span>⭐ 收藏</span><span>↗ 分享</span></div>
+<div class="sec">相关文章</div><div class="rcs"><div class="rc"><div class="rp" style="background:hsl(119,35%,78%)"></div><b>空调制热比电暖器省电多少？实测数据来了</b></div><div class="rc"><div class="rp" style="background:hsl(280,35%,78%)"></div><b>取暖器能不能用插线板</b></div><div class="rc"><div class="rp" style="background:hsl(280,35%,78%)"></div><b>冬天室内多少度最舒服</b></div></div>
+<div class="sec">评论 <span>320</span></div><div class="cm"><span class="av" style="width:34px;height:34px;border-radius:50%;font-size:15px;background:hsl(320,42%,58%)">广</span><div class="cb"><div class="cu"><b>广州冷死了</b><span>11-12 21:30</span></div><div class="ct">石墨烯的真的能省电50%，我家用了电费降了一半</div><div class="cl">回复 · 👍 190</div></div></div><div class="cm"><span class="av" style="width:34px;height:34px;border-radius:50%;font-size:15px;background:hsl(3,42%,58%)">上</span><div class="cb"><div class="cu"><b>上海小王</b><span>11-13 08:12</span></div><div class="ct">油汀放卧室真的舒服</div><div class="cl">回复 · 👍 66</div></div></div><div class="cm"><span class="av" style="width:34px;height:34px;border-radius:50%;font-size:15px;background:hsl(286,42%,58%)">长</span><div class="cb"><div class="cu"><b>长沙老李</b><span>11-13 10:02</span></div><div class="ct">其实空调最省电，作者怎么不说</div><div class="cr"><b>省电研究员</b>：空调热泵确实更省，下一篇专门讲</div><div class="cl">回复 · 👍 54</div></div></div>
+</div><div class="rv-s"><div class="sad2"><div class="pic" style="background:hsl(305,45%,70%)"></div><b>暖橙取暖器 · 冬季爆款</b><p>踢脚线取暖器299元，晒单返20元</p><span>去看看 ›</span><i>广告</i></div><div class="bx2"><h4>本周热门评测</h4><div class="hr"><span class="n">1</span>电热毯安全吗？会不会辐射</div><div class="hr"><span class="n">2</span>空调制热和电暖器哪个省电</div><div class="hr"><span class="n">3</span>加湿器选购避坑</div><div class="hr"><span class="n">4</span>南方冬天除湿怎么搞</div></div></div></div></div></div></div></div></div></div></div></body></html>

@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="shot" content="1280x960"><meta name="shot-full" content="no"><title>tr14</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{background:#5d6b72;background-image:linear-gradient(100deg,rgba(255,255,255,.18) 0 18%,transparent 30%,rgba(255,255,255,.08) 55%,transparent 70%),linear-gradient(180deg,#7f8f97,#3f4a50);display:flex;align-items:center;justify-content:center;position:relative;font-family:"Avenir Next",sans-serif}
+.obj{position:relative;transform:perspective(1200px) rotateY(-22deg) rotateX(5deg) rotate(-2deg) scale(1.25);filter:blur(0.35px) saturate(.95);box-shadow:0 22px 46px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.3)}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+
+.stk{display:flex;align-items:center;gap:22px;width:720px;padding:24px 28px;background:#fff;border-radius:16px;border:6px solid #e2001a;font-family:"Avenir Next","Helvetica Neue",sans-serif;color:#111}
+.ic{width:140px;height:160px;position:relative;flex:none}.door{position:absolute;left:70px;top:0;width:12px;height:160px;background:#333}
+.hand{position:absolute;left:20px;top:46px;width:70px;height:56px;background:#e2001a;border-radius:30px 8px 8px 30px}
+h1{font-size:40px;color:#e2001a;font-weight:800}.tx p{font-size:26px;font-weight:600;margin-top:4px}
+</style></head><body><div class="obj">
+<div class="stk"><div class="ic"><div class="hand"></div><div class="door"></div></div>
+<div class="tx"><h1>ATTENTION !</h1><p>Ne pas s'appuyer sur les portes.</p><p>Risque de pincement des doigts.</p>
+<p>Ne pas gêner la fermeture des portes.</p></div></div></div><div class="fx" style="left:620px;top:120px;width:300px;height:520px;transform:rotate(15deg);background:radial-gradient(ellipse at center,rgba(255,255,255,0.5) 0,rgba(255,255,255,0.23) 35%,transparent 70%);mix-blend-mode:screen"></div><div class="fx" style="inset:0;background:linear-gradient(90deg,rgba(255,255,255,0.1),transparent 45%,rgba(0,0,0,0.3))"></div><div class="noise"></div><div class="vig"></div></body></html>

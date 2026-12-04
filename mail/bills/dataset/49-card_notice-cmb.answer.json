@@ -1,0 +1,40 @@
+{
+ "question": "49-card_notice-cmb.eml",
+ "tests": "招行 每日通知",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "3-Jun-2021 22:01:59 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2021-06",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2021-06-02",
+    "desc": "消费 财付通-商户FV",
+    "currency": "CNY",
+    "amount": 28.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2021-06-02",
+    "desc": "消费 支付宝-联华FW",
+    "currency": "CNY",
+    "amount": 24.8,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2021-06-02",
+    "desc": "消费 财付通-商户FX",
+    "currency": "CNY",
+    "amount": 94.0,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 183
+}

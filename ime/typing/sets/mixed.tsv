@@ -1,0 +1,107 @@
+# 中英混输题（100 道）：中文为主、夹 1–3 个英文词的口语句子。拼音里 = 开头的段照原样打（英文）；按键是拼音和英文连着打，不按空格、不切换。
+# 比的时候不看大小写和空格（壳会在中英文之间补空格，大小写用户可以再改），和 luoke-ime 的 evals/typing/eval_typing.py 一样。
+# 输入法现在还没做中英混输：这一类分数接近 0 是预期的，不算失败。
+# 来源：ASCEND（HKUST CAiRE，香港的中英混说对话录音的转写，HF CAiRE/ASCEND，CC BY-SA 4.0）test、validation 里标 mixed 的句子，许可见 ime/DATA_LICENSE.md。
+# 人工挑过：去掉 [UNK]、数字、口吃重复（的的、这个这个）、呃嗯等语气词、带人名或个人信息的、半截话太碎的；文字照转写原样（只删了语气词和多余空格）。
+# 拼音由 pypinyin 生成；中文段分别送进 luoke-ime 的小鹤引擎（不开模型重排）核过，改了 1 道（见说明）。
+# 编号<TAB>类别<TAB>方案<TAB>来源<TAB>前文<TAB>拼音<TAB>正确结果<TAB>也算对<TAB>说明
+x001	混输	all	ASCEND:test/00406	-	wo men de =department qi shi =hardware gen =software qi shi shi ge ban	我们的department其实hardware跟software其实是各半		
+x002	混输	all	ASCEND:test/00485	-	na ni xian zai hui bu hui qu =gym da na ge bi qiu	那你现在会不会去gym打那个壁球		
+x003	混输	all	ASCEND:test/00346	-	qu nian yan jiu suo na wei shen me xuan ze lai =Hong =Kong	去念研究所那为什么选择来Hong Kong		
+x004	混输	all	ASCEND:test/00225	-	ran hou wo ye xi huan =play =basketball	然后我也喜欢play basketball		
+x005	混输	all	ASCEND:test/00972	-	dui a da jia zui jin dou shi jue de =AI you yi tian neng gou =replace ren lei	对啊大家最近都是觉得AI有一天能够replace人类		
+x006	混输	all	ASCEND:test/00327	-	hou lai ye zuo le yi duan shi jian =sentiment =analysis	后来也做了一段时间sentiment analysis		
+x007	混输	all	ASCEND:validation/00298	-	ran hou xue xiao li mian you hen duo =monkeys	然后学校里面有很多monkeys		
+x008	混输	all	ASCEND:validation/00580	-	dan shi yao you zhe ge =bedtime de cun zai	但是要有这个bedtime的存在		
+x009	混输	all	ASCEND:test/00190	-	na ni you mei you shen me =favourite =foods	那你有没有什么favourite foods		
+x010	混输	all	ASCEND:test/01026	-	qi shi wo jue de ne yao fen bu tong de =situation	其实我觉得呢要分不同的situation		
+x011	混输	all	ASCEND:test/01290	-	=verification =code shu jin qu zhi hou jiu ke yi le	verification code输进去之后就可以了		
+x012	混输	all	ASCEND:test/00331	-	yi xie wen zhang ping lun de =generation	一些文章评论的generation		
+x013	混输	all	ASCEND:validation/00078	-	ni xu yao yong mou ge =app na zen me ban	你需要用某个app那怎么办		
+x014	混输	all	ASCEND:validation/01014	-	ran hou wo men jiu hui bi mian =weekend	然后我们就会避免weekend		
+x015	混输	all	ASCEND:test/00646	-	wo jue de shi =tennis	我觉得是tennis		
+x016	混输	all	ASCEND:test/00944	-	dui =business na bian =social huo dong duo yi dian jiu you hen duo huo dong yao can jia	对business那边social活动多一点就有很多活动要参加		
+x017	混输	all	ASCEND:test/01005	-	qu jue yu ta dang shi =build zhe ge =AI =system de shi hou ta you mei you kao lv guo zhe zhong qing kuang	取决于他当时build这个AI system的时候他有没有考虑过这种情况		
+x018	混输	all	ASCEND:validation/00310	-	dan shi xian zai wo hui he yi xie =Latte	但是现在我会喝一些Latte		
+x019	混输	all	ASCEND:test/00971	-	=AI zui jin zhe me huo	AI最近这么火		
+x020	混输	all	ASCEND:test/01124	-	dou dei xue =R yu yan	都得学R语言		得读 dei
+x021	混输	all	ASCEND:test/00980	-	wo men hai shi bu neng gou =trust =AI	我们还是不能够trust AI		
+x022	混输	all	ASCEND:test/00253	-	ran hou mei ge ban hui you yi ge =tutor	然后每个班会有一个tutor		
+x023	混输	all	ASCEND:test/00438	-	hai shi zuo =software de fang xiang	还是做software的方向		
+x024	混输	all	ASCEND:validation/00837	-	na ni chu le kan zu qiu a ni hai yao kan qi ta de =sport	那你除了看足球啊你还要看其他的sport		
+x025	混输	all	ASCEND:test/01159	-	jiu shi gan jue hen =fancy	就是感觉很fancy		
+x026	混输	all	ASCEND:test/01254	-	xiang gang ta men hen zhu zhong =privacy de wen ti	香港他们很注重privacy的问题		
+x027	混输	all	ASCEND:test/00915	-	ran hou yi zhi zai kao lv =budget de wen ti	然后一直在考虑budget的问题		
+x028	混输	all	ASCEND:validation/00007	-	=smart =phone yue lai yue pu ji le	smart phone越来越普及了		
+x029	混输	all	ASCEND:test/00150	-	xiang guo dan shi yin wei zui jin =project you dian duo	想过但是因为最近project有点多		
+x030	混输	all	ASCEND:test/00681	-	bi jiao rong yi xue de shi =swim	比较容易学的是swim		
+x031	混输	all	ASCEND:test/00151	-	liu yue yi hao liang men =final ma	六月一号两门final吗		
+x032	混输	all	ASCEND:test/01132	-	zuo =optimization ran hou zai qu zuo yu ce zhu yao hai shi zuo yu ce	做optimization然后再去做预测主要还是做预测		
+x033	混输	all	ASCEND:validation/00292	-	wo qu nian yi yue fen de shi hou you qu =India	我去年一月份的时候有去India		
+x034	混输	all	ASCEND:test/00425	-	ran hou zai da suan shen qing =graduate =school de shi hou wo kao lv guo ting duo =major de	然后在打算申请graduate school的时候我考虑过挺多major的		
+x035	混输	all	ASCEND:test/00667	-	bu xi huan na xie ji xian yun dong jiu shi =too =risky	不喜欢那些极限运动就是too risky		
+x036	混输	all	ASCEND:test/00138	-	suo yi ni xian zai hai shi bi jiao =focus zai zhao gong zuo zhe jian shi shang	所以你现在还是比较focus在找工作这件事上		
+x037	混输	all	ASCEND:test/00412	-	wo yuan ben shi xiang yao zuo =robotics xiang guan de shi qing	我原本是想要做robotics相关的事情		
+x038	混输	all	ASCEND:validation/00068	-	zai mou ge te ding shi jian nei =block diao ni shi yong mou xie =app de na zhong	在某个特定时间内block掉你使用某些app的那种		
+x039	混输	all	ASCEND:test/00706	-	yin wei ta de de fen fang shi fei chang =efficient	因为他的得分方式非常efficient		
+x040	混输	all	ASCEND:test/01299	-	qi shi ye shi zhi qian zuo le yi ge =project de	其实也是之前做了一个project的		
+x041	混输	all	ASCEND:validation/00004	-	jiu shi qi shi zhu yao de gong neng jiu shi da dian hua ran hou gen =parents lian xi	就是其实主要的功能就是打电话然后跟parents联系		
+x042	混输	all	ASCEND:validation/00405	-	suo yi shang ci gen ni qu tai wan wo ye ji gei le ni yi zhang =postcard	所以上次跟你去台湾我也寄给了你一张postcard		
+x043	混输	all	ASCEND:test/00841	-	na ni ping shi zen me gen =local jiao liu a	那你平时怎么跟local交流啊		
+x044	混输	all	ASCEND:test/00837	-	ni bu shi ben lai jiu shen zhen ren ma bu hui shuo =cantonese ma	你不是本来就深圳人吗不会说cantonese吗		
+x045	混输	all	ASCEND:test/01247	-	shou ji de =applications du hui yun yong dao ding wei de gong neng	手机的applications都会运用到定位的功能		
+x046	混输	all	ASCEND:test/00489	-	wo ji de xue xiao na ge =gym na bian	我记得学校那个gym那边		
+x047	混输	all	ASCEND:test/01046	-	shi yong zhe ge =function de shi hou	使用这个function的时候		
+x048	混输	all	ASCEND:validation/00878	-	you wo xiang zhi chi de dui wu de shi hou wo jiu hui =very =excited	有我想支持的队伍的时候我就会very excited		
+x049	混输	all	ASCEND:test/01120	-	dui wo men you =syntax de ke	对我们有syntax的课		
+x050	混输	all	ASCEND:validation/00023	-	gong tong de =topic ke yi liao	共同的topic可以聊		
+x051	混输	all	ASCEND:validation/00011	-	dan zhi yu xiao peng you ta men yao bu yao =use =smart =phone ne	但至于小朋友他们要不要use smart phone呢		
+x052	混输	all	ASCEND:test/00258	-	dui dai wo men ren shi =new =friends zhi lei de	对带我们认识new friends之类的		
+x053	混输	all	ASCEND:test/00748	-	dui ta men lai shuo ke yi qiang hua ta men de =memory ya shen me de	对他们来说可以强化他们的memory呀什么的		
+x054	混输	all	ASCEND:validation/00516	-	ting nan qu zuo yi xie bi jiao =reasonable de yi xie fen xi de wo jue de	挺难去做一些比较reasonable的一些分析的我觉得		
+x055	混输	all	ASCEND:validation/00062	-	wan =smart =phone shen me shi hou bu ke yi	玩smart phone什么时候不可以		
+x056	混输	all	ASCEND:test/01279	-	shi bu neng yong zhe xie =mobile =payment	是不能用这些mobile payment		
+x057	混输	all	ASCEND:test/01185	-	dui fan zheng wo men jiu zhi neng zuo yi xie zhe zhong bi jiao =entry =level de dong xi	对反正我们就只能做一些这种比较entry level的东西		
+x058	混输	all	ASCEND:test/00468	-	wo zhi can jia zui hou =final de ti ce	我只参加最后final的体测		
+x059	混输	all	ASCEND:test/00803	-	wo bu jue de =one =year you dian duan	我不觉得one year有点短		
+x060	混输	all	ASCEND:test/00081	-	suo yi wo shang xue qi ye xue le =python	所以我上学期也学了python		
+x061	混输	all	ASCEND:test/00392	-	jiu shi ni yi jing xiang hao ni yao nian na ge =major le ma	就是你已经想好你要念哪个major了吗		
+x062	混输	all	ASCEND:test/00281	-	ran hou zai hui lai zuo =graduate =students	然后再回来做graduate students		
+x063	混输	all	ASCEND:test/00723	-	dui ta shi yi ge jiu shi te bie you =talent de yi ge =player	对他是一个就是特别有talent的一个player		
+x064	混输	all	ASCEND:test/00229	-	dan shi wo xian zai huan =major le huan cheng =computer =engineering	但是我现在换major了换成computer engineering		
+x065	混输	all	ASCEND:test/00292	-	jiu chi de fang mian hai suan shi =normal	就吃的方面还算是normal		
+x066	混输	all	ASCEND:test/00393	-	=major ni shi shuo da xue de shi hou de =major	major你是说大学的时候的major		
+x067	混输	all	ASCEND:test/00226	-	dui suo yi wo men yi hou ke yi yi qi qu =play =basketball	对所以我们以后可以一起去play basketball		
+x068	混输	all	ASCEND:test/00272	-	shi zhe li de zhu su hai you shi wu zhe xie dou bi jiao =expensive	是这里的住宿还有食物这些都比较expensive		
+x069	混输	all	ASCEND:test/00939	-	dan shi ni men bu jue de ping shi ye you hen duo =due yao gan ma	但是你们不觉得平时也有很多due要赶吗		
+x070	混输	all	ASCEND:test/00188	-	shen zhen a huo zhe shi shang hai zhe zhong bi jiao da de cheng shi hui you geng duo =opportunity	深圳啊或者是上海这种比较大的城市会有更多opportunity		
+x071	混输	all	ASCEND:test/00863	-	xiao fu shang mian mei you xue xiao de =logo ma	校服上面没有学校的logo吗		
+x072	混输	all	ASCEND:test/01199	-	wo dang shi xue =privacy de shi hou ye shi jue de	我当时学privacy的时候也是觉得		
+x073	混输	all	ASCEND:validation/00016	-	ke yi gei xiao peng you yi ge =smart =phone	可以给小朋友一个smart phone		
+x074	混输	all	ASCEND:test/01136	-	jiu zhi qian yun yong dao de yi xie dou shi yi xie xian cun de =package	就之前运用到的一些都是一些现存的package		
+x075	混输	all	ASCEND:test/01107	-	wo men ye you =Mac	我们也有Mac		
+x076	混输	all	ASCEND:test/00990	-	=AI zuo chu le yi ge cuo wu de pan duan	AI做出了一个错误的判断		
+x077	混输	all	ASCEND:test/00431	-	ran hou wo ye mian shi le hen duo bu tong de =professor	然后我也面试了很多不同的professor		
+x078	混输	all	ASCEND:test/00712	-	dan wo jue de =three =pointer shi yi ge fei chang =efficient de yi ge fang shi qu de fen	但我觉得three pointer是一个非常efficient的一个方式去得分		
+x079	混输	all	ASCEND:test/00256	-	jiu shi hui dai wo men zu zhi yi xie =activity	就是会带我们组织一些activity		
+x080	混输	all	ASCEND:validation/00419	-	mei you xiang xiang de na me =easy	没有想象的那么easy		
+x081	混输	all	ASCEND:test/00623	-	yi ge shi =basketball yi ge shi =badminton	一个是basketball一个是badminton		
+x082	混输	all	ASCEND:test/00876	-	xue sheng mei you na zhong jiu shi =self =awareness	学生没有那种就是self awareness		
+x083	混输	all	ASCEND:test/01014	-	ling yi ge ne jiu shi =responsibility de wen ti	另一个呢就是responsibility的问题		
+x084	混输	all	ASCEND:test/00335	-	jiu shi ta de ren wu jiu shi shuo gei ni yi ge =article	就是他的任务就是说给你一个article		
+x085	混输	all	ASCEND:test/00434	-	ran hou dan shi wo dang shi du le hen duo xiang guan de =paper	然后但是我当时读了很多相关的paper		
+x086	混输	all	ASCEND:test/01200	-	=block =chain shi yi ge fei chang fu za de ji shu yin wei wo dang shi zai wang shang sou le hen jiu	block chain是一个非常复杂的技术因为我当时在网上搜了很久		
+x087	混输	all	ASCEND:test/00389	-	na ni lai zhi qian de shi hou yi jing xiang hao ni de =major le ma	那你来之前的时候已经想好你的major了吗		
+x088	混输	all	ASCEND:test/00259	-	na ni xian zai zhu zai =Hong =Kong da gai zhu le duo jiu	那你现在住在Hong Kong大概住了多久		
+x089	混输	all	ASCEND:test/00764	-	na ni dang chu wei shen me xuan ze lai =UST du =master ne	那你当初为什么选择来UST读master呢		
+x090	混输	all	ASCEND:test/00722	-	ran hou =McGrady ta ben shen da qiu jiu shi ye shi te bie shuai de na yi zhong	然后McGrady他本身打球就是也是特别帅的那一种		
+x091	混输	all	ASCEND:validation/00403	-	ran hou wo yang cheng yi ge qu yi ge guo jia jiu gei zi ji ji yi zhang =postcard de xi guan	然后我养成一个去一个国家就给自己寄一张postcard的习惯		
+x092	混输	all	ASCEND:test/00645	-	dui ba dan shi tong chang jiu shi shuo =badminton shi yi ge hen hao de tu jing qu bang zhu ni	对吧但是通常就是说badminton是一个很好的途径去帮助你		
+x093	混输	all	ASCEND:validation/00934	-	wo bu zhi dao =go =camping suan bu suan =sports	我不知道go camping算不算sports		
+x094	混输	all	ASCEND:test/00401	-	wo yao qu zhe ge =university zuo jiao huan	我要去这个university做交换		
+x095	混输	all	ASCEND:test/00937	-	zhe bian de =schedule mei tian dou pai de hen man ran hou hen jin	这边的schedule每天都排的很满然后很紧	这边的schedule每天都排得很满然后很紧	
+x096	混输	all	ASCEND:validation/00701	-	yu yin xi tong dan wo yong de na ge dian nao dai er ta you yi ge =Cortana	语音系统但我用的那个电脑戴尔它有一个Cortana		
+x097	混输	all	ASCEND:validation/00451	-	mei xing qi du hui you yi ge =group =meeting	每星期都会有一个group meeting		
+x098	混输	all	ASCEND:test/00799	-	jiu shi wo biao ge ta zhi qian ye lai zhe li nian de =master	就是我表哥他之前也来这里念的master		
+x099	混输	all	ASCEND:test/00325	-	yi kai shi de xue xi guo cheng hai shi ting =tough	一开始的学习过程还是挺tough		
+x100	混输	all	ASCEND:test/01109	-	ni jue de =Mac he =Windows bi na ge	你觉得Mac和Windows比哪个		

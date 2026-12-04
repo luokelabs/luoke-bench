@@ -1,0 +1,21 @@
+{
+ "question": "39-card_summary-cmb.eml",
+ "tests": "招行 汇总（9B 曾读错却过了校验）",
+ "issuer": "招商银行",
+ "kind": "card_summary",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-May-2021 16:26:18 +0800",
+ "verdict": "read",
+ "not_judged": {
+  "period": "正文里没有印账单月份（解析器给的 2021-05 是收信日期的月份，模型看不到），这题不判 period"
+ },
+ "expected": {
+  "period": null,
+  "due": "2021-06-02",
+  "currency": "CNY",
+  "balance": 14601.41,
+  "minimum": 749.56,
+  "transactions": []
+ },
+ "chars": 170
+}

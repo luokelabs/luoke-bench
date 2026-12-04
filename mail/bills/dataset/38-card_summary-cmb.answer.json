@@ -1,0 +1,21 @@
+{
+ "question": "38-card_summary-cmb.eml",
+ "tests": "招行 旧汇总，标签是图片（9B 曾读错过关）",
+ "issuer": "招商银行",
+ "kind": "card_summary",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "16-Apr-2022 07:31:09 +0800",
+ "verdict": "read",
+ "not_judged": {
+  "period": "正文里没有印账单月份（解析器给的 2022-04 是收信日期的月份，模型看不到），这题不判 period"
+ },
+ "expected": {
+  "period": null,
+  "due": "2022-05-02",
+  "currency": "CNY",
+  "balance": 2311.66,
+  "minimum": 115.58,
+  "transactions": []
+ },
+ "chars": 191
+}

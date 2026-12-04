@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1240x1754"><meta name="shot-full" content="no"><meta name="look" content="scan"><title>od023</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#fdfdfb;position:relative;font-family:'Songti SC','STSong',serif}
+.obj{position:absolute;inset:0;transform:rotate(-0.3deg);transform-origin:50% 50%;filter:blur(0.25px) grayscale(1) contrast(1.15)}
+.noise{opacity:0.1}
+.pg{font-family:'Songti SC','STSong',serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:absolute;inset:0;padding:118px 112px 120px;--fb:58px}
+</style></head><body><div class="obj"><div class="pg"><h1>员工考勤管理办法</h1>
+<h2>第一章　工作时间</h2>
+<p>第一条　公司实行每周五天工作制，工作时间为周一至周五上午9:00至12:00，下午13:30至18:00。</p>
+<p>第二条　员工上下班须通过办公系统打卡，因外出办事无法打卡的，应在当日提交外勤说明，经直属上级确认。</p>
+<h2>第二章　迟到、早退与旷工</h2>
+<p>第三条　上班时间开始后打卡的为迟到，下班时间前离开的为早退。每月迟到或早退累计不超过三次且每次不超过十分钟的，不作处理；超过的，每次扣发绩效工资五十元。</p>
+<p>第四条　有下列情形之一的，按旷工处理：未经批准擅自离岗超过两小时；请假未获批准而不到岗；假期届满未续假且不到岗。旷工一日扣发当日工资的三倍，连续旷工三日或一年内累计旷工五日的，公司有权解除劳动合同。</p>
+<h2>第三章　请假</h2>
+<p>第五条　员工请假须提前通过办公系统提交申请。请假三天以内的，由部门负责人审批；三天以上七天以内的，由分管副总经理审批；七天以上的，由总经理审批。</p>
+<p>第六条　因突发疾病等紧急情况无法提前请假的，应在当日上班开始后一小时内电话告知直属上级，并在返岗后两个工作日内补办手续，病假须提供医院证明。</p>
+<p>第七条　本办法由人力资源部负责解释，自发布之日起施行。</p>
+<h2>第四章　加班与调休</h2>
+<p>第八条　因工作需要加班的，须提前填写加班申请单，经部门负责人批准。工作日加班和休息日加班原则上安排调休，调休须在加班后三个月内使用完毕，逾期作废；法定节假日加班按国家规定支付加班工资。</p>
+<p>第九条　员工对考勤记录有异议的，可在次月五日前向人力资源部提出复核申请，人力资源部应在三个工作日内核实并答复。</p>
+<h2>第五章　附则</h2>
+<p>第十条　各部门负责人应督促本部门员工遵守考勤制度，部门考勤情况纳入部门负责人的年度考核。</p></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=26;pg.style.fontSize=fs+'px';while(!fits()&&fs>19){fs-=.5;pg.style.fontSize=fs+'px'}})();</script></div><div class="noise"></div></body></html>

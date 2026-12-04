@@ -1,0 +1,101 @@
+{
+ "question": "17-card_statement-bocom.eml",
+ "tests": "交行 费用利息",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "14-Apr-2024 05:19:00 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2024-04",
+  "due": "2024-05-07",
+  "currency": "CNY",
+  "balance": 5048.45,
+  "minimum": 203.87,
+  "last": 2721.02,
+  "credits": 2750.0,
+  "transactions": [
+   {
+    "date": "2024-03-29",
+    "desc": "信用卡还款 还款-人行-某某 0003 转入卡0003 招商银行",
+    "currency": "CNY",
+    "amount": -2750.0,
+    "type": "还款或退款",
+    "printed": 2750.0
+   },
+   {
+    "date": "2024-03-18",
+    "desc": "年费 年费-20240316年费",
+    "currency": "CNY",
+    "amount": 1000.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2024-03-19",
+    "desc": "消费 支付宝-汉庭店JG",
+    "currency": "CNY",
+    "amount": 3002.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-03-22",
+    "desc": "消费 微信支付（财付通）-巴比V",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-22",
+    "desc": "消费 微信支付（财付通）-餐EK",
+    "currency": "CNY",
+    "amount": 20.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-26",
+    "desc": "消费 微信支付（财付通）-餐JH",
+    "currency": "CNY",
+    "amount": 28.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-30",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 393.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-31",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 599.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-04-11",
+    "desc": "消费 微信支付（财付通）-瑞幸店K",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-04-12",
+    "desc": "消费 美团-商户JJ",
+    "currency": "CNY",
+    "amount": 21.53,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 3603
+}

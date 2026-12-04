@@ -1,0 +1,127 @@
+{
+ "base": "~/DigUpTestbed/vidore-en",
+ "lang": "en",
+ "kind": "pdf",
+ "queries": [
+  {
+   "id": "hr-159",
+   "q": "How did overall household financial conditions improve across the EU?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-147",
+   "q": "What were the changes in self-employment rates for EU citizens working in another EU country from 2017 to 2023, and how did these trends differ from those observed among third-country nationals during the same period?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-180",
+   "q": "What is the primary aim for the STR partnership?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-167",
+   "q": "Did Estonia present reforms in doctoral training to the EU in 2024?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hr",
+   "type": "boolean"
+  },
+  {
+   "id": "hr-21",
+   "q": "Compare adult learning participation rates between tertiary-educated adults and those with lower education in the EU.",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-133",
+   "q": "Did 67% of Goldman Sachs' credit card borrowers have FICO scores equal to or above 660 in 2024?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-165",
+   "q": "Dividend rate for Morgan Stanley Series N Preferred Stock",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-123",
+   "q": "Calculate the percentage of Bank of America’s loan portfolio that is made up of commercial loans.",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "finance_en",
+   "type": "numerical"
+  },
+  {
+   "id": "finance_en-254",
+   "q": "Did digital adoption increase for Bank of America in 2024?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-222",
+   "q": "How much tax credit benefit did Goldman Sachs report in 2024 from amortized tax credit investments?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-107",
+   "q": "Identify the acceptable volume of air bubbles in the encapsulation.",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-239",
+   "q": "Where is the 25mm gun safety pin stored when not in use per the Summary of USAF Technical Manual Sections?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-78",
+   "q": "Which military aircraft models necessitate specialized defueling procedures when using hydrant servicing equipment?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-73",
+   "q": "Calculate the difference in required notification times between structural failures and training-related injuries in aviation maintenance procedures",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "industrial",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "industrial-173",
+   "q": "Is simultaneous fuel and oxygen servicing of R-12 HSV prohibited due to severe risks as outlined in the USAF technical manuals and orders?",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "industrial",
+   "type": "boolean"
+  }
+ ]
+}

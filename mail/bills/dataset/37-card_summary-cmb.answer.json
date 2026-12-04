@@ -1,0 +1,16 @@
+{
+ "question": "37-card_summary-cmb.eml",
+ "tests": "招行 汇总，很短",
+ "issuer": "招商银行",
+ "kind": "card_summary",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "29-Jul-2024 17:08:34 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2024-06",
+  "currency": "CNY",
+  "balance": 169.3,
+  "transactions": []
+ },
+ "chars": 51
+}

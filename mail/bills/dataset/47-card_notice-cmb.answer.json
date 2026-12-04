@@ -1,0 +1,32 @@
+{
+ "question": "47-card_notice-cmb.eml",
+ "tests": "招行 每日通知，不印当天总额（9B 曾读错过关）",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "22-Apr-2021 00:56:16 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2021-04",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2021-04-20",
+    "desc": "消费 财付通-食堂EJ",
+    "currency": "CNY",
+    "amount": 17.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2021-04-20",
+    "desc": "消费 财付通-餐EK",
+    "currency": "CNY",
+    "amount": 24.0,
+    "type": "消费",
+    "category": "餐饮"
+   }
+  ]
+ },
+ "chars": 158
+}

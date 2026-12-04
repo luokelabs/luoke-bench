@@ -1,0 +1,67 @@
+{
+ "base": "~/DigUpTestbed/miracl-en",
+ "lang": "en",
+ "kind": "passage",
+ "queries": [
+  {
+   "id": "2418",
+   "q": "When was slavery abolished in France's colonies?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "3935",
+   "q": "When did the Hundred Years' War begin?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "1602",
+   "q": "How many stars are in the constellation Musca?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "1654",
+   "q": "Where did the Celtiberians live?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "4345",
+   "q": "Where does the River Orwell end?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "3532",
+   "q": "Does Prey 2 exist?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "3041",
+   "q": "How many named hurricanes formed during the 1990 season?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "3231",
+   "q": "Does autism effect interpersonal skills?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "775",
+   "q": "When did the final episode of How I Met Your Mother air?",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "305",
+   "q": "How many people live in Virginia?",
+   "expect": [],
+   "tag": "none-near"
+  }
+ ]
+}

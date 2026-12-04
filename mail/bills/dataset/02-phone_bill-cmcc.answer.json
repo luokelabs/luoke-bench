@@ -1,0 +1,61 @@
+{
+ "question": "02-phone_bill-cmcc.eml",
+ "tests": "移动 话费账单",
+ "issuer": "中国移动",
+ "kind": "phone_bill",
+ "sender": "10086@139.com",
+ "received": "3-Jan-2024 22:02:17 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2023-12",
+  "layout": "2020",
+  "spend": 92.95,
+  "total": 92.95,
+  "items": [
+   {
+    "name": "移动数据流量套餐月费",
+    "paid": 50.0
+   },
+   {
+    "name": "飞享套餐基本模组月费",
+    "paid": 18.0
+   },
+   {
+    "name": "语音通话费",
+    "paid": 3.99
+   },
+   {
+    "name": "来电提醒",
+    "paid": 3.0
+   },
+   {
+    "name": "群组成员:member00000002",
+    "paid": 22.96
+   },
+   {
+    "name": "消费抵扣",
+    "paid": -5.0
+   }
+  ],
+  "account": {
+   "balance": 48.3,
+   "last": 36.25,
+   "income": 105.0,
+   "spending": 92.95,
+   "arrears": 0.0
+  },
+  "topups": [
+   {
+    "date": "2023-12-09",
+    "amount": 100.0,
+    "account": "cash"
+   },
+   {
+    "date": "2023-12",
+    "amount": 5.0,
+    "account": "cash"
+   }
+  ]
+ },
+ "chars": 807
+}

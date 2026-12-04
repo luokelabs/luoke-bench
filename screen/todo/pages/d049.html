@@ -1,0 +1,64 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="phone">
+<meta name="now" content="2026-11-24 10:00">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC","Hiragino Sans GB",sans-serif;-webkit-font-smoothing:antialiased;color:#1d1d1f;background:#fff}
+.sig{display:inline-flex;align-items:flex-end;gap:1.5px;height:11px;margin-right:5px;vertical-align:-1px}
+.sig i{width:3px;background:currentColor;border-radius:1px}
+.sig i:nth-child(1){height:4px}.sig i:nth-child(2){height:6px}.sig i:nth-child(3){height:8.5px}.sig i:nth-child(4){height:11px}
+.bat{display:inline-block;width:25px;height:12px;border:1.5px solid currentColor;border-radius:4px;position:relative;margin-left:6px;vertical-align:-1px;opacity:.95}
+.bat::after{content:"";position:absolute;left:1.5px;top:1.5px;bottom:1.5px;width:68%;background:currentColor;border-radius:1.5px}
+.sb{height:47px;display:flex;justify-content:space-between;align-items:center;padding:4px 28px 0 36px;font-size:16px}
+.sb b{font-weight:600}.sbr{font-size:14px;font-weight:600;display:flex;align-items:center}
+.homebar{height:30px;display:flex;justify-content:center;align-items:center}.homebar i{width:136px;height:5px;border-radius:3px;background:#111}
+
+.card{background:#fff;border-radius:12px;padding:14px 16px;margin:10px 12px}
+.h1{font-size:22px;font-weight:700;line-height:1.35;margin:4px 0 8px}
+.h2{font-size:18px;font-weight:600;line-height:1.4;margin:2px 0 8px}
+.meta{font-size:13px;color:#8a8a8e;margin:2px 0 10px}
+.p{font-size:15px;line-height:1.7;margin:6px 0;color:#2c2c2e}
+.kv{display:flex;font-size:15px;line-height:1.5;padding:7px 0;border-bottom:1px solid #f0f0f2}
+.kv:last-child{border-bottom:none}
+.kv .k{width:88px;flex:none;color:#8a8a8e}.kv .v{flex:1;color:#1d1d1f}
+.btn{background:var(--c);color:#fff;text-align:center;font-size:16px;font-weight:600;border-radius:22px;padding:11px;margin:12px 0 4px}
+.btns{display:flex;gap:10px;margin:10px 0 2px}.btns span{flex:1;text-align:center;border:1px solid #d4d4d8;border-radius:20px;padding:8px;font-size:14px;color:#3a3a3c}
+.status{display:flex;align-items:center;gap:12px;padding:4px 0}
+.status .ok{width:40px;height:40px;border-radius:50%;background:var(--c);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center;flex:none}
+.status b{display:block;font-size:20px}.status span{font-size:13px;color:#8a8a8e}
+.note{background:#FFF7E0;color:#7a5a00;font-size:14px;line-height:1.6;border-radius:8px;padding:10px 12px;margin:8px 0}
+.warn{background:#FDECEC;color:#B3261E;font-size:14px;line-height:1.6;border-radius:8px;padding:10px 12px;margin:8px 0}
+.big{padding:6px 0}.big .l{font-size:14px;color:#8a8a8e}.big .n{font-size:34px;font-weight:700;margin:4px 0;letter-spacing:.5px}.big .s{font-size:13px;color:#8a8a8e}
+.code{text-align:center;padding:8px 0}.code .l{font-size:14px;color:#8a8a8e}.code .n{font-size:32px;font-weight:700;letter-spacing:3px;color:var(--c);margin-top:4px}
+.tk{border-radius:12px;overflow:hidden;margin:4px 0}
+.tk .top{background:var(--c);color:#fff;padding:12px 16px 14px}
+.tk .dt{font-size:14px;opacity:.9}
+.tk .rt{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.tk .st{font-size:24px;font-weight:700}.tk .tm{font-size:30px;font-weight:700;letter-spacing:.5px}
+.tk .mid{text-align:center;font-size:14px;opacity:.95}.tk .mid i{display:block;width:90px;border-top:1px solid rgba(255,255,255,.7);margin:4px auto 0}
+.tk .bot{background:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#3a3a3c;border:1px solid #eee;border-top:none;border-radius:0 0 12px 12px}
+.tl{padding:4px 0 0 4px}.tl div{position:relative;padding:0 0 12px 18px;font-size:14px;line-height:1.5;color:#6e6e73;border-left:2px solid #e3e3e7}
+.tl div:first-child{color:#1d1d1f}.tl div::before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:#d1d1d6}
+.tl div:first-child::before{background:var(--c)}.tl em{display:block;font-style:normal;font-size:12px;color:#a1a1a6}
+.items .it{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #f0f0f2}
+.items .it:last-child{border-bottom:none}.items b{display:block;font-size:16px;font-weight:600;margin-bottom:3px}
+.items span{font-size:13px;color:#8a8a8e;line-height:1.5}
+.tag{font-size:12px;padding:3px 8px;border-radius:10px;white-space:nowrap;flex:none}
+.tag.red{background:#FDECEC;color:#D93025}.tag.gray{background:#f0f0f2;color:#8a8a8e}.tag.green{background:#E6F4EA;color:#1E8E3E}.tag.blue{background:#E8F0FE;color:#1A73E8}
+.banner{border-radius:12px;padding:18px 16px;color:#fff;background:linear-gradient(135deg,var(--c),var(--c2));margin:4px 0}
+.banner b{display:block;font-size:22px;line-height:1.35}.banner span{display:block;font-size:14px;opacity:.9;margin-top:6px}
+.qr{display:flex;justify-content:center;padding:8px 0}
+.cd{display:flex;gap:6px;align-items:center;justify-content:center;margin:10px 0}.cd span{background:#1d1d1f;color:#fff;font-size:22px;font-weight:700;padding:6px 9px;border-radius:6px}.cd em{font-style:normal;font-size:15px;color:#3a3a3c}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}.grid div{background:#fafafa;border-radius:10px;padding:10px}
+.grid i{display:block;height:84px;border-radius:8px;margin-bottom:8px}.grid b{display:block;font-size:14px;font-weight:500;line-height:1.4}
+.grid em{font-style:normal;color:#E53935;font-weight:700;font-size:17px}.grid s{color:#a1a1a6;font-size:12px;margin-left:4px}
+.hr{height:1px;background:#f0f0f2;margin:8px 0}
+
+body{width:390px;min-height:844px;display:flex;flex-direction:column;background:var(--bg)}
+.ah{background:var(--hb);color:var(--hc)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:46px;padding:0 14px;font-size:17px}
+.nav .t{font-weight:600}.nav .x{width:50px;font-size:24px;font-weight:300}.nav .y{width:50px;text-align:right;font-size:18px}
+.bd{flex:1;padding:2px 0 16px}
+.tabbar{display:flex;justify-content:space-around;background:#fff;border-top:1px solid #eee;padding:7px 0 2px;font-size:11px;color:#8a8a8e}
+.tabbar div{text-align:center}.tabbar i{display:block;font-style:normal;font-size:21px}.tabbar .on{color:var(--c)}
+</style></head>
+<body style="--c:#B71C1C;--c2:#E57373;--hb:#B71C1C;--hc:#fff;--bg:#F2F3F5"><div class="ah"><div class="sb" style="color:#fff"><b>10:00</b><span class="sbr"><i class="sig"><i></i><i></i><i></i><i></i></i>5G<i class="bat"></i></span></div><div class="nav"><span class="x">‹</span><span class="t">信用卡</span><span class="y">···</span></div></div><div class="bd"><div class="card"><div class="big"><div class="l">本期应还（元）</div><div class="n">3,280.50</div><div class="s">青禾银行 白金卡 尾号 6618</div></div><div class="hr"></div><div class="kv"><div class="k">账单日</div><div class="v">11月20日</div></div><div class="kv"><div class="k">到期还款日</div><div class="v">2026-12-05</div></div><div class="kv"><div class="k">最低还款</div><div class="v">¥328.05</div></div><div class="btn">立即还款</div></div><div class="card"><div class="h2">本期账单明细</div><div class="items"><div class="it"><div><b>小禾外卖</b><span>11-18 12:31</span></div><span class="tag gray">¥36.50</span></div><div class="it"><div><b>行旅出行 · 火车票</b><span>11-15 20:02</span></div><span class="tag gray">¥73.00</span></div><div class="it"><div><b>青柚超市</b><span>11-12 19:47</span></div><span class="tag gray">¥218.40</span></div></div></div></div><div class="homebar" style="background:#fff"><i></i></div></body></html>

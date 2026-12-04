@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1240x1754"><meta name="shot-full" content="no"><meta name="look" content="scan"><title>od024</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#fdfdfb;position:relative;font-family:'Songti SC','STSong',serif}
+.obj{position:absolute;inset:0;transform:rotate(0.35deg);transform-origin:50% 50%;filter:blur(0.25px)}
+.noise{opacity:0.1}
+.pg{font-family:'Heiti SC','PingFang SC',sans-serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:absolute;inset:0;padding:118px 112px 120px;--fb:58px}
+</style></head><body><div class="obj"><div class="pg"><h1>化学实验室安全守则</h1>
+<p class="li">1.进入实验室必须穿实验服，佩戴防护眼镜，长发须束起，不得穿拖鞋、短裤进入实验室。</p>
+<p class="li">2.实验室内禁止饮食、吸烟，不得将食物和饮料带入实验区域。</p>
+<p class="li">3.实验前须认真预习，了解所用试剂的性质和危险性，熟悉安全喷淋、洗眼器和灭火器的位置及使用方法。</p>
+<p class="li">4.使用易燃、易挥发试剂时须在通风橱内操作，远离明火和热源。</p>
+<p class="li">5.浓酸、浓碱等腐蚀性试剂须小心取用。稀释浓硫酸时，应将浓硫酸缓慢注入水中，并不断搅拌，切勿将水倒入浓硫酸中。</p>
+<p class="li">6.实验过程中不得擅自离开，加热操作须有人看守。</p>
+<p class="li">7.实验废液须按类别倒入指定的回收容器，不得直接倒入水槽；碎玻璃放入专用收集箱。</p>
+<p class="li">8.发生试剂溅到皮肤或眼睛的情况，应立即用大量清水冲洗至少15分钟，并报告指导教师。</p>
+<p class="li">9.实验结束后，清洗仪器，整理台面，关闭水、电、气，经教师检查同意后方可离开。</p>
+<p class="li">10.违反本守则造成事故的，按学校有关规定追究责任。</p>
+<p>安全值班电话：025-8300-0000（24小时）</p>
+<p class="li">11.实验室内的仪器设备未经允许不得擅自搬动或拆卸，使用精密仪器须登记。</p>
+<p class="li">12.剧毒、易制毒化学品实行双人双锁管理，领用须经实验室负责人签字。</p>
+<h2>常用应急电话</h2>
+<table><tr><th>事项</th><th>电话</th></tr><tr><td>火警</td><td>119</td></tr><tr><td>急救</td><td>120</td></tr><tr><td>学校保卫处</td><td>025-8300-1100</td></tr><tr><td>实验教学中心办公室</td><td>025-8300-1234</td></tr></table>
+<p>实验室开放时间为周一至周五8:00至21:30，周末及节假日不开放。确需在开放时间外进行实验的，须提前一天提交申请，经指导教师和实验室负责人同意，并至少两人同时在场。</p><div class="ftr">化学与材料学院　实验教学中心</div></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=26;pg.style.fontSize=fs+'px';while(!fits()&&fs>19){fs-=.5;pg.style.fontSize=fs+'px'}})();</script></div><div class="noise"></div></body></html>

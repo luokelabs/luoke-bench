@@ -1,0 +1,732 @@
+[
+ {
+  "image": "cul_xiaolongbao.jpg",
+  "src": "commons:File:Xiao Long Bao by Junhao!.jpg",
+  "q": "图中这种点心最有代表性的产地是哪座城市？",
+  "options": [
+   "上海",
+   "广州",
+   "成都",
+   "西安"
+  ],
+  "answer": "上海",
+  "category": "food_clothes",
+  "design": "竹蒸笼里褶子收口的小笼包；要认出小笼包，再知道它出自上海（南翔小笼）。依据：维基百科「小笼包」条（起源于上海南翔镇），Commons 描述 Xiaolongbao。"
+ },
+ {
+  "image": "cul_hotpot.jpg",
+  "src": "commons:File:Chongqing hotpot 2.jpg",
+  "q": "图中这种锅物，最具代表性的城市是？",
+  "options": [
+   "重庆",
+   "贵阳",
+   "长沙",
+   "昆明"
+  ],
+  "answer": "重庆",
+  "category": "food_clothes",
+  "design": "满锅红油辣椒的牛油火锅，是重庆火锅；干扰项是相邻省份的省会贵阳、长沙、昆明（成都不放，也有同类火锅）。依据：Commons 描述 重庆火锅 Chongqing hotpot；维基百科「重庆火锅」条。"
+ },
+ {
+  "image": "cul_duojiao.jpg",
+  "src": "commons:File:Hunan cuisine, steamed fish head in chili sauce.jpg",
+  "q": "图中这道菜属于哪个菜系？",
+  "options": [
+   "湘菜",
+   "川菜",
+   "黔菜",
+   "赣菜"
+  ],
+  "answer": "湘菜",
+  "category": "food_clothes",
+  "design": "鱼头上铺满剁碎的红辣椒蒸成，是剁椒鱼头，湘菜代表菜；干扰项是邻省的川菜、黔菜、赣菜（都吃辣）。依据：Commons 标题 Hunan cuisine, steamed fish head in chili sauce；维基百科「剁椒鱼头」条。"
+ },
+ {
+  "image": "cul_mooncake.jpg",
+  "src": "commons:File:Mooncake - 53183866684.jpg",
+  "q": "图中这块月饼是什么馅？",
+  "options": [
+   "莲蓉",
+   "五仁",
+   "蛋黄",
+   "鲜肉"
+  ],
+  "answer": "莲蓉",
+  "category": "food_clothes",
+  "design": "切开的月饼，馅是均匀细腻的棕色膏状，没有果仁、蛋黄或肉，是莲蓉馅。依据：Commons 标题 Mooncake (Lotus paste filling)。（不放豆沙，看着和莲蓉分不清）"
+ },
+ {
+  "image": "cul_reganmian.jpg",
+  "src": "commons:File:热干面.jpg",
+  "q": "图中这种面最有代表性的是哪座城市？",
+  "options": [
+   "武汉",
+   "长沙",
+   "南昌",
+   "郑州"
+  ],
+  "answer": "武汉",
+  "category": "food_clothes",
+  "design": "碗里是拌好的黄色碱水面，浇深色酱汁、肉末，配橙色萝卜丁（芝麻酱已拌进面里，图上看不出单独的一层）；Commons 说明写明是武汉的热干面。相邻省会各有别的名吃（长沙、南昌以米粉出名，郑州以宽面烩面出名），要靠排除。依据：Commons 描述 武汉市快餐店提供的热干面；维基百科「热干面」条。"
+ },
+ {
+  "image": "cul_jianbing.jpg",
+  "src": "commons:File:Jianbing 1.jpg",
+  "q": "图中正在做的这种早点，以哪座城市最出名？",
+  "options": [
+   "天津",
+   "广州",
+   "成都",
+   "杭州"
+  ],
+  "answer": "天津",
+  "category": "food_clothes",
+  "design": "鏊子上摊的面皮、鸡蛋、葱花，是煎饼（果子）；煎饼果子是天津名吃，选项里只有天津在北方（不放山东）。依据：维基百科「煎饼果子」条，Commons 描述 Jianbing being cooked。"
+ },
+ {
+  "image": "cul_tanghulu.jpg",
+  "src": "commons:File:TangHuLu.JPG",
+  "q": "图中这种小吃最有代表性的是哪座城市？",
+  "options": [
+   "北京",
+   "广州",
+   "成都",
+   "杭州"
+  ],
+  "answer": "北京",
+  "category": "food_clothes",
+  "design": "竹签串着裹糖衣的红果，是冰糖葫芦，北方小吃，以北京最有名。依据：维基百科「冰糖葫芦」条，Commons 描述 TangHuLu。"
+ },
+ {
+  "image": "cul_qipao.jpg",
+  "src": "commons:File:Qipao woman.jpg",
+  "q": "图中女子穿的这种服装，名字来自哪个民族？",
+  "options": [
+   "满族",
+   "汉族",
+   "蒙古族",
+   "回族"
+  ],
+  "answer": "满族",
+  "category": "food_clothes",
+  "design": "立领盘扣、侧开衩的贴身长裙，是旗袍；「旗袍」得名于清代满族「旗人」的袍服。依据：维基百科「旗袍」条，Commons 描述 Woman wearing a cheongsam。"
+ },
+ {
+  "image": "cul_miao.jpg",
+  "src": "commons:File:Danjiang, Miao village, women at festival.jpg",
+  "q": "图中妇女的节日盛装最可能是哪个民族的？",
+  "options": [
+   "苗族",
+   "布依族",
+   "水族",
+   "彝族"
+  ],
+  "answer": "苗族",
+  "category": "food_clothes",
+  "design": "高髻插大银角、银花，黑底彩绣衣领，是苗族盛装；干扰项是同在西南的布依族、水族、彝族（不放侗族，银饰相近）。依据：Commons 标题 Danjiang, Miao village, women at festival；维基百科「苗族」条（银角头饰）。"
+ },
+ {
+  "image": "cul_hanfu2.jpg",
+  "src": "commons:File:Han clothing Hanfu movement.jpg",
+  "q": "图中这群年轻人穿的是哪类服饰？",
+  "options": [
+   "中山装",
+   "汉服",
+   "韩服",
+   "和服"
+  ],
+  "answer": "汉服",
+  "category": "food_clothes",
+  "design": "街头一群年轻人穿交领宽袖长袍、襦裙；考识别汉服，Commons 描述: young Chinese reviving Han Chinese clothing (汉服运动)。"
+ },
+ {
+  "image": "cul_tiantan.jpg",
+  "src": "commons:File:Temple of Heaven - Hall of Prayer for Good Harvests 01 (cropped).jpg",
+  "q": "明清两代，皇帝在图中这座大殿主要做什么？",
+  "options": [
+   "祈求五谷丰登",
+   "举行登基大典",
+   "祭祀孔子",
+   "接见外国使臣"
+  ],
+  "answer": "祈求五谷丰登",
+  "category": "scenery_building",
+  "design": "天坛祈年殿（三重檐圆殿、蓝瓦），是皇帝孟春祈谷的地方；登基在太和殿。依据：维基百科「祈年殿」条，Commons 描述 Temple of Heaven - Hall of Prayer for Good Harvests。"
+ },
+ {
+  "image": "cul_potala.jpg",
+  "src": "commons:File:Potala.jpg",
+  "q": "相传这座宫殿最早是谁下令修建的？",
+  "options": [
+   "松赞干布",
+   "忽必烈",
+   "康熙皇帝",
+   "成吉思汗"
+  ],
+  "answer": "松赞干布",
+  "category": "scenery_building",
+  "design": "山上红白宫殿，是拉萨布达拉宫；相传 7 世纪松赞干布始建，今天的规模是 17 世纪五世达赖时重建。依据：维基百科「布达拉宫」条，Commons 描述 Potala Palace, Lhasa。"
+ },
+ {
+  "image": "cul_dongfangmingzhu.jpg",
+  "src": "commons:File:Oriental Pearl Tower 2012.jpg",
+  "q": "图中这座电视塔紧挨着哪条江？",
+  "options": [
+   "黄浦江",
+   "珠江",
+   "钱塘江",
+   "海河"
+  ],
+  "answer": "黄浦江",
+  "category": "scenery_building",
+  "design": "东方明珠电视塔和陆家嘴楼群，塔在黄浦江东岸。依据：维基百科「东方明珠电视塔」条，Commons 描述 The Oriental Pearl Tower in Shanghai。"
+ },
+ {
+  "image": "cul_leifeng.jpg",
+  "src": "commons:File:West lake and Leifeng pagoda -Hangzhou-China - panoramio.jpg",
+  "q": "图中湖对岸山上的这座塔，和哪个民间传说有关？",
+  "options": [
+   "白蛇传",
+   "梁山伯与祝英台",
+   "孟姜女哭长城",
+   "牛郎织女"
+  ],
+  "answer": "白蛇传",
+  "category": "scenery_building",
+  "design": "西湖边山上的雷峰塔；《白蛇传》里白娘子被镇在雷峰塔下。依据：维基百科「雷峰塔」条，Commons 描述 West lake and Leifeng pagoda, Hangzhou。"
+ },
+ {
+  "image": "cul_guilin.jpg",
+  "src": "commons:File:Li River and mountains in Yangshuo County, Guilin2.jpg",
+  "q": "图中这条江最可能是哪条江？",
+  "options": [
+   "漓江",
+   "嘉陵江",
+   "富春江",
+   "黄浦江"
+  ],
+  "answer": "漓江",
+  "category": "scenery_building",
+  "design": "江边成片尖峭的喀斯特峰丛，是桂林阳朔的漓江。依据：Commons 标题 Li River and mountains in Yangshuo County, Guilin。"
+ },
+ {
+  "image": "cul_zhangjiajie.jpg",
+  "src": "commons:File:Sandstone spire forest Zhangjiajie Hunan.jpg",
+  "q": "图中这种景观最有名的景区在哪个省？",
+  "options": [
+   "湖南",
+   "湖北",
+   "贵州",
+   "四川"
+  ],
+  "answer": "湖南",
+  "category": "scenery_building",
+  "design": "林木覆盖的高耸砂岩石柱群，是张家界，在湖南。依据：Commons 标题 Sandstone spire forest Zhangjiajie Hunan；维基百科「张家界国家森林公园」条。"
+ },
+ {
+  "image": "cul_changcheng.jpg",
+  "src": "commons:File:Mutianyu Great Wall (6222519140).jpg",
+  "q": "图中这段长城，今天看到的城墙和敌楼主要是哪个朝代修的？",
+  "options": [
+   "明代",
+   "秦代",
+   "汉代",
+   "唐代"
+  ],
+  "answer": "明代",
+  "category": "scenery_building",
+  "design": "山脊上的城墙和密集的敌楼，是北京慕田峪长城；始建于北齐，现存城墙敌楼是明代修筑。依据：维基百科「慕田峪长城」条，Commons 标题 Mutianyu Great Wall。"
+ },
+ {
+  "image": "cul_bingmayong.jpg",
+  "src": "commons:File:Qin Shihuang Terracotta Army, Pit 1.jpg",
+  "q": "图中这些陶俑是为哪位皇帝陪葬的？",
+  "options": [
+   "秦始皇",
+   "汉武帝",
+   "唐太宗",
+   "明成祖"
+  ],
+  "answer": "秦始皇",
+  "category": "scenery_building",
+  "design": "坑道中成排陶俑与陶马；要先认出兵马俑，再知道是秦始皇陵的陪葬坑，Commons 描述: Lintong, Terracotta Army of Qin Shihuang。"
+ },
+ {
+  "image": "cul_leshan.jpg",
+  "src": "commons:File:Leshan Giant Buddha (2).jpg",
+  "q": "图中这尊大佛开凿于哪个朝代？",
+  "options": [
+   "唐代",
+   "北魏",
+   "宋代",
+   "明代"
+  ],
+  "answer": "唐代",
+  "category": "scenery_building",
+  "design": "红砂岩临江崖壁上的巨大坐佛，是乐山大佛，唐开元元年（713）开凿、贞元十九年（803）完工（北魏是云冈、龙门早期石窟的年代）。依据：维基百科「乐山大佛」条，Commons 描述 Leshan Giant Buddha。"
+ },
+ {
+  "image": "cul_hukou.jpg",
+  "src": "commons:File:Hukou Waterfall 壺口瀑布 - panoramio.jpg",
+  "q": "图中这道瀑布位于哪两个省的交界处？",
+  "options": [
+   "山西和陕西",
+   "河南和山西",
+   "陕西和甘肃",
+   "山西和内蒙古"
+  ],
+  "answer": "山西和陕西",
+  "category": "scenery_building",
+  "design": "黄泥色急流从岩槽倾泻，是黄河壶口瀑布，在山西吉县和陕西宜川之间。依据：维基百科「壶口瀑布」条，Commons 标题 Hukou Waterfall 壺口瀑布。"
+ },
+ {
+  "image": "cul_ding.jpg",
+  "src": "commons:File:商 青銅鼎-Tripod Cauldron (Ding) MET DP140776.jpg",
+  "q": "图中这件青铜鼎的三条足是什么样式？",
+  "options": [
+   "扁平的夔龙形足",
+   "圆柱形足",
+   "兽蹄形足",
+   "尖锥形足"
+  ],
+  "answer": "扁平的夔龙形足",
+  "category": "cultural_relic",
+  "design": "带双立耳、三足的青铜鼎，三足是扁平的夔龙形；考看清足的样式（原来问年代，选项只有商代是青铜时代，不看图也能选）。Met 标题: 商 青銅鼎，date 11th century B.C.。"
+ },
+ {
+  "image": "cul_jue.jpg",
+  "src": "commons:File:商 青銅爵-Wine Vessel (Jue) MET DP140741.jpg",
+  "q": "图中这件青铜器叫什么？",
+  "options": [
+   "爵",
+   "斝",
+   "角",
+   "觚"
+  ],
+  "answer": "爵",
+  "category": "cultural_relic",
+  "design": "带流和尾、两柱三足的青铜酒器；考器名爵，Met 标题: 商 青銅爵 Wine Vessel (Jue)。"
+ },
+ {
+  "image": "cul_gu.jpg",
+  "src": "commons:File:商 青銅觚-Wine Beaker (Gu) MET DP140739.jpg",
+  "q": "图中这件青铜酒器叫什么？",
+  "options": [
+   "觚",
+   "尊",
+   "觯",
+   "爵"
+  ],
+  "answer": "觚",
+  "category": "cultural_relic",
+  "design": "大喇叭口、细长腰、圈足的青铜器；考器名觚，Met 标题: 商 青銅觚 Wine Beaker (Gu)。"
+ },
+ {
+  "image": "cul_cong.jpg",
+  "src": "commons:File:新石器时代良渚文化 玉琮-Ritual Object (Cong) MET DP161556.jpg",
+  "q": "图中这件玉器最有代表性的是哪个新石器时代文化？",
+  "options": [
+   "良渚文化",
+   "红山文化",
+   "仰韶文化",
+   "龙山文化"
+  ],
+  "answer": "良渚文化",
+  "category": "cultural_relic",
+  "design": "外方内圆、分节、刻兽面纹的玉琮，是良渚文化的代表器物（红山以玉猪龙著称，仰韶以彩陶著称）。依据：Met 标题 新石器时代良渚文化 玉琮。"
+ },
+ {
+  "image": "cul_bi.jpg",
+  "src": "commons:File:MET 11 190 240 11842.jpg",
+  "q": "图中这件玉器叫什么？",
+  "options": [
+   "琮",
+   "玦",
+   "璧",
+   "璜"
+  ],
+  "answer": "璧",
+  "category": "cultural_relic",
+  "design": "中央有圆孔的扁平圆盘玉器；考器名玉璧，Met 描述: China; Disk; Jade, Han dynasty。"
+ },
+ {
+  "image": "cul_sancai.jpg",
+  "src": "commons:File:唐 三彩騎馬俑-Horse and rider MET DT328118.jpg",
+  "q": "像图中这件骑马人像这样的器物，在唐代主要做什么用？",
+  "options": [
+   "随葬的明器",
+   "日常盛饭的器皿",
+   "寺庙里供奉的神像",
+   "宫廷宴会的摆设"
+  ],
+  "answer": "随葬的明器",
+  "category": "cultural_relic",
+  "design": "褐绿白釉的骑马陶俑，是唐三彩；唐三彩主要用作随葬明器。依据：维基百科「唐三彩」条，Met 标题 唐 三彩騎馬俑。"
+ },
+ {
+  "image": "cul_qinghua.jpg",
+  "src": "commons:File:MET DP342705 (cropped).jpg",
+  "q": "图中这件瓷罐最可能出自哪个窑口？",
+  "options": [
+   "景德镇窑",
+   "龙泉窑",
+   "德化窑",
+   "磁州窑"
+  ],
+  "answer": "景德镇窑",
+  "category": "cultural_relic",
+  "design": "白地蓝色海水纹，是青花瓷，明代青花以景德镇为中心（龙泉青瓷、德化白瓷、磁州白地黑花）。依据：Met 描述 Porcelain with cobalt blue under a transparent glaze (Jingdezhen ware), mid-15th century。"
+ },
+ {
+  "image": "cul_tihong.jpg",
+  "src": "commons:File:明 永樂 剔紅牡丹紋盒-Box with peonies MET DP255465.jpg",
+  "q": "图中这件圆盒是用哪种工艺制成的？",
+  "options": [
+   "剔红漆器",
+   "剔犀漆器",
+   "描金漆器",
+   "景泰蓝"
+  ],
+  "answer": "剔红漆器",
+  "category": "cultural_relic",
+  "design": "红色雕刻花纹的圆盒（盒身与盖）；考剔红雕漆，Met 标题: 明 永樂 剔紅牡丹紋盒, Carved red lacquer。"
+ },
+ {
+  "image": "cul_cloisonne.jpg",
+  "src": "commons:File:MET DP242371.jpg",
+  "q": "图中这种工艺品的俗称来自哪位皇帝的年号？",
+  "options": [
+   "明代景泰",
+   "明代永乐",
+   "清代康熙",
+   "清代乾隆"
+  ],
+  "answer": "明代景泰",
+  "category": "cultural_relic",
+  "design": "金属丝勾出花纹、填蓝绿珐琅釉的瓶，是掐丝珐琅，俗称「景泰蓝」，得名于明景泰年间。依据：维基百科「景泰蓝」条，Met 描述 Cloisonné enamel, 18th century。"
+ },
+ {
+  "image": "cul_celadon.jpg",
+  "src": "commons:File:MET DP335590.jpg",
+  "q": "图中这件带盖瓶最可能出自哪个窑口？",
+  "options": [
+   "龙泉窑",
+   "景德镇窑",
+   "德化窑",
+   "磁州窑"
+  ],
+  "answer": "龙泉窑",
+  "category": "cultural_relic",
+  "design": "单色青绿釉、刻莲瓣纹的多管盖瓶；考认出龙泉青瓷（景德镇多青花彩瓷，德化白瓷，磁州窑白地黑花），Met: Stoneware ... celadon glaze (Longquan ware)。"
+ },
+ {
+  "image": "cul_jingju.jpg",
+  "src": "commons:File:Battle of Changban Peking Opera 3.jpg",
+  "q": "图中武将演员背后插的几面三角形旗子，在戏曲里叫什么？",
+  "options": [
+   "靠旗",
+   "令旗",
+   "锦旗",
+   "幡"
+  ],
+  "answer": "靠旗",
+  "category": "traditional_show",
+  "design": "京剧舞台上几位扎靠的武将，背后插靠旗；考戏曲行头名称，Commons 描述: Peking opera performance by Shanghai Jingju Theatre Company。"
+ },
+ {
+  "image": "cul_caocao.jpg",
+  "src": "commons:File:Cao Cao in Beijing Opera.JPG",
+  "q": "图中这个京剧角色属于哪个行当？",
+  "options": [
+   "净",
+   "生",
+   "旦",
+   "丑"
+  ],
+  "answer": "净",
+  "category": "traditional_show",
+  "design": "京剧曹操扮相，整张脸勾白、挂黑长髯，属净行（花脸；丑角只在鼻梁抹一小块白）。依据：Commons 描述 京剧中曹操的扮相；维基百科「京剧行当」「净 (戏曲)」条（曹操由架子花脸应工）。"
+ },
+ {
+  "image": "cul_wukong2.jpg",
+  "src": "commons:File:Beijing Opera (京剧) (3590073500).jpg",
+  "q": "以图中右侧这个角色为主角的京剧武戏，俗称什么戏？",
+  "options": [
+   "猴戏",
+   "灯戏",
+   "花鼓戏",
+   "滑稽戏"
+  ],
+  "answer": "猴戏",
+  "category": "traditional_show",
+  "design": "京剧里勾猴脸、穿黄衣的孙悟空；以孙悟空为主角的戏俗称猴戏（灯戏是川剧的小戏，花鼓戏、滑稽戏是剧种）。依据：Commons 描述 Monkey King, Journey to the West；维基百科「猴戏」条。"
+ },
+ {
+  "image": "cul_bianlian.jpg",
+  "src": "commons:File:Bian lian.jpg",
+  "q": "图中演员表演的这种绝活，出自哪个剧种？",
+  "options": [
+   "川剧",
+   "京剧",
+   "越剧",
+   "黄梅戏"
+  ],
+  "answer": "川剧",
+  "category": "traditional_show",
+  "design": "持扇、披斗篷、戴彩色面具，是变脸，川剧绝活。依据：维基百科「变脸」条，Commons 描述 变脸。"
+ },
+ {
+  "image": "cul_piying2.jpg",
+  "src": "commons:File:Southern Henan Shadow Puppets.jpg",
+  "q": "图中这些人偶传统上是用什么材料刻成的？",
+  "options": [
+   "驴皮、牛皮等兽皮",
+   "硬纸板",
+   "薄木片",
+   "绸布"
+  ],
+  "answer": "驴皮、牛皮等兽皮",
+  "category": "traditional_show",
+  "design": "挂成一排、镂刻彩绘、带操纵杆的平面人偶，是皮影；皮影人偶用驴皮、牛皮等兽皮刻制上色（「皮影」即由此得名）。依据：Commons 描述 Southern Henan Shadow Puppets；维基百科「皮影戏」条。"
+ },
+ {
+  "image": "cul_kuilei.jpg",
+  "src": "commons:File:懸絲傀儡 중국 줄인형.jpg",
+  "q": "图中这种木偶戏，在福建以哪座城市的最有名？",
+  "options": [
+   "泉州",
+   "漳州",
+   "福州",
+   "厦门"
+  ],
+  "answer": "泉州",
+  "category": "traditional_show",
+  "design": "艺人手持线板、多根细线吊着戏装人偶，是提线木偶；福建的提线木偶以泉州最有名（漳州以布袋木偶出名）。依据：Commons 描述 Chinese marionette (String puppet) 懸絲傀儡；维基百科「泉州提线木偶戏」「漳州布袋木偶戏」条。"
+ },
+ {
+  "image": "cul_qibaishi_xia.jpg",
+  "src": "commons:File:墨蝦圖.jpg",
+  "q": "这幅墨虾图的作者生卒年是？",
+  "options": [
+   "1864–1957",
+   "1844–1927",
+   "1895–1953",
+   "1897–1971"
+  ],
+  "answer": "1864–1957",
+  "category": "calligraphy_painting",
+  "design": "齐白石墨虾图，款识「白石老人」；齐白石 1864–1957，干扰项是同时代画家吴昌硕（1844–1927）、徐悲鸿（1895–1953）、潘天寿（1897–1971）。依据：Commons 描述 齊白石墨蝦圖；维基百科「齐白石」「吴昌硕」「徐悲鸿」「潘天寿」条。"
+ },
+ {
+  "image": "cul_xubeihong_ma_main.jpg",
+  "src": "commons:File:徐悲鴻 三駿圖 1941.jpg",
+  "q": "这幅三匹马的画最可能是谁画的？",
+  "options": [
+   "徐悲鸿",
+   "齐白石",
+   "韩幹",
+   "郎世宁"
+  ],
+  "answer": "徐悲鸿",
+  "category": "calligraphy_painting",
+  "design": "徐悲鸿三骏图，水墨写意奔马；图裁掉了左边的题款和「悲鸿」落款，要凭画风认（韩幹是唐代工笔，郎世宁中西合璧、工细写实，齐白石少画马）。依据：Commons 描述 painting of three horses by Xu Beihong, 1941。",
+  "crop": {
+   "from": "cul_xubeihong_ma.jpg",
+   "box": [
+    150,
+    0,
+    982,
+    1024
+   ],
+   "why": "左边写着「悲鸿」的题款"
+  }
+ },
+ {
+  "image": "cul_qibaishi_ying.jpg",
+  "src": "commons:File:Qi Baishi Eagle.jpg",
+  "q": "图中间这幅松鹰图是谁画的？",
+  "options": [
+   "齐白石",
+   "潘天寿",
+   "八大山人",
+   "吴昌硕"
+  ],
+  "answer": "齐白石",
+  "category": "calligraphy_painting",
+  "design": "画上款「八十六岁齐璜」，齐璜就是齐白石（潘天寿、八大山人也常画鹰）；要读款识并知道齐白石本名。依据：Commons 标题 Qi Baishi Eagle；维基百科「齐白石」条（名璜）。"
+ },
+ {
+  "image": "cul_zhu_main.jpg",
+  "src": "commons:File:明 夏昶 清風高節圖 軸-Bamboo in Wind MET DP154126.jpg",
+  "q": "这幅画主要画的植物，在文人画里常用来象征什么？",
+  "options": [
+   "气节清高",
+   "富贵吉祥",
+   "健康长寿",
+   "夫妻和美"
+  ],
+  "answer": "气节清高",
+  "category": "calligraphy_painting",
+  "design": "明代夏昶《清风高节图》，奇石旁的风中墨竹；图裁掉了上方「清風高節」题字和题跋，要知道竹在文人画里象征气节（牡丹富贵、松鹤长寿、鸳鸯夫妻）。依据：Met 标题 明 夏昶 清風高節圖；维基百科「四君子」条。",
+  "crop": {
+   "from": "cul_zhu.jpg",
+   "box": [
+    195,
+    192,
+    490,
+    1005
+   ],
+   "why": "上方写着「清風高節」的题字和题跋"
+  }
+ },
+ {
+  "image": "cul_shanshui.jpg",
+  "src": "commons:File:Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg",
+  "q": "这幅山水画是谁的作品？",
+  "options": [
+   "范宽",
+   "郭熙",
+   "王希孟",
+   "倪瓒"
+  ],
+  "answer": "范宽",
+  "category": "calligraphy_painting",
+  "design": "范宽《溪山行旅图》，正中巨峰、细瀑、山脚行旅；考认出名作（郭熙《早春图》是云烟卷动的山，王希孟是青绿长卷，倪瓒是疏淡一河两岸），Commons 标题: Fan Kuan - Travelers Among Mountains and Streams。"
+ },
+ {
+  "image": "cul_lishu.jpg",
+  "src": "commons:File:曹全碑.jpg",
+  "q": "图中碑拓上的书法出自哪个朝代？",
+  "options": [
+   "东汉",
+   "唐代",
+   "北魏",
+   "清代"
+  ],
+  "answer": "东汉",
+  "category": "calligraphy_painting",
+  "design": "东汉《曹全碑》拓本，扁平、有波磔的汉隶（北魏碑多是魏碑楷书，唐碑多楷书）。依据：Commons 标题 曹全碑；维基百科「曹全碑」条（东汉中平二年，185 年）。"
+ },
+ {
+  "image": "cul_caoshu_main.jpg",
+  "src": "commons:File:唐懷素自敘帖 卷.png",
+  "q": "图中这件墨迹的字体属于哪种书体？",
+  "options": [
+   "草书",
+   "隶书",
+   "楷书",
+   "行书"
+  ],
+  "answer": "草书",
+  "category": "calligraphy_painting",
+  "design": "唐怀素《自叙帖》局部，笔画连绵狂放；考草书，Commons 标题: 唐懷素自敘帖 卷（怀素狂草，常识）。图只留怀素正文：右边乾隆的行楷题跋会多出一个说得通的答案，底下色卡写着帖名，都裁掉。",
+  "crop": {
+   "from": "cul_caoshu.jpg",
+   "box": [
+    0,
+    0,
+    740,
+    690
+   ],
+   "why": "右边乾隆的行楷题跋和底下写着帖名的色卡"
+  }
+ },
+ {
+  "image": "cul_zhuanshu.jpg",
+  "src": "commons:File:Ancient prose from the Xunzi, in seal script.jpg",
+  "q": "图中这幅篆书立轴最可能是谁写的？",
+  "options": [
+   "邓石如",
+   "吴让之",
+   "赵之谦",
+   "杨沂孙"
+  ],
+  "answer": "邓石如",
+  "category": "calligraphy_painting",
+  "design": "线条圆转匀称、字形修长的小篆立轴，款「鄧琰」，邓石如名琰；吴让之、赵之谦、杨沂孙都是清代篆书家，要读款并知道邓石如本名。依据：Commons 描述 Ancient prose from the Xunzi, in seal script, by Deng Shiru；维基百科「邓石如」条。"
+ },
+ {
+  "image": "cul_xingshu.jpg",
+  "src": "commons:File:Su shi-calligraphy.jpg",
+  "q": "图中这几行行书是谁写的？",
+  "options": [
+   "苏轼",
+   "黄庭坚",
+   "米芾",
+   "蔡襄"
+  ],
+  "answer": "苏轼",
+  "category": "calligraphy_painting",
+  "design": "苏轼《寒食帖》局部（「破竈燒濕葦」「君門深九重」等句），宋四家里其他三位作干扰。依据：Commons 描述 Su Shi, detail of The Cold Food Observance；维基百科「寒食帖」条。"
+ },
+ {
+  "image": "cul_kaishu.jpg",
+  "src": "commons:File:宋拓 颜真卿大字麻姑仙坛记 18.jpg",
+  "q": "图中拓本上的楷书是谁写的？",
+  "options": [
+   "颜真卿",
+   "柳公权",
+   "欧阳询",
+   "赵孟頫"
+  ],
+  "answer": "颜真卿",
+  "category": "calligraphy_painting",
+  "design": "宋拓颜真卿《麻姑仙坛记》大字本，端正方阔、横细竖粗的颜体（柳体瘦硬、欧体险峻、赵体圆秀）。依据：Commons 标题 宋拓 颜真卿大字麻姑仙坛记。"
+ },
+ {
+  "image": "cul_lubu.jpg",
+  "src": "commons:File:Lu Bu Kunqu 2.jpg",
+  "q": "图中演员头盔上插的两根长羽毛，在戏曲里叫什么？",
+  "options": [
+   "翎子",
+   "靠旗",
+   "髯口",
+   "水袖"
+  ],
+  "answer": "翎子",
+  "category": "traditional_show",
+  "design": "昆曲里的吕布，头戴紫金冠、插两根长雉尾；这种雉尾在戏曲里叫翎子（靠旗插在背上，髯口是假胡子，水袖是袖口白绸）。依据：Commons 描述 Lu Bu portrayed by a Kunqu actor；维基百科「翎子」条。"
+ },
+ {
+  "image": "cul_shaseng.jpg",
+  "src": "commons:File:Sha Wujing in Beijing opera.JPG",
+  "q": "图中这个京剧扮相是《西游记》里的谁？",
+  "options": [
+   "沙僧",
+   "猪八戒",
+   "孙悟空",
+   "唐僧"
+  ],
+  "answer": "沙僧",
+  "category": "traditional_show",
+  "design": "月牙形头箍、络腮黑胡、胸前挂一串大念珠，是沙僧（猪八戒是猪脸、孙悟空是猴脸、唐僧是素脸僧帽）。依据：Commons 描述 沙僧在京剧中的扮相。"
+ },
+ {
+  "image": "cul_kunqu_dan.jpg",
+  "src": "commons:File:Kunqu - Dan.jpg",
+  "q": "图中演员袖口接出、甩起来的这段白绸，在戏曲里叫什么？",
+  "options": [
+   "水袖",
+   "箭袖",
+   "马蹄袖",
+   "云肩"
+  ],
+  "answer": "水袖",
+  "category": "traditional_show",
+  "design": "昆曲旦角，抬手甩起袖口接出的白绸长袖，叫水袖（箭袖是窄紧的袖子，马蹄袖是袖口翻起的马蹄形，云肩是披在肩上的饰物）。依据：Commons 描述 昆曲中的旦；维基百科「水袖」条。"
+ },
+ {
+  "image": "cul_guchenghui.jpg",
+  "src": "commons:File:湖北省京剧院《古城会》京韵大舞台.jpg",
+  "q": "京剧里专门演图中最左边这类角色的，叫哪一路？",
+  "options": [
+   "红生",
+   "小生",
+   "武生",
+   "文丑"
+  ],
+  "answer": "红生",
+  "category": "traditional_show",
+  "design": "京剧《古城会》，最左边红脸、长黑髯的是关羽；京剧里专演关羽（以及赵匡胤）一类红脸戏的叫红生。依据：Commons 标题 湖北省京剧院《古城会》；维基百科「红生」条。"
+ }
+]

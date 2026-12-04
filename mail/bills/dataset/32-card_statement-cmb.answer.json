@@ -1,0 +1,489 @@
+{
+ "question": "32-card_statement-cmb.eml",
+ "tests": "招行 账单，标签是图片",
+ "issuer": "招商银行",
+ "kind": "card_statement",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Apr-2025 17:44:53 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2025-04",
+  "due": "2025-05-02",
+  "currency": "CNY",
+  "balance": 12697.78,
+  "minimum": 634.89,
+  "last": 4133.58,
+  "credits": 4215.43,
+  "transactions": [
+   {
+    "date": "2025-03-20",
+    "desc": "手机银行还款",
+    "currency": "CNY",
+    "amount": -4133.58,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-04-01",
+    "desc": "消费6次免年费300元",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-03-13",
+    "desc": "支付宝-张伟",
+    "currency": "CNY",
+    "amount": -72.0,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-04-05",
+    "desc": "支付宝-松岚商户CS",
+    "currency": "CNY",
+    "amount": -9.8,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-04-11",
+    "desc": "支付宝-商户CT",
+    "currency": "CNY",
+    "amount": -0.05,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-03-16",
+    "desc": "财付通-商户CU",
+    "currency": "CNY",
+    "amount": 394.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-03-16",
+    "desc": "支付宝-青禾健康CV",
+    "currency": "CNY",
+    "amount": 68.99,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2025-03-18",
+    "desc": "商户CW-去哪儿店CX",
+    "currency": "CNY",
+    "amount": 3586.96,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-03-19",
+    "desc": "财付通-老娘舅",
+    "currency": "CNY",
+    "amount": 28.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-03-20",
+    "desc": "支付宝-柏舟商户CY",
+    "currency": "CNY",
+    "amount": 22.61,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-03-20",
+    "desc": "支付宝-商户CZ",
+    "currency": "CNY",
+    "amount": 117.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-03-21",
+    "desc": "支付宝-打车Q",
+    "currency": "CNY",
+    "amount": 13.94,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-03-21",
+    "desc": "支付宝-韩梅梅",
+    "currency": "CNY",
+    "amount": 6.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2025-03-21",
+    "desc": "支付宝-中移动DB",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2025-03-22",
+    "desc": "支付宝-商户DC",
+    "currency": "CNY",
+    "amount": 18.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-03-22",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 489.1,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-03-22",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 58.8,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-03-27",
+    "desc": "支付宝-航空DE",
+    "currency": "CNY",
+    "amount": 3768.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-03-29",
+    "desc": "支付宝-打车Q",
+    "currency": "CNY",
+    "amount": 16.22,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-03-29",
+    "desc": "支付宝-打车Q",
+    "currency": "CNY",
+    "amount": 50.59,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-03-31",
+    "desc": "财付通-品牌折扣DF",
+    "currency": "CNY",
+    "amount": 59.8,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-03-31",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 164.8,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-04-01",
+    "desc": "支付宝-商户CQ",
+    "currency": "CNY",
+    "amount": 13.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-01",
+    "desc": "支付宝-松岚商户DG",
+    "currency": "CNY",
+    "amount": 17.9,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-02",
+    "desc": "支付宝-刘洋",
+    "currency": "CNY",
+    "amount": 44.5,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2025-04-02",
+    "desc": "支付宝-商户CQ",
+    "currency": "CNY",
+    "amount": 21.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-03",
+    "desc": "支付宝-商户CQ",
+    "currency": "CNY",
+    "amount": 11.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-03",
+    "desc": "支付宝-商户DJ",
+    "currency": "CNY",
+    "amount": 15.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-04",
+    "desc": "支付宝-生鲜DK",
+    "currency": "CNY",
+    "amount": 10.6,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-04-04",
+    "desc": "支付宝-商户DL",
+    "currency": "CNY",
+    "amount": 142.13,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-04",
+    "desc": "支付宝-天猫店BN",
+    "currency": "CNY",
+    "amount": 23.98,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-04-05",
+    "desc": "支付宝-松岚商户CS",
+    "currency": "CNY",
+    "amount": 122.69,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-05",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 539.1,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-04-05",
+    "desc": "支付宝-松岚商户CS",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-07",
+    "desc": "支付宝-商户CQ",
+    "currency": "CNY",
+    "amount": 15.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-08",
+    "desc": "支付宝-商户CQ",
+    "currency": "CNY",
+    "amount": 17.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-08",
+    "desc": "支付宝-商户DC",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-09",
+    "desc": "支付宝-青禾医药DM",
+    "currency": "CNY",
+    "amount": 93.94,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2025-04-10",
+    "desc": "支付宝-商户DN",
+    "currency": "CNY",
+    "amount": 300.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-10",
+    "desc": "财付通-商户DP",
+    "currency": "CNY",
+    "amount": 171.76,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-10",
+    "desc": "财付通-JCB",
+    "currency": "CNY",
+    "amount": 57.96,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-11",
+    "desc": "支付宝-商户CT",
+    "currency": "CNY",
+    "amount": 44.37,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-11",
+    "desc": "财付通-美团平台商户",
+    "currency": "CNY",
+    "amount": 23.86,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-11",
+    "desc": "财付通-商户DQ",
+    "currency": "CNY",
+    "amount": 15.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-11",
+    "desc": "财付通-JCB",
+    "currency": "CNY",
+    "amount": 47.91,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-11",
+    "desc": "财付通-JCB",
+    "currency": "CNY",
+    "amount": 152.05,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-12",
+    "desc": "财付通-商户DP",
+    "currency": "CNY",
+    "amount": 126.99,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-12",
+    "desc": "财付通-JCB",
+    "currency": "CNY",
+    "amount": 21.81,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-12",
+    "desc": "财付通-商户DR",
+    "currency": "CNY",
+    "amount": 8.63,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-12",
+    "desc": "财付通-品牌折扣DF",
+    "currency": "CNY",
+    "amount": 607.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "支付宝-打车Q",
+    "currency": "CNY",
+    "amount": 15.39,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "财付通-IPS",
+    "currency": "CNY",
+    "amount": 100.43,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "财付通-JCB",
+    "currency": "CNY",
+    "amount": 213.7,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "财付通-商户DS",
+    "currency": "CNY",
+    "amount": 46.41,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "财付通-美团平台商户",
+    "currency": "CNY",
+    "amount": 46.9,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "财付通-IPS",
+    "currency": "CNY",
+    "amount": 177.53,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "支付宝-打车Q",
+    "currency": "CNY",
+    "amount": 11.9,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "支付宝-打车Q",
+    "currency": "CNY",
+    "amount": 20.57,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2025-04-13",
+    "desc": "财付通-商户DR",
+    "currency": "CNY",
+    "amount": 98.91,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 3460
+}

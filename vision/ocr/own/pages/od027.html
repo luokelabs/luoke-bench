@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1240x1754"><meta name="shot-full" content="no"><meta name="look" content="scan"><title>od027</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#fdfdfb;position:relative;font-family:'Songti SC','STSong',serif}
+.obj{position:absolute;inset:0;transform:rotate(0.55deg);transform-origin:50% 50%;filter:blur(0.25px)}
+.noise{opacity:0.1}
+.pg{font-family:'STFangsong','Songti SC',serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:absolute;inset:0;padding:118px 112px 120px;--fb:58px}
+</style></head><body><div class="obj"><div class="pg"><h1>健康体检须知</h1>
+<h2>体检前</h2>
+<p class="li">1.体检前三天请保持清淡饮食，不饮酒，不吃过于油腻和高蛋白的食物。</p>
+<p class="li">2.体检前一天晚上八点后禁食，十点后禁水，保证睡眠充足。</p>
+<p class="li">3.体检当日早晨请空腹，需要做空腹抽血和腹部B超检查。</p>
+<p class="li">4.患有高血压、糖尿病等慢性病需长期服药者，可按时服药，请携带所服药物名称告知医生。</p>
+<p class="li">5.女性在月经期间请勿做妇科检查和尿常规检查，待经期结束后三至五天再补检。</p>
+<p class="li">6.怀孕或可能已怀孕者，请事先告知医护人员，勿做X光检查。</p>
+<h2>体检当日</h2>
+<p class="li">1.请携带本人身份证，于上午7:30至10:00到体检中心一楼前台签到，领取体检指引单。</p>
+<p class="li">2.请穿着宽松、便于穿脱的衣物，勿佩戴金属饰品，勿穿连衣裙、连裤袜。</p>
+<p class="li">3.抽血后请按压针孔五分钟，不要揉搓，以免皮下出血。</p>
+<p class="li">4.做膀胱、子宫、附件B超时须憋尿，请在检查前适量饮水。</p>
+<p class="li">5.全部项目检查完毕后，请将指引单交回前台，体检报告约七个工作日后可领取或在线查询。</p>
+<p>体检中心地址：成都市武侯区桐梓林西街26号　咨询电话：028-8600-0000</p>
+<h2>特别提示</h2>
+<p>体检报告仅反映受检者当时的身体状况，如有异常结果，请及时到相关专科就诊。七十岁以上或行动不便的受检者，请由家属陪同。</p>
+<h2>报告领取</h2>
+<p>体检报告可凭本人身份证到体检中心前台领取，也可登录 health.tongzilin.example 输入身份证号和手机号查询电子报告。如需邮寄纸质报告，请在签到时登记收件地址。</p>
+<p>体检当日如有不适，请及时告知现场医护人员。体检中心二楼设有休息区，提供早餐，完成空腹项目后可凭指引单领取。</p></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=26;pg.style.fontSize=fs+'px';while(!fits()&&fs>19){fs-=.5;pg.style.fontSize=fs+'px'}})();</script></div><div class="noise"></div></body></html>

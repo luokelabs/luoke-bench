@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1240x1754"><meta name="shot-full" content="no"><meta name="look" content="scan"><title>od019</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#fdfdfb;position:relative;font-family:'Songti SC','STSong',serif}
+.obj{position:absolute;inset:0;transform:rotate(-0.45deg);transform-origin:50% 50%;filter:blur(0.25px) grayscale(1) contrast(1.15)}
+.noise{opacity:0.1}
+.pg{font-family:'STFangsong','Songti SC',serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:absolute;inset:0;padding:118px 112px 120px;--fb:58px}
+</style></head><body><div class="obj"><div class="pg"><h1>翠湖苑小区业主文明公约</h1>
+<p>为维护小区公共秩序，营造整洁、安全、和谐的居住环境，经业主大会讨论通过，制定本公约，全体业主及物业使用人共同遵守。</p>
+<p class="li">一、爱护小区公共设施，不损坏绿化、路灯、健身器材，不在公共区域乱涂乱画。</p>
+<p class="li">二、装修房屋须提前向物业服务中心申报，施工时间为工作日8:00至12:00、14:00至18:00，节假日不得进行产生噪声的施工。</p>
+<p class="li">三、生活垃圾分类投放至指定地点，大件垃圾和装修垃圾须预约清运，不得堆放在楼道和消防通道。</p>
+<p class="li">四、车辆按指定位置停放，不占用消防通道、盲道和他人车位；电动自行车不得进入电梯和楼道，统一在充电棚充电。</p>
+<p class="li">五、文明饲养宠物，出门牵绳，及时清理宠物粪便；犬只须办理登记并按时接种疫苗。</p>
+<p class="li">六、不高空抛物，阳台外侧不得摆放花盆等易坠落物品。</p>
+<p class="li">七、晚上22:00至次日7:00不得在室内外制造影响他人休息的噪声。</p>
+<p class="li">八、邻里之间互相尊重、互相帮助，发生纠纷时友好协商，协商不成可请业主委员会或社区调解。</p>
+<p class="li">九、按时缴纳物业服务费，监督物业服务企业履行合同约定。</p>
+<p>本公约自2026年12月1日起施行。</p>
+<p class="li">十、积极参与小区公共事务，按时参加业主大会，支持业主委员会依法开展工作。</p>
+<p>对违反本公约的行为，物业服务企业和业主委员会有权进行劝阻、制止，并可在小区公告栏予以公示；造成他人损失的，应依法承担赔偿责任。</p>
+<p>附：物业服务中心联系方式</p>
+<p class="li">服务中心：3号楼一层，工作时间8:00—20:00</p>
+<p class="li">24小时值班电话：0755-2600-0000</p>
+<p class="li">报修邮箱：service@cuihuyuan.example</p>
+<p class="r">翠湖苑小区业主委员会</p>
+<p class="r">2026年11月26日</p></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=26;pg.style.fontSize=fs+'px';while(!fits()&&fs>19){fs-=.5;pg.style.fontSize=fs+'px'}})();</script></div><div class="noise"></div></body></html>

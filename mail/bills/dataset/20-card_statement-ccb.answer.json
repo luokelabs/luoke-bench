@@ -1,0 +1,179 @@
+{
+ "question": "20-card_statement-ccb.eml",
+ "tests": "建行 还款入账、多张卡",
+ "issuer": "中国建设银行",
+ "kind": "card_statement",
+ "sender": "service@vip.ccb.com",
+ "received": "19-Sep-2026 18:13:57 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-09",
+  "due": "2026-10-07",
+  "currency": "CNY",
+  "balance": 3783.53,
+  "minimum": 3783.53,
+  "last": 3733.17,
+  "credits": 3733.17,
+  "transactions": [
+   {
+    "date": "2026-08-30",
+    "desc": "跨行消费 财付通(银联云闪付)",
+    "currency": "CNY",
+    "amount": 38.46,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-17",
+    "desc": "财付通（云闪付） 瑞幸店CF",
+    "currency": "CNY",
+    "amount": 11.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-09-05",
+    "desc": "银联入账 某某 0003",
+    "currency": "CNY",
+    "amount": -1733.17,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2026-09-05",
+    "desc": "银联入账 某某 0005",
+    "currency": "CNY",
+    "amount": -2000.0,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "支付宝-青禾商户CG:分期15/60",
+    "currency": "CNY",
+    "amount": 166.66,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 20.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "支付宝-青禾商户CG:分期15/60",
+    "currency": "CNY",
+    "amount": 166.53,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 19.98,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-09-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   }
+  ]
+ },
+ "chars": 3888
+}

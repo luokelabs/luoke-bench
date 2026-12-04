@@ -1,0 +1,54 @@
+# 中英混说（即兴对话）：ASCEND 测试集（CC BY-SA 4.0），取自 CAiRE/ASCEND@737e980。
+# 只要 language=mixed、1.5–12 秒、转写里没有标记符号的；按说话人轮流抽 50 条，种子 20261109。答案是数据集的转写原样（英文按词算）。
+# 重抽：fetch.py --parts ascend。
+id	cat	ref	source	secs	pcm_sha256	note
+m001	mixed	um运动啊男生一般不都喜欢运动	00055	3.0	bf932d065fb494dd	speaker 17 session 1 persona
+m002	mixed	嗯所以你现在还是比较focus在找工作这件事上	00138	3.05	0568653f5e35c5f0	speaker 17 session 1 persona
+m003	mixed	嗯I like hot pot	00193	3.77	1f41fdef64b343d3	speaker 17 session 1 persona
+m004	mixed	然后呃我也喜欢play basketball	00225	3.38	c863642ca20e962d	speaker 3 session 1 persona
+m005	mixed	然后总共的professor大概有呃一百多位	00243	3.73	35bcce8589983221	speaker 3 session 1 persona
+m006	mixed	对然后我们U G的时候我们每我们会有分那个	00251	4.62	9585d8fc344a8e32	speaker 3 session 1 persona
+m007	mixed	就是会带我们组织一些activity	00256	2.98	8609906ad0145415	speaker 3 session 1 persona
+m008	mixed	对这一块算比较easy the part然后	00328	4.82	00d0bcd29c2b852a	speaker 3 session 1 persona
+m009	mixed	就是他的任务就是说嗯给你一个article	00335	3.9	cf74f6f53aea3938	speaker 3 session 1 persona
+m010	mixed	我觉得Hong Kong这样比较in between就是western还有eastern的的那种	00347	6.92	c11d3f4d245869fa	speaker 3 session 1 persona
+m011	mixed	就当初在做exchange student的时候就在apply to这个program的时候其实我是可以选择我要往哪个方向	00359	8.2	a134139d1603ec74	speaker 3 session 1 persona
+m012	mixed	就是你在申请就是不认识American University或者就是Hong Kong的Singapore的	00391	7.32	729e221dac1ba73b	speaker 3 session 1 persona
+m013	mixed	我并不是要做N L P的对我并不是要做natural language processing	00411	3.67	bb13f0ce413b684c	speaker 3 session 1 persona
+m014	mixed	呃possible supervisor	00415	1.7	aa030fe19410ae38	speaker 3 session 1 persona
+m015	mixed	或者就是往往那个software方向走	00429	3.34	4e166b9ffbb1df72	speaker 3 session 1 persona
+m016	mixed	然后但是我当时读了很多相关的paper	00434	4.82	3b7d8f585dd5f56b	speaker 3 session 1 persona
+m017	mixed	还是做software的方向	00438	2.08	2edb496fdd7f16e5	speaker 3 session 1 persona
+m018	mixed	嗯所以你平时会看Olympic games吗过去的几届	00554	5.27	d6117fad8d8fe1d2	speaker 17 session 2 sports
+m019	mixed	嗯yeah因为体积比较小	00613	2.36	0ddf8e7645afb129	speaker 17 session 2 sports
+m020	mixed	呃你是说呃你有一些就你最喜欢的sport是什么	00620	4.95	3e0e46a409c95f44	speaker 3 session 2 sports
+m021	mixed	一个是basketball一个是badminton	00623	2.73	ffbfe694894ad4d2	speaker 3 session 2 sports
+m022	mixed	对吧但是通常就是说badminton是一个很好的途径去帮助你	00645	7.0	3cac3207bbc47691	speaker 3 session 2 sports
+m023	mixed	不喜欢那些极限运动就是too risky	00667	4.56	fa4a5d877d5d08bf	speaker 3 session 2 sports
+m024	mixed	badminton是一个比较好学的就是说	00677	3.02	88e2be11c1f283ca	speaker 3 session 2 sports
+m025	mixed	呃是因为我比较喜欢篮球所以我喜欢的运动员有Michael Jordan啊	00695	7.39	bf034b2b2c42492b	speaker 3 session 2 sports
+m026	mixed	to to get a score to去把人挤走开然后然后去一些灌篮得分之类的	00711	8.42	d74a0f025942282f	speaker 3 session 2 sports
+m027	mixed	然后McGrady他本身打球就是也是特别帅的那一种	00722	5.52	56c3d83b6fa07918	speaker 3 session 2 sports
+m028	mixed	但是我觉得homework还蛮重要的就是我觉得对我来说是一个quantity的问题	00740	5.53	cb064e6fccf470d2	speaker 17 session 3 education
+m029	mixed	那你呃当初为什么选择来UST读master呢	00764	5.62	7d10ee0977a8bbd3	speaker 17 session 3 education
+m030	mixed	那我呃嗯Why you choose Hong Kong instead of other other foreign countries like US or Australia	00773	8.04	2f9326d111c83d41	speaker 17 session 3 education
+m031	mixed	校服上面没有学校的logo吗	00863	1.71	7b65af6e40b1ce2f	speaker 17 session 3 education
+m032	mixed	you can not wear your呃clothes	00871	3.36	d39228d3737cf8f4	speaker 17 session 3 education
+m033	mixed	初中从小学我不知道你们是初中跟小学有没有uniforms	00885	4.4	0147d7c838fa1e6c	speaker 17 session 3 education
+m034	mixed	其实我那时候非常的urgent就是我到了	00920	3.84	df1c5a391a421f79	speaker 17 session 3 education
+m035	mixed	那to be honest你觉得	00933	1.9	dc707c2894f2c4e9	speaker 17 session 3 education
+m036	mixed	但是你们不觉得平时也有很多due要赶吗	00939	3.2	cac115ce9dd244b8	speaker 17 session 3 education
+m037	mixed	对因为就是很经常就是我们早上上面有个lecture刚上完然后中午去听一个lunch talk	00955	6.46	44fb6b390dfff791	speaker 17 session 3 education
+m038	mixed	正装或者拍portrait拍个人的还有几	00963	3.21	0c57265bc12bc649	speaker 17 session 3 education
+m039	mixed	interview或是一些	00966	1.74	85ad8a98149a97c2	speaker 17 session 3 education
+m040	mixed	然后如果这样的话accident happen的话我觉得就是company要take要负这个责任	01037	5.76	7eb3330fd79e590d	speaker 3 session 3 technology
+m041	mixed	对我同意就是self driving car它是一个非常high standard的那个technique	01044	6.72	30ad9959e8028941	speaker 3 session 3 technology
+m042	mixed	我觉得呢就是有smart phone没smart phone就是是一个类似于双刃剑	01056	6.8	4019a9fd30044609	speaker 3 session 3 technology
+m043	mixed	然后再建一个model去optimization这样	01131	3.49	4208803f029ec52a	speaker 17 session 4 technology
+m044	mixed	整个过程是怎么去做怎么去洗数据怎么去最后去建模到做prediction但是	01140	6.65	4cd61d0d0304cd17	speaker 17 session 4 technology
+m045	mixed	手机的applications都会运用到定位的功能	01247	4.7	2a280b953c9b120e	speaker 17 session 4 technology
+m046	mixed	很多其实很多用户在下download一个	01249	3.46	f6d3173b1631c574	speaker 17 session 4 technology
+m047	mixed	app的时候他们不会去	01250	1.84	cbd7749760a44517	speaker 17 session 4 technology
+m048	mixed	是不能用这些mobile payment	01279	1.81	1f2f1e885796e473	speaker 17 session 4 technology
+m049	mixed	他们还考虑到安全问题因为alipay你去	01282	3.7	e9d47d2ef7814147	speaker 17 session 4 technology
+m050	mixed	你就说说为什么你是除了说刚才很fancy的那种	01312	3.94	479f3de18c728fb6	speaker 17 session 4 technology

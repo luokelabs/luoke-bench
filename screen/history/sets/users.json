@@ -1,0 +1,824 @@
+{
+ "u1": {
+  "name": "陈雨桐",
+  "about": "上海，云帆科技产品经理；iPhone 和 Mac",
+  "now": "2026-11-24 20:00",
+  "shots": [
+   {
+    "image": "sh101.png",
+    "time": "2026-11-18 09:12",
+    "device": "mac"
+   },
+   {
+    "image": "sh102.png",
+    "time": "2026-11-18 12:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh103.png",
+    "time": "2026-11-18 12:47",
+    "device": "phone"
+   },
+   {
+    "image": "sh104.png",
+    "time": "2026-11-18 20:15",
+    "device": "phone"
+   },
+   {
+    "image": "sh105.png",
+    "time": "2026-11-19 08:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh106.png",
+    "time": "2026-11-19 12:05",
+    "device": "phone"
+   },
+   {
+    "image": "sh107.png",
+    "time": "2026-11-19 15:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh108.png",
+    "time": "2026-11-19 21:30",
+    "device": "mac"
+   },
+   {
+    "image": "sh109.png",
+    "time": "2026-11-20 09:05",
+    "device": "phone"
+   },
+   {
+    "image": "sh110.png",
+    "time": "2026-11-20 13:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh111.png",
+    "time": "2026-11-20 19:02",
+    "device": "phone"
+   },
+   {
+    "image": "sh112.png",
+    "time": "2026-11-20 22:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh113.png",
+    "time": "2026-11-21 10:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh128.png",
+    "time": "2026-11-21 13:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh114.png",
+    "time": "2026-11-21 18:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh115.png",
+    "time": "2026-11-21 22:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh116.png",
+    "time": "2026-11-22 11:35",
+    "device": "phone"
+   },
+   {
+    "image": "sh117.png",
+    "time": "2026-11-22 12:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh118.png",
+    "time": "2026-11-22 16:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh130.png",
+    "time": "2026-11-22 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh119.png",
+    "time": "2026-11-23 08:50",
+    "device": "mac"
+   },
+   {
+    "image": "sh120.png",
+    "time": "2026-11-23 09:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh121.png",
+    "time": "2026-11-23 11:50",
+    "device": "mac"
+   },
+   {
+    "image": "sh122.png",
+    "time": "2026-11-23 12:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh123.png",
+    "time": "2026-11-23 15:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh124.png",
+    "time": "2026-11-23 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh125.png",
+    "time": "2026-11-24 08:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh126.png",
+    "time": "2026-11-24 09:40",
+    "device": "mac"
+   },
+   {
+    "image": "sh127.png",
+    "time": "2026-11-24 10:15",
+    "device": "phone"
+   },
+   {
+    "image": "sh129.png",
+    "time": "2026-11-24 12:10",
+    "device": "phone"
+   }
+  ]
+ },
+ "u2": {
+  "name": "赵磊",
+  "about": "北京，数云科技后端工程师；Mac 和安卓手机",
+  "now": "2026-11-24 20:00",
+  "shots": [
+   {
+    "image": "sh201.png",
+    "time": "2026-11-19 09:20",
+    "device": "mac"
+   },
+   {
+    "image": "sh202.png",
+    "time": "2026-11-19 10:05",
+    "device": "phone"
+   },
+   {
+    "image": "sh203.png",
+    "time": "2026-11-19 12:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh204.png",
+    "time": "2026-11-19 19:45",
+    "device": "phone"
+   },
+   {
+    "image": "sh205.png",
+    "time": "2026-11-20 08:50",
+    "device": "phone"
+   },
+   {
+    "image": "sh206.png",
+    "time": "2026-11-20 13:20",
+    "device": "mac"
+   },
+   {
+    "image": "sh207.png",
+    "time": "2026-11-20 20:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh208.png",
+    "time": "2026-11-20 22:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh221.png",
+    "time": "2026-11-21 08:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh209.png",
+    "time": "2026-11-21 10:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh210.png",
+    "time": "2026-11-21 15:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh211.png",
+    "time": "2026-11-21 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh225.png",
+    "time": "2026-11-22 09:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh212.png",
+    "time": "2026-11-22 11:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh213.png",
+    "time": "2026-11-22 14:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh214.png",
+    "time": "2026-11-22 18:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh222.png",
+    "time": "2026-11-22 22:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh215.png",
+    "time": "2026-11-23 09:15",
+    "device": "mac"
+   },
+   {
+    "image": "sh216.png",
+    "time": "2026-11-23 12:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh217.png",
+    "time": "2026-11-23 14:45",
+    "device": "phone"
+   },
+   {
+    "image": "sh218.png",
+    "time": "2026-11-23 20:10",
+    "device": "mac"
+   },
+   {
+    "image": "sh219.png",
+    "time": "2026-11-24 08:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh220.png",
+    "time": "2026-11-24 09:30",
+    "device": "mac"
+   },
+   {
+    "image": "sh224.png",
+    "time": "2026-11-24 10:40",
+    "device": "mac"
+   },
+   {
+    "image": "sh223.png",
+    "time": "2026-11-24 12:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh226.png",
+    "time": "2026-11-24 13:10",
+    "device": "phone"
+   }
+  ]
+ },
+ "u3": {
+  "name": "何思远",
+  "about": "广州，岭南理工大学大三学生，做家教；安卓手机",
+  "now": "2026-11-24 20:00",
+  "shots": [
+   {
+    "image": "sh301.png",
+    "time": "2026-11-20 08:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh302.png",
+    "time": "2026-11-20 10:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh303.png",
+    "time": "2026-11-20 12:15",
+    "device": "phone"
+   },
+   {
+    "image": "sh323.png",
+    "time": "2026-11-20 15:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh304.png",
+    "time": "2026-11-20 18:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh305.png",
+    "time": "2026-11-20 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh306.png",
+    "time": "2026-11-21 09:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh307.png",
+    "time": "2026-11-21 17:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh308.png",
+    "time": "2026-11-21 20:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh309.png",
+    "time": "2026-11-22 10:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh310.png",
+    "time": "2026-11-22 12:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh311.png",
+    "time": "2026-11-22 15:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh312.png",
+    "time": "2026-11-22 21:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh322.png",
+    "time": "2026-11-22 22:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh313.png",
+    "time": "2026-11-23 08:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh325.png",
+    "time": "2026-11-23 09:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh314.png",
+    "time": "2026-11-23 12:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh315.png",
+    "time": "2026-11-23 16:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh316.png",
+    "time": "2026-11-23 19:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh317.png",
+    "time": "2026-11-23 22:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh318.png",
+    "time": "2026-11-24 07:50",
+    "device": "phone"
+   },
+   {
+    "image": "sh319.png",
+    "time": "2026-11-24 09:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh324.png",
+    "time": "2026-11-24 10:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh320.png",
+    "time": "2026-11-24 11:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh321.png",
+    "time": "2026-11-24 12:30",
+    "device": "phone"
+   }
+  ]
+ },
+ "u4": {
+  "name": "吴婉清",
+  "about": "杭州，长风财务咨询会计；女儿朵朵在文澜实验小学二(3)班；iPhone 和公司的 Mac",
+  "now": "2026-11-24 20:00",
+  "shots": [
+   {
+    "image": "sh401.png",
+    "time": "2026-11-18 09:30",
+    "device": "mac"
+   },
+   {
+    "image": "sh402.png",
+    "time": "2026-11-18 12:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh403.png",
+    "time": "2026-11-18 20:05",
+    "device": "phone"
+   },
+   {
+    "image": "sh421.png",
+    "time": "2026-11-19 07:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh404.png",
+    "time": "2026-11-19 10:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh405.png",
+    "time": "2026-11-19 13:15",
+    "device": "phone"
+   },
+   {
+    "image": "sh406.png",
+    "time": "2026-11-19 19:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh407.png",
+    "time": "2026-11-20 09:00",
+    "device": "mac"
+   },
+   {
+    "image": "sh408.png",
+    "time": "2026-11-20 16:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh409.png",
+    "time": "2026-11-20 20:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh410.png",
+    "time": "2026-11-21 10:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh411.png",
+    "time": "2026-11-21 15:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh412.png",
+    "time": "2026-11-21 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh422.png",
+    "time": "2026-11-21 22:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh413.png",
+    "time": "2026-11-22 11:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh414.png",
+    "time": "2026-11-22 15:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh415.png",
+    "time": "2026-11-22 20:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh425.png",
+    "time": "2026-11-22 21:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh416.png",
+    "time": "2026-11-23 08:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh417.png",
+    "time": "2026-11-23 16:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh418.png",
+    "time": "2026-11-23 19:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh419.png",
+    "time": "2026-11-24 09:00",
+    "device": "mac"
+   },
+   {
+    "image": "sh423.png",
+    "time": "2026-11-24 10:30",
+    "device": "mac"
+   },
+   {
+    "image": "sh420.png",
+    "time": "2026-11-24 12:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh424.png",
+    "time": "2026-11-24 13:00",
+    "device": "phone"
+   }
+  ]
+ },
+ "u5": {
+  "name": "孙浩然",
+  "about": "成都，锦程医疗器械销售经理，常跑医院、出差重庆；手机和 Mac",
+  "now": "2026-11-24 20:00",
+  "shots": [
+   {
+    "image": "sh501.png",
+    "time": "2026-11-19 08:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh502.png",
+    "time": "2026-11-19 10:12",
+    "device": "phone"
+   },
+   {
+    "image": "sh503.png",
+    "time": "2026-11-19 11:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh504.png",
+    "time": "2026-11-19 15:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh505.png",
+    "time": "2026-11-19 21:50",
+    "device": "phone"
+   },
+   {
+    "image": "sh506.png",
+    "time": "2026-11-20 09:40",
+    "device": "mac"
+   },
+   {
+    "image": "sh507.png",
+    "time": "2026-11-20 10:55",
+    "device": "phone"
+   },
+   {
+    "image": "sh508.png",
+    "time": "2026-11-20 14:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh524.png",
+    "time": "2026-11-20 18:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh509.png",
+    "time": "2026-11-20 20:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh510.png",
+    "time": "2026-11-21 09:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh511.png",
+    "time": "2026-11-21 19:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh512.png",
+    "time": "2026-11-21 19:45",
+    "device": "phone"
+   },
+   {
+    "image": "sh513.png",
+    "time": "2026-11-22 10:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh514.png",
+    "time": "2026-11-22 16:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh523.png",
+    "time": "2026-11-22 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh515.png",
+    "time": "2026-11-23 08:40",
+    "device": "phone"
+   },
+   {
+    "image": "sh516.png",
+    "time": "2026-11-23 10:38",
+    "device": "phone"
+   },
+   {
+    "image": "sh517.png",
+    "time": "2026-11-23 13:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh518.png",
+    "time": "2026-11-23 15:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh519.png",
+    "time": "2026-11-23 15:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh520.png",
+    "time": "2026-11-24 09:20",
+    "device": "phone"
+   },
+   {
+    "image": "sh521.png",
+    "time": "2026-11-24 10:00",
+    "device": "mac"
+   },
+   {
+    "image": "sh522.png",
+    "time": "2026-11-24 11:30",
+    "device": "mac"
+   },
+   {
+    "image": "sh525.png",
+    "time": "2026-11-24 12:30",
+    "device": "phone"
+   }
+  ]
+ },
+ "u6": {
+  "name": "郑书瑶",
+  "about": "深圳，自由插画师，接出版社和品牌的单；Mac 和 iPhone",
+  "now": "2026-11-24 20:00",
+  "shots": [
+   {
+    "image": "sh620.png",
+    "time": "2026-11-20 08:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh601.png",
+    "time": "2026-11-20 10:10",
+    "device": "mac"
+   },
+   {
+    "image": "sh602.png",
+    "time": "2026-11-20 11:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh603.png",
+    "time": "2026-11-20 13:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh604.png",
+    "time": "2026-11-20 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh605.png",
+    "time": "2026-11-20 22:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh608.png",
+    "time": "2026-11-21 09:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh606.png",
+    "time": "2026-11-21 11:00",
+    "device": "mac"
+   },
+   {
+    "image": "sh607.png",
+    "time": "2026-11-21 15:45",
+    "device": "mac"
+   },
+   {
+    "image": "sh609.png",
+    "time": "2026-11-22 09:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh621.png",
+    "time": "2026-11-22 11:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh610.png",
+    "time": "2026-11-22 13:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh624.png",
+    "time": "2026-11-22 15:00",
+    "device": "mac"
+   },
+   {
+    "image": "sh611.png",
+    "time": "2026-11-22 18:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh612.png",
+    "time": "2026-11-22 21:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh613.png",
+    "time": "2026-11-23 09:30",
+    "device": "mac"
+   },
+   {
+    "image": "sh614.png",
+    "time": "2026-11-23 11:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh615.png",
+    "time": "2026-11-23 14:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh616.png",
+    "time": "2026-11-23 21:10",
+    "device": "phone"
+   },
+   {
+    "image": "sh622.png",
+    "time": "2026-11-23 22:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh617.png",
+    "time": "2026-11-24 09:20",
+    "device": "mac"
+   },
+   {
+    "image": "sh618.png",
+    "time": "2026-11-24 10:00",
+    "device": "phone"
+   },
+   {
+    "image": "sh619.png",
+    "time": "2026-11-24 11:00",
+    "device": "mac"
+   },
+   {
+    "image": "sh623.png",
+    "time": "2026-11-24 12:30",
+    "device": "phone"
+   },
+   {
+    "image": "sh625.png",
+    "time": "2026-11-24 13:30",
+    "device": "phone"
+   }
+  ]
+ }
+}

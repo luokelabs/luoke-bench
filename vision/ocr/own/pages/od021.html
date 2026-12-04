@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1240x1754"><meta name="shot-full" content="no"><meta name="look" content="scan"><title>od021</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#fdfdfb;position:relative;font-family:'Songti SC','STSong',serif}
+.obj{position:absolute;inset:0;transform:rotate(0.25deg);transform-origin:50% 50%;filter:blur(0.25px)}
+.noise{opacity:0.1}
+.pg{font-family:'Songti SC','STSong',serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:absolute;inset:0;padding:118px 112px 120px;--fb:58px}
+</style></head><body><div class="obj"><div class="pg"><h1>关于调整城区公共自行车服务时间的公告</h1>
+<p>为进一步提升公共自行车系统运营效率，方便市民绿色出行，经研究，自2026年12月15日起，对城区公共自行车服务时间进行调整。现将有关事项公告如下：</p>
+<h2>一、调整内容</h2>
+<p class="li">（一）服务时间由每日6:00至22:00调整为每日5:30至23:00。</p>
+<p class="li">（二）23:00至次日5:30期间，站点暂停借车服务，还车服务正常开放。</p>
+<p class="li">（三）春节、国庆等节假日期间，服务时间另行公告。</p>
+<h2>二、收费标准</h2>
+<p>收费标准不变。单次借车1小时内免费，超过1小时不满2小时的收费1元，超过2小时的每小时收费2元，不足1小时按1小时计算，单次最高收费不超过20元。</p>
+<h2>三、其他事项</h2>
+<p>市民可通过公共出行服务平台 bike.qingzhou.example 查询站点位置和可借车辆数量。使用中如遇问题，请拨打服务热线0577-8800-0000（服务时间与借车服务时间相同）。</p>
+<p>特此公告。</p>
+<h2>四、温馨提示</h2>
+<p>请市民文明用车，借车前检查车况，发现车辆故障请勿借用并及时报修；还车时请将车辆推入锁止器，听到提示音并确认还车成功后再离开。夜间骑行请注意交通安全，遵守交通信号。</p>
+<h2>五、站点调整</h2>
+<p>同时，为配合地铁三号线施工，人民路与解放路交叉口东北角站点自12月15日起暂停使用，附近市民可就近使用人民路南段站点或解放路北段站点。站点恢复使用时间另行通知。</p>
+<h2>六、意见反馈</h2>
+<p>市民对公共自行车服务有意见或建议的，可通过服务热线、出行服务平台的“意见反馈”栏目或发送邮件至 feedback@qingzhou.example 提出，我局将在五个工作日内予以回复。</p>
+<p class="r">青州市城市管理局</p>
+<p class="r">2026年11月28日</p></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=26;pg.style.fontSize=fs+'px';while(!fits()&&fs>19){fs-=.5;pg.style.fontSize=fs+'px'}})();</script></div><div class="noise"></div></body></html>

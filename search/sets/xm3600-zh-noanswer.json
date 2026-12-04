@@ -1,0 +1,217 @@
+{
+ "base": "~/DigUpTestbed/xm3600-zh",
+ "lang": "zh",
+ "kind": "image",
+ "queries": [
+  {
+   "id": "query-fb548bd4e87c660b-0",
+   "q": "中年女人的晨跑",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "fi"
+  },
+  {
+   "id": "query-81ab58367d46760e-0",
+   "q": "一个用红砖搭建起来的两格生火灶，能明显看到火烧过的痕迹",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "es"
+  },
+  {
+   "id": "query-008856a1954b0372-1",
+   "q": "乱石，荒草，垃圾，石头上站着一个人的整体远景",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "te"
+  },
+  {
+   "id": "query-e5169e1b24589c86-1",
+   "q": "墙上挂着一个液晶电视，显示搜寻失踪的塞拉亚飞机新闻",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "fil"
+  },
+  {
+   "id": "query-ceefc05faf2665c5-0",
+   "q": "四宫格美食照片，照片全是同一盘食物，外围一圈围着中间的蔬菜，上面两张图片为同一视角，左边为红色调右边原色调，下面两格照片为另一视角，左边为黑白色调右边为原色调",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "fil"
+  },
+  {
+   "id": "query-b73cfdea840f0139-1",
+   "q": "仰拍的教堂外部窗户，立柱，墙面，神像全景",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "ro"
+  },
+  {
+   "id": "query-95a1ed5eeda072ae-0",
+   "q": "阳光照耀下蓝天背景下的河面上，三个人站在滑板上面手里拿着船桨正在向前划",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "quz"
+  },
+  {
+   "id": "query-2ded760ce0ad65e7-1",
+   "q": "贴在墙上的一张表格的近景，白纸黑字，半张是浅蓝色背景",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "da"
+  },
+  {
+   "id": "query-d7f6f48f6304330e-1",
+   "q": "蓝天，树林，宽阔的湖面",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hi"
+  },
+  {
+   "id": "query-c9ba509ab4fe2a01-1",
+   "q": "海边路旁的绿树之下老式插卡电话亭近照",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hr"
+  },
+  {
+   "id": "query-d9f8ccfdf09032d9-0",
+   "q": "很多个切块剥皮过的柠檬",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "pt"
+  },
+  {
+   "id": "query-33af2764c5c73c6e-1",
+   "q": "夜晚灯光映照下的长城一段远景图",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "hi"
+  },
+  {
+   "id": "query-646bdd129de65796-0",
+   "q": "水泥地上一根生锈的铁绳的特写",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "en"
+  },
+  {
+   "id": "query-683d0b4414e0b2f3-0",
+   "q": "沙滩上有几个小贝壳",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "pt"
+  },
+  {
+   "id": "query-6c7e18c6a226cd3b-0",
+   "q": "一望无际盛开的芥花田",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "pl"
+  },
+  {
+   "id": "query-5e367a9038226ec0-0",
+   "q": "一个顶楼酒吧",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "tr"
+  },
+  {
+   "id": "query-b10c7e9011cabfae-1",
+   "q": "地毯上的一只达克斯猎狗，棕色的长毛，黑色的长耳朵，大大的眼睛，黑色的鼻子",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "ru"
+  },
+  {
+   "id": "query-c70706643bf1d7f4-1",
+   "q": "山上的灌木和杂草",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "mi"
+  },
+  {
+   "id": "query-5902905cc28f32de-1",
+   "q": "浓汤拉面",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "ja"
+  },
+  {
+   "id": "query-21afc87d48812530-0",
+   "q": "灰色车停在草坪上",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "sv"
+  },
+  {
+   "id": "query-ab03a583e1827cb5-1",
+   "q": "沙漠中三只骆驼和座在上面人的倒影特写",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "ar"
+  },
+  {
+   "id": "query-2ba77682286809e2-0",
+   "q": "一个西装男在对着一群人演讲",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "bn"
+  },
+  {
+   "id": "query-81e508d43c6f41c6-1",
+   "q": "超市货架上摆放的各种包装食品，黑色背景",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "fr"
+  },
+  {
+   "id": "query-62c8afe6a30e882b-1",
+   "q": "灌木丛里的一朵蘑菇，周围有很多枯枝和有青苔",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "ro"
+  },
+  {
+   "id": "query-61e38615a76d050c-0",
+   "q": "磨砂黑的宾士停在停车场里",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "da"
+  },
+  {
+   "id": "query-332879b562e5b966-0",
+   "q": "白色墙壁背景下一只蟋蟀趴在上面的特写",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "pt"
+  },
+  {
+   "id": "query-3d60c7c546ccab76-0",
+   "q": "晚霞映射出树和山的轮廓",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "bn"
+  },
+  {
+   "id": "query-6f2f0cf8a9076421-0",
+   "q": "小男孩戴着头盔然后手里抓着企鹅溜冰辅助器在冰面上滑冰",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "it"
+  },
+  {
+   "id": "query-fa040286b8081ce6-1",
+   "q": "车站的无人自动出口，有信息led屏，出站的门，上面挂着电视，外面等着一个人的背影",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "ja"
+  },
+  {
+   "id": "query-3fcbe523440570d9-0",
+   "q": "餐厅里的夹奶油烤面包",
+   "expect": [],
+   "tag": "none-near",
+   "domain": "sv"
+  }
+ ]
+}

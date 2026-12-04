@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1240x1754"><meta name="shot-full" content="no"><meta name="look" content="scan"><title>od016</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#fdfdfb;position:relative;font-family:'Songti SC','STSong',serif}
+.obj{position:absolute;inset:0;transform:rotate(0.5deg);transform-origin:50% 50%;filter:blur(0.25px)}
+.noise{opacity:0.1}
+.pg{font-family:'Songti SC','STSong',serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:absolute;inset:0;padding:118px 112px 120px;--fb:58px}
+</style></head><body><div class="obj"><div class="pg"><h2>三、工作内容和工作地点</h2>
+<p>（一）乙方同意根据甲方工作需要，担任软件测试工程师岗位工作。甲方可根据工作需要及乙方的业务、工作能力和表现，与乙方协商调整乙方的工作岗位。</p>
+<p>（二）乙方的工作地点为苏州市工业园区星港街216号。因甲方经营需要，经双方协商一致，可以变更工作地点。</p>
+<h2>四、工作时间和休息休假</h2>
+<p>（一）甲方安排乙方执行标准工时制度，每日工作时间不超过八小时，每周工作时间不超过四十小时。</p>
+<p>（二）甲方因生产经营需要安排乙方加班的，应依法安排补休或支付加班工资。</p>
+<p>（三）乙方依法享有法定节假日、年休假、婚假、产假等假期。</p>
+<h2>五、劳动报酬</h2>
+<p>（一）乙方试用期月工资为人民币9,600元，转正后月工资为人民币12,000元。</p>
+<p>（二）甲方每月15日以货币形式支付乙方上月工资，如遇节假日或休息日，则提前到最近的工作日支付。</p>
+<p>（三）甲方根据经营状况和乙方的工作表现，每年对乙方的工资进行一次评定，并可相应调整。</p>
+<h2>六、社会保险和福利待遇</h2>
+<p>甲乙双方应依法参加社会保险，按时缴纳各项社会保险费，其中依法应由乙方缴纳的部分，由甲方从乙方工资中代扣代缴。甲方为乙方缴存住房公积金，缴存比例为百分之十二。</p>
+<h2>七、劳动保护和劳动条件</h2>
+<p>甲方为乙方提供符合国家规定的劳动安全卫生条件和必要的劳动防护用品，按规定组织乙方进行职业健康检查。甲方应对乙方进行岗位培训，乙方应遵守甲方依法制定的各项规章制度和操作规程。</p>
+<h2>八、劳动合同的变更、解除和终止</h2>
+<p>经甲乙双方协商一致，可以变更本合同约定的内容，变更应采用书面形式。乙方提前三十日以书面形式通知甲方，可以解除本合同；乙方在试用期内提前三日通知甲方，可以解除本合同。</p><div class="ftr">2</div></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=26;pg.style.fontSize=fs+'px';while(!fits()&&fs>19){fs-=.5;pg.style.fontSize=fs+'px'}})();</script></div><div class="noise"></div></body></html>

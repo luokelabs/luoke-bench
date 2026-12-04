@@ -1,0 +1,46 @@
+# 新功能题（40 条，自己写的，人名、产品名、术语都是虚构的）。音频：fetch.py --parts features 用 Qwen3-TTS（Apache-2.0）合成，存在 audio/features/。
+# 列：编号、类别、念的字（空的念 ref）、答案、光标前的字（context，\n 是换行）、热词（on = 带 hotwords.txt 的热词表）、
+#     怎么跑（hot = 不给热词、给热词各跑一次；ctx = 不给、给光标前的字各跑一次；once = 跑一次）、音频规格（空 = TTS 合成；
+#     silence:秒、noise:dB:秒、hum:dB:秒）、要认对的词（| 分隔，看出没出现）、说明。
+# 类别：hotword（热词有没有用）、context（光标前的字有没有用、有没有被吐出来）、silence（按住不说话：不能出字，硬性）、short（很短的一个词：要认出来）。
+id	cat	say	ref	context	hotwords	runs	spec	terms	note
+h01	hotword		下午我跟钮嘉禾约好了去看场地。			hot		钮嘉禾	人名，钮易听成牛
+h02	hotword		这份合同先发给闫溪亭过目。			hot		闫溪亭	人名
+h03	hotword		宓晓棠说她明天要请假。			hot		宓晓棠	人名，宓是生僻字
+h04	hotword		会议纪要我都记在栖芜笔记里了。			hot		栖芜笔记	产品名
+h05	hotword		墨隼看板上的需求已经排好了。			hot		墨隼看板	产品名
+h06	hotword		Loomtide的新版本今晚上线。			hot		Loomtide	虚构英文产品名
+h07	hotword		我们打算把Quillara接到客服系统里。			hot		Quillara	虚构英文产品名
+h08	hotword		晚高峰的时候要开潮汐调度。			hot		潮汐调度	术语
+h09	hotword		这次发布要是出了问题就马上灰度回切。			hot		灰度回切	术语
+h10	hotword		叠瓦缓存的命中率还要再看看。			hot		叠瓦缓存	术语
+h11	hotword		接口换成Zorvik协议以后快了不少。			hot		Zorvik	虚构英文词
+h12	hotword		鹭岛分队这周负责值班。			hot		鹭岛分队	团队名
+h13	hotword		青柚计划的预算已经批下来了。			hot		青柚计划	项目名
+h14	hotword		覃一苇和蔺可欣一起去苒途科技谈合作。			hot		覃一苇|蔺可欣|苒途科技	一句三个
+x01	context		庹星野说样品下周寄到。	刚和庹星野通完电话，		ctx		庹星野	人名在光标前出现过
+x02	context		Vantrel这次给的折扣比去年低。	关于 Vantrel 的报价，		ctx		Vantrel	虚构英文公司名
+x03	context		篁溪项目还差两个接口没写。	本周目标：把篁溪项目的接口文档补齐。\n		ctx		篁溪项目	项目名
+x04	context		邴若岚你好，附件是这次的报价单。	收件人：邴若岚\n		ctx		邴若岚	邮件抬头
+x05	context		Corvane的插件市场东西不多。	我们组用的是 Corvane 编辑器，		ctx		Corvane	虚构英文产品名
+x06	context		鹬川物流答应这周内补发。	关于鹬川物流的延误，		ctx		鹬川物流	公司名
+x07	context		明天记得给妈妈打电话。	提醒自己：		ctx			上下文里没有专名：不能变差、不能吐上下文
+x08	context		琅隐数据平台的迁移安排在月底。	会议主题：琅隐数据平台迁移\n		ctx		琅隐数据平台	标题
+x09	context		好的我知道了。	各位同事，下周一起办公室开始装修，请大家把桌面上的个人物品收进柜子里，贵重物品自己带走。装修期间三楼会议室暂停使用，需要开会的请提前预订二楼的小会议室。行政部\n		ctx			长上下文、短回复：不能吐上下文
+x10	context		汝苡的方案我觉得可以再简单一点。	上次说到汝苡的方案，		ctx		汝苡	生僻名字
+z01	silence					once	silence:2.0		2 秒全静音
+z02	silence					once	noise:-50:2.0		2 秒 -50 dB 底噪
+z03	silence					once	noise:-40:2.0		2 秒 -40 dB 底噪（比 z02 响）
+z04	silence			刚和庹星野通完电话，	on	once	silence:2.0		全静音，带热词和光标前的字：不能把它们吐出来
+z05	silence			关于 Vantrel 的报价，	on	once	noise:-50:2.0		底噪，带热词和光标前的字
+z06	silence				on	once	silence:4.0		4 秒全静音，带热词
+z07	silence				on	once	silence:0.5		按一下就松开（0.5 秒），带热词
+z08	silence				on	once	hum:-40:2.0		50 Hz 嗡声加一点噪声，带热词
+z09	silence			各位同事，下周一起办公室开始装修，请大家把桌面上的个人物品收进柜子里。\n	on	once	noise:-45:6.0		6 秒底噪，带热词和长上下文
+s01	short		好			once			一个字
+s02	short		行			once			一个字
+s03	short		对			once			一个字
+s04	short		可以		on	once			带热词
+s05	short		收到		on	once			带热词
+s06	short		没问题		on	once			带热词
+s07	short		好的	刚和庹星野通完电话，	on	once			带热词和光标前的字

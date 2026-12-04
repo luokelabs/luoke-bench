@@ -1,0 +1,21 @@
+{
+ "question": "42-card_summary-cmb.eml",
+ "tests": "招行 汇总",
+ "issuer": "招商银行",
+ "kind": "card_summary",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Feb-2022 21:12:59 +0800",
+ "verdict": "read",
+ "not_judged": {
+  "period": "正文里没有印账单月份（解析器给的 2022-02 是收信日期的月份，模型看不到），这题不判 period"
+ },
+ "expected": {
+  "period": null,
+  "due": "2022-03-02",
+  "currency": "CNY",
+  "balance": 9319.67,
+  "minimum": 465.98,
+  "transactions": []
+ },
+ "chars": 191
+}

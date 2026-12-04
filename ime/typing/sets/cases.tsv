@@ -1,0 +1,106 @@
+# 真实踩坑题（100 道）：误选、改错、同音、混输、模糊音、自然码。只观察，分数低不算失败。
+# 前 85 道照搬 luoke-ime 的 evals/typing/cases.tsv（分支 evals/typing-real-cases），来源写 luoke-ime:编号，原来的来源（试用、错题、注释、需求、场景）写在说明里。
+# 后 15 道照团队收到的问题反馈改写（来源写 feedback），句子全部自己写，不含任何人的原话或个人信息。
+# 方案：all 是小鹤、全拼各打一遍；quanpin、ziranma 只打这一种。前文 - 表示没有。拼音里 = 开头的段照原样打（英文、打错的字母）。
+# 模糊音一类打的是平舌、前鼻音，要开六组模糊音（z/zh、s/sh、c/ch、an/ang、en/eng、in/ing）跑。混输一类比的时候不看大小写和空格。
+# 编号<TAB>类别<TAB>方案<TAB>来源<TAB>前文<TAB>拼音<TAB>正确结果<TAB>也算对<TAB>说明
+m01	误选	all	luoke-ime:m01	她最近瘦了好多，看起来	zhen miao tiao	真苗条		原来源：试用；曾出「缜密条」
+m02	误选	quanpin	luoke-ime:m02	-	=zhognguo	中国		原来源：注释；g、n 打反
+m03	误选	all	luoke-ime:m03	手机屏幕摔	huai le	坏了		原来源：注释；苹果会把 huai 拆成 hu'ai
+m04	误选	all	luoke-ime:m04	这个房间有点	xiao	小		原来源：注释；苹果会把 xiao 拆成 xi'ao
+m05	误选	all	luoke-ime:m05	我们下周要把这个	fang an	方案		原来源：注释；全拼和 m06 是同一串键
+m06	误选	all	luoke-ime:m06	我对这种做法很	fan gan	反感		原来源：注释；全拼和 m05 是同一串键
+m07	误选	all	luoke-ime:m07	我下午要去	yin hang	银行		原来源：注释；多音字
+m08	误选	all	luoke-ime:m08	-	ta zai hun li shang xu xia le	他在婚礼上许下了	她在婚礼上许下了	原来源：注释；没有前文，他、她都对
+m09	误选	quanpin	feedback	下周我要去	=shagnhai	上海		全拼 g、n 打反（和 m02 同类）
+m10	误选	quanpin	feedback	他是我最好的	=pnegyou	朋友		全拼 n、e 打反
+m11	误选	quanpin	feedback	有事给我打	=dainhua	电话		全拼 i、n 打反
+g01	改错	all	luoke-ime:g01	你看一下	zhe ge	这个		原来源：错题；模型改成过「着个」
+g02	改错	all	luoke-ime:g02	我给办公室买了一个新的	yi dian	椅垫		原来源：错题；模型改成过「一点」
+g03	改错	all	luoke-ime:g03	请把桌上的杯子	yi kai	移开		原来源：错题；模型改成过「一开」
+g04	改错	all	luoke-ime:g04	外面下大雨，鞋子都	shi le	湿了		原来源：错题；模型改成过「事了」
+g05	改错	all	luoke-ime:g05	你太瘦了，再吃	yi dian	一点		原来源：场景；和 g02 成对
+g06	改错	all	luoke-ime:g06	电梯门	yi kai	一开		原来源：场景；和 g03 成对
+g07	改错	all	luoke-ime:g07	医生说他	mei shi le	没事了		原来源：场景；和 g04 成对
+g08	改错	all	feedback	会议记录我明天	zai shu li yi xia	再梳理一下		逐键打字时模型把「再梳理」改成过「在梳理」
+g09	改错	all	feedback	他开车太快，结果	chu le shi	出了事		模型改成过「除了是」
+g10	改错	all	feedback	纸质书慢慢被电子书	qu er dai zhi	取而代之		模型改成过「取二代指」
+g11	改错	all	feedback	每天睡前我会听半个小时的	bo ke	播客		补发时在「播客」「博客」间来回
+h01	同音	all	luoke-ime:h01	机票我昨天就	ding le	订了		原来源：错题；和 h02 成对
+h02	同音	all	luoke-ime:h02	开会的时间已经	ding le	定了		原来源：错题；和 h01 成对
+h03	同音	all	luoke-ime:h03	青菜先用开水	chao yi xia	焯一下		原来源：错题；不是「炒一下」
+h04	同音	all	luoke-ime:h04	皇帝身上穿着一件	jin pao	锦袍		原来源：错题
+h05	同音	all	luoke-ime:h05	手工地毯全靠熟练的	zhi gong	织工		原来源：错题
+h06	同音	all	luoke-ime:h06	我们去丽江住在	shu he gu zhen	束河古镇		原来源：错题
+h07	同音	all	luoke-ime:h07	秋天街上都在卖糖炒	li zi	栗子		原来源：错题；和 h08 成对
+h08	同音	all	luoke-ime:h08	老师在黑板上举了一个	li zi	例子		原来源：场景；和 h07 成对
+h09	同音	all	luoke-ime:h09	这个月我们在抖音上加大了	tou liu	投流		原来源：试用；语音试用时听成过「头流」
+h10	同音	all	luoke-ime:h10	每个公民都有受教育的	quan li	权利		原来源：场景；和 h11 成对
+h11	同音	all	luoke-ime:h11	他手里握着公司最大的	quan li	权力		原来源：场景；和 h10 成对
+h12	同音	all	luoke-ime:h12	这次活动的报名	jie zhi ri qi	截止日期		原来源：场景
+h13	同音	all	luoke-ime:h13	高铁下一站到安徽	beng bu	蚌埠		原来源：场景；地名
+h14	同音	all	luoke-ime:h14	我老家在安徽	bo zhou	亳州		原来源：场景；地名
+h15	同音	all	luoke-ime:h15	我们开车去安徽	lu an	六安		原来源：场景；地名，读 lu
+h16	同音	all	feedback	我家小猫今天不吃东西，	ta ke neng sheng bing le	它可能生病了		前文是动物，模型常选「他」
+h18	同音	all	feedback	我妹妹考上大学了，	ta hen kai xin	她很开心		前文看得出是女性
+x01	混输	all	luoke-ime:x01	-	wo yong =iphone pai de	我用iPhone拍的		原来源：需求
+x02	混输	all	luoke-ime:x02	-	fa ge =pdf gei wo	发个PDF给我		原来源：需求
+x03	混输	all	luoke-ime:x03	-	zhe ge =bug xiu hao le	这个bug修好了		原来源：需求
+x04	混输	all	luoke-ime:x04	-	bang wo kan xia =pr	帮我看下PR		原来源：需求
+x05	混输	all	luoke-ime:x05	-	jin wan kai ge =zoom hui yi	今晚开个Zoom会议		原来源：需求
+x06	混输	all	luoke-ime:x06	-	xia zai zhe ge =app	下载这个app		原来源：需求
+x07	混输	all	luoke-ime:x07	-	ba =excel biao fa wo	把Excel表发我		原来源：需求
+x08	混输	all	luoke-ime:x08	-	wo zai yong =mac xie dai ma	我在用Mac写代码		原来源：需求
+x09	混输	all	luoke-ime:x09	-	lian bu shang =wifi	连不上WiFi		原来源：需求
+x10	混输	all	luoke-ime:x10	-	zhe ge =api gua le	这个API挂了		原来源：需求
+x11	混输	all	luoke-ime:x11	-	ming tian =deadline dao le	明天deadline到了		原来源：需求
+x12	混输	all	luoke-ime:x12	-	ta men de =ceo lai le	他们的CEO来了	她们的CEO来了	原来源：需求
+x13	混输	all	luoke-ime:x13	-	fa dao wo de =email	发到我的email		原来源：需求
+x14	混输	all	luoke-ime:x14	-	yong =python xie jiao ben	用Python写脚本		原来源：需求
+x15	混输	all	luoke-ime:x15	-	na dao =offer le	拿到offer了		原来源：需求
+x16	混输	all	luoke-ime:x16	-	zhe ge =feature xia zhou shang xian	这个feature下周上线		原来源：需求
+x17	混输	all	luoke-ime:x17	-	zhou mo qu =ktv	周末去KTV		原来源：需求
+x18	混输	all	luoke-ime:x18	-	zhe ge =logo bu hao kan	这个logo不好看		原来源：需求
+x19	混输	all	luoke-ime:x19	-	mai le yi bei =latte	买了一杯latte		原来源：需求
+x20	混输	all	luoke-ime:x20	-	dai ma fa dao =github shang le	代码发到GitHub上了		原来源：需求
+x21	混输	all	feedback	-	zhuang yi xia =luoke-ime	装一下luoke-ime		带连字符的英文；壳现在把「-」当翻页，这题只看引擎
+x23	混输	all	feedback	-	zhe ge =PR =merge le ma	这个PR merge了吗		两个英文词连着
+f01	模糊音	all	luoke-ime:f01	这件事你	zi dao	知道		原来源：需求；zh 打成 z
+f02	模糊音	all	luoke-ime:f02	你是学生吗？⏎	si de	是的		原来源：需求；sh 打成 s
+f03	模糊音	all	luoke-ime:f03	中午一起去	ci fan	吃饭		原来源：需求；ch 打成 c
+f04	模糊音	all	luoke-ime:f04	我爱	zong guo	中国		原来源：需求；zh 打成 z
+f05	模糊音	all	luoke-ime:f05	下周我要出差去	san hai	上海		原来源：需求；sh、ang 都打错
+f06	模糊音	all	luoke-ime:f06	他是我的好	pen you	朋友		原来源：需求；eng 打成 en
+f07	模糊音	all	luoke-ime:f07	我们下个	xin qi	星期		原来源：需求；ing 打成 in
+f08	模糊音	all	luoke-ime:f08	我找不到我的	sou ji	手机		原来源：需求；sh 打成 s
+f09	模糊音	all	luoke-ime:f09	谢谢这位	lao si	老师		原来源：需求；sh 打成 s
+f10	模糊音	all	luoke-ime:f10	我现在没有	si jian	时间		原来源：需求；sh 打成 s
+f11	模糊音	all	luoke-ime:f11	-	zu ni sen ri kuai le	祝你生日快乐		原来源：需求；zh、sh、eng 都打错
+f12	模糊音	all	luoke-ime:f12	周末一起去逛	san can	商场		原来源：需求；两个字都打错
+f13	模糊音	all	luoke-ime:f13	学习的时候要	ren zen	认真		原来源：需求；zh、en 打错
+f14	模糊音	all	luoke-ime:f14	这里的	fen jin	风景		原来源：需求；eng、ing 打错
+f15	模糊音	all	luoke-ime:f15	这件事你	yin gai	应该		原来源：需求；ing 打成 in
+f16	模糊音	all	luoke-ime:f16	明天我们去爬	can cen	长城		原来源：需求；两个字都打错
+f17	模糊音	all	luoke-ime:f17	-	wo xian ci pin guo	我想吃苹果	我先吃苹果	原来源：需求；一句里三处打错；xian 本来就是个音，打「先」也通
+f18	模糊音	all	luoke-ime:f18	-	jin tian hen man	今天很忙		原来源：需求；ang 打成 an
+f19	模糊音	all	luoke-ime:f19	-	wo men si pen you	我们是朋友		原来源：需求
+f20	模糊音	all	luoke-ime:f20	-	ta zen zai san ban	他正在上班	她正在上班	原来源：需求；没有前文，他、她都对
+f21	模糊音	all	luoke-ime:f21	公司账上的这笔	zi jin	资金		原来源：场景；打对的不能被改
+f22	模糊音	all	luoke-ime:f22	今年	san yue	三月		原来源：场景；打对的不能被改
+f23	模糊音	all	feedback	我在学校	san ke	上课		sh、ang 都打错
+f27	模糊音	all	feedback	明天早上七点	cu fa	出发		ch 打成 c
+z01	自然码	ziranma	luoke-ime:z01	-	wo xiang chi fan	我想吃饭		原来源：需求
+z02	自然码	ziranma	luoke-ime:z02	-	zuo tian wan shang xia xue le	昨天晚上下雪了		原来源：需求
+z03	自然码	ziranma	luoke-ime:z03	-	kuai dian hui jia chi fan ba	快点回家吃饭吧		原来源：需求
+z04	自然码	ziranma	luoke-ime:z04	-	chuang wai de yang guang hen nuan huo	窗外的阳光很暖和		原来源：需求
+z05	自然码	ziranma	luoke-ime:z05	-	xiong mao ai chi zhu zi	熊猫爱吃竹子		原来源：需求
+z06	自然码	ziranma	luoke-ime:z06	-	ta men dou xi huan ting yin yue	他们都喜欢听音乐	她们都喜欢听音乐	原来源：需求
+z07	自然码	ziranma	luoke-ime:z07	-	ou zhou de cun zhuang hen piao liang	欧洲的村庄很漂亮		原来源：需求
+z08	自然码	ziranma	luoke-ime:z08	-	e le jiu qu chi mian	饿了就去吃面		原来源：需求
+z09	自然码	ziranma	luoke-ime:z09	-	ang gui de shui guo	昂贵的水果		原来源：需求
+z10	自然码	ziranma	luoke-ime:z10	-	er duo you dian teng	耳朵有点疼		原来源：需求
+z11	自然码	ziranma	luoke-ime:z11	-	en qing nan wang	恩情难忘		原来源：需求
+z12	自然码	ziranma	luoke-ime:z12	-	xie xie ni de bang zhu	谢谢你的帮助		原来源：需求
+z13	自然码	ziranma	luoke-ime:z13	-	hua yuan li kai man le xian hua	花园里开满了鲜花		原来源：需求
+z14	自然码	ziranma	feedback	-	kuai qu shui jiao	快去睡觉		uai、ui、iao
+z16	自然码	ziranma	feedback	-	zhe zhang zhuo zi tai jiu le	这张桌子太旧了		zh、uo、iu

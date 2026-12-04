@@ -1,0 +1,290 @@
+{
+ "question": "33-card_statement-cmb.eml",
+ "tests": "招行 账单",
+ "issuer": "招商银行",
+ "kind": "card_statement",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Jun-2025 22:19:48 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2025-06",
+  "due": "2025-07-02",
+  "currency": "CNY",
+  "balance": 29579.66,
+  "minimum": 1478.98,
+  "last": 9032.86,
+  "credits": 9304.68,
+  "transactions": [
+   {
+    "date": "2025-05-29",
+    "desc": "银联在线网络还款",
+    "currency": "CNY",
+    "amount": -9032.86,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-05-16",
+    "desc": "支付宝-商户EN",
+    "currency": "CNY",
+    "amount": -196.59,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-05-24",
+    "desc": "支付宝-青禾商户EP",
+    "currency": "CNY",
+    "amount": -75.23,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-05-15",
+    "desc": "财付通-京东EQ",
+    "currency": "CNY",
+    "amount": 20.5,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-05-15",
+    "desc": "支付宝-商户EN",
+    "currency": "CNY",
+    "amount": 50.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-16",
+    "desc": "支付宝-商户ER",
+    "currency": "CNY",
+    "amount": 0.01,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-16",
+    "desc": "支付宝-六福ES",
+    "currency": "CNY",
+    "amount": 1273.27,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-05-16",
+    "desc": "支付宝-商户EN",
+    "currency": "CNY",
+    "amount": 489.5,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-16",
+    "desc": "支付宝-青禾商户EP",
+    "currency": "CNY",
+    "amount": 466.3,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-16",
+    "desc": "支付宝-商户ET",
+    "currency": "CNY",
+    "amount": 144.17,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-19",
+    "desc": "支付宝-刘洋",
+    "currency": "CNY",
+    "amount": 14.36,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2025-05-21",
+    "desc": "财付通-餐EV",
+    "currency": "CNY",
+    "amount": 25.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-05-23",
+    "desc": "支付宝-天猫店BN",
+    "currency": "CNY",
+    "amount": 20.94,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-05-24",
+    "desc": "云闪付扫码-松岚苏宁EW",
+    "currency": "CNY",
+    "amount": 3068.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-05-24",
+    "desc": "支付宝-盒马店EX",
+    "currency": "CNY",
+    "amount": 145.09,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-05-24",
+    "desc": "云闪付扫码-松岚苏宁EW",
+    "currency": "CNY",
+    "amount": 7400.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-05-25",
+    "desc": "财付通-叮咚买菜",
+    "currency": "CNY",
+    "amount": 40.2,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-05-27",
+    "desc": "支付宝-张伟",
+    "currency": "CNY",
+    "amount": 61.96,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2025-05-27",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 307.6,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-05-29",
+    "desc": "支付宝-拉扎斯EZ",
+    "currency": "CNY",
+    "amount": 34.96,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "支付宝-食品FA",
+    "currency": "CNY",
+    "amount": 161.08,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "支付宝-拉扎斯EZ",
+    "currency": "CNY",
+    "amount": 14.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "拼多多店FB-商户FC",
+    "currency": "CNY",
+    "amount": 4953.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2025-05-31",
+    "desc": "财付通-霸王茶姬店FD",
+    "currency": "CNY",
+    "amount": 31.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-05-31",
+    "desc": "云闪付扫码-财付通(银联云闪付)",
+    "currency": "CNY",
+    "amount": 8.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-06-02",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 552.6,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-06-02",
+    "desc": "支付宝-餐FE",
+    "currency": "CNY",
+    "amount": 46.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-06-02",
+    "desc": "云闪付-财付通(银联云闪付)",
+    "currency": "CNY",
+    "amount": 14.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-06-02",
+    "desc": "支付宝-松岚医院FF",
+    "currency": "CNY",
+    "amount": 11.0,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2025-06-03",
+    "desc": "支付宝-中移动DB",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2025-06-03",
+    "desc": "支付宝-商户FG",
+    "currency": "CNY",
+    "amount": 431.94,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-06-08",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 379.5,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-06-10",
+    "desc": "支付宝-韩梅梅",
+    "currency": "CNY",
+    "amount": 7997.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2025-06-13",
+    "desc": "支付宝-张伟",
+    "currency": "CNY",
+    "amount": 1680.0,
+    "type": "消费",
+    "category": "转账给个人"
+   }
+  ]
+ },
+ "chars": 2481
+}

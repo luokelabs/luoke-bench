@@ -1,0 +1,307 @@
+{
+ "question": "24-card_statement-ccb.eml",
+ "tests": "建行 专项分期原价不计入",
+ "issuer": "中国建设银行",
+ "kind": "card_statement",
+ "sender": "service@vip.ccb.com",
+ "received": "19-Jul-2025 14:20:10 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2025-07",
+  "due": "2025-08-07",
+  "currency": "CNY",
+  "balance": 7590.45,
+  "minimum": 7590.45,
+  "last": 3854.81,
+  "credits": 3854.81,
+  "transactions": [
+   {
+    "date": "2025-06-19",
+    "desc": "银联入账 某某 0003",
+    "currency": "CNY",
+    "amount": -121.49,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-06-20",
+    "desc": "跨行消费 财付通(银联云闪付)",
+    "currency": "CNY",
+    "amount": 97.27,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-03",
+    "desc": "财付通（云闪付） 肯德基",
+    "currency": "CNY",
+    "amount": 26.69,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2025-06-19",
+    "desc": "银联入账 某某 0003",
+    "currency": "CNY",
+    "amount": -3733.32,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "支付宝-青禾商户CG",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 9999.62
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "支付宝-青禾商户CG",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 9991.97
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "上海市 消费 青禾设计工作室JK",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 30000.0
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "上海市 消费 青禾设计工作室JK",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 30000.0
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "上海市 消费 青禾设计工作室JK",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 30000.0
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "上海市 消费 青禾设计工作室JK",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 30000.0
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "上海市 消费 青禾设计工作室JK",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 30000.0
+   },
+   {
+    "date": "2025-06-28",
+    "desc": "上海市 消费 青禾设计工作室JK",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 30000.0
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "支付宝-青禾商户CG:分期1/60",
+    "currency": "CNY",
+    "amount": 166.66,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 20.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "支付宝-青禾商户CG:分期1/60",
+    "currency": "CNY",
+    "amount": 166.53,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 19.98,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 商户FU:分",
+    "currency": "CNY",
+    "amount": 833.33,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 商户FU:分",
+    "currency": "CNY",
+    "amount": 833.33,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 商户FU:分",
+    "currency": "CNY",
+    "amount": 833.33,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 商户FU:分",
+    "currency": "CNY",
+    "amount": 833.33,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "上海市 消费 青禾商户CH:分",
+    "currency": "CNY",
+    "amount": 500.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "装修分期每期分期利息",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "金融保险"
+   }
+  ]
+ },
+ "chars": 4805
+}

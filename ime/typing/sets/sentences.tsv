@@ -1,0 +1,453 @@
+# Tatoeba 中文整句（make_public.py 生成；多音字人工核过）。四档字数各约四分之一；方案 all 是小鹤、全拼、自然码各打一遍。
+# 句子来自 Tatoeba（https://tatoeba.org，CC BY 2.0 FR），来源一列是句子编号；署名见 ime/DATA_LICENSE.md。
+# 编号	类别	方案	来源	前文	拼音	正确结果	也算对	说明
+s001	整句4-8	all	tatoeba:340479	-	wo ai fa guo de dian ying	我爱法国的电影		
+s002	整句4-8	all	tatoeba:9958283	-	ma li xiang yao zheng ju	玛丽想要证据		
+s003	整句4-8	all	tatoeba:9970177	-	ni xu yao geng you jin qu xin	你需要更有进取心		
+s004	整句4-8	all	tatoeba:765893	-	ta de yan jiang fei chang hao ting	她的言讲非常好听	他的言讲非常好听|它的言讲非常好听	
+s005	整句4-8	all	tatoeba:13943169	-	ren men xiang xin shen de cun zai	人们相信神的存在		
+s006	整句4-8	all	tatoeba:5091184	-	wo you yi ge she xiang	我有一个设想		
+s007	整句4-8	all	tatoeba:1869764	-	wo men zhi shi peng you	我们只是朋友		
+s008	整句4-8	all	tatoeba:7098856	-	wo cha dian jiu wang ji le	我差点就忘记了		
+s009	整句4-8	all	tatoeba:1445923	-	ta men mei you xin ma	它们没有心吗	他们没有心吗|她们没有心吗	
+s010	整句4-8	all	tatoeba:803795	-	ni bu neng yi xin er yong	你不能一心二用		
+s011	整句4-8	all	tatoeba:5581689	-	ma li gei tang mu li wu	玛丽给汤姆礼物		
+s012	整句4-8	all	tatoeba:2263964	-	wo xiang yao wu ge rou wan	我想要五个肉丸		
+s013	整句4-8	all	tatoeba:1140695	-	wo zai chi mian	我在吃面		
+s014	整句4-8	all	tatoeba:783037	-	ta cong mei qu guo fa guo	他从没去过法国	她从没去过法国|它从没去过法国	
+s015	整句4-8	all	tatoeba:382426	-	wo xi huan mao	我喜欢猫		
+s016	整句4-8	all	tatoeba:10693366	-	ma dao xia shi bo zi duan le	马倒下时脖子断了		
+s017	整句4-8	all	tatoeba:13071523	-	wo shao diao le yi qie	我烧掉了一切		
+s018	整句4-8	all	tatoeba:400997	-	wo cong yi kai shi jiu cuo le	我从一开始就错了		
+s019	整句4-8	all	tatoeba:4879274	-	you shen me hao xiao de	有什么好笑的		
+s020	整句4-8	all	tatoeba:1424156	-	bu zhi shi qian guan xi zhong da	不只是钱关系重大		
+s021	整句4-8	all	tatoeba:3289581	-	wo kai shi xiang qi tang mu	我开始想起汤姆		
+s022	整句4-8	all	tatoeba:628930	-	wo zheng zai xi zao	我正在洗澡		
+s023	整句4-8	all	tatoeba:9962881	-	ni shi ge qi guai de nv hai	你是个奇怪的女孩		
+s024	整句4-8	all	tatoeba:719711	-	wo you liang ben shu	我有两本书		
+s025	整句4-8	all	tatoeba:5842671	-	na hen xi shao	那很稀少		
+s026	整句4-8	all	tatoeba:13942581	-	zhi ren zhi mian bu zhi xin	知人知面不知心		
+s027	整句4-8	all	tatoeba:2031302	-	yi qie shun li	一切顺利		
+s028	整句4-8	all	tatoeba:9409614	-	bu hao yi si	不好意思		
+s029	整句4-8	all	tatoeba:8865138	-	na zhi mao hen kai xin	那只猫很开心		
+s030	整句4-8	all	tatoeba:463889	-	wo ning yuan jiao yi bei pi jiu	我宁愿叫一杯啤酒		
+s031	整句4-8	all	tatoeba:10966805	-	ni hui zuo shen me	你会做什么		
+s032	整句4-8	all	tatoeba:6075518	-	zhe hen chang jian	这很常见		
+s033	整句4-8	all	tatoeba:5780582	-	ta gen wo mei guan xi	它跟我没关系	他跟我没关系|她跟我没关系	
+s034	整句4-8	all	tatoeba:346820	-	wu jia er deng yu qi	五加二等于七		
+s035	整句4-8	all	tatoeba:13897265	-	wo shi ye le	我失业了		
+s036	整句4-8	all	tatoeba:345290	-	zhe jian shi yu wo wu guan	这件事与我无关		
+s037	整句4-8	all	tatoeba:811030	-	shui fu ze xiao shou bu men	谁负责销售部门		
+s038	整句4-8	all	tatoeba:347184	-	ta yin huan wei ai si wang	她因患胃癌死亡	他因患胃癌死亡|它因患胃癌死亡	
+s039	整句4-8	all	tatoeba:5630396	-	wo zai nu li zhao xin gong zuo	我在努力找新工作		
+s040	整句4-8	all	tatoeba:3378278	-	ta men zai zhe li	他们在这里	她们在这里|它们在这里	
+s041	整句4-8	all	tatoeba:8584891	-	tang mu shuo ta yuan yi bang mang	汤姆说他愿意帮忙	汤姆说她愿意帮忙|汤姆说它愿意帮忙	
+s042	整句4-8	all	tatoeba:4972684	-	wo men jing chang tao lun tian qi	我们经常讨论天气		
+s043	整句4-8	all	tatoeba:345864	-	ta hen you yin yue tian fen	他很有音乐天分	她很有音乐天分|它很有音乐天分	
+s044	整句4-8	all	tatoeba:9991993	-	ni zhun bei qu na li	你准备去哪里		
+s045	整句4-8	all	tatoeba:10537182	-	wo du cuo le	我读错了		
+s046	整句4-8	all	tatoeba:349278	-	ta men hu zeng li pin	他们互赠礼品	她们互赠礼品|它们互赠礼品	
+s047	整句4-8	all	tatoeba:2900388	-	wo zai chu fang li he shui	我在厨房里喝水		
+s048	整句4-8	all	tatoeba:787053	-	wo chu le gong shang	我出了工伤		
+s049	整句4-8	all	tatoeba:5978351	-	ni chang ge xiang tian shi	你唱歌像天使		
+s050	整句4-8	all	tatoeba:12378400	-	kuai zhong chang xiu xi le	快中场休息了		
+s051	整句4-8	all	tatoeba:5091208	-	wo bei fan si le	我被烦死了		
+s052	整句4-8	all	tatoeba:11837758	-	wo xue guo han yu	我学过汉语		
+s053	整句4-8	all	tatoeba:13957570	-	wo bu neng chi tai duo tang	我不能吃太多糖		
+s054	整句4-8	all	tatoeba:2029329	-	ta cong ma shang shuai le xia lai	他从马上摔了下来	她从马上摔了下来|它从马上摔了下来	
+s055	整句4-8	all	tatoeba:333508	-	jing du you hen duo suo da xue	京都有很多所大学		
+s056	整句4-8	all	tatoeba:5953322	-	ni ying gai zhao dao ta men	你应该找到他们	你应该找到她们|你应该找到它们	
+s057	整句4-8	all	tatoeba:501583	-	ta mei you zun shou nuo yan	他没有遵守诺言	她没有遵守诺言|它没有遵守诺言	
+s058	整句4-8	all	tatoeba:745825	-	ni bu xu yao hai xiu	你不需要害羞		
+s059	整句4-8	all	tatoeba:12422354	-	qing ba wo song dao jia men kou	请把我送到家门口		
+s060	整句4-8	all	tatoeba:10600450	-	wo shou bu liao le	我受不了了		
+s061	整句4-8	all	tatoeba:10734052	-	bu yao dian ji na ge lian jie	不要点击那个链接		
+s062	整句4-8	all	tatoeba:1590379	-	ni de yi fu tai piao liang le	你的衣服太漂亮了		
+s063	整句4-8	all	tatoeba:13880599	-	tang mu zai zhou yi chu ting le	汤姆在周一出庭了		
+s064	整句4-8	all	tatoeba:782363	-	jing du zhi de you lan	京都值得游览		
+s065	整句4-8	all	tatoeba:1284190	-	wo ba ba zao jiu le wo	我爸爸造就了我		
+s066	整句4-8	all	tatoeba:970192	-	wo tong yi ta de jian yi	我同意他的建议	我同意她的建议|我同意它的建议	
+s067	整句4-8	all	tatoeba:3102884	-	wo wan shang xing le san ci	我晚上醒了三次		
+s068	整句4-8	all	tatoeba:904803	-	yue xiang yue gao bu qing chu le	越想越搞不清楚了		
+s069	整句4-8	all	tatoeba:503219	-	wo xin li chong man zhe kuai le	我心里充满着快乐		
+s070	整句4-8	all	tatoeba:1550563	-	ren men fan dui guo wang	人们反对国王		
+s071	整句4-8	all	tatoeba:10511443	-	zai xiang bie de ban fa ba	再想别的办法吧		
+s072	整句4-8	all	tatoeba:5568438	-	wo yao yi tiao yu	我要一条鱼		
+s073	整句4-8	all	tatoeba:1888680	-	ta de shu mai de hen hao	她的书卖得很好	他的书卖得很好|它的书卖得很好	
+s074	整句4-8	all	tatoeba:5836098	-	ta qu gou wu le	她去购物了	他去购物了|它去购物了	
+s075	整句4-8	all	tatoeba:13872513	-	tian tian jiu zhi dao chi chi chi	天天就知道吃吃吃		
+s076	整句4-8	all	tatoeba:5581004	-	ni xing le mei	你醒了没		
+s077	整句4-8	all	tatoeba:10314311	-	da jia dou ai mai dang lao	大家都爱麦当劳		
+s078	整句4-8	all	tatoeba:13997749	-	shui dui shui cuo	谁对谁错		
+s079	整句4-8	all	tatoeba:1323753	-	fa guo wei yu xi ou	法国位于西欧		
+s080	整句4-8	all	tatoeba:9736484	-	yi bang deng yu shi liu ang si	一磅等于十六盎司		
+s081	整句4-8	all	tatoeba:9525898	-	tan pan zheng huan huan zhan kai zhe	谈判正缓缓展开着		
+s082	整句4-8	all	tatoeba:343366	-	ta shang le shou huo yuan de dang	他上了售货员的当	她上了售货员的当|它上了售货员的当	拼音人工改过
+s083	整句4-8	all	tatoeba:5554545	-	xian zai you piao	现在有票		
+s084	整句4-8	all	tatoeba:5911620	-	ni zuo shen me dou wu suo wei	你做什么都无所谓		
+s085	整句4-8	all	tatoeba:13839310	-	wo men hui zuo chuan guo he	我们会坐船过河		
+s086	整句4-8	all	tatoeba:13138820	-	neng li jie wo	能理解我		
+s087	整句4-8	all	tatoeba:788636	-	zhe yang xiang de ren hen shao	这样想的人很少		
+s088	整句4-8	all	tatoeba:3780479	-	ta jian yi wo qu xiao hui yi	她建议我取消会议	他建议我取消会议|它建议我取消会议	
+s089	整句4-8	all	tatoeba:1454468	-	di shui chuan shi	滴水穿石		
+s090	整句4-8	all	tatoeba:5091431	-	ni you bi yao liao jie	你有必要了解		
+s091	整句4-8	all	tatoeba:10058516	-	nin bu da wang qiu ma	您不打网球吗		
+s092	整句4-8	all	tatoeba:5550192	-	wo men xu yao ti jia	我们需要提价		
+s093	整句4-8	all	tatoeba:3154187	-	zhe pi ma bu shi bai se de	这匹马不是白色的		
+s094	整句4-8	all	tatoeba:1714564	-	wo men you liang zhi er duo	我们有两只耳朵		
+s095	整句4-8	all	tatoeba:848429	-	ta mei tian zao chen liu gou	他每天早晨溜狗	她每天早晨溜狗|它每天早晨溜狗	
+s096	整句4-8	all	tatoeba:4440131	-	ta shi ge jue jiang de ren	他是个倔强的人	她是个倔强的人|它是个倔强的人	
+s097	整句4-8	all	tatoeba:9956709	-	wo zi you le	我自由了		
+s098	整句4-8	all	tatoeba:8863144	-	ta gong zuo le	她工作了	他工作了|它工作了	
+s099	整句4-8	all	tatoeba:5097669	-	ni kan qi lai hen kun le	你看起来很困了		
+s100	整句4-8	all	tatoeba:1938556	-	bi sai yan qi le	比赛延期了		
+s101	整句4-8	all	tatoeba:4761402	-	ke shi tai gui le	可是太贵了		
+s102	整句4-8	all	tatoeba:13901001	-	ta jin tian gan jue zen me yang	她今天感觉怎么样	他今天感觉怎么样|它今天感觉怎么样	
+s103	整句4-8	all	tatoeba:4878999	-	zui jin zai gan xie shen me	最近在干些什么		
+s104	整句4-8	all	tatoeba:414527	-	yan jing shi xin ling de chuang hu	眼睛是心灵的窗户		
+s105	整句4-8	all	tatoeba:13922479	-	ni kai guo qiang ma	你开过枪吗		
+s106	整句4-8	all	tatoeba:13957562	-	wan dian zai shuo	晚点再说		
+s107	整句4-8	all	tatoeba:1670045	-	ye jie wo yong ba	也借我用吧		
+s108	整句4-8	all	tatoeba:8749669	-	jin wan neng kan dao man yue	今晚能看到满月		
+s109	整句4-8	all	tatoeba:6923168	-	wo yao xi zao	我要洗澡		
+s110	整句4-8	all	tatoeba:4844991	-	fang xia ni de qiang	放下你的枪		
+s111	整句4-8	all	tatoeba:782110	-	nin you shen me shi yao shuo ma	您有什么事要说吗		
+s112	整句4-8	all	tatoeba:13788183	-	ka fei he qiao ke li hen da	咖啡和巧克力很搭		
+s113	整句4-8	all	tatoeba:5094825	-	shi jian dao le	时间到了		
+s114	整句9-14	all	tatoeba:1891214	-	ta wu fei shi bie ren de gen pi chong	他无非是别人的跟屁虫	她无非是别人的跟屁虫|它无非是别人的跟屁虫	
+s115	整句9-14	all	tatoeba:10367140	-	wo bu xi huan he tai tian de yin liao	我不喜欢喝太甜的饮料		
+s116	整句9-14	all	tatoeba:346723	-	ni gai jie shu zhe yu chun de xing wei le	你该结束这愚蠢的行为了		
+s117	整句9-14	all	tatoeba:406314	-	ta dui ta de xing wei gan dao hou hui	他对他的行为感到后悔	他对她的行为感到后悔|他对它的行为感到后悔|她对他的行为感到后悔|她对她的行为感到后悔|她对它的行为感到后悔|它对他的行为感到后悔|它对她的行为感到后悔|它对它的行为感到后悔	
+s118	整句9-14	all	tatoeba:1102438	-	lao po huai yun mei le xing yu wo gai zen me ban	老婆怀孕没了性欲我该怎么办		
+s119	整句9-14	all	tatoeba:8800300	-	wo xiang xin ta de zhi xing neng li	我相信他的执行能力	我相信她的执行能力|我相信它的执行能力	
+s120	整句9-14	all	tatoeba:8795189	-	de guo jiang jin zhi gu zhu zai lian shu shang tou kui	德国将禁止雇主在脸书上偷窥		
+s121	整句9-14	all	tatoeba:2410985	-	wo bu neng yan shi wo de xin qing	我不能掩饰我的心情		
+s122	整句9-14	all	tatoeba:13973918	-	bu yao zai wo jiang hua de shi hou cha zui	不要在我讲话的时候插嘴		
+s123	整句9-14	all	tatoeba:8955190	-	xiao hai de ti wen yi ban bi da ren de yao gao	小孩的体温一般比大人的要高		
+s124	整句9-14	all	tatoeba:464813	-	wo men zai sen lin li zhi neng kan dao hen shao lu	我们在森林里只能看到很少鹿		
+s125	整句9-14	all	tatoeba:517544	-	wo ji ge yue mei jian guo ta le	我几个月没见过他了	我几个月没见过她了|我几个月没见过它了	
+s126	整句9-14	all	tatoeba:1133348	-	suan pan zai zhong shi ji yi zhi bei guang fan shi yong	算盘在中世纪一直被广泛使用		
+s127	整句9-14	all	tatoeba:2241879	-	tang mu si hu shi ge cheng shi de ren	汤姆似乎是个诚实的人		
+s128	整句9-14	all	tatoeba:10342305	-	tang mu jue ding le cheng wei chun su shi zhe	汤姆决定了成为纯素食者		
+s129	整句9-14	all	tatoeba:343307	-	ni men ban de nan sheng na ge chang ge zui hao	你们班的男生那个唱歌最好		
+s130	整句9-14	all	tatoeba:7779225	-	ta yi qian shi ge cheng shi de ren	他以前是个诚实的人	她以前是个诚实的人|它以前是个诚实的人	
+s131	整句9-14	all	tatoeba:7012162	-	ni zou de tai kuai wo gen bu shang	你走得太快我跟不上		
+s132	整句9-14	all	tatoeba:7781519	-	zuo tian you ge nian qing nv ren lai kan wo	昨天有个年轻女人来看我		
+s133	整句9-14	all	tatoeba:1517755	-	ta ju jue le wo men de yao qing	他拒绝了我们的邀请	她拒绝了我们的邀请|它拒绝了我们的邀请	
+s134	整句9-14	all	tatoeba:334756	-	ta yong jin ge zhong fang fa lai jian fei	她用尽各种方法来减肥	他用尽各种方法来减肥|它用尽各种方法来减肥	
+s135	整句9-14	all	tatoeba:8936338	-	ma li jue de tang mu yu dao le ma fan	玛丽觉得汤姆遇到了麻烦		
+s136	整句9-14	all	tatoeba:5631899	-	zhe dui wo lai shuo quan shi xin de	这对我来说全是新的		
+s137	整句9-14	all	tatoeba:13887416	-	tang mu mei you he ma li dui hua de ji hui	汤姆没有和玛丽对话的机会		
+s138	整句9-14	all	tatoeba:2055824	-	nin shi zai na er chu sheng de ne	您是在哪儿出生的呢		
+s139	整句9-14	all	tatoeba:512146	-	nin rang nin de hai zi he ka fei ma	您让您的孩子喝咖啡吗		
+s140	整句9-14	all	tatoeba:736579	-	xue hui bing dao yu shi wo de qi zhong yi ge meng xiang	学会冰岛语是我的其中一个梦想		
+s141	整句9-14	all	tatoeba:4764553	-	cha zi cong zhuo shang diao le xia lai	叉子从桌上掉了下来		
+s142	整句9-14	all	tatoeba:5663533	-	suo you ren dou zhun bei hao le ma	所有人都准备好了吗		
+s143	整句9-14	all	tatoeba:5794143	-	wo neng ting jian niao zai chuang wai ge chang	我能听见鸟在窗外歌唱		
+s144	整句9-14	all	tatoeba:4455673	-	wo xiang zai ci hui dao wo de tong nian	我想再次回到我的童年		
+s145	整句9-14	all	tatoeba:13878981	-	ta tou fa shang bang le yi tiao si dai	她头发上绑了一条丝带	他头发上绑了一条丝带|它头发上绑了一条丝带	
+s146	整句9-14	all	tatoeba:2409686	-	ta yu ta de tuan ti zou san le	他与他的团体走散了	他与她的团体走散了|他与它的团体走散了|她与他的团体走散了|她与她的团体走散了|她与它的团体走散了|它与他的团体走散了|它与她的团体走散了|它与它的团体走散了	
+s147	整句9-14	all	tatoeba:2029298	-	wo bu zhi dao ta xiang bu xiang he wo yi qi qu	我不知道她想不想和我一起去	我不知道他想不想和我一起去|我不知道它想不想和我一起去	
+s148	整句9-14	all	tatoeba:8753042	-	wo jue de wo men dei diao di jia ge	我觉得我们得调低价格		拼音人工改过
+s149	整句9-14	all	tatoeba:513364	-	yao zuo guai shi bi xu you liang ge ren cai xing	要做怪事必须有两个人才行		
+s150	整句9-14	all	tatoeba:1990239	-	zhe ge xiao xi rang wo gan dao bu an	这个消息让我感到不安		
+s151	整句9-14	all	tatoeba:1944853	-	tang mu gei ma li mai le jian li wu	汤姆给玛丽买了件礼物		
+s152	整句9-14	all	tatoeba:8511060	-	wo ke yi qing er yi ju de peng dao wo de jiao zhi	我可以轻而易举地碰到我的脚趾		拼音人工改过
+s153	整句9-14	all	tatoeba:1472070	-	zhong yao de shi wo men yao nu li	重要的是我们要努力		
+s154	整句9-14	all	tatoeba:4759971	-	shen ping deng zao ren er ren xin ge yi	神平等造人而人心各异		
+s155	整句9-14	all	tatoeba:13881558	-	ni bu ying gai zai shui qian chi dong xi	你不应该在睡前吃东西		
+s156	整句9-14	all	tatoeba:792843	-	ni men gai yang cheng shi yong zi dian de xi guan	你们该养成使用字典的习惯		
+s157	整句9-14	all	tatoeba:8656919	-	hui lai de lu shang mai dian niu nai	回来的路上买点牛奶		
+s158	整句9-14	all	tatoeba:345924	-	ri ben shi ge fu you de guo jia	日本是个富有的国家		
+s159	整句9-14	all	tatoeba:1948453	-	ta yao gong yang ta de ma ma he mei mei	他要供养他的妈妈和妹妹	他要供养她的妈妈和妹妹|他要供养它的妈妈和妹妹|她要供养他的妈妈和妹妹|她要供养她的妈妈和妹妹|她要供养它的妈妈和妹妹|它要供养他的妈妈和妹妹|它要供养她的妈妈和妹妹|它要供养它的妈妈和妹妹	
+s160	整句9-14	all	tatoeba:859108	-	ta shi ge guo ji yin hang de fan yi	他是个国际银行的翻译	她是个国际银行的翻译|它是个国际银行的翻译	
+s161	整句9-14	all	tatoeba:2200447	-	ta men zai can ting li kan cai dan	他们在餐厅里看菜单	她们在餐厅里看菜单|它们在餐厅里看菜单	
+s162	整句9-14	all	tatoeba:1501721	-	wo wu fa rong ren bie ren da rao wo de gong zuo	我无法容忍别人打扰我的工作		
+s163	整句9-14	all	tatoeba:5995694	-	ta de xie zi shi ka fei se de	他的鞋子是咖啡色的	她的鞋子是咖啡色的|它的鞋子是咖啡色的	
+s164	整句9-14	all	tatoeba:765138	-	zhe zhong xin xing de cheng shi sheng huo you shen me te dian	这种新型的城市生活有什么特点		
+s165	整句9-14	all	tatoeba:390886	-	mei ren xiang xin ta shi wu zui de	没人相信他是无罪的	没人相信她是无罪的|没人相信它是无罪的	
+s166	整句9-14	all	tatoeba:3338908	-	zhong li jiang yi qie dai xia di qiu biao mian	重力将一切带下地球表面		
+s167	整句9-14	all	tatoeba:510690	-	ta dui sheng wu xue bu tai gan xing qu	他对生物学不太感兴趣	她对生物学不太感兴趣|它对生物学不太感兴趣	
+s168	整句9-14	all	tatoeba:401120	-	wo bei ta de yong qi xia dao le	我被他的勇气吓到了	我被她的勇气吓到了|我被它的勇气吓到了	
+s169	整句9-14	all	tatoeba:336894	-	wo cheng ren zhe ke neng bu shi zui hao de fang fa	我承认这可能不是最好的方法		
+s170	整句9-14	all	tatoeba:2317106	-	na ge nv hai hai bu hui qi che	那个女孩还不会骑车		
+s171	整句9-14	all	tatoeba:441493	-	ta mao zhe sheng ming wei xian jiu le na tiao gou	他冒着生命危险救了那条狗	她冒着生命危险救了那条狗|它冒着生命危险救了那条狗	
+s172	整句9-14	all	tatoeba:336185	-	ri ben you xu duo bie ju yi ge de te se	日本有许多别具一格的特色		
+s173	整句9-14	all	tatoeba:9962473	-	xia wu ni ba fang jian shou shi gan jing	下午你把房间收拾干净		
+s174	整句9-14	all	tatoeba:334228	-	wo ba ba nian qing de shi hou yi ding hen ying jun	我爸爸年轻的时候一定很英俊		
+s175	整句9-14	all	tatoeba:335129	-	dian nao shi ge fu za de ji qi	电脑是个复杂的机器		
+s176	整句9-14	all	tatoeba:893027	-	wo xi wang zai pa yi ci shang fu shi shan	我希望再爬一次上富士山		
+s177	整句9-14	all	tatoeba:8686695	-	ta cang dao yi ge da shi tou hou mian le	他藏到一个大石头后面了	她藏到一个大石头后面了|它藏到一个大石头后面了	
+s178	整句9-14	all	tatoeba:9507006	-	wo xu yao xiu li wo de zi xing che	我需要修理我的自行车		
+s179	整句9-14	all	tatoeba:336009	-	da ting yong ri ben hua zuo zhuang shi	大厅用日本画做装饰		
+s180	整句9-14	all	tatoeba:332676	-	ta de zheng quan bi ding hui beng kui	他的政权必定会崩溃	她的政权必定会崩溃|它的政权必定会崩溃	
+s181	整句9-14	all	tatoeba:10273861	-	yin wei da wu suo yi kan bu qing dao lu	因为大雾所以看不清道路		
+s182	整句9-14	all	tatoeba:1456457	-	tian kong bian de yue lai yue an le	天空变得越来越暗了		
+s183	整句9-14	all	tatoeba:1446791	-	wo kan shu de shi hou shui zhao le	我看书的时候睡着了		
+s184	整句9-14	all	tatoeba:1888781	-	wei yuan hui diao cha le shi gu de yuan yin	委员会调查了事故的原因		拼音人工改过
+s185	整句9-14	all	tatoeba:13972846	-	zhe tao yi fu ji shi mai ban jia ye jue de gui	这套衣服即使卖半价也觉得贵		
+s186	整句9-14	all	tatoeba:3859480	-	dian ying yuan li dian che zhan jin ma	电影院离电车站近吗		
+s187	整句9-14	all	tatoeba:2298359	-	mao zai deng zi shang hai shi deng zi xia	猫在凳子上还是凳子下		
+s188	整句9-14	all	tatoeba:1577185	-	ta men shou dao le re qing de huan ying	他们受到了热情的欢迎	她们受到了热情的欢迎|它们受到了热情的欢迎	
+s189	整句9-14	all	tatoeba:1417547	-	wo dui zhe xie gu shi hen gan xing qu	我对这些故事很感兴趣		
+s190	整句9-14	all	tatoeba:426402	-	wo neng jie yong yi xia ni de xiang pi ma	我能借用一下你的橡皮吗		
+s191	整句9-14	all	tatoeba:336936	-	chuan he huo che na ge pao de kuai	船和火车哪个跑得快		
+s192	整句9-14	all	tatoeba:1446972	-	zhe shi fa sheng zai hen duo nian yi qian	这事发生在很多年以前		
+s193	整句9-14	all	tatoeba:9989940	-	wo bing mei you yi wu bang zhu ni	我并没有义务帮助你		
+s194	整句9-14	all	tatoeba:3660673	-	hei ban de ju zi bei mo diao le	黑板的句子被抹掉了		
+s195	整句9-14	all	tatoeba:12422361	-	nan fang he bei fang de cha yi hen da	南方和北方的差异很大		
+s196	整句9-14	all	tatoeba:765129	-	zuo tian wo zhi shi bu xiang qu gong zuo	昨天我只是不想去工作		
+s197	整句9-14	all	tatoeba:7781501	-	cong wang shang tui xia lai qu xi ge zao ba	从网上退下来去洗个澡吧		
+s198	整句9-14	all	tatoeba:12615488	-	la ji zhen de kai shi cheng dui le	垃圾真的开始成堆了		
+s199	整句9-14	all	tatoeba:3377889	-	zhe xie ren qi zhong na yi ge shi ni de peng you	这些人其中哪一个是你的朋友		
+s200	整句9-14	all	tatoeba:784511	-	he zui de jia shi yuan dui che huo you ze ren	喝醉的驾驶员对车祸有责任		
+s201	整句9-14	all	tatoeba:845105	-	zhe shi wo zui xi huan de xiang mu	这是我最喜欢的项目		
+s202	整句9-14	all	tatoeba:3702750	-	ni jin tian chuan de fei chang piao liang a	你今天穿得非常漂亮啊		
+s203	整句9-14	all	tatoeba:3487188	-	nan hai ba ta de ming zi ke zai shu shang	男孩把他的名字刻在树上	男孩把她的名字刻在树上|男孩把它的名字刻在树上	
+s204	整句9-14	all	tatoeba:2453161	-	wo bu zhi dao ta lai zhe li de que qie shi jian	我不知道他来这里的确切时间	我不知道她来这里的确切时间|我不知道它来这里的确切时间	拼音人工改过
+s205	整句9-14	all	tatoeba:2032199	-	ta li yong zhe ge ji hui ti gao ying yu shui ping	他利用这个机会提高英语水平	她利用这个机会提高英语水平|它利用这个机会提高英语水平	
+s206	整句9-14	all	tatoeba:501566	-	duo kui ni wo wei kou dou mei le	多亏你我胃口都没了		
+s207	整句9-14	all	tatoeba:2819988	-	wo men suo you ren dou zhu fu ni	我们所有人都祝福你		
+s208	整句9-14	all	tatoeba:1183309	-	ni zen me hui ren shi na wei xian sheng	你怎么会认识那位先生		
+s209	整句9-14	all	tatoeba:347206	-	gei ni jiao dai shang yin jiao liao ba	给你脚戴上银脚镣吧		
+s210	整句9-14	all	tatoeba:750173	-	wo ji bu de zui hou kan de shen me	我记不得最后看的什么		
+s211	整句9-14	all	tatoeba:9989899	-	shu jia shang fang zhe hen duo zi dian	书架上放着很多字典		
+s212	整句9-14	all	tatoeba:2393073	-	yi ge ren wu fa ban dong gang qin	一个人无法搬动钢琴		
+s213	整句9-14	all	tatoeba:4440206	-	ta de che zi guang tian hua ri bei tou zou le	他的车子光天化日被偷走了	她的车子光天化日被偷走了|它的车子光天化日被偷走了	
+s214	整句9-14	all	tatoeba:847889	-	ta ba cai chan liu gei le ta de er zi	他把财产留给了他的儿子	他把财产留给了她的儿子|他把财产留给了它的儿子|她把财产留给了他的儿子|她把财产留给了她的儿子|她把财产留给了它的儿子|它把财产留给了他的儿子|它把财产留给了她的儿子|它把财产留给了它的儿子	
+s215	整句9-14	all	tatoeba:2029284	-	mu zhi fang wu hen rong yi zhao huo	木质房屋很容易着火		
+s216	整句9-14	all	tatoeba:2040496	-	xing qi tian ta hui yi ge ren lai	星期天他会一个人来	星期天她会一个人来|星期天它会一个人来	
+s217	整句9-14	all	tatoeba:623216	-	ying wen zi mu zhong you ji ge zi mu	英文字母中有几个字母		
+s218	整句9-14	all	tatoeba:8749668	-	zai zhe li shao wei xiu xi yi xia ba	在这里稍微休息一下吧		
+s219	整句9-14	all	tatoeba:657616	-	ta zai jin wan de yan hui zhi qian ying gai huan yi fu	她在今晚的宴会之前应该换衣服	他在今晚的宴会之前应该换衣服|它在今晚的宴会之前应该换衣服	
+s220	整句9-14	all	tatoeba:3467920	-	you ta zai shen bian wo gan jue hen zi zai	有他在身边我感觉很自在	有她在身边我感觉很自在|有它在身边我感觉很自在	
+s221	整句9-14	all	tatoeba:408471	-	wo mei tian dou cong na zuo jiao tang qian jing guo	我每天都从那座教堂前经过		
+s222	整句9-14	all	tatoeba:472385	-	ni zai dong jing ru he wei chi sheng ji	你在东京如何维持生计		
+s223	整句9-14	all	tatoeba:787086	-	mei gui xiang shui de wei dao chong man le fang jian	玫瑰香水的味道充满了房间		
+s224	整句9-14	all	tatoeba:1672012	-	ta ba tou zhen zai mu qin de jian bang shang	她把头枕在母亲的肩膀上	他把头枕在母亲的肩膀上|它把头枕在母亲的肩膀上	
+s225	整句9-14	all	tatoeba:5574489	-	wo san tian yi lai mei chi yi dian dong xi	我三天以来没吃一点东西		
+s226	整句9-14	all	tatoeba:13880562	-	wo de xin xie zi bing bu shi hen he jiao	我的新鞋子并不是很合脚		
+s227	整句15-22	all	tatoeba:2482645	-	wei shen me ni bu zai zhe li deng dao wo zuo wan wei zhi	为什么你不在这里等到我做完为止		
+s228	整句15-22	all	tatoeba:345997	-	wo bi xu nu li gong zuo yi zhui hui shi qu de shi jian	我必须努力工作以追回失去的时间		
+s229	整句15-22	all	tatoeba:2482699	-	ta dui zhe xiang gong zuo you zhe duo nian de gong zuo jing yan	她对这项工作有着多年的工作经验	他对这项工作有着多年的工作经验|它对这项工作有着多年的工作经验	
+s230	整句15-22	all	tatoeba:347067	-	na ge nv hai hai xiang xin you sheng dan lao ren zhe zhong shi	那个女孩还相信有圣诞老人这种事		
+s231	整句15-22	all	tatoeba:9958304	-	lao ban yin wei ta mei zai jie zhi qian wan cheng ren wu ba ta jiao guo qu le	老板因为他没在截止前完成任务把他叫过去了	老板因为他没在截止前完成任务把她叫过去了|老板因为他没在截止前完成任务把它叫过去了|老板因为她没在截止前完成任务把他叫过去了|老板因为她没在截止前完成任务把她叫过去了|老板因为她没在截止前完成任务把它叫过去了|老板因为它没在截止前完成任务把他叫过去了|老板因为它没在截止前完成任务把她叫过去了|老板因为它没在截止前完成任务把它叫过去了	
+s232	整句15-22	all	tatoeba:8591276	-	you zhi xiao niao la le pao shi zai wo a yi de che shang	有只小鸟拉了泡屎在我阿姨的车上		
+s233	整句15-22	all	tatoeba:2254075	-	ren men zai jiao tang men kou de yi ge lan zi li fa xian le yi ge xin sheng er	人们在教堂门口的一个篮子里发现了一个新生儿		
+s234	整句15-22	all	tatoeba:469428	-	wo men dui guan cha bu tong di qu de feng su gan xing qu	我们对观察不同地区的风俗感兴趣		
+s235	整句15-22	all	tatoeba:12574941	-	ta de hui da an han zhe dui wo men gong zuo de pi ping	他的回答暗含着对我们工作的批评	她的回答暗含着对我们工作的批评|它的回答暗含着对我们工作的批评	
+s236	整句15-22	all	tatoeba:5091179	-	fang jian li de suo you ren dou tong shi kan le kan zi ji de shou biao	房间里的所有人都同时看了看自己的手表		
+s237	整句15-22	all	tatoeba:918503	-	wo hen hao qi na ge jian zhu wu shi shen me shi hou jian zao de	我很好奇那个建筑物是什么时候建造的		
+s238	整句15-22	all	tatoeba:8143519	-	zhe jia shang dian ke yi ti gong suo you wo men xu yao de dong xi	这家商店可以提供所有我们需要的东西		
+s239	整句15-22	all	tatoeba:2440672	-	ma li yi jing jue cha dao ao li wei ya you yi ge mi mi de nv peng you	玛丽已经觉察到奥利维亚有一个秘密的女朋友		
+s240	整句15-22	all	tatoeba:847743	-	xin tiao yue ke neng zai jie xia lai de liang san zhou nei tan tuo	新条约可能在接下来的两三周内谈妥		
+s241	整句15-22	all	tatoeba:8725771	-	zai mei guo bu guan qu na ge cheng zhen dou hui you tu shu guan	在美国不管去哪个城镇都会有图书馆		拼音人工改过
+s242	整句15-22	all	tatoeba:334330	-	zhi you neng ti chu xin wen ti de hui da cai shi you yong de hui da	只有能提出新问题的回答才是有用的回答		
+s243	整句15-22	all	tatoeba:835590	-	zhe shi wo zui hou yi ci rang ni wei wo zuo dian shi le	这是我最后一次让你为我做点事了		
+s244	整句15-22	all	tatoeba:9962459	-	tang mu bu hui gao su ma li ta zuo na jian shi de zhen shi yuan yin	汤姆不会告诉玛丽他做那件事的真实原因	汤姆不会告诉玛丽她做那件事的真实原因|汤姆不会告诉玛丽它做那件事的真实原因	
+s245	整句15-22	all	tatoeba:9961312	-	tang mu di yi ci shang dian shi hou jiu guang shou qing shao nian de huan ying	汤姆第一次上电视后就广受青少年的欢迎		
+s246	整句15-22	all	tatoeba:1816198	-	wo ge ge yi jing zai ying ge lan sheng huo san shi duo nian le	我哥哥已经在英格兰生活三十多年了		
+s247	整句15-22	all	tatoeba:5670776	-	tang mu qi guai wei shen me ta de fang zi li you zhi gou	汤姆奇怪为什么他的房子里有只狗	汤姆奇怪为什么她的房子里有只狗|汤姆奇怪为什么它的房子里有只狗	
+s248	整句15-22	all	tatoeba:10021156	-	sa mi yao qiu zhe suo fang zi shi ta yi chan zhong de yi bu fen	萨米要求这所房子是他遗产中的一部分	萨米要求这所房子是她遗产中的一部分|萨米要求这所房子是它遗产中的一部分	
+s249	整句15-22	all	tatoeba:2516542	-	zhe shi yi jia zhuan men wei xue sheng ti gong fu wu de shang dian	这是一家专门为学生提供服务的商店		
+s250	整句15-22	all	tatoeba:1865100	-	zhen xi wang ke xue jia men neng zao dian zhao dao ai zi bing de zhi liao fang fa	真希望科学家们能早点找到艾滋病的治疗方法		
+s251	整句15-22	all	tatoeba:503317	-	da xiang shi mu qian lu di shang huo zhe de zui da de dong wu	大象是目前陆地上活着的最大的动物		
+s252	整句15-22	all	tatoeba:353650	-	gong ren men bao yuan ta men de gong zuo shi jian bei yan chang le	工人们抱怨他们的工作时间被延长了	工人们抱怨她们的工作时间被延长了|工人们抱怨它们的工作时间被延长了	
+s253	整句15-22	all	tatoeba:353508	-	fen bian yi ge ren shi hao ren hai shi huai ren bu neng jin ping wai biao	分辨一个人是好人还是坏人不能仅凭外表		
+s254	整句15-22	all	tatoeba:421132	-	shang hai cheng li zhi de qu wan de di fang shi zai tai duo	上海城里值得去玩的地方实在太多		
+s255	整句15-22	all	tatoeba:13947425	-	li yong sheng zai gong zuo jie shu hou ou er hui chou gen yan	李勇胜在工作结束后偶尔会抽根烟		
+s256	整句15-22	all	tatoeba:13104188	-	xin sheng xiao niu gen bu shang tao li mei zhou hu de niu qun	新生小牛跟不上逃离美洲虎的牛群		
+s257	整句15-22	all	tatoeba:334188	-	ta xi huan wang qiu bing cheng wei le yi ge wang qiu jiao lian	她喜欢网球并成为了一个网球教练	他喜欢网球并成为了一个网球教练|它喜欢网球并成为了一个网球教练	
+s258	整句15-22	all	tatoeba:1944819	-	dang wo fa xian wo mei tong guo ce yan shi wo shi zai shi tai ju sang le	当我发现我没通过测验时我实在是太沮丧了		
+s259	整句15-22	all	tatoeba:344979	-	wo xiang ni jiang yan guang fang de geng chang yuan yi dian jiu hui bu yi yang le	我想你将眼光放得更长远一点就会不一样了		
+s260	整句15-22	all	tatoeba:2393436	-	jiang jin quan bu dou hua guang zai gou wu he lv xing shang le	奖金全部都花光在购物和旅行上了		
+s261	整句15-22	all	tatoeba:8777610	-	wo bu jie yi ni zai wo hui dao jia zhi qian xian qu shui jiao	我不介意你在我回到家之前先去睡觉		
+s262	整句15-22	all	tatoeba:10085659	-	tong yi ge han yi ke yi yong hen duo bu tong fang shi xie de ju zi lai biao shi	同一个含义可以用很多不同方式写的句子来表示		
+s263	整句15-22	all	tatoeba:1719651	-	shi zhe yong ji ji de tai du qu mian dui ren he shi qing	试着用积极的态度去面对任何事情		
+s264	整句15-22	all	tatoeba:6828231	-	ni dao di wei shen me ba ni xin jian de fang zi mai le	你到底为什么把你新建的房子卖了		
+s265	整句15-22	all	tatoeba:8589251	-	ni hai ji de wo men di yi ci jian mian shi zai na li ma	你还记得我们第一次见面是在哪里吗		
+s266	整句15-22	all	tatoeba:1513430	-	shou gong sha shi zhong guo gu dai yong lai yan zheng nv ren zhen cao de fang fa	守宫砂是中国古代用来验证女人贞操的方法		
+s267	整句15-22	all	tatoeba:332763	-	quan ti xiao shou ren yuan tong xiao da dan de gong zuo le yi zhou	全体销售人员通宵达旦地工作了一周		拼音人工改过
+s268	整句15-22	all	tatoeba:346775	-	bo wu guan de can guan zhe zhong you shao shu shi wai guo ren	博物馆的参观者中有少数是外国人		
+s269	整句15-22	all	tatoeba:4764653	-	zi cong wo kai shi xue han yu yi lai yi jing you liang nian le	自从我开始学汉语以来已经有两年了		
+s270	整句15-22	all	tatoeba:8739383	-	na ge sai pao yun dong yuan yue guo le di mian shang de dong	那个赛跑运动员跃过了地面上的洞		
+s271	整句15-22	all	tatoeba:13893572	-	ni wu fa che zhe zi ji de jiao ba zi ji lin qi lai	你无法扯着自己的脚把自己拎起来		
+s272	整句15-22	all	tatoeba:1323472	-	tian qi yu bao shi yi guo qu de shu ju wei ji chu shi xian de	天气预报是以过去的数据为基础实现的		
+s273	整句15-22	all	tatoeba:1317007	-	da duo shu ren ren wei ji suan ji yong yuan bu hui you si kao de neng li	大多数人认为计算机永远不会有思考的能力		
+s274	整句15-22	all	tatoeba:2431715	-	mei tian dou zhe yang de chi sheng yu pian zhen shi tai ni wai le	每天都这样地吃生鱼片真是太腻歪了		拼音人工改过
+s275	整句15-22	all	tatoeba:1605888	-	zhi de qing xing de shi ta shuang qin xing qing fei chang wen he	值得庆幸的是他双亲性情非常温和	值得庆幸的是她双亲性情非常温和|值得庆幸的是它双亲性情非常温和	
+s276	整句15-22	all	tatoeba:444598	-	lv se de tan zi he zhe tiao lan se de lian zi bu pei	绿色的毯子和这条蓝色的帘子不配		
+s277	整句15-22	all	tatoeba:817287	-	ta dui yi ge sheng bing de nan ren shuo zhe zhong shi zhen shi mei liang xin	他对一个生病的男人说这种事真是没良心	她对一个生病的男人说这种事真是没良心|它对一个生病的男人说这种事真是没良心	
+s278	整句15-22	all	tatoeba:334703	-	gei ni jie shi zhe wei shen me xing bu tong yao hua hen duo shi jian	给你解释这为什么行不通要花很多时间		
+s279	整句15-22	all	tatoeba:3341515	-	yue a fu xing dong shi yi se lie du li zhan zheng zhong de yi ci zuo zhan xing dong	约阿夫行动是以色列独立战争中的一次作战行动		
+s280	整句15-22	all	tatoeba:344804	-	ni zhi dao di yi ge zheng fu zhu mu lang ma feng de shi shui ma	你知道第一个征服珠穆朗玛峰的是谁吗		
+s281	整句15-22	all	tatoeba:616199	-	ni ren wei ta shi zi ji du li wan cheng zhe fen gong de ma	你认为他是自己独立完成这份工的吗	你认为她是自己独立完成这份工的吗|你认为它是自己独立完成这份工的吗	
+s282	整句15-22	all	tatoeba:14016058	-	wo men yi jia ren de shen fen zheng dou fang zai na ge qian bao li	我们一家人的身份证都放在那个钱包里		
+s283	整句15-22	all	tatoeba:786035	-	qing bu yao wang ji ji xin qian yao zai shang mian tie you piao	请不要忘记寄信前要在上面贴邮票		
+s284	整句15-22	all	tatoeba:758876	-	wo de sheng huo sui zhe shi jian de tui yi er bian de yue lai yue zao gao	我的生活随着时间的推移而变得越来越糟糕		
+s285	整句15-22	all	tatoeba:2394468	-	pei yang zheng zhi su yang shi xu yao xia gong fu qu zuo de	培养政治素养是需要下工夫去做的		
+s286	整句15-22	all	tatoeba:13913368	-	fang zai wai tou de ji ge kong zhi xiang bei ren jian zou le	放在外头的几个空纸箱被人捡走了		
+s287	整句15-22	all	tatoeba:9987049	-	shang hai hui wei ren men ju ban shang hai hua lang song bi sai	上海会为人们举办上海话朗诵比赛		
+s288	整句15-22	all	tatoeba:421116	-	hai you jian shi jiu shi ma shang dao yin hang li qu qu xie qian	还有件事就是马上到银行里去取些钱		
+s289	整句15-22	all	tatoeba:3130807	-	ta jia men ting li bai de xie san tiao wu gong ye chuan bu wan	她家门厅里摆的鞋三条蜈蚣也穿不完	他家门厅里摆的鞋三条蜈蚣也穿不完|它家门厅里摆的鞋三条蜈蚣也穿不完	
+s290	整句15-22	all	tatoeba:8550974	-	ni pi zhun si ji ba che kai hui jia de shi shi zhen de ma	你批准司机把车开回家的事是真的吗		
+s291	整句15-22	all	tatoeba:334737	-	wei yi bi wu lun shen me zi yuan dou zhen gui de shi tu di	唯一比无论什么资源都珍贵的是土地		
+s292	整句15-22	all	tatoeba:9780130	-	zen me gao su gong lu hai shi xian su yi bai er shi gong li	怎么高速公路还是限速一百二十公里		
+s293	整句15-22	all	tatoeba:796800	-	zuo tian ni fa xian wo dan du gen ta zai yi kuai er ying gai gan dao hen jing ya ba	昨天你发现我单独跟她在一块儿应该感到很惊讶吧	昨天你发现我单独跟他在一块儿应该感到很惊讶吧|昨天你发现我单独跟它在一块儿应该感到很惊讶吧	
+s294	整句15-22	all	tatoeba:465942	-	ta de yong gong dui wo men suo you ren shi yi ge hao de bang yang	她的用功对我们所有人是一个好的榜样	他的用功对我们所有人是一个好的榜样|它的用功对我们所有人是一个好的榜样	
+s295	整句15-22	all	tatoeba:1394796	-	ta men zhong yu zai man chang de tao lun zhi hou de chu le yi ge ji hua	他们终于在漫长的讨论之后得出了一个计划	她们终于在漫长的讨论之后得出了一个计划|它们终于在漫长的讨论之后得出了一个计划	
+s296	整句15-22	all	tatoeba:472812	-	zhe ge shi yan shi shi wo men mei tian gong zuo de di fang	这个实验室是我们每天工作的地方		
+s297	整句15-22	all	tatoeba:9963255	-	ni ceng jing yong de yu he na ke xiao tao shu da guo zhao hu ma	你曾经用德语和那棵小桃树打过招呼吗		
+s298	整句15-22	all	tatoeba:9963251	-	mian fen shi na xie ni shi zhong ying gai chu bei zai chu fang li de chan pin zhi yi	面粉是那些你始终应该储备在厨房里的产品之一		
+s299	整句15-22	all	tatoeba:3544980	-	jing ji de zeng zhang dai lai le qi ta de she hui wen ti	经济的增长带来了其他的社会问题	经济的增长带来了其它的社会问题	
+s300	整句15-22	all	tatoeba:2241819	-	wo xi huan ta yin wo de xiao hua er huan xiao de yang zi	我喜欢她因我的笑话而欢笑的样子	我喜欢他因我的笑话而欢笑的样子|我喜欢它因我的笑话而欢笑的样子	
+s301	整句15-22	all	tatoeba:2915529	-	ming nian yu suan de ji suan shi ji yu jin nian de cheng ben de	明年预算的计算是基于今年的成本的		
+s302	整句15-22	all	tatoeba:8700787	-	ta fei chang dan you zi ji hui zai yi yuan du guo sheng dan jie	他非常担忧自己会在医院度过圣诞节	她非常担忧自己会在医院度过圣诞节|它非常担忧自己会在医院度过圣诞节	
+s303	整句15-22	all	tatoeba:2307213	-	na me shou xian wo men ying gai zhao kai yi ci jia ting hui yi	那么首先我们应该召开一次家庭会议		
+s304	整句15-22	all	tatoeba:502782	-	ke xi wo men bu neng xiang mai tu dou yi yang mai qi ji	可惜我们不能像买土豆一样买奇迹		
+s305	整句15-22	all	tatoeba:353866	-	ta de gong zuo shi bao hu hai zi men an quan guo ma lu	她的工作是保护孩子们安全过马路	他的工作是保护孩子们安全过马路|它的工作是保护孩子们安全过马路	
+s306	整句15-22	all	tatoeba:784028	-	jie hun bu shi shen me shi nian qing ren gan xing qu de dong xi	结婚不是什么使年轻人感兴趣的东西		
+s307	整句15-22	all	tatoeba:10201155	-	mo zhi yong zuo ran liao shi hui chan sheng you qu de tu an	墨汁用作染料时会产生有趣的图案		
+s308	整句15-22	all	tatoeba:2037236	-	yi ge tu shi er fen tu dang qie jin dang ta mei you qi quan	一个图是二分图当且仅当它没有奇圈	一个图是二分图当且仅当他没有奇圈|一个图是二分图当且仅当她没有奇圈	
+s309	整句15-22	all	tatoeba:9953251	-	zhi dao hui yi jie shu zhi qian dou mei ren zhu yi dao ta bu zai	直到会议结束之前都没人注意到她不在	直到会议结束之前都没人注意到他不在|直到会议结束之前都没人注意到它不在	
+s310	整句15-22	all	tatoeba:1314166	-	ni hui xu yao yi ge te shu de gong ju lai zuo zhe jian shi	你会需要一个特殊的工具来做这件事		
+s311	整句15-22	all	tatoeba:11235950	-	yao shuo shu ya de hua wo ye jiu shi da da wei qi le	要说舒压的话我也就是打打围棋了		
+s312	整句15-22	all	tatoeba:686920	-	wo xiao de shi hou jing chang gen wo fu qin yi qi qu diao yu de	我小的时候经常跟我父亲一起去钓鱼的		
+s313	整句15-22	all	tatoeba:766023	-	bu tong de di fang ke yi zai tong yi shi jie you shi fen bu tong de wen du	不同的地方可以在同一时节有十分不同的温度		
+s314	整句15-22	all	tatoeba:2367629	-	wo de nao hai li bu ting de fan teng zhe zhe ge wen ti	我的脑海里不停地翻腾着这个问题		拼音人工改过
+s315	整句15-22	all	tatoeba:1408090	-	zhe ge shou hai zhe bei zou le yi dun ran hou bei fang ren bu guan	这个受害者被揍了一顿然后被放任不管		
+s316	整句15-22	all	tatoeba:811071	-	wo de ge xing hai you hen duo fang mian shi ni bu liao jie de	我的个性还有很多方面是你不了解的		
+s317	整句15-22	all	tatoeba:1516182	-	ni zuo na fen jian zhi gong zuo zui duo neng zhuan dao ba wan ri yuan	你做那份兼职工作最多能赚到八万日元		
+s318	整句15-22	all	tatoeba:10201114	-	hai li ke neng bei ren wei shi di qiu shang zui mang lu de bu ru dong wu	海狸可能被认为是地球上最忙碌的哺乳动物		
+s319	整句15-22	all	tatoeba:13907721	-	zhuan wan shi qing da zhuan xiang deng lai ti xing qi ta si ji	转弯时请打转向灯来提醒其他司机	转弯时请打转向灯来提醒其它司机	
+s320	整句15-22	all	tatoeba:3044018	-	wo dui zuo tian wan shang fa sheng de shi qing gan dao fei chang de bao qian	我对昨天晚上发生的事情感到非常的抱歉		
+s321	整句15-22	all	tatoeba:13891969	-	zhe jia xiao mai pu bi ta ge bi de chao shi zhuan de duo	这家小卖铺比它隔壁的超市赚得多	这家小卖铺比他隔壁的超市赚得多|这家小卖铺比她隔壁的超市赚得多	拼音人工改过
+s322	整句15-22	all	tatoeba:389375	-	zi xing che shi bao hu cheng shi huan jing de yi zhong gong ju	自行车是保护城市环境的一种工具		
+s323	整句15-22	all	tatoeba:466094	-	shui hai hui hua shi jian gei peng you xie yi feng chang xin ne	谁还会花时间给朋友写一封长信呢		拼音人工改过
+s324	整句15-22	all	tatoeba:5085560	-	zhe chang shi gu fa sheng zai wo men de yan pi zi di xia	这场事故发生在我们的眼皮子底下		
+s325	整句15-22	all	tatoeba:9788647	-	you bai fen zhi san shi de ren kou zhong sheng sheng huo zai pin kun xian yi xia	有百分之三十的人口终生生活在贫困线以下		
+s326	整句15-22	all	tatoeba:8556523	-	ta ren chu na mei xiong zhen shi ta ji ge yue qian diu shi de	她认出那枚胸针是她几个月前丢失的	他认出那枚胸针是他几个月前丢失的|他认出那枚胸针是她几个月前丢失的|他认出那枚胸针是它几个月前丢失的|她认出那枚胸针是他几个月前丢失的|她认出那枚胸针是它几个月前丢失的|它认出那枚胸针是他几个月前丢失的|它认出那枚胸针是她几个月前丢失的|它认出那枚胸针是它几个月前丢失的	
+s327	整句15-22	all	tatoeba:1778287	-	zhe jiang shi wo huan rao mei guo lv xing zhong yi ge hen hao de ji nian pin	这将是我环绕美国旅行中一个很好的纪念品		
+s328	整句15-22	all	tatoeba:599697	-	xiao zhang xiang mei ge bi ye sheng ban fa le bi ye zheng shu	校长向每个毕业生颁发了毕业证书		
+s329	整句15-22	all	tatoeba:1941944	-	nan dao wo mei you gao su ni yan chang hui de shi hou yao zao dian qu ma	难道我没有告诉你演唱会的时候要早点去吗		
+s330	整句15-22	all	tatoeba:1397400	-	nan ren mei le qi zi jiu yi dian jia zhi dou mei you le	男人没了妻子就一点价值都没有了		
+s331	整句15-22	all	tatoeba:332691	-	zhe zhang zhao pian rang wo xiang qi tong nian de kuai le shi guang	这张照片让我想起童年的快乐时光		
+s332	整句15-22	all	tatoeba:503013	-	shi yi wei ci xiang de lao ren zi gao fen yong de wei ta de lin ju ge cao ping	是一位慈祥的老人自告奋勇地为他的邻居割草坪	是一位慈祥的老人自告奋勇地为她的邻居割草坪|是一位慈祥的老人自告奋勇地为它的邻居割草坪	拼音人工改过
+s333	整句15-22	all	tatoeba:11545857	-	nv xing sheng hai zi you de shi hou tai pan hui shun bian liu chu lai	女性生孩子有的时候胎盘会顺便流出来		
+s334	整句15-22	all	tatoeba:437424	-	cheng shi ju min de si wang lv gao yu nong cun li de ren	城市居民的死亡率高于农村里的人		
+s335	整句15-22	all	tatoeba:651231	-	ni zuo tian wan shang kan xi bu niu zai de dian ying le ma	你昨天晚上看西部牛仔的电影了吗		
+s336	整句15-22	all	tatoeba:1551868	-	zui jin de xing dong shi ji zhe xiang chang yi zhi hou er lai de	最近的行动是继这项倡议之后而来的		
+s337	整句15-22	all	tatoeba:1776498	-	zhe bu shou ji he yi xie yu zhuang de ying yong yi qi chu shou	这部手机和一些预装的应用一起出售		
+s338	整句15-22	all	tatoeba:3662940	-	ni shi bu shi you neng li zuo dao ni xiang yao wan cheng de suo you shi qing ne	你是不是有能力做到你想要完成的所有事情呢		
+s339	整句23-30	all	tatoeba:503023	-	you shi hou bing qiu yun dong yuan xiang hu tiao xin de tai li hai yi zhi yu hui yin fa dou ou	有时候冰球运动员相互挑衅得太厉害以至于会引发斗殴		
+s340	整句23-30	all	tatoeba:11236330	-	zhe ge zuo zhe wan quan bu dong wei shen me yi dui bu neng gou cheng wei lian ren de nan nv hui cheng wei peng you	这个作者完全不懂为什么一对不能够成为恋人的男女会成为朋友		
+s341	整句23-30	all	tatoeba:2559035	-	ni bu neng yin wei ta suo fan xia de yi ge cuo wu jiu fou ding ta suo zuo de yi qie	你不能因为她所犯下的一个错误就否定她所做的一切	你不能因为他所犯下的一个错误就否定他所做的一切|你不能因为他所犯下的一个错误就否定她所做的一切|你不能因为他所犯下的一个错误就否定它所做的一切|你不能因为她所犯下的一个错误就否定他所做的一切|你不能因为她所犯下的一个错误就否定它所做的一切|你不能因为它所犯下的一个错误就否定他所做的一切|你不能因为它所犯下的一个错误就否定她所做的一切|你不能因为它所犯下的一个错误就否定它所做的一切	
+s342	整句23-30	all	tatoeba:503186	-	shi mi si hua le duo nian yan jiu shui mian he que fa shui mian dui ji yi he xue xi de ying xiang	史密斯花了多年研究睡眠和缺乏睡眠对记忆和学习的影响		
+s343	整句23-30	all	tatoeba:3579595	-	wo jue de ba sai luo na he huang jia ma de li de zui zhong bi fen jiang hui shi er bi ling	我觉得巴塞罗那和皇家马德里的最终比分将会是二比零		
+s344	整句23-30	all	tatoeba:795960	-	ni jue de rao lu de si ji zhan suo you de chu zu che si ji de bai fen zhi duo shao	你觉得绕路的司机占所有的出租车司机的百分之多少		
+s345	整句23-30	all	tatoeba:943714	-	wo gang cai zai shu lin li san bu shi kan jian le yi zhi piao liang de kong que zai kai ping	我刚才在树林里散步时看见了一只漂亮的孔雀在开屏		
+s346	整句23-30	all	tatoeba:8751442	-	ru jin yao bao hu zi ji bu shou da gui mo sha shang xing wu qi de shang hai shi bu ke neng de	如今要保护自己不受大规模杀伤性武器的伤害是不可能的		
+s347	整句23-30	all	tatoeba:503249	-	dang wo men mei you yan jing shen me dou kan bu jian que yao shi zhe zhao hui yan jing de shi hou hen rang ren hui xin	当我们没有眼镜什么都看不见却要试着找回眼镜的时候很让人灰心		
+s348	整句23-30	all	tatoeba:736841	-	yue lai yue duo de huan bao zhe kai shi xuan chuan he shi yong yi huan bao de wu qian qi you wei ran liao de qi che	越来越多的环保者开始宣传和使用以环保的无铅汽油为燃料的汽车		
+s349	整句23-30	all	tatoeba:3130816	-	qi shen huang wu yi qiu yi ye zhi an de lv ren bu hui qu xiu qi lou yu de wu ding	栖身荒屋以求一夜之安的旅人不会去修葺漏雨的屋顶		
+s350	整句23-30	all	tatoeba:13972612	-	zhe ci shi gu rang wo qin shen ti hui dao le ji an quan dai shi duo me zhong yao de yi jian shi	这次事故让我亲身体会到了系安全带是多么重要的一件事		拼音人工改过
+s351	整句23-30	all	tatoeba:9956632	-	zai wo er ma jian li gong hui he zai fan di gang jian li wu shen lun ju le bu yi yang rong yi	在沃尔玛建立工会和在梵蒂冈建立无神论俱乐部一样容易		
+s352	整句23-30	all	tatoeba:10023025	-	dang wo jin zao ba song jin dai fang dao kou dai li de shi hou wo cong wei xiang guo ta hui dui wo zhe me you yong	当我今早把松紧带放到口袋里的时候我从未想过它会对我这么有用	当我今早把松紧带放到口袋里的时候我从未想过他会对我这么有用|当我今早把松紧带放到口袋里的时候我从未想过她会对我这么有用	
+s353	整句23-30	all	tatoeba:503000	-	ta fu qin cong bu pi zhun ta yu bu neng fen xiang he ta jia ren tong yang zong jiao xin yang de nv hai ding hun	他父亲从不批准他与不能分享和他家人同样宗教信仰的女孩订婚	他父亲从不批准他与不能分享和她家人同样宗教信仰的女孩订婚|他父亲从不批准他与不能分享和它家人同样宗教信仰的女孩订婚|他父亲从不批准她与不能分享和他家人同样宗教信仰的女孩订婚|他父亲从不批准她与不能分享和她家人同样宗教信仰的女孩订婚|他父亲从不批准她与不能分享和它家人同样宗教信仰的女孩订婚|他父亲从不批准它与不能分享和他家人同样宗教信仰的女孩订婚|他父亲从不批准它与不能分享和她家人同样宗教信仰的女孩订婚|他父亲从不批准它与不能分享和它家人同样宗教信仰的女孩订婚|她父亲从不批准他与不能分享和他家人同样宗教信仰的女孩订婚|她父亲从不批准他与不能分享和她家人同样宗教信仰的女孩订婚|她父亲从不批准他与不能分享和它家人同样宗教信仰的女孩订婚|她父亲从不批准她与不能分享和他家人同样宗教信仰的女孩订婚|她父亲从不批准她与不能分享和她家人同样宗教信仰的女孩订婚|她父亲从不批准她与不能分享和它家人同样宗教信仰的女孩订婚|她父亲从不批准它与不能分享和他家人同样宗教信仰的女孩订婚|她父亲从不批准它与不能分享和她家人同样宗教信仰的女孩订婚|她父亲从不批准它与不能分享和它家人同样宗教信仰的女孩订婚|它父亲从不批准他与不能分享和他家人同样宗教信仰的女孩订婚|它父亲从不批准他与不能分享和她家人同样宗教信仰的女孩订婚|它父亲从不批准他与不能分享和它家人同样宗教信仰的女孩订婚|它父亲从不批准她与不能分享和他家人同样宗教信仰的女孩订婚|它父亲从不批准她与不能分享和她家人同样宗教信仰的女孩订婚|它父亲从不批准她与不能分享和它家人同样宗教信仰的女孩订婚|它父亲从不批准它与不能分享和他家人同样宗教信仰的女孩订婚|它父亲从不批准它与不能分享和她家人同样宗教信仰的女孩订婚|它父亲从不批准它与不能分享和它家人同样宗教信仰的女孩订婚	
+s354	整句23-30	all	tatoeba:346754	-	jian er xiang ta de peng you men xu shu le yi jian ta zai yin du lv you shi fa sheng de shi	健二向他的朋友们叙述了一件他在印度旅游时发生的事	健二向他的朋友们叙述了一件她在印度旅游时发生的事|健二向他的朋友们叙述了一件它在印度旅游时发生的事|健二向她的朋友们叙述了一件他在印度旅游时发生的事|健二向她的朋友们叙述了一件她在印度旅游时发生的事|健二向她的朋友们叙述了一件它在印度旅游时发生的事|健二向它的朋友们叙述了一件他在印度旅游时发生的事|健二向它的朋友们叙述了一件她在印度旅游时发生的事|健二向它的朋友们叙述了一件它在印度旅游时发生的事	
+s355	整句23-30	all	tatoeba:333493	-	jin tian xia wu wo you liang ge xiao shi de ying yu ke he liang ge xiao shi de han yu ke	今天下午我有两个小时的英语课和两个小时的汉语课		
+s356	整句23-30	all	tatoeba:966570	-	yi ge zhi shi fen zi shi fa xian dao yi zhong bi xing xing wei geng you yi si de huo dong de ren	一个知识分子是发现到一种比性行为更有意思的活动的人		
+s357	整句23-30	all	tatoeba:8743529	-	tang mu he ma li shuo ta men bu xiang kan jian ren he ren ye bu xiang he ren he ren shuo hua	汤姆和玛丽说他们不想看见任何人也不想和任何人说话	汤姆和玛丽说她们不想看见任何人也不想和任何人说话|汤姆和玛丽说它们不想看见任何人也不想和任何人说话	
+s358	整句23-30	all	tatoeba:2021499	-	wo men ying gai jin liang de ti gong yi xie shi wu gei na xie ji chang lu lu de ren men	我们应该尽量的提供一些食物给那些饥肠辘辘的人们		
+s359	整句23-30	all	tatoeba:2394848	-	tang mu wei le kai yi jia fu zhuang dian suo hua fei de nu li yi jing cheng wei le pao ying	汤姆为了开一家服装店所花费的努力已经成为了泡影		
+s360	整句23-30	all	tatoeba:4844808	-	da zi ran de zhen shi he zhi pu wang wang shi zhi de zhu yi de yi shu zhong zui zhong yao de ji shi	大自然的真实和质朴往往是值得注意的艺术中最重要的基石		拼音人工改过
+s361	整句23-30	all	tatoeba:503012	-	ke lin dun zai bei yao qiu miao shu ta he lai wen si ji de guan xi shi han hu qi ci	克林顿在被要求描述他和莱温斯基的关系时含糊其词	克林顿在被要求描述她和莱温斯基的关系时含糊其词|克林顿在被要求描述它和莱温斯基的关系时含糊其词	
+s362	整句23-30	all	tatoeba:8756349	-	tang mu shi wei le neng gou kan dong gu lan jing de yuan wen cai qu kai shi xue xi a la bo yu de	汤姆是为了能够看懂古兰经的原文才去开始学习阿拉伯语的		
+s363	整句23-30	all	tatoeba:4360843	-	suo wei de xian jin guo jia jing chang ba la ding mei zhou ren kan cheng shi qi shi dai de yuan shi ren	所谓的先进国家经常把拉丁美洲人看成石器时代的原始人		
+s364	整句23-30	all	tatoeba:502985	-	lao shi ken ding yan juan le yi bian you yi bian de jiu zheng xue sheng shi juan zhong tong yang de cuo wu	老师肯定厌倦了一遍又一遍地纠正学生试卷中同样的错误		拼音人工改过
+s365	整句23-30	all	tatoeba:766007	-	zhong guo fu jian sheng fu zhou shi dong wu yuan zai xun lian da xiong mao fang mian zuo de bi ta de tong hang duo	中国福建省福州市动物园在训练大熊猫方面做得比它的同行多	中国福建省福州市动物园在训练大熊猫方面做得比他的同行多|中国福建省福州市动物园在训练大熊猫方面做得比她的同行多	
+s366	整句23-30	all	tatoeba:12221517	-	ni hai ji de wo men hai zai xiao xue shi ni he wo yi qi qu dong wu yuan na ci ma	你还记得我们还在小学时你和我一起去动物园那次吗		
+s367	整句23-30	all	tatoeba:6075286	-	ru jin de da duo shu shu si hu shi yi ye zhi jian cong zuo ri de shu ji zhong mao chu lai	如今的大多数书似乎是一夜之间从昨日的书籍中冒出来		
+s368	整句23-30	all	tatoeba:898057	-	ta gen yi ge qu zhong guo de tong shi hou lai ba sheng jing zhong de xin yue fan yi cheng zhong wen	他跟一个去中国的同事后来把圣经中的新约翻译成中文	她跟一个去中国的同事后来把圣经中的新约翻译成中文|它跟一个去中国的同事后来把圣经中的新约翻译成中文	
+s369	整句23-30	all	tatoeba:4084043	-	wei lai shu yu wo men dang zhong na xie reng ran yuan yi nong zang zi ji shuang shou de shao shu ren	未来属于我们当中那些仍然愿意弄脏自己双手的少数人		
+s370	整句23-30	all	tatoeba:437437	-	ju shuo mei guo ren ba yi ge ren de shou ru shi wei ping pan ta neng li de zhong yao chi du	据说美国人把一个人的收入视为评判他能力的重要尺度	据说美国人把一个人的收入视为评判她能力的重要尺度|据说美国人把一个人的收入视为评判它能力的重要尺度	
+s371	整句23-30	all	tatoeba:5684097	-	ta men de mu biao he huo dong de zhu yao si xiang shi zhen zheng de si hai yi jia he ge min zu de pu bian gong zheng	他们的目标和活动的主要思想是真正的四海一家和各民族的普遍公正	她们的目标和活动的主要思想是真正的四海一家和各民族的普遍公正|它们的目标和活动的主要思想是真正的四海一家和各民族的普遍公正	
+s372	整句23-30	all	tatoeba:888437	-	wo jue de ying guo ren ke neng bi bie de guo jia xi guan gen yu yan xue xi zhe shuo hua	我觉得英国人可能比别的国家习惯跟语言学习者说话		
+s373	整句23-30	all	tatoeba:13751769	-	zhe bu guo shi ta zai tan pan zui hou shi ke jin ke neng zui da hua li run de chang shi	这不过是他在谈判最后时刻尽可能最大化利润的尝试	这不过是她在谈判最后时刻尽可能最大化利润的尝试|这不过是它在谈判最后时刻尽可能最大化利润的尝试	
+s374	整句23-30	all	tatoeba:353637	-	wo yi shi dao zhe ge ke pa de di xia shi shi wei yi ke yi jiu wo men ming de di fang	我意识到这个可怕的地下室是唯一可以救我们命的地方		
+s375	整句23-30	all	tatoeba:2482710	-	duo nian de gong zuo jing yan he jiao gao de zhi shi shui ping shi ta neng sheng ren zhe xiang gong zuo de guan jian	多年的工作经验和较高的知识水平是她能胜任这项工作的关键	多年的工作经验和较高的知识水平是他能胜任这项工作的关键|多年的工作经验和较高的知识水平是它能胜任这项工作的关键	
+s376	整句23-30	all	tatoeba:2037158	-	wo wei shen me yao yong huai yi de fang shi ti chu zai wo kan lai yi dian ye bu huai yi de shi qing ne	我为什么要用怀疑的方式提出在我看来一点也不怀疑的事情呢		
+s377	整句23-30	all	tatoeba:2620242	-	wo liao jie de qing kuang shi kan han ju zhe ji ben shang shi yi xie wu suo shi shi de nv ren	我了解的情况是看韩剧者基本上是一些无所事事的女人		
+s378	整句23-30	all	tatoeba:1753449	-	ruan jian zi you ri shi guan yu zi you ruan jian he kai yuan ruan jian de quan qiu xing qing zhu huo dong	软件自由日是关于自由软件和开源软件的全球性庆祝活动		
+s379	整句23-30	all	tatoeba:765340	-	ai ding bao de shui bian di gong cheng zhi shi xu duo chong jian lian he wang guo cheng zhen de gong cheng zhi yi	爱丁堡的水边地工程只是许多重建联合王国城镇的工程之一		
+s380	整句23-30	all	tatoeba:3130830	-	yi ge you quan shan de shang di suo chuang zao chu lai de shi jie you zen me neng chan sheng chu e lai ne	一个由全善的上帝所创造出来的世界又怎么能产生出恶来呢		
+s381	整句23-30	all	tatoeba:4473292	-	ta ting le yi ge ji shi ji qian gu dai shen ling cheng chuan li kai zi ji tu di de gu shi	他听了一个几世纪前古代神灵乘船离开自己土地的故事	她听了一个几世纪前古代神灵乘船离开自己土地的故事|它听了一个几世纪前古代神灵乘船离开自己土地的故事	
+s382	整句23-30	all	tatoeba:4913702	-	zheng shi zai wei ji shi qi neng gou kan chu zhong xiao xing qi ye bi da xing qi ye geng neng wen ding zhi mian dong dang	正是在危机时期能够看出中小型企业比大型企业更能稳定直面动荡		
+s383	整句23-30	all	tatoeba:13911145	-	yong xiao can pan da fan ke yi bang zhu ni jian shao shi liang er bu zhi yu na me kuai gan dao ji e	用小餐盘打饭可以帮助你减少食量而不至于那么快感到饥饿		
+s384	整句23-30	all	tatoeba:502973	-	mang ren you shi hou hui yang cheng yi zhong gan zhi ta men shen bian shi wu jie jin de neng li	盲人有时候会养成一种感知他们身边事物接近的能力	盲人有时候会养成一种感知她们身边事物接近的能力|盲人有时候会养成一种感知它们身边事物接近的能力	
+s385	整句23-30	all	tatoeba:407232	-	zai yi ge hen re de guo jia de ren chi xiang ka li zhe yang la de dong xi hen qi guai	在一个很热的国家的人吃像咖哩这样辣的东西很奇怪		
+s386	整句23-30	all	tatoeba:788984	-	ta zuo wei yi ge xi huan dong shou shi jian de ren chang chang ba peng you de qi che xiu hao	她作为一个喜欢动手实践的人常常把朋友的汽车修好	他作为一个喜欢动手实践的人常常把朋友的汽车修好|它作为一个喜欢动手实践的人常常把朋友的汽车修好	
+s387	整句23-30	all	tatoeba:5067344	-	ren lei shi zai mei chi diao dui fang qian neng gou yu dui fang he mu xiang chu de wei yi dong wu	人类是在没吃掉对方前能够与对方和睦相处的唯一动物		
+s388	整句23-30	all	tatoeba:8581022	-	zhong guo de wei sheng dang ju zheng zai cai qu cuo shi lai zu zhi guan zhuang bing du de chuan bo	中国的卫生当局正在采取措施来阻止冠状病毒的传播		
+s389	整句23-30	all	tatoeba:502965	-	fu luo yi de guan yu ren lei xing wei de si xiang shi ta bei jing wei yi ge zhi shi yuan bo de si xiang jia	弗洛伊德关于人类行为的思想使他被敬为一个知识渊博的思想家	弗洛伊德关于人类行为的思想使她被敬为一个知识渊博的思想家|弗洛伊德关于人类行为的思想使它被敬为一个知识渊博的思想家	
+s390	整句23-30	all	tatoeba:1235428	-	ta men zai gao shan ding shang jian le zi ji de xiao cheng zhen zai na li guo zhe ning jing de sheng huo	他们在高山顶上建了自己的小城镇在那里过着宁静的生活	她们在高山顶上建了自己的小城镇在那里过着宁静的生活|它们在高山顶上建了自己的小城镇在那里过着宁静的生活	
+s391	整句23-30	all	tatoeba:2367547	-	zi ran jie cong lai dou bi shi yan shi de pei fang huo she ji yuan de tu zhi li suo fan ying de yao fu za de duo	自然界从来都比试验室的配方或设计院的图纸里所反映的要复杂得多		
+s392	整句23-30	all	tatoeba:8914616	-	suo you xue sheng dou gua ke de kao shi bi suo you xue sheng dou tong guo de kao shi yao nan	所有学生都挂科的考试比所有学生都通过的考试要难		
+s393	整句23-30	all	tatoeba:1582761	-	yi ge mu yang ren ba ta yi shen bai xue de shan yang gan jin bei yi qi de shan dong duo bi bao feng xue	一个牧羊人把他一身白雪的山羊赶进被遗弃的山洞躲避暴风雪	一个牧羊人把她一身白雪的山羊赶进被遗弃的山洞躲避暴风雪|一个牧羊人把它一身白雪的山羊赶进被遗弃的山洞躲避暴风雪	
+s394	整句23-30	all	tatoeba:1661545	-	shi jie yu zhong shi yong biao dian fu hao de gui ze huo duo huo shao yu ren he qi ta yu yan you xiang tong zhi chu	世界语中使用标点符号的规则或多或少与任何其他语言有相同之处	世界语中使用标点符号的规则或多或少与任何其它语言有相同之处	
+s395	整句23-30	all	tatoeba:8593089	-	si kan di na wei ya xian zai yi jing bu liu xing dai wei jing ren na zhong you jiao de tou kui le	斯堪的纳维亚现在已经不流行戴维京人那种有角的头盔了		拼音人工改过
+s396	整句23-30	all	tatoeba:754088	-	yi ge jing yan feng fu de lv shi hui yi qi ta fang fa lai chu li zhe ge qing xing de	一个经验丰富的律师会以其它方法来处理这个情形的	一个经验丰富的律师会以其他方法来处理这个情形的	
+s397	整句23-30	all	tatoeba:2615132	-	you shi hou fa xian zi ji ji ben shang mei you shi jian gu ji yi xie wu guan jin yao de suo shi	有时候发现自己基本上没有时间顾及一些无关紧要的琐事		
+s398	整句23-30	all	tatoeba:13866396	-	wo suo you piao liang de yi fu dou sui zhe wo men shao hui de fang zi yi qi xiao shi le	我所有漂亮的衣服都随着我们烧毁的房子一起消失了		
+s399	整句23-30	all	tatoeba:1208553	-	zhe xian ran shi jiang shu bing lie guan xi de liang jian shi wu jie cheng wei yin guo guan xi le	这显然是将属并列关系的两件事误解成为因果关系了		
+s400	整句23-30	all	tatoeba:5574891	-	fan she hui zhe ji shao wei ta men de zui xing xian lu ao hui huo you zui e de gan jue	反社会者极少为他们的罪行显露懊悔或有罪恶的感觉	反社会者极少为她们的罪行显露懊悔或有罪恶的感觉|反社会者极少为它们的罪行显露懊悔或有罪恶的感觉	
+s401	整句23-30	all	tatoeba:13896594	-	wang wen zhang li tian jia ge zhong hui se nan dong de ci si hu neng ti gao wen zhang de dang ci	往文章里添加各种晦涩难懂的词似乎能提高文章的档次		
+s402	整句23-30	all	tatoeba:334030	-	ta wei mei guo cheng shou le bi wo men da duo shu ren suo neng xiang xiang de geng duo de xi sheng	他为美国承受了比我们大多数人所能想象的更多的牺牲	她为美国承受了比我们大多数人所能想象的更多的牺牲|它为美国承受了比我们大多数人所能想象的更多的牺牲	
+s403	整句23-30	all	tatoeba:794147	-	zhe ge xiang mu shi you qu nian wo zai yi ge pai dui shang hua zai yi zhang zhi jin shang de cao tu kai shi de	这个项目是由去年我在一个派对上画在一张纸巾上的草图开始的		
+s404	整句23-30	all	tatoeba:13893668	-	fu huo jie gun cai dan huo dong mei nian fu huo jie zhou yi dou hui zai bai gong de cao di shang ju xing	复活节滚彩蛋活动每年复活节周一都会在白宫的草地上举行		拼音人工改过
+s405	整句23-30	all	tatoeba:720850	-	zhe ge ci zhi de shi you yu da qi ceng li er yang hua tan han liang zeng duo er dao zhi quan qiu bian nuan	这个词指的是由于大气层里二氧化碳含量增多而导致全球变暖		
+s406	整句23-30	all	tatoeba:382937	-	sui ran ta yi jing chao guo le si shi sui dan ta hai shi xiang yi ge shi ba sui de xiao nv hai yi yang	虽然她已经超过了四十岁但她还是像一个十八岁的小女孩一样	虽然他已经超过了四十岁但他还是像一个十八岁的小女孩一样|虽然他已经超过了四十岁但她还是像一个十八岁的小女孩一样|虽然他已经超过了四十岁但它还是像一个十八岁的小女孩一样|虽然她已经超过了四十岁但他还是像一个十八岁的小女孩一样|虽然她已经超过了四十岁但它还是像一个十八岁的小女孩一样|虽然它已经超过了四十岁但他还是像一个十八岁的小女孩一样|虽然它已经超过了四十岁但她还是像一个十八岁的小女孩一样|虽然它已经超过了四十岁但它还是像一个十八岁的小女孩一样	
+s407	整句23-30	all	tatoeba:727334	-	rong hua zhong de ji di bing gai ye ke yi shi hai ping mian shang zhang de shi tai geng jia yan zhong	融化中的极地冰盖也可以使海平面上涨的势态更加严重		
+s408	整句23-30	all	tatoeba:502925	-	shen zhi shi bu xiang xin tian zhu jiao de ren ye ba jiao huang jing wei yi ge xiang zheng xing de ling dao zhe	甚至是不相信天主教的人也把教皇敬为一个象征性的领导者		
+s409	整句23-30	all	tatoeba:9968901	-	yong cha zi he kuai zi de ren jing chang jue de bu yong cha zi he kuai zi de ren bu wen ming	用叉子和筷子的人经常觉得不用叉子和筷子的人不文明		
+s410	整句23-30	all	tatoeba:9953341	-	zai xue xiao shang ke qi jian hui she zhi guo ma lu jing cha yi yin dao xiao hai an quan de chuan guo fan mang de jie dao	在学校上课期间会设置过马路警察以引导小孩安全地穿过繁忙的街道		拼音人工改过
+s411	整句23-30	all	tatoeba:2394429	-	zhuan jia jiu shi yi ge neng gou ba suo you de cuo wu kong zhi zai zui xiao fan wei nei de ren	专家就是一个能够把所有的错误控制在最小范围内的人		
+s412	整句23-30	all	tatoeba:4208533	-	ni ren wei jin nian zai wei ji bai ke shang bei zui duo ren yue du de ri wen ban ben de wen zhang shi na pian	你认为今年在维基百科上被最多人阅读的日文版本的文章是哪篇		
+s413	整句23-30	all	tatoeba:955389	-	wo men zai xia wei yi yi nian dao tou dou ke yi xiang shou zai hai li you yong de le qu	我们在夏威夷一年到头都可以享受在海里游泳的乐趣		
+s414	整句23-30	all	tatoeba:8688563	-	na ge tao fan zai li zhe li wu shi ying li de xiao zhen shang xian shen guo hou you xiao shi le	那个逃犯在离这里五十英里的小镇上现身过后又消失了		
+s415	整句23-30	all	tatoeba:812312	-	wo xiang zhi dao shi bu shi hui you yi tian qian hui bian cheng zhi you zai bo wu guan cai neng zhao dao de dong xi	我想知道是不是会有一天钱会变成只有在博物馆才能找到的东西		
+s416	整句23-30	all	tatoeba:1208530	-	wo ting guo zai han guo de fu mu yin wei mang yu wan you xi er rang ta men de hai zi si le de na ge li zi	我听过在韩国的父母因为忙于玩游戏而让他们的孩子死了的那个例子	我听过在韩国的父母因为忙于玩游戏而让她们的孩子死了的那个例子|我听过在韩国的父母因为忙于玩游戏而让它们的孩子死了的那个例子	
+s417	整句23-30	all	tatoeba:503038	-	guo wang de bei lie xing wei zhi shi ren men xiang xin ta zhi shi ge gai bei tui fan de bao jun	国王的卑劣行为致使人们相信他只是个该被推翻的暴君	国王的卑劣行为致使人们相信她只是个该被推翻的暴君|国王的卑劣行为致使人们相信它只是个该被推翻的暴君	
+s418	整句23-30	all	tatoeba:765272	-	shui bian di gong cheng hui bang zhu ai ding bao cheng shi jin sui xing shi bing shi geng duo ren lai su ge lan de shou du	水边地工程会帮助爱丁堡城市紧随形势并使更多人来苏格兰的首都		
+s419	整句23-30	all	tatoeba:728064	-	qi pao yin you yu zhong bu tong de te dian er zai guo ji shi shang jie xiang you yu ri ju zeng de ming wang	旗袍因有与众不同的特点而在国际时尚界享有与日俱增的名望		
+s420	整句23-30	all	tatoeba:9842601	-	you xian fa zhan nong ye nong cun shi shi chang jing ji tiao jian xia zheng fu ying you de zhi ze	优先发展农业农村是市场经济条件下政府应有的职责		
+s421	整句23-30	all	tatoeba:728002	-	xian zai zhong guo gong ren de biao zhun qi pao de xian dai ban ben shi shou xian zai shang hai fa zhan qi lai de	现在中国公认的标准旗袍的现代版本是首先在上海发展起来的		
+s422	整句23-30	all	tatoeba:503014	-	ta yan su de kou qi he ta de da sheng yan gai le ta nei xin de min gan he ta qin qie de ben zhi	他严肃的口气和他的大声掩盖了他内心的敏感和他亲切的本质	她严肃的口气和她的大声掩盖了她内心的敏感和她亲切的本质|它严肃的口气和它的大声掩盖了它内心的敏感和它亲切的本质	
+s423	整句23-30	all	tatoeba:717378	-	wo men gong si de ji shu yi jing da dao le fa da guo jia jiu shi nian dai de shui ping	我们公司的技术已经达到了发达国家九十年代的水平		
+s424	整句23-30	all	tatoeba:842124	-	er shi er sui de ren hai hui xue xi guan yu zi ji de yu yan de dong xi shi bu ke she xiang de shi	二十二岁的人还会学习关于自己的语言的东西是不可设想的事		
+s425	整句23-30	all	tatoeba:12569634	-	wo men xiang he yi ge a er ji li ya de gong ying shang yi qi da zao yi tiao xin de gong ying lian	我们想和一个阿尔及利亚的供应商一起打造一条新的供应链		
+s426	整句23-30	all	tatoeba:2254004	-	kao gu xue jia xun zhao zhe guan yu yuan gu shi qi de min zu ru he sheng huo de xian suo	考古学家寻找着关于远古时期的民族如何生活的线索		拼音人工改过
+s427	整句23-30	all	tatoeba:353870	-	yue lai yue duo de nv ren yong you zi ji de shi ye bing shi xian he zhang fu de jing ji du li	越来越多的女人拥有自己的事业并实现和丈夫的经济独立		
+s428	整句23-30	all	tatoeba:389821	-	yi ge wang ye chao guo bai fen zhi jiu shi de fang wen liang shi lai zi yu sou suo yin qing de	一个网页超过百分之九十的访问量是来自于搜索引擎的		
+s429	整句23-30	all	tatoeba:1767755	-	wo xiang ni chi zao hui zhi dao zai zhuo mian jian li yi ge kuai jie fang shi shi you duo fang bian	我想你迟早会知道在桌面建立一个快捷方式是有多方便		
+s430	整句23-30	all	tatoeba:3380553	-	wo jue de mei you shen me bi he ni yi qi zuo zai bi lu qian geng mei hao de shi qing le	我觉得没有什么比和你一起坐在壁炉前更美好的事情了		
+s431	整句23-30	all	tatoeba:4813384	-	du li de ju zi he wen zhang zhong de ju zi de qu bie zai yu hou zhe ju bei shang xia wen	独立的句子和文章中的句子的区别在于后者具备上下文		
+s432	整句23-30	all	tatoeba:14061575	-	wo xi wang guo ji ge yue hou wo hai neng tong guo zheng chang shou duan deng shang zhe ge wang zhan	我希望过几个月后我还能通过正常手段登上这个网站		
+s433	整句23-30	all	tatoeba:6857049	-	yu hang fu bao hu yu hang yuan men bu hui yin he wei xiao yu zhou chen ai peng zhuang er shou shang	宇航服保护宇航员们不会因和微小宇宙尘埃碰撞而受伤		
+s434	整句23-30	all	tatoeba:784178	-	xiang yao gen ni fen xiang ta men zong jiao xin yang de ren ji hu cong bu yuan ni gen ta men fen xiang ni de	想要跟你分享他们宗教信仰的人几乎从不愿你跟他们分享你的	想要跟你分享他们宗教信仰的人几乎从不愿你跟她们分享你的|想要跟你分享他们宗教信仰的人几乎从不愿你跟它们分享你的|想要跟你分享她们宗教信仰的人几乎从不愿你跟他们分享你的|想要跟你分享她们宗教信仰的人几乎从不愿你跟她们分享你的|想要跟你分享她们宗教信仰的人几乎从不愿你跟它们分享你的|想要跟你分享它们宗教信仰的人几乎从不愿你跟他们分享你的|想要跟你分享它们宗教信仰的人几乎从不愿你跟她们分享你的|想要跟你分享它们宗教信仰的人几乎从不愿你跟它们分享你的	
+s435	整句23-30	all	tatoeba:332788	-	zhe yi wei zhe qi ta ren zhi neng cong ting ni shuo de hua lai liao jie ni he xi huan ni	这意味着其他人只能从听你说的话来了解你和喜欢你		
+s436	整句23-30	all	tatoeba:850953	-	ta men ti chu ji nv shi shi jie shang zui gu lao de zhi ye hou jiu yi zhi gu zhi ji jian	他们提出妓女是世界上最古老的职业后就一直固执己见	她们提出妓女是世界上最古老的职业后就一直固执己见|它们提出妓女是世界上最古老的职业后就一直固执己见	
+s437	整句23-30	all	tatoeba:334467	-	hen ke neng deng dai zhe wo men de xing fu gen ben bu shi wo men yao de na zhong xing fu	很可能等待着我们的幸福根本不是我们要的那种幸福		
+s438	整句23-30	all	tatoeba:2431776	-	wo men hui gen ju nin ti chu de yao qiu dui bu zu zhi chu zuo chu xiang ying de gai zheng	我们会根据您提出的要求对不足之处作出相应的改正		
+s439	整句23-30	all	tatoeba:796683	-	gui mo jing ji shi zhi chan liang zeng jia er yin qi de dan wei sheng chan cheng ben de xia jiang	规模经济是指产量增加而引起的单位生产成本的下降		
+s440	整句23-30	all	tatoeba:812306	-	ta zhi tou zi zhi qian rang ta de nv you zai shang mian chui qi lai gei ta dai lai hao yun	他掷骰子之前让他的女友在上面吹气来给他带来好运	他掷骰子之前让他的女友在上面吹气来给她带来好运|他掷骰子之前让他的女友在上面吹气来给它带来好运|他掷骰子之前让她的女友在上面吹气来给他带来好运|他掷骰子之前让她的女友在上面吹气来给她带来好运|他掷骰子之前让她的女友在上面吹气来给它带来好运|他掷骰子之前让它的女友在上面吹气来给他带来好运|他掷骰子之前让它的女友在上面吹气来给她带来好运|他掷骰子之前让它的女友在上面吹气来给它带来好运|她掷骰子之前让他的女友在上面吹气来给他带来好运|她掷骰子之前让他的女友在上面吹气来给她带来好运|她掷骰子之前让他的女友在上面吹气来给它带来好运|她掷骰子之前让她的女友在上面吹气来给他带来好运|她掷骰子之前让她的女友在上面吹气来给她带来好运|她掷骰子之前让她的女友在上面吹气来给它带来好运|她掷骰子之前让它的女友在上面吹气来给他带来好运|她掷骰子之前让它的女友在上面吹气来给她带来好运|她掷骰子之前让它的女友在上面吹气来给它带来好运|它掷骰子之前让他的女友在上面吹气来给他带来好运|它掷骰子之前让他的女友在上面吹气来给她带来好运|它掷骰子之前让他的女友在上面吹气来给它带来好运|它掷骰子之前让她的女友在上面吹气来给他带来好运|它掷骰子之前让她的女友在上面吹气来给她带来好运|它掷骰子之前让她的女友在上面吹气来给它带来好运|它掷骰子之前让它的女友在上面吹气来给他带来好运|它掷骰子之前让它的女友在上面吹气来给她带来好运|它掷骰子之前让它的女友在上面吹气来给它带来好运	
+s441	整句23-30	all	tatoeba:4456359	-	kan dao ni zi ji de ju zi bei fan yi cheng duo zhong yu yan shi yi jian hen kai xin de shi qing	看到你自己的句子被翻译成多种语言是一件很开心的事情		
+s442	整句23-30	all	tatoeba:10460440	-	zai la ji tong di bu dao shang ji li mi mao sha ke yi you xiao fang zhi la ji tong san fa chou qi	在垃圾桶底部倒上几厘米猫砂可以有效防止垃圾桶散发臭气		
+s443	整句23-30	all	tatoeba:8588209	-	xu ni jing ji de shi du fa zhan dui shi ti jing ji ju you fu zhu he tui dong zuo yong	虚拟经济的适度发展对实体经济具有辅助和推动作用		
+s444	整句23-30	all	tatoeba:8794840	-	xu duo zi ran huan jing bao hu zhu yi zhe dan xin chi xu tu sha jing yu zheng tui dong zhe xie dong wu zou xiang mie jue	许多自然环境保护主义者担心持续屠杀鲸鱼正推动这些动物走向灭绝		
+s445	整句23-30	all	tatoeba:9857591	-	zhong guo xiang ge lun bi ya ti gong de di san pi yi miao yun di ge lun bi ya shou du bo ge da	中国向哥伦比亚提供的第三批疫苗运抵哥伦比亚首都波哥大		
+s446	整句23-30	all	tatoeba:811373	-	ni men ke yi sou suo han you mou ge ci de ju zi bing de dao zhe xie ju zi de fan yi	你们可以搜索含有某个词的句子并得到这些句子的翻译		
+s447	整句23-30	all	tatoeba:8563310	-	dang ju zai yi qing zhi chu ji hu mei you tou lu guan yu xin xing guan zhuang bing du de you yong xin xi	当局在疫情之初几乎没有透露关于新型冠状病毒的有用信息		
+s448	整句23-30	all	tatoeba:503032	-	kan dao suo you de xue sheng zai nian di de wu hui shang ju zhi de ti shi yi ge jing xi	看到所有的学生在年底的舞会上举止得体是一个惊喜		
+s449	整句23-30	all	tatoeba:10023031	-	ji shi shi pin de zhi zao shang xi huan gei xiao fei zhe yi zhong ta zheng zai zi ji zuo fan de cuo jue	即食食品的制造商喜欢给消费者一种他正在自己做饭的错觉	即食食品的制造商喜欢给消费者一种她正在自己做饭的错觉|即食食品的制造商喜欢给消费者一种它正在自己做饭的错觉	
+s450	整句23-30	all	tatoeba:2384347	-	da jia guo lai he wo men yi qi he he jiu tiao tiao wu liao liao tian jiao jiao peng you ba	大家过来和我们一起喝喝酒跳跳舞聊聊天交交朋友吧		

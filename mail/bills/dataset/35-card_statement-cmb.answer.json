@@ -1,0 +1,107 @@
+{
+ "question": "35-card_statement-cmb.eml",
+ "tests": "招行 账单，有标签、含外币",
+ "issuer": "招商银行",
+ "kind": "card_statement",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Mar-2026 15:24:29 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-03",
+  "due": "2026-04-02",
+  "currency": "CNY",
+  "balance": 1348.57,
+  "minimum": 67.43,
+  "last": 3277.0,
+  "credits": 3288.8,
+  "transactions": [
+   {
+    "date": "2026-02-22",
+    "desc": "银联在线网络还款",
+    "currency": "CNY",
+    "amount": -3277.0,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2026-02-17",
+    "desc": "拼多多店FB-平台商户店JS",
+    "currency": "CNY",
+    "amount": -11.8,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2026-02-14",
+    "desc": "拼多多店FB-平台商户店JS",
+    "currency": "CNY",
+    "amount": 11.8,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2026-02-14",
+    "desc": "支付宝-商户JT",
+    "currency": "CNY",
+    "amount": 492.9,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-02-20",
+    "desc": "X CORPJU",
+    "currency": "CNY",
+    "amount": 410.72,
+    "type": "消费",
+    "category": "娱乐"
+   },
+   {
+    "date": "2026-02-24",
+    "desc": "支付宝-食品FA",
+    "currency": "CNY",
+    "amount": 30.0,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-02-25",
+    "desc": "支付宝-拉扎斯JV",
+    "currency": "CNY",
+    "amount": 38.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2026-02-26",
+    "desc": "支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 241.0,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-03-03",
+    "desc": "财付通-叮咚买菜",
+    "currency": "CNY",
+    "amount": 88.4,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-03-11",
+    "desc": "支付宝-商户DZ",
+    "currency": "CNY",
+    "amount": 27.55,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-03-13",
+    "desc": "支付宝-中移动DB",
+    "currency": "CNY",
+    "amount": 20.0,
+    "type": "消费",
+    "category": "居住"
+   }
+  ]
+ },
+ "chars": 1965
+}

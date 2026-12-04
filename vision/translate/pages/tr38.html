@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="shot" content="1280x960"><meta name="shot-full" content="no"><title>tr38</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{background:linear-gradient(180deg,#a9c6de 0%,#d4e2ec 38%,#8f8a80 38.5%,#7b766c 70%,#5f5b53 100%);display:flex;align-items:center;justify-content:center;position:relative;font-family:"Avenir Next",sans-serif}
+.obj{position:relative;transform:perspective(1300px) rotateY(-12deg) rotateX(10deg) rotate(3deg) scale(1.25);filter:blur(0.35px) saturate(.95);box-shadow:0 22px 46px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.3)}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+
+.bd{width:600px;padding:26px 32px;background:#fff;border:6px solid #0b7a75;font-family:"Avenir Next",sans-serif;color:#13302f}
+h1{font-size:34px;color:#0b7a75;text-align:center;margin-bottom:12px}table{width:100%;font-size:30px;border-collapse:collapse}td{padding:7px 0;border-bottom:1px dashed #9cc}td:last-child{text-align:right;font-weight:700}
+.bd p{font-size:23px;margin-top:10px}.in{color:#0b7a75;font-weight:600}.dn{font-weight:700;color:#b23a1d}
+</style></head><body><div class="obj">
+<div class="bd"><h1>ALQUILER DE BICICLETAS</h1><table>
+<tr><td>1 hora</td><td>5 €</td></tr><tr><td>Medio día (4 h)</td><td>15 €</td></tr><tr><td>Día completo</td><td>25 €</td></tr></table>
+<p class="in">Casco incluido</p><p>Fianza: <b>50 €</b> (se devuelve al entregar la bici)</p><p class="dn">Imprescindible DNI o pasaporte</p></div></div><div class="fx" style="inset:0;background:linear-gradient(40deg,rgba(255,255,255,0.2),transparent 45%,rgba(0,0,0,0.3))"></div><div class="fx" style="left:560px;top:140px;width:360px;height:220px;transform:rotate(0deg);background:radial-gradient(ellipse at center,rgba(255,255,255,0.4) 0,rgba(255,255,255,0.18) 35%,transparent 70%);mix-blend-mode:screen"></div><div class="fx" style="left:990px;top:660px;width:300px;height:300px;border-radius:50%;border:14px solid #333;box-shadow:inset 0 0 0 4px #777"></div><div class="noise"></div><div class="vig"></div></body></html>

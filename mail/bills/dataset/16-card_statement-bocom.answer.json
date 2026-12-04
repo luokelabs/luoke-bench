@@ -1,0 +1,101 @@
+{
+ "question": "16-card_statement-bocom.eml",
+ "tests": "交行 分期原价不计入",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "14-Jun-2025 03:52:00 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2025-06",
+  "due": "2025-07-07",
+  "currency": "CNY",
+  "balance": 83.4,
+  "minimum": 4.17,
+  "last": 34.59,
+  "credits": 12690.59,
+  "transactions": [
+   {
+    "date": "2025-05-22",
+    "desc": "信用卡还款 转账还款-银联-某某 0003",
+    "currency": "CNY",
+    "amount": -34.59,
+    "type": "还款或退款",
+    "printed": 34.59
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "退货 支付宝-淘宝-",
+    "currency": "CNY",
+    "amount": -6328.0,
+    "type": "还款或退款",
+    "printed": 6328.0
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "退货 支付宝-淘宝-",
+    "currency": "CNY",
+    "amount": -6328.0,
+    "type": "还款或退款",
+    "printed": 6328.0
+   },
+   {
+    "date": "2025-05-28",
+    "desc": "消费 支付宝-商户DU",
+    "currency": "CNY",
+    "amount": 49.5,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-29",
+    "desc": "消费 商户分期-支付宝-青禾商户JE-青禾商户JF-分3期",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 6328.0
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "分期付款取消 退货分期调整-商户分期-支付宝-青禾商户JE-青禾商户JF-分3期",
+    "currency": "CNY",
+    "amount": 6328.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "消费 商户分期-支付宝-青禾商户JE-青禾商户JF-分3期",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 6328.0
+   },
+   {
+    "date": "2025-05-30",
+    "desc": "分期付款取消 退货分期调整-商户分期-支付宝-青禾商户JE-青禾商户JF-分3期",
+    "currency": "CNY",
+    "amount": 6328.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2025-06-02",
+    "desc": "消费 支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 14.9,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2025-06-13",
+    "desc": "消费 财付通-餐EV",
+    "currency": "CNY",
+    "amount": 19.0,
+    "type": "消费",
+    "category": "餐饮"
+   }
+  ]
+ },
+ "chars": 3813
+}

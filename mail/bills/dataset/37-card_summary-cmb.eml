@@ -1,0 +1,384 @@
+Date: Mon, 29 Jul 2024 17:08:34 +0800 (CST)
+From: =?utf-8?B?5oub5ZWG6ZO26KGM5L+h55So5Y2h?= <ccsvc@message.cmbchina.com>
+Subject: =?utf-8?B?5oub5ZWG6ZO26KGM5L+h55So5Y2h55S15a2Q6LSm5Y2V?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_dataset_001_0"
+To: user@inbox.example
+Message-ID: <bill-001@dataset.luoke.test>
+X-Luoke-Dataset: anonymized: names, addresses, phone and card numbers, ids,
+ merchants and link tokens replaced; amounts and dates as printed
+
+--=_dataset_001_0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE HTML PUBLIC '-//W3C//DTD HTML 4.0 Transitional//EN'><HTML><HEAD><=
+META content=3Dtext/html;charset=3DUTF-8 http-equiv=3DContent-Type><SCRIPT =
+type=3Dtext/javascript>    function selectPage(idx, objname, objlen) {     =
+ for (var i =3D 1; i <=3D objlen; ++i) {        var objid =3D objname + (i =
+- 1) + '_c';        var page =3D document.getElementById(objid);        if =
+(!page) continue;        if (i !=3D idx) {          /*=E5=A6=82=E6=9E=9C=E4=
+=B8=8D=E6=98=AF=E9=80=89=E6=8B=A9=E7=9A=84tab=EF=BC=8C=E5=88=99=E9=9A=90=E8=
+=97=8F=E5=AF=B9=E5=BA=94=E7=9A=84page*/          page.style.display =3D 'no=
+ne';        } else {          /*=E5=90=A6=E5=88=99=E6=98=BE=E7=A4=BA=E5=AF=
+=B9=E5=BA=94=E7=9A=84page*/          page.style.display =3D 'block';       =
+ }      }    }    function foldUpDown(imgObj, spanId) {      var recodeTabl=
+e =3D document.getElementById(spanId);      var flag =3D recodeTable.style.=
+display =3D=3D 'none';      if (flag) {        imgObj.src =3D 'http://dw.bi=
+z.cmbchina.com/cbm_resource/open.jpg';        recodeTable.style.display =3D=
+ 'block';      } else {        imgObj.src =3D 'http://dw.biz.cmbchina.com/c=
+bm_resource/close.jpg';        recodeTable.style.display =3D 'none';      }=
+    }  </SCRIPT><META name=3DGENERATOR content=3D'MSHTML 8.00.7601.17514'><=
+/HEAD><BODY style=3D'TEXT-ALIGN: center'><DIV pageidx=3D'0'><SPAN id=3DfixB=
+and2><TABLE style=3D'BORDER-BOTTOM: #000000 2px solid; BORDER-LEFT: #000000=
+ 2px solid; BORDER-TOP: #000000 2px solid; BORDER-RIGHT: #000000 2px solid'=
+               cellSpacing=3D0 cellPadding=3D0 width=3D643 height=3D634><TB=
+ODY><TR style=3D'WIDTH: 643px; HEIGHT: 118px'><TD style=3D'WIDTH: 643px; HE=
+IGHT: 118px'><TABLE cellSpacing=3D0 cellPadding=3D0 width=3D643 height=3D11=
+8><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 118px'><TD style=3D'BORDER-RIGH=
+T-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; =
+HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: =
+0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT:=
+ 0px; BORDER-LEFT-WIDTH: 0px'><SPAN id=3DfixBand4><TABLE style=3D'BORDER-BO=
+TTOM-COLOR: #000000; BORDER-LEFT: #000000 2px solid; BORDER-BOTTOM-WIDTH: 2=
+px; BORDER-TOP: #000000 2px solid; BORDER-RIGHT: #000000 2px solid'        =
+                         cellSpacing=3D0 cellPadding=3D0 width=3D643 height=
+=3D118><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 118px'><TD style=3D'WIDTH:=
+ 643px; HEIGHT: 118px'><TABLE cellSpacing=3D0 cellPadding=3D0 width=3D643 h=
+eight=3D118><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 118px'><TD style=3D'B=
+ORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WI=
+DTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD style=3D'BORDER-RIG=
+HT-WIDTH: 0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0p=
+x; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN><A href=3Dhttps://creditbill-=
+gateway-dmz.paas.cmbchina.com/creditbill-base/api/v1/record/adClickRecordWi=
+thDeviceTypeQuick?versionCode=3Dx&groupCode=3Dx&resourceCode=3Dx&templetCod=
+e=3Dx&device=3Dx&redirectUrl=3Dx target=3D_blank data-code=3D'href_header'>=
+<IMG style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM=
+-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'                                       =
+            data-code=3D'img_header'                                       =
+            src=3Dhttps://s3gw.cmbimg.com/lm50_creditbill_prd/bill_templet_=
+resource/supplement_bill_email_20210507_9aea2e493225481d904ff649055b9263 wi=
+dth=3D643 height=3D118></A></SPAN></TD></TR></TBODY></TABLE></TD></TR></TBO=
+DY></TABLE></SPAN></TD></TR></TBODY></TABLE></TD></TR><TR style=3D'WIDTH: 6=
+43px; HEIGHT: 313px'><TD style=3D'WIDTH: 643px; HEIGHT: 313px'><TABLE cellS=
+pacing=3D0 cellPadding=3D0 width=3D643 height=3D313><TBODY><TR style=3D'WID=
+TH: 643px; HEIGHT: 313px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px;=
+ BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-=
+WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 643px; BORDER=
+-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: =
+0px'><SPAN id=3DfixBand14><TABLE style=3D'BORDER-BOTTOM-COLOR: #000000; BOR=
+DER-LEFT: #000000 2px solid; BACKGROUND-COLOR: #e3e3e3; BORDER-TOP-COLOR: #=
+000000; BORDER-TOP-WIDTH: 2px; BORDER-BOTTOM-WIDTH: 2px; BORDER-RIGHT: #000=
+000 2px solid'                                 cellSpacing=3D0 cellPadding=
+=3D0 width=3D643 height=3D312><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 79p=
+x'><TD style=3D'WIDTH: 643px; HEIGHT: 79px'><TABLE cellSpacing=3D0 cellPadd=
+ing=3D0 width=3D643 height=3D79><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 7=
+9px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0p=
+x; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD =
+style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0px; BORD=
+ER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'                 =
+                           vAlign=3Dcenter><DIV style=3D'TEXT-ALIGN: left; =
+LINE-HEIGHT: 110%; COLOR: #000000; WORD-BREAK: break-all; valign: middle'><=
+FONT style=3D'LINE-HEIGHT: 120%; FONT-SIZE: 18px' face=3D=E5=AE=8B=E4=BD=93=
+>&#160;&#160;&#160;=E5=B0=8A=E6=95=AC=E7=9A=84=E5=AE=A2=E6=88=B7=EF=BC=8C=
+=E6=82=A8=E5=A5=BD=EF=BC=81</FONT></DIV></TD></TR></TBODY></TABLE></TD></TR=
+><TR style=3D'WIDTH: 643px; HEIGHT: 73px'><TD style=3D'WIDTH: 643px; HEIGHT=
+: 73px'><TABLE cellSpacing=3D0 cellPadding=3D0 width=3D643 height=3D73><TBO=
+DY><TR style=3D'WIDTH: 643px; HEIGHT: 73px'><TD style=3D'BORDER-RIGHT-WIDTH=
+: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT:=
+ 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WI=
+DTH: 643px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; B=
+ORDER-LEFT-WIDTH: 0px'                                            vAlign=3D=
+center><DIV style=3D'TEXT-ALIGN: left; LINE-HEIGHT: 110%; COLOR: #000000; W=
+ORD-BREAK: break-all; valign: middle'><FONT style=3D'LINE-HEIGHT: 120%; FON=
+T-SIZE: 18px' face=3D=E5=AE=8B=E4=BD=93>&#160;&#160;&#160;&#160;&#160;&#160=
+;&#160;=E9=99=84=E4=BB=B6=E4=B8=BA=E6=82=A82024=E5=B9=B406=E6=9C=88=E8=B4=
+=A6=E5=8D=95=EF=BC=8C=E8=AF=B7=E6=82=A8=E6=9F=A5=E7=9C=8B=EF=BC=81</FONT></=
+DIV></TD></TR></TBODY></TABLE></TD></TR><TR style=3D'WIDTH: 643px; HEIGHT: =
+83px'><TD style=3D'WIDTH: 643px; HEIGHT: 83px'><TABLE cellSpacing=3D0 cellP=
+adding=3D0 width=3D643 height=3D83><TBODY><TR style=3D'WIDTH: 643px; HEIGHT=
+: 83px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH:=
+ 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><=
+TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0px; B=
+ORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN id=3Dfi=
+xBand50><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; BACKGROUND-COLOR: #ffffff;=
+ BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'  =
+                                                 cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D643 height=3D82><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 83p=
+x'><TD style=3D'WIDTH: 643px; HEIGHT: 83px'><TABLE cellSpacing=3D0 cellPadd=
+ing=3D0 width=3D643 height=3D83><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 8=
+3px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 46px; BORDER-TOP-WIDTH: 0=
+px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD=
+ style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 220px; BORDER-TOP-WIDTH: 0px; BOR=
+DER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN id=3DfixB=
+and51><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDE=
+R-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'                               =
+                                      cellSpacing=3D0 cellPadding=3D0 width=
+=3D214 height=3D80><TBODY><TR style=3D'WIDTH: 214px; HEIGHT: 80px'><TD styl=
+e=3D'WIDTH: 214px; HEIGHT: 80px'><TABLE cellSpacing=3D0 cellPadding=3D0 wid=
+th=3D214 height=3D80><TBODY><TR style=3D'WIDTH: 214px; HEIGHT: 80px'><TD st=
+yle=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-B=
+OTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD style=3D'BO=
+RDER-RIGHT-WIDTH: 0px; WIDTH: 214px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-W=
+IDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'                            =
+                                                    vAlign=3Dcenter><DIV st=
+yle=3D'TEXT-ALIGN: center; LINE-HEIGHT: 110%; COLOR: #4d4d4d; WORD-BREAK: b=
+reak-all; FONT-WEIGHT: bold; valign: middle'><FONT style=3D'LINE-HEIGHT: 12=
+0%; FONT-SIZE: 23px' face=3D=E5=AE=8B=E4=BD=93>=E8=B4=A6=E5=8D=95=E9=87=91=
+=E9=A2=9D</FONT></DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE><=
+/SPAN></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 378px; BORDER-TOP-W=
+IDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><=
+SPAN id=3DfixBand52><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WID=
+TH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'                 =
+                                                    cellSpacing=3D0 cellPad=
+ding=3D0 width=3D331 height=3D82><TBODY><TR style=3D'WIDTH: 331px; HEIGHT: =
+41px'><TD style=3D'WIDTH: 331px; HEIGHT: 41px'><TABLE cellSpacing=3D0 cellP=
+adding=3D0 width=3D331 height=3D41><TBODY><TR style=3D'WIDTH: 331px; HEIGHT=
+: 41px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH:=
+ 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><=
+TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 331px; BORDER-TOP-WIDTH: 0px; B=
+ORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN id=3Dfi=
+xBand57><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BOR=
+DER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'                             =
+                                                          cellSpacing=3D0 c=
+ellPadding=3D0 width=3D331 height=3D40><TBODY><TR style=3D'WIDTH: 331px; HE=
+IGHT: 41px'><TD style=3D'WIDTH: 331px; HEIGHT: 41px'><TABLE cellSpacing=3D0=
+ cellPadding=3D0 width=3D331 height=3D41><TBODY><TR style=3D'WIDTH: 331px; =
+HEIGHT: 41px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-=
+WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'>=
+</TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 274px; BORDER-TOP-WIDTH: =
+0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'        =
+                                                                           =
+               vAlign=3Dcenter><DIV style=3D'TEXT-ALIGN: right; LINE-HEIGHT=
+: 110%; COLOR: #000000; WORD-BREAK: break-all; FONT-WEIGHT: bold; valign: m=
+iddle'><FONT style=3D'LINE-HEIGHT: 120%; FONT-SIZE: 23px' face=3D=E5=AE=8B=
+=E4=BD=93>                                                                 =
+                                   &yen; 169.30                            =
+                                                                      </FON=
+T></DIV></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 57px; BORDER-TOP-=
+WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px' =
+                                                                           =
+                      vAlign=3Dcenter><DIV style=3D'TEXT-ALIGN: left; LINE-=
+HEIGHT: 110%; COLOR: #000000; WORD-BREAK: break-all; valign: middle'><FONT =
+style=3D'LINE-HEIGHT: 120%; FONT-SIZE: 13px' face=3D=E5=AE=8B=E4=BD=93>&#16=
+0;&#160;&#160;&#160;&#160;</FONT></DIV></TD></TR></TBODY></TABLE></TD></TR>=
+</TBODY></TABLE></SPAN></TD></TR></TBODY></TABLE></TD></TR><TR style=3D'WID=
+TH: 331px; HEIGHT: 42px'><TD style=3D'WIDTH: 331px; HEIGHT: 42px'><TABLE ce=
+llSpacing=3D0 cellPadding=3D0 width=3D331 height=3D42><TBODY><TR style=3D'W=
+IDTH: 331px; HEIGHT: 42px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px=
+; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT=
+-WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 331px; BORDE=
+R-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH:=
+ 0px'><SPAN id=3DfixBand58><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-=
+TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'          =
+                                                                           =
+  cellSpacing=3D0 cellPadding=3D0 width=3D331 height=3D42><TBODY><TR style=
+=3D'WIDTH: 331px; HEIGHT: 41px'><TD style=3D'WIDTH: 331px; HEIGHT: 41px'><T=
+ABLE cellSpacing=3D0 cellPadding=3D0 width=3D331 height=3D41><TBODY><TR sty=
+le=3D'WIDTH: 331px; HEIGHT: 41px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WID=
+TH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORD=
+ER-LEFT-WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 331px=
+; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT=
+-WIDTH: 0px'><SPAN id=3DfixBand59><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; =
+BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'   =
+                                                                           =
+                           cellSpacing=3D0 cellPadding=3D0 width=3D331 heig=
+ht=3D40><TBODY><TR style=3D'WIDTH: 331px; HEIGHT: 41px'><TD style=3D'WIDTH:=
+ 331px; HEIGHT: 41px'><TABLE cellSpacing=3D0 cellPadding=3D0 width=3D331 he=
+ight=3D41><TBODY><TR style=3D'WIDTH: 331px; HEIGHT: 41px'><TD style=3D'BORD=
+ER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH=
+: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-=
+WIDTH: 0px; WIDTH: 274px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; =
+HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'                                       =
+                                                                           =
+  vAlign=3Dcenter><DIV style=3D'TEXT-ALIGN: right; LINE-HEIGHT: 110%; COLOR=
+: #000000; WORD-BREAK: break-all; FONT-WEIGHT: bold; valign: middle'><FONT =
+style=3D'LINE-HEIGHT: 120%; FONT-SIZE: 23px' face=3D=E5=AE=8B=E4=BD=93>    =
+                                                                           =
+                                       $ 0.00                              =
+                                                                           =
+           </FONT></DIV></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 5=
+7px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-L=
+EFT-WIDTH: 0px'                                                            =
+                                                        vAlign=3Dcenter><DI=
+V style=3D'TEXT-ALIGN: left; LINE-HEIGHT: 110%; COLOR: #000000; WORD-BREAK:=
+ break-all; valign: middle'><FONT style=3D'LINE-HEIGHT: 120%; FONT-SIZE: 13=
+px' face=3D=E5=AE=8B=E4=BD=93>&#160;&#160;&#160;&#160;&#160;</FONT></DIV></=
+TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></SPAN></TD></TR></TBODY>=
+</TABLE></TD></TR></TBODY></TABLE></SPAN></TD></TR></TBODY></TABLE></TD></T=
+R></TBODY></TABLE></SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABL=
+E></SPAN></TD></TR></TBODY></TABLE></TD></TR><TR style=3D'WIDTH: 643px; HEI=
+GHT: 74px'><TD style=3D'WIDTH: 643px; HEIGHT: 74px'><TABLE cellSpacing=3D0 =
+cellPadding=3D0 width=3D643 height=3D74><TBODY><TR style=3D'WIDTH: 643px; H=
+EIGHT: 74px'></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></SPAN></TD></T=
+R></TBODY></TABLE></TD></TR><TR style=3D'WIDTH: 643px; HEIGHT: 115px'><TD s=
+tyle=3D'WIDTH: 643px; HEIGHT: 115px'><TABLE cellSpacing=3D0 cellPadding=3D0=
+ width=3D643 height=3D115><TBODY><TR style=3D'WIDTH: 643px; HEIGHT: 115px'>=
+<TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BO=
+RDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD><TD style=
+=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0px; BORDER-BO=
+TTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN id=3DfixBand3><=
+TABLE style=3D'BORDER-BOTTOM-COLOR: #000000; BORDER-LEFT: #000000 2px solid=
+; BORDER-TOP-COLOR: #000000; BORDER-TOP-WIDTH: 2px; BORDER-BOTTOM-WIDTH: 2p=
+x; BORDER-RIGHT: #000000 2px solid'                                 cellSpa=
+cing=3D0 cellPadding=3D0 width=3D643 height=3D114><TBODY><TR style=3D'WIDTH=
+: 643px; HEIGHT: 115px'><TD style=3D'WIDTH: 643px; HEIGHT: 115px'><TABLE ce=
+llSpacing=3D0 cellPadding=3D0 width=3D643 height=3D115><TBODY><TR style=3D'=
+WIDTH: 643px; HEIGHT: 115px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0=
+px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LE=
+FT-WIDTH: 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 163px; BOR=
+DER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDT=
+H: 0px'><SPAN><A href=3Dhttps://creditbill-gateway-dmz.paas.cmbchina.com/cr=
+editbill-base/api/v1/record/adClickRecordWithDeviceTypeQuick?versionCode=3D=
+x&groupCode=3Dx&resourceCode=3Dx&templetCode=3Dx&device=3Dx&redirectUrl=3Dx=
+ target=3D_blank data-code=3D'href_zdmx'><IMG style=3D'BORDER-RIGHT-WIDTH: =
+0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0p=
+x'                                                   data-code=3D'img_zdmx'=
+                                                   src=3Dhttps://s3gw.cmbim=
+g.com/lm50_creditbill_prd/bill_templet_resource/supplement_bill_email_20210=
+507_951d57705a4f445386efada9044daf61 width=3D163 height=3D114></A></SPAN></=
+TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 161px; BORDER-TOP-WIDTH: 0p=
+x; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN><A =
+href=3Dhttps://creditbill-gateway-dmz.paas.cmbchina.com/creditbill-base/api=
+/v1/record/adClickRecordWithDeviceTypeQuick?versionCode=3Dx&groupCode=3Dx&r=
+esourceCode=3Dx&templetCode=3Dx&device=3Dx&redirectUrl=3Dx target=3D_blank =
+data-code=3D'href_yyhk'><IMG style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-W=
+IDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'               =
+                                    data-code=3D'img_yyhk'                 =
+                                  src=3Dhttps://s3gw.cmbimg.com/lm50_credit=
+bill_prd/bill_templet_resource/supplement_bill_email_20210507_0054d9f077d14=
+b288054b7b8ef68a21b width=3D161 height=3D114></A></SPAN></TD><TD style=3D'B=
+ORDER-RIGHT-WIDTH: 0px; WIDTH: 160px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-=
+WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN><A href=3Dhttps://cr=
+editbill-gateway-dmz.paas.cmbchina.com/creditbill-base/api/v1/record/adClic=
+kRecordWithDeviceTypeQuick?versionCode=3Dx&groupCode=3Dx&resourceCode=3Dx&t=
+empletCode=3Dx&device=3Dx&redirectUrl=3Dx target=3D_blank data-code=3D'href=
+_zdfq'><IMG style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER=
+-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'                                =
+                   data-code=3D'img_zdfq'                                  =
+                 src=3Dhttps://s3gw.cmbimg.com/lm50_creditbill_prd/bill_tem=
+plet_resource/supplement_bill_email_20210507_57e6596ebeba4558a32880958b486e=
+b6 width=3D160 height=3D114></A></SPAN></TD><TD style=3D'BORDER-RIGHT-WIDTH=
+: 0px; WIDTH: 159px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGH=
+T: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN><A href=3Dhttps://creditbill-gateway-=
+dmz.paas.cmbchina.com/creditbill-base/api/v1/record/adClickRecordWithDevice=
+TypeQuick?versionCode=3Dx&groupCode=3Dx&resourceCode=3Dx&templetCode=3Dx&de=
+vice=3Dx&redirectUrl=3Dx target=3D_blank data-code=3D'href_zlgl'><IMG style=
+=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0p=
+x; BORDER-LEFT-WIDTH: 0px'                                                 =
+  data-code=3D'img_zlgl'                                                   =
+src=3Dhttps://s3gw.cmbimg.com/lm50_creditbill_prd/bill_templet_resource/sup=
+plement_bill_email_20210507_bca0a82949854ecfa86fc2049234b23d width=3D159 he=
+ight=3D114></A></SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE><=
+/SPAN></TD></TR></TBODY></TABLE></TD></TR><TR style=3D'WIDTH: 643px; HEIGHT=
+: 89px'><TD style=3D'WIDTH: 643px; HEIGHT: 89px'><TABLE cellSpacing=3D0 cel=
+lPadding=3D0 width=3D643 height=3D89><TBODY><TR style=3D'WIDTH: 643px; HEIG=
+HT: 89px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-WIDT=
+H: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'></TD=
+><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0px;=
+ BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN id=3D=
+fixBand11><TABLE style=3D'BORDER-BOTTOM: #000000 2px solid; BORDER-LEFT: #0=
+00000 2px solid; BORDER-TOP-COLOR: #000000; BORDER-TOP-WIDTH: 2px; BORDER-R=
+IGHT: #000000 2px solid'                                 cellSpacing=3D0 ce=
+llPadding=3D0 width=3D643 height=3D89><TBODY><TR style=3D'WIDTH: 643px; HEI=
+GHT: 89px'><TD style=3D'WIDTH: 643px; HEIGHT: 89px'><TABLE cellSpacing=3D0 =
+cellPadding=3D0 width=3D643 height=3D89><TBODY><TR style=3D'WIDTH: 643px; H=
+EIGHT: 89px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 0px; BORDER-TOP-W=
+IDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><=
+/TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 643px; BORDER-TOP-WIDTH: 0=
+px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><SPAN><I=
+MG style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-W=
+IDTH: 0px; BORDER-LEFT-WIDTH: 0px'                                         =
+        data-code=3D'img_button'                                           =
+      src=3Dhttps://s3gw.cmbimg.com/lm50_creditbill_prd/bill_templet_resour=
+ce/supplement_bill_email_20210507_479eb494c6e24c1e89156d47eb6368e7 width=3D=
+643 height=3D89></SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE>=
+</SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></SPAN><SPAN id=
+=3DfixBand20><TABLE style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px=
+; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'               cellSpaci=
+ng=3D0 cellPadding=3D0 width=3D643 height=3D17><TBODY><TR style=3D'WIDTH: 6=
+43px; HEIGHT: 2px'><TD style=3D'WIDTH: 643px; HEIGHT: 2px'><TABLE cellSpaci=
+ng=3D0 cellPadding=3D0 width=3D643 height=3D2><TBODY><TR style=3D'WIDTH: 64=
+3px; HEIGHT: 2px'><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 201px; BORDE=
+R-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH:=
+ 0px'></TD><TD style=3D'BORDER-RIGHT-WIDTH: 0px; WIDTH: 442px; BORDER-TOP-W=
+IDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; HEIGHT: 0px; BORDER-LEFT-WIDTH: 0px'><=
+SPAN><IMG style=3D'BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-B=
+OTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px'                               src=
+=3D'' width=3D2 height=3D1></SPAN></TD></TR></TBODY></TABLE></TD></TR><TR s=
+tyle=3D'WIDTH: 643px; HEIGHT: 15px'><TD style=3D'WIDTH: 643px; HEIGHT: 15px=
+'><TABLE cellSpacing=3D0 cellPadding=3D0 width=3D643 height=3D15><TBODY><TR=
+ style=3D'WIDTH: 643px; HEIGHT: 15px'></TR></TBODY></TABLE></TD></TR></TBOD=
+Y></TABLE></SPAN></DIV><SCRIPT>  var timer_is_on =3D 0;  /*=E5=AE=9A=E6=97=
+=B6=E5=BC=80=E5=85=B3*/  /*=E7=BB=88=E6=AD=A2=E5=BE=AA=E7=8E=AF=E5=AE=9A=E6=
+=97=B6=E5=99=A8=E5=87=BD=E6=95=B0=EF=BC=8C=E8=AF=A5=E5=87=BD=E6=95=B0=E5=9C=
+=A8=E7=94=A8=E6=88=B7=E8=87=AA=E4=B8=BB=E9=80=89=E6=8B=A9tab=E5=90=8E=E8=B0=
+=83=E7=94=A8=E3=80=82*/  function stopCount() {    if (timer_is_on) {      =
+clearTimeout(t);      timer_is_on =3D 0;    }  }  function RollObject(divId=
+, stepIn, intervalIn, imageCnt) {    var pauseCnt =3D 0;    var pausePointW=
+ =3D 0;    var pausePointH =3D 0;    var lastIdx =3D -1;    var div;    var=
+ div1;    var div2;    var step;    var interval;    this.divId;    this.di=
+vId1;    this.divId2;    this.imageCnt;    this.roolHandle;    this.setStep=
+ =3D function(stepIn) {      step =3D stepIn;    };    this.setInterval =3D=
+ function(intervalIn) {      interval =3D intervalIn;    };    this.init =
+=3D function(divId, step, interval, imageCnt) {      this.setInterval(inter=
+val);      this.setStep(step);      this.imageCnt =3D imageCnt;      this.d=
+ivId =3D divId;      this.divId1 =3D divId + '1';      this.divId2 =3D divI=
+d + '2';      div =3D document.getElementById(this.divId);      div1 =3D do=
+cument.getElementById(this.divId1);      div2 =3D document.getElementById(t=
+his.divId2);      div2.innerHTML =3D div1.innerHTML;      pausePointW =3D d=
+iv2.offsetWidth / imageCnt;      pausePointH =3D div2.offsetHeight / imageC=
+nt;    };    this.init(divId, stepIn, intervalIn, imageCnt);    /*left to r=
+ight*/    this.marquee1 =3D function() {      if (div.scrollLeft <=3D 0) { =
+       div.scrollLeft =3D div2.offsetWidth;      } else {        step =3D s=
+tep =3D=3D -1 ? pausePointW: step;        var curIdx =3D Math.floor((div2.o=
+ffsetWidth - div.scrollLeft) / pausePointW);        if (curIdx !=3D lastIdx=
+) {          if (pauseCnt < interval) {            pauseCnt++;          } e=
+lse {            pauseCnt =3D 0;            lastIdx =3D curIdx;            =
+div.scrollLeft -=3D step;          }        } else {          var move =3D =
+div.scrollLeft - step;          var stoppoint =3D div2.offsetWidth - pauseP=
+ointW * (curIdx + 1);          div.scrollLeft =3D move < stoppoint ? stoppo=
+int: move;          /*div.scrollLeft-=3Dstep;*/        }      }    };    /*=
+right to left*/    this.marquee2 =3D function() {      if (div2.offsetWidth=
+ - div.scrollLeft <=3D 0) {        div.scrollLeft =3D 0;      } else {     =
+   step =3D step =3D=3D -1 ? pausePointW: step;        var curIdx =3D Math.=
+floor(div.scrollLeft / pausePointW);        if (curIdx !=3D lastIdx) {     =
+     if (pauseCnt < interval) {            pauseCnt++;          } else {   =
+         pauseCnt =3D 0;            lastIdx =3D curIdx;            div.scro=
+llLeft +=3D step;          }        } else {          var move =3D div.scro=
+llLeft + step;          var stoppoint =3D pausePointW * (curIdx + 1);      =
+    div.scrollLeft =3D move > stoppoint ? stoppoint: move;        }      } =
+   };    /*up to down*/    this.marquee3 =3D function() {      if (div1.scr=
+ollTop - div.scrollTop >=3D 0) {        div.scrollTop =3D div2.offsetHeight=
+;      } else {        step =3D step =3D=3D -1 ? pausePointH: step;        =
+var curIdx =3D Math.floor((div2.offsetHeight - div.scrollTop) / pausePointH=
+);        if (curIdx !=3D lastIdx) {          if (pauseCnt < interval) {   =
+         pauseCnt++;          } else {            pauseCnt =3D 0;          =
+  lastIdx =3D curIdx;            div.scrollTop -=3D step;          }       =
+ } else {          var move =3D div.scrollTop - step;          var stoppoin=
+t =3D div2.offsetHeight - pausePointH * (curIdx + 1);          div.scrollTo=
+p =3D move < stoppoint ? stoppoint: move;        }      }    };    /*down t=
+o up*/    this.marquee4 =3D function() {      if (div2.offsetHeight - div.s=
+crollTop <=3D 0) {        div.scrollTop =3D 0;      } else {        step =
+=3D step =3D=3D -1 ? pausePointH: step;        var curIdx =3D Math.floor(di=
+v.scrollTop / pausePointH);        if (curIdx !=3D lastIdx) {          if (=
+pauseCnt < interval) {            pauseCnt++;          } else {            =
+pauseCnt =3D 0;            lastIdx =3D curIdx;            div.scrollTop +=
+=3D step;          }        } else {          var move =3D div.scrollTop + =
+step;          var stoppoint =3D pausePointH * (curIdx + 1);          div.s=
+crollTop =3D move > stoppoint ? stoppoint: move;        }      }    };    t=
+his.run =3D function(roolType, speed) {      speed =3D speed ? speed: 1;   =
+   /*alert(roolType);*/      var marquee;      switch (roolType) {        c=
+ase 1:          marquee =3D this.marquee1;          break;        case 2:  =
+        marquee =3D this.marquee2;          break;        case 3:          =
+marquee =3D this.marquee3;          break;        case 4:          marquee =
+=3D this.marquee4;          break;        default:          if (div.innerHT=
+ML.toLowerCase().indexOf('<table') !=3D -1) {            marquee =3D this.m=
+arquee1;          } else {            marquee =3D this.marquee3;          }=
+          step =3D -1;      }      /*alert(marquee);*/      this.roolHandle=
+ =3D setInterval(marquee, speed);      div.roolobj =3D this;      div.onmou=
+seover =3D function() {        clearInterval(this.roolobj.roolHandle);     =
+ };      div.onmouseout =3D function() {        this.roolobj.roolHandle =3D=
+ setInterval(marquee, speed);      };    };    this.stop =3D function() {  =
+    clearInterval(this.roolHandle);    };  }</SCRIPT></BODY></HTML>
+--=_dataset_001_0--

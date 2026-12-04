@@ -1,0 +1,213 @@
+{
+ "question": "10-card_statement-bocom.eml",
+ "tests": "交行 2023–24 版",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "14-Jul-2026 10:30:43 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-07",
+  "due": "2026-08-07",
+  "currency": "CNY",
+  "balance": 2618.15,
+  "minimum": 130.91,
+  "last": 498.92,
+  "credits": 498.92,
+  "transactions": [
+   {
+    "date": "2026-07-02",
+    "desc": "信用卡还款 转账还款-银联-某某 0003",
+    "currency": "CNY",
+    "amount": -498.92,
+    "type": "还款或退款",
+    "printed": 498.92
+   },
+   {
+    "date": "2026-06-22",
+    "desc": "消费 支付宝-松岚燃气DT",
+    "currency": "CNY",
+    "amount": 49.4,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-06-22",
+    "desc": "消费 支付宝-商户DU",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-06-22",
+    "desc": "消费 公共事业DV",
+    "currency": "CNY",
+    "amount": 31.35,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-06-22",
+    "desc": "消费 支付宝-商户DW",
+    "currency": "CNY",
+    "amount": 293.73,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-06-26",
+    "desc": "消费 支付宝-中移动DB",
+    "currency": "CNY",
+    "amount": 50.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-06-27",
+    "desc": "消费 支付宝-特约商户",
+    "currency": "CNY",
+    "amount": 34.75,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-06-27",
+    "desc": "消费 支付宝-生鲜DX",
+    "currency": "CNY",
+    "amount": 5.66,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-06-27",
+    "desc": "消费 支付宝-中国石化店DY",
+    "currency": "CNY",
+    "amount": 497.92,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2026-06-29",
+    "desc": "消费 支付宝-云上艾珀AS",
+    "currency": "CNY",
+    "amount": 6.0,
+    "type": "消费",
+    "category": "娱乐"
+   },
+   {
+    "date": "2026-06-30",
+    "desc": "消费 支付宝-商户DZ",
+    "currency": "CNY",
+    "amount": 22.42,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-07-02",
+    "desc": "消费 支付宝-商户EA",
+    "currency": "CNY",
+    "amount": 341.25,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-07-03",
+    "desc": "消费 支付宝-青禾供电EB",
+    "currency": "CNY",
+    "amount": 39.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-07-04",
+    "desc": "消费 支付宝-张伟",
+    "currency": "CNY",
+    "amount": 66.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2026-07-04",
+    "desc": "消费 支付宝-刘洋",
+    "currency": "CNY",
+    "amount": 20.4,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2026-07-05",
+    "desc": "消费 支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 391.3,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-07-07",
+    "desc": "消费 支付宝-商户DZ",
+    "currency": "CNY",
+    "amount": 29.31,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-07-08",
+    "desc": "消费 支付宝-青禾供电EE",
+    "currency": "CNY",
+    "amount": 171.93,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-07-08",
+    "desc": "消费 支付宝-商户DU",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-07-09",
+    "desc": "消费 支付宝-松岚自来水EF",
+    "currency": "CNY",
+    "amount": 25.2,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2026-07-09",
+    "desc": "消费 支付宝-开市客DD",
+    "currency": "CNY",
+    "amount": 446.8,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2026-07-12",
+    "desc": "消费 支付宝-商户EG",
+    "currency": "CNY",
+    "amount": 26.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-07-13",
+    "desc": "消费 支付宝-特约商户",
+    "currency": "CNY",
+    "amount": 26.5,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-07-13",
+    "desc": "消费 支付宝-商户DZ",
+    "currency": "CNY",
+    "amount": 23.23,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 4499
+}

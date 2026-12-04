@@ -1,0 +1,187 @@
+{
+ "base": "~/DigUpTestbed/t2-zh",
+ "lang": "zh",
+ "kind": "passage",
+ "queries": [
+  {
+   "id": "6528",
+   "q": "聪明女人要求离婚不离家",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "15091",
+   "q": "β2mg偏低",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "14591",
+   "q": "女sup什么意思",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "17412",
+   "q": "男方出轨孩子怎么分",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "11236",
+   "q": "世界上十大最厉害的核潜艇",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "20745",
+   "q": "种子调理糖尿病怎么样",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "18155",
+   "q": "箍牙只拔一边牙齿",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "11790",
+   "q": "正确逃过尿检方法",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "6544",
+   "q": "车辆红灯时越过停止线",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "914",
+   "q": "富贵竹怎么养才能生根",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "24280",
+   "q": "jurd是什么车",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "21499",
+   "q": "青年大学习账号怎么切换",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "13063",
+   "q": "爸妈给姐姐办结婚酒我要怎么请亲戚朋友",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "17309",
+   "q": "当小三遇上小四讲的什么",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "24558",
+   "q": "怎么在手机银行上看公告",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "20035",
+   "q": "如何在结构上克服低重力",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "7829",
+   "q": "有人发5块6分给我是什么意思",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "12288",
+   "q": "打印机放到了桌面怎么办",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "690",
+   "q": "天津中心城区和沿海城区",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "16607",
+   "q": "老公才34岁,说那个要一个星期一次",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "20879",
+   "q": "老旧小区改造业主委员会职责",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "18588",
+   "q": "鱼刺扎破舌头出血后能吃冰棍止血吗",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "24270",
+   "q": "脖子怎样减肥",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "6000",
+   "q": "猎人电商俱乐部是真的还是假的",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "2870",
+   "q": "村委交接,向老班子学习讲话内容怎么说",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "5109",
+   "q": "比四维高一级是什么",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "9216",
+   "q": "吸奶器也会刺激乳头多分泌乳汁吗",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "81",
+   "q": "不同的路由打开不同网页会卡",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "17644",
+   "q": "二十多强直性脊柱炎好治吗",
+   "expect": [],
+   "tag": "none-near"
+  },
+  {
+   "id": "3665",
+   "q": "硫的分子量为多少",
+   "expect": [],
+   "tag": "none-near"
+  }
+ ]
+}

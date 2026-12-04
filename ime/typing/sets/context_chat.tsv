@@ -1,0 +1,155 @@
+# 带前文的聊天题（150 道）：前文是公开中文对话数据里的上一轮（上一轮不到 6 个字时把再前一轮也带上，⏎ 隔开，末尾加 ⏎ 表示换了一轮，和 luoke-ime cases.tsv 的 f02 一样），正确结果是下一轮的第一句（去掉标点，4–25 字，只含汉字）。
+# 来源：LCCC-base 测试集（thu-coai，经 HF silver/lccc 的 lccc_base_test.jsonl.gz），许可见 ime/DATA_LICENSE.md。人工挑过：去掉粗口、人身攻击、私人昵称、繁体和生僻字（GB2312 以外）、前后文对不上的。
+# 原文是网友的口语，有错别字（表说、恩恩、看的很杂），正确结果照原文；更规范的写法放「也算对」。
+# 拼音由 pypinyin 生成；把小鹤按键送进 luoke-ime 的小鹤引擎（不开模型重排）核过，正确结果不在候选里的 21 道人工看了拼音，改了 5 道（见说明）；改完仍有 19 道不开模型时排不出来，拼音核过没错。
+# 编号<TAB>类别<TAB>方案<TAB>来源<TAB>前文<TAB>拼音<TAB>正确结果<TAB>也算对<TAB>说明
+c001	聊天	all	LCCC-base-test	就是很大一颗的那种⏎	shi xiang bi shi yong yan da ke yi xie dan shi bao zhuang xie de shi yan zhi yan	是相比食用盐大颗一些但是包装写的是腌制盐		
+c002	聊天	all	LCCC-base-test	我啥时候离开过你⏎	wo bu shi pa wo men de yi hou ma	我不是怕我们的以后嘛		
+c003	聊天	all	LCCC-base-test	以前从来没看过跑男，热巴来了以才开始看的⏎	wo shi jue de re ba lai le yi hou lu han de cun zai gan qiang le hen duo	我是觉得热巴来了以后鹿晗的存在感强了很多		
+c004	聊天	all	LCCC-base-test	你那是肥肉来的，给我我就有肚腩了，不要妹纸一起来练肌肉吧⏎	zou ba qiu yi qi jian fei	走吧求一起减肥		
+c005	聊天	all	LCCC-base-test	恩，可以的拉现在。⏎	zai na de ya	在哪的呀		
+c006	聊天	all	LCCC-base-test	我太了解你了，你肯定舍不得⏎	hao ba jia zhuang wo she bu de	好吧假装我舍不得		
+c007	聊天	all	LCCC-base-test	不和我一个观点，拜托不用回复！⏎	wo lan de hui fu	我懒得回复		
+c008	聊天	all	LCCC-base-test	没办法,普通高中就是这样艰苦⏎	kao ge hao cheng ji	考个好成绩		
+c009	聊天	all	LCCC-base-test	你本来就很美⏎把美改为帅⏎	ni ben lai jiu hen shuai	你本来就很帅		
+c010	聊天	all	LCCC-base-test	真的感觉比黑色的好看多了⏎	wu zhu qian bao	捂住钱包		
+c011	聊天	all	LCCC-base-test	祝你明天一起挂。⏎	wo zui hou yi ke	我最后一科		
+c012	聊天	all	LCCC-base-test	就知道你饿了，一起来就在和友友们聊天，不怕，等会和早餐凑着一块吃。⏎	na yang sheng shi	那样省事		
+c013	聊天	all	LCCC-base-test	拍照累的吧⏎	zhe ni dou zhi dao	这你都知道		
+c014	聊天	all	LCCC-base-test	考过很多次六级，终于过了⏎	zhe ci qun li you mei guo de ma	这次群里有没过的嘛		没读 mei
+c015	聊天	all	LCCC-base-test	我只是想说我想减肥⏎	jian fei bu shi xiang de xing dong qi lai	减肥不是想的行动起来		
+c016	聊天	all	LCCC-base-test	亲爱的，我明天回家！！！！！⏎	hui jia ke yi chi rou rou	回家可以吃肉肉		
+c017	聊天	all	LCCC-base-test	同学给的不能拒绝！！⏎	ni tong xue dui ni zhen hao	你同学对你真好		
+c018	聊天	all	LCCC-base-test	哪里哪里，有运气成分～⏎	guo fen qian xu shi ren yan fan	过分谦虚使人厌烦		
+c019	聊天	all	LCCC-base-test	杰伦明天结婚⏎我后天考试！！！⏎	gan jin kao wo yao qu ku yi chang	赶紧考我要去哭一场		
+c020	聊天	all	LCCC-base-test	学车去不了⏎以后来玩儿⏎	yi hou chang zhu le	以后常驻了		
+c021	聊天	all	LCCC-base-test	牙疼头疼胃疼⏎	wo bang ni chui chui	我帮你吹吹		
+c022	聊天	all	LCCC-base-test	我也好晚睡⏎	wo de hei yan quan ai	我的黑眼圈哎		
+c023	聊天	all	LCCC-base-test	西湖美景，三月天哪，春雨如酒，柳如烟⏎	ni zai chang ge ma	你在唱歌嘛		
+c024	聊天	all	LCCC-base-test	没料到会堵车啊而且我提前了很久出门的⏎	ji hua yong yuan gan bu shang bian hua zhua jin shi jian qu ba	计划永远赶不上变化抓紧时间去吧		
+c025	聊天	all	LCCC-base-test	你们要开学啦⏎	biao shuo zhe me shang xin de shi qing	表说这么伤心的事情		
+c026	聊天	all	LCCC-base-test	今晚补偿你⏎怎么补偿⏎	ni xiang zen me bu chang	你想怎么补偿		
+c027	聊天	all	LCCC-base-test	好巧啊，我也是大一⏎什么专业啊⏎	tu mu gong cheng	土木工程		
+c028	聊天	all	LCCC-base-test	可以宠她宠到一辈子的何以琛不管她最后选择了谁，谁娶到了她真的很幸运⏎	shi de tai hao de gu niang	是的太好的姑娘		
+c029	聊天	all	LCCC-base-test	最给力的就是圣诞推广，杯子也好看，饮品也好喝⏎	bei zi zhen mei fa xian tai hao kan de	杯子真没发现太好看的		
+c030	聊天	all	LCCC-base-test	对啊，不过就算是吃药来的也要好好养着，明后天都有聚餐⏎	en en hao hao yang zhe ha	恩恩好好养着哈	嗯嗯好好养着哈	
+c031	聊天	all	LCCC-base-test	你不喜欢，我就不嘟了⏎	ni mei na me ting hua	你没那么听话		
+c032	聊天	all	LCCC-base-test	不过带着是很烦，我们也没有带出去旅行过，你还不想带，我是根本带不走，因为不黏我⏎	xiang zou jiu zou jian zhi jiu shi she wang	想走就走简直就是奢望		
+c033	聊天	all	LCCC-base-test	哇哇，刚摘下的板栗⏎	tai nan bao kai le	太难剥开了		剥开读 bao
+c034	聊天	all	LCCC-base-test	我工资不到三千，还国内到处游！⏎	zen me zuo dao de	怎么做到的		
+c035	聊天	all	LCCC-base-test	不要太谦虚啦，千杯不醉，清明你是回了家？我好像看到你了⏎	shi lie hui le wu tian	是咧回了五天		
+c036	聊天	all	LCCC-base-test	嘎嘎，你也会有这么一天滴⏎	xi wang na tian hai shi wan dian lai ba wo yang bu qi	希望那天还是晚点来吧我养不起		
+c037	聊天	all	LCCC-base-test	期待你的下次归来，哈哈⏎	na ge shi hou dei lai kan ni men de hai zi le	那个时候得来看你们的孩子了		得读 dei
+c038	聊天	all	LCCC-base-test	不放假，快来探班吧！⏎	wo ye bu fang jia a	我也不放假啊		
+c039	聊天	all	LCCC-base-test	不回去呢！你不在岳阳陪屈原啊？⏎	ni hai shi ru ci cong ming	你还是如此聪明		
+c040	聊天	all	LCCC-base-test	你现在是什么想法？⏎	jiu shi xiang xiang	就是想想		
+c041	聊天	all	LCCC-base-test	蘑菇头俺也会⏎	ni shi bao zha tou	你是爆炸头		
+c042	聊天	all	LCCC-base-test	这样啊，看到你发的是西语⏎	xian xue xian mai	现学现卖		
+c043	聊天	all	LCCC-base-test	眼皮这么多层？⏎	tong kuan yan pi	同款眼皮		
+c044	聊天	all	LCCC-base-test	突然扎心⏎	zha dao na er le	扎到哪儿了		
+c045	聊天	all	LCCC-base-test	我室友就是这样的，现在冬天了老告诉我们睡前要泡脚早时醒来喝一杯温水⏎	mei tian yi bei gou qi shui	每天一杯枸杞水		
+c046	聊天	all	LCCC-base-test	哎离家的孩儿阿何时回北京⏎	yi jing hui le	已经回了		
+c047	聊天	all	LCCC-base-test	早呀⏎	gang chi le zao can	刚吃了早餐		
+c048	聊天	all	LCCC-base-test	惊呆了，爱喝红酒⏎	wo bu jin ai he hong jiu hai xiao shou hong jiu	我不仅爱喝红酒还销售红酒		
+c049	聊天	all	LCCC-base-test	抢个前排⏎	na dou you ni	哪都有你		
+c050	聊天	all	LCCC-base-test	继续重拾画笔⏎	xian zai de sheng huo zhi you zu qiu he yin yue le	现在的生活只有足球和音乐了		
+c051	聊天	all	LCCC-base-test	陛下，臣妾请安了⏎	ai fei he gong zhu zui jin ke hao	爱妃和公主最近可好		
+c052	聊天	all	LCCC-base-test	为什么要有离开都说为了下一次相遇可是谁又能保证下一次的缘分不是转瞬即逝呢⏎	yin wei yao hui jia a	因为要回家啊		
+c053	聊天	all	LCCC-base-test	必须拥有，绝食走起⏎	hai shi chi dian ba xin teng ni	还是吃点吧心疼你		
+c054	聊天	all	LCCC-base-test	我昨天去三叠泉的时候有缆车。是能坐的。昨天下午开始也下雪了。今天我没有去不知道。我昨天是走着玩三叠泉的⏎	zen me zou wo ye xiang zou guo qu	怎么走我也想走过去		
+c055	聊天	all	LCCC-base-test	都有什么好玩的哇⏎	mei sha hao wan de yi dian er yi si dou mei you	没啥好玩的一点儿意思都没有		
+c056	聊天	all	LCCC-base-test	水果是网购的吗⏎	tian mao sheng xian shang mian de ping jia bu yi gao de wo dou bu gan song ren	天猫生鲜上面的评价不一搞得我都不敢送人		
+c057	聊天	all	LCCC-base-test	在家好好做饭吧⏎也没。。⏎	na zai jia gan ma ne	那在家干嘛呢		
+c058	聊天	all	LCCC-base-test	京剧那张脸隐藏得有点深⏎	zhe xi lie guang gao chuang yi zhen hao	这系列广告创意真好		
+c059	聊天	all	LCCC-base-test	我并没有看懂图是什么，有什么意思还是怎样…⏎	dao guo lai kan	倒过来看		
+c060	聊天	all	LCCC-base-test	欢迎友友常来做客请你吃水果⏎	zhen de ma yi ding lai	真的吗一定来		
+c061	聊天	all	LCCC-base-test	感觉失去了就不能挽回了⏎	he ku zhe mo zi ji	何苦折磨自己		
+c062	聊天	all	LCCC-base-test	我饿了我想吃⏎	hu hu yi jing chi guang luo	呼呼已经吃光咯		咯读 lo；小鹤没有单独的 lo，按 luo 写
+c063	聊天	all	LCCC-base-test	杭州这次要逆天.....安保绝对史上最严，绝对！⏎	chen ji xiu xi ji tian ma qian shi zhuan bu wan de lao ban niang	趁机休息几天嘛钱是赚不完的老板娘		
+c064	聊天	all	LCCC-base-test	你厌倦我了嘛⏎	ai ni dou lai bu ji	爱你都来不及		
+c065	聊天	all	LCCC-base-test	明年猩猩一走，就不是看骑士了。⏎	zou bu liao de gu ji zhong lao ke li fu lan	走不了的估计终老克利夫兰		
+c066	聊天	all	LCCC-base-test	哈哈哈，好可爱哦话说你买烤箱了吗？⏎	bing mei you yong dian guo zheng de o	并没有用电锅蒸的哦		
+c067	聊天	all	LCCC-base-test	你家是云南哪里啊⏎	ni ye shi yun nan de a	你也是云南的啊		
+c068	聊天	all	LCCC-base-test	怎么不吃饭？来吧，我们这有零食⏎不爱吃零食⏎	bu ai chi ling shi qing ni chi fan	不爱吃零食请你吃饭		
+c069	聊天	all	LCCC-base-test	顾老师好⏎	zhou tong xue hao	周同学好		
+c070	聊天	all	LCCC-base-test	哇塞那就快了⏎	dao shi hou lai bu lai	到时候来不来		
+c071	聊天	all	LCCC-base-test	五一去物价很贵吧亲⏎	suan zheng chang ba chi zhu he ping shi cha bu duo	算正常吧吃住和平时差不多		
+c072	聊天	all	LCCC-base-test	你和他说。不要邮费。你自己去取⏎包邮的⏎	ni he ta shuo ni jiu yao zi qu rang ta ba you fei tui gei ni	你和他说你就要自取让他把邮费退给你		
+c073	聊天	all	LCCC-base-test	宝宝好可爱⏎	quan shi jie zui ke ai	全世界最可爱		
+c074	聊天	all	LCCC-base-test	随手一点就发现了校友⏎咦～可以的⏎	xue jie ye jin nian kao yan a	学姐也今年考研啊		
+c075	聊天	all	LCCC-base-test	送你一个赞⏎	wo xie xie ni a	我谢谢你啊		
+c076	聊天	all	LCCC-base-test	屋里我收拾太干净了，不能养猫⏎	ba mao shou shi gan jing jiu xing le	把猫收拾干净就行了		
+c077	聊天	all	LCCC-base-test	哦，你在干嘛？我们摘杨梅去啊⏎	hao a shen me shi hou	好啊什么时候		
+c078	聊天	all	LCCC-base-test	就我一个人觉得菠菜苦吗...⏎	bu shi tian de ma	不是甜的吗		
+c079	聊天	all	LCCC-base-test	码数已记在心里⏎	ta hui bian de	它会变的	它会变得	
+c080	聊天	all	LCCC-base-test	你去南京了？⏎	shi a gong di ban zhuan	是啊工地搬砖		
+c081	聊天	all	LCCC-base-test	真心觉得记者不是个好行业⏎	ni zen me gai hang le	你怎么改行了		
+c082	聊天	all	LCCC-base-test	清穿日常！！！看了十几二十常，每次书荒就从头开始看！！！⏎	fei chang hao kan	非常好看		
+c083	聊天	all	LCCC-base-test	你有什么电影推荐吗⏎	wo gang xiang wen ni lai zhe ni xian gen wo shuo wo dian ying kan de hen za	我刚想问你来着你先跟我说我电影看的很杂	我刚想问你来着你先跟我说我电影看得很杂	
+c084	聊天	all	LCCC-base-test	还没有到，今天晚上住德阳，明天再去。⏎	zhe me yuan me	这么远么		
+c085	聊天	all	LCCC-base-test	来一起跑几圈⏎	bu he ni pao ni pao tai kuai	不和你跑你跑太快		
+c086	聊天	all	LCCC-base-test	吃多了''消化不了⏎	ni tai neng chi le	你太能吃了		
+c087	聊天	all	LCCC-base-test	不是演唱会，是个古典乐演奏会⏎	shi wei le geng hao de shui mian ma	是为了更好的睡眠吗		
+c088	聊天	all	LCCC-base-test	你的工作好轻松，周末放假也就算了，平时还这么自由！⏎	deng wo bei kai chu de na tian ni jiu neng li jie zhe yi qie le	等我被开除的那天你就能理解这一切了		
+c089	聊天	all	LCCC-base-test	还没有，拍照去了⏎	wa sai na jiu kuai le	哇塞那就快了		
+c090	聊天	all	LCCC-base-test	记得去年你说今年要结婚的...得抓紧了啊⏎	zhe bu qing kuang bian le me	这不情况变了么		
+c091	聊天	all	LCCC-base-test	早日成为热辣博士生！⏎	hao li hai a	好厉害啊		
+c092	聊天	all	LCCC-base-test	我最近总在半梦半醒之间……⏎	shi bu shi ni tai lei le	是不是你太累了		
+c093	聊天	all	LCCC-base-test	乔妹妹你竟然在热搜上⏎	ke neng huo le	可能火了		
+c094	聊天	all	LCCC-base-test	三十八算大叔？？？⏎	zhu yao ni huo chu le si shi ba de gan jue	主要你活出了四十八的感觉		
+c095	聊天	all	LCCC-base-test	是啊，等着接我⏎	shan xi xia yu le ju leng	山西下雨了巨冷		
+c096	聊天	all	LCCC-base-test	感觉你养的不止九个月⏎	shi wa wo ye gan jue	是哇我也感觉		
+c097	聊天	all	LCCC-base-test	很好奇，顶棚的书只是装饰的吧？不能借阅的⏎	dou shi jia de	都是假的		
+c098	聊天	all	LCCC-base-test	出国玩耍⏎	bu wo mei you chu guo	不我没有出国		
+c099	聊天	all	LCCC-base-test	你已经不适合吃饭了⏎	wo tu le yi tian suan shui a jiu yi wan nan gua zhou	我吐了一天酸水啊就一碗南瓜粥		
+c100	聊天	all	LCCC-base-test	你在银川！！！！⏎	zuo tian zai jin tian hui lai le	昨天在今天回来了		
+c101	聊天	all	LCCC-base-test	过了我明年帮你考！⏎	yi yan wei ding	一言为定		
+c102	聊天	all	LCCC-base-test	先别说我，你最想做什么⏎我想睡觉⏎	shui jiao bu shi hen rong yi de yi jian shi ma	睡觉不是很容易的一件事嘛		
+c103	聊天	all	LCCC-base-test	但是去哪个画室告诉我下呗，我去看看⏎	tian he na bian wo ye bu zhi dao na li	天河那边我也不知道哪里		
+c104	聊天	all	LCCC-base-test	过分了小骆驼，我要炖了你⏎	na dei xian guo le wo ba zhe guan	那得先过了我爸这关		得读 dei
+c105	聊天	all	LCCC-base-test	可以自己编织编织⏎	shou yi cha yuan la	手艺差远啦		
+c106	聊天	all	LCCC-base-test	哪天可以出来小坐⏎	hao ya hao ya	好呀好呀		
+c107	聊天	all	LCCC-base-test	首先，你得有个车。。。⏎	zhi qian bu shi kan ni kai che de zhao pian	之前不是看你开车的照片		
+c108	聊天	all	LCCC-base-test	你跟你室友拍照不跟我吃饭⏎	ni jiu xiang a wo yi hou dou jian bu zhe ta men le zhi shao wo hai neng jian zhe ni a	你就想啊我以后都见不着他们了至少我还能见着你啊		
+c109	聊天	all	LCCC-base-test	回去电脑看看大图？⏎	bi wo yi qian pai de hao	比我以前拍得好		
+c110	聊天	all	LCCC-base-test	你居然认证了⏎刚认证不久⏎	wo bu zhi dao sha shi hou neng ren zheng	我不知道啥时候能认证		
+c111	聊天	all	LCCC-base-test	我也要买这书看⏎	kan wan le jie gei ni kan ba	看完了借给你看吧		
+c112	聊天	all	LCCC-base-test	只是准备考研，以后有可能是校友⏎	jia you jia you mao da deng ni	加油加油贸大等你		
+c113	聊天	all	LCCC-base-test	我总觉得我还二十几岁，转眼就三十几了⏎	shu zi dou shi xing shi bu yao zai hu la	数字都是形式不要在乎啦		
+c114	聊天	all	LCCC-base-test	赶紧炒起来，我等下刷牙完过去吃。包菜也要搞起来，我爱吃。⏎	tang zai bei zi li zhi hui bie ren o	躺在被子里指挥别人哦		
+c115	聊天	all	LCCC-base-test	哇，上海啊，啥时候去那了？⏎	chu lai hao duo tian le xian dao wen zhou hou dao de shang hai	出来好多天了先到温州后到的上海		
+c116	聊天	all	LCCC-base-test	享受花季⏎	chun guang ming mei	春光明媚		
+c117	聊天	all	LCCC-base-test	我手巧，可以拜师吗？以后给我儿子做手工课的助理……⏎	tai tai ju wo le	太抬举我了		
+c118	聊天	all	LCCC-base-test	我没你那么夸张~！⏎	bu shi a wo gang gang dou bu jue de xian zai kan zhen de chao ji ming xian	不是啊我刚刚都不觉得现在看真的超级明显		
+c119	聊天	all	LCCC-base-test	反正越来越肥了⏎	yue lai yue da zhi ma	越来越大只吗		
+c120	聊天	all	LCCC-base-test	没有。是不是很棒。⏎	wo hen jing ya	我很惊讶		
+c121	聊天	all	LCCC-base-test	黑不溜秋⏎晒的⏎	wo yi jing hei de bu yao bu yao de le	我已经黑的不要不要的了	我已经黑得不要不要的了	
+c122	聊天	all	LCCC-base-test	一辈子很短，眼睛一闭，不睁，一辈子就过去了。得过且过，不要要求太高啦⏎	yao qiu gao ma	要求高吗		
+c123	聊天	all	LCCC-base-test	还不能吃西瓜么？⏎	wo chi xi gua wo er zi jiu huai du zi	我吃西瓜我儿子就坏肚子		
+c124	聊天	all	LCCC-base-test	我想我喜欢的人也喜欢我⏎	na shi yin wei ta bu ren shi wo	那是因为他不认识我	那是因为她不认识我	
+c125	聊天	all	LCCC-base-test	小公主很口爱吧⏎	he wang zi yi ge mu zi de	和王子一个模子的		
+c126	聊天	all	LCCC-base-test	我看书也要疯最枯燥的一本书了⏎	ni zhun bei kao shen me	你准备考什么		
+c127	聊天	all	LCCC-base-test	我要减肥！！⏎	wo bu shi wei le jian fei	我不是为了减肥		
+c128	聊天	all	LCCC-base-test	好的有机会去⏎	huan ying huan ying	欢迎欢迎		
+c129	聊天	all	LCCC-base-test	牛奶直接泡燕麦吗？即食的那种吗？谢谢⏎	wo shi yong gui ge kuai zhu yan mai pian pao de o	我是用桂格快煮燕麦片泡的哦		
+c130	聊天	all	LCCC-base-test	其实，你会不会找一个恐怖片编剧最合适⏎	gao pan bu shang	高攀不上		
+c131	聊天	all	LCCC-base-test	皮总这是去儿童乐园考察啦⏎	shi de shi de	是的是的		
+c132	聊天	all	LCCC-base-test	好像是叫宁泽涛，游泳队的，今年的一匹黑马哟，都说他长得多帅⏎	en en shi de o	嗯嗯是的噢	嗯嗯是的哦	
+c133	聊天	all	LCCC-base-test	我还穿羽绒服⏎	wo men yi ge xiang xia tian yi ge xiang dong tian	我们一个像夏天一个像冬天		
+c134	聊天	all	LCCC-base-test	诗情画意，早！⏎	zao an shui guo kong zhou mo yu kuai	早安水果控周末愉快		
+c135	聊天	all	LCCC-base-test	除了内年冬天你去哈尔滨玩儿冰雪，印象里之后你就一直是夏天。。⏎	wo mei qu guo ha er bin	我没去过哈尔滨		
+c136	聊天	all	LCCC-base-test	长大了你才会知道，任何人或事都不能给你安全感，除了你自己。⏎	shou jiao le jie	受教了姐		
+c137	聊天	all	LCCC-base-test	朋友今天刚好又捡了一只小流浪猫!!想要!!⏎	ta yi jing jian le liang zhi le	他已经捡了两只了	她已经捡了两只了	
+c138	聊天	all	LCCC-base-test	地板的话听说会有划痕？⏎	zhu yi yi dian hai hao	注意一点还好		
+c139	聊天	all	LCCC-base-test	穿白裙子好美⏎	zhe wo dou bu hao yi si le	这我都不好意思了		
+c140	聊天	all	LCCC-base-test	如果在电视上见到告诉我哦⏎	hao de yi ding gao su ni de	好的一定告诉你的		
+c141	聊天	all	LCCC-base-test	但是碧柔不防晒黑⏎	ting dao zhe ge xiao xi wo shi beng kui de	听到这个消息我是崩溃的		
+c142	聊天	all	LCCC-base-test	点进我首页～～第二条快去看看～～很好看的⏎	wo du shu shao ni bie pian wo	我读书少你别骗我		
+c143	聊天	all	LCCC-base-test	那你养，完了我瞅瞅就行⏎	long zi liang shi dou you jiu cha mai lao shu le	笼子粮食都有就差买老鼠了		
+c144	聊天	all	LCCC-base-test	姐你没事吧？⏎	yi dian dou bu hao yi jing xi sheng le	一点都不好已经牺牲了		
+c145	聊天	all	LCCC-base-test	哈哈哈还有科三啊⏎	ke san bi ke er jian dan duo le	科三比科二简单多了		
+c146	聊天	all	LCCC-base-test	你想来养老吗，嘟嘟嘟⏎	shen me hua wo xiang wei zu guo xia yi dai de cheng zhang he fa zhan zuo yi dian dian gong xian	什么话我想为祖国下一代的成长和发展做一点点贡献		
+c147	聊天	all	LCCC-base-test	你有几架飞机就生几个⏎	wo yi hou de ren sheng mu biao jiu shi duo mai ji jia fei ji	我以后的人生目标就是多买几架飞机		
+c148	聊天	all	LCCC-base-test	在老家,还没找!!!急啊⏎	wo xiang da yi ge yue gong zhuan yi bu shou ji	我想打一个月工赚一部手机		
+c149	聊天	all	LCCC-base-test	讨厌。先别致青春。快祝我生日快乐⏎	qin ai de jin tian shi yin li sheng ri ma sheng ri kuai le qin ai de	亲爱的今天是阴历生日嘛生日快乐亲爱的		
+c150	聊天	all	LCCC-base-test	我可怜呀没人要⏎你太假了吧⏎	ni cai jia you mei you tong qing xin	你才假有没有同情心		

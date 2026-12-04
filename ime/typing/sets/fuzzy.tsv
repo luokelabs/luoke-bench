@@ -1,0 +1,63 @@
+# 模糊音（make_public.py 生成）：拼音一列是用户实际打的音（平舌、前鼻音），跑的时候开六组模糊音。
+# 句子来自 Tatoeba（https://tatoeba.org，CC BY 2.0 FR），来源一列是句子编号；署名见 ime/DATA_LICENSE.md。
+# 编号	类别	方案	来源	前文	拼音	正确结果	也算对	说明
+fz01	模糊音	xiaohe	tatoeba:13947152	-	tan mu qi de bi pin si zao	汤姆起得比平时早		an/ang、in/ing、s/sh；原 tang mu qi de bi ping shi zao
+fz02	模糊音	quanpin	tatoeba:8743668	-	sa mi huan huan de ba lei la fan xia le san	萨米缓缓地把蕾拉放下了山		an/ang、s/sh；原 sa mi huan huan de ba lei la fang xia le shan
+fz03	模糊音	xiaohe	tatoeba:1468436	-	lao si jiao ma li bi zui	老师叫玛丽闭嘴		s/sh；原 lao shi jiao ma li bi zui
+fz04	模糊音	quanpin	tatoeba:423368	-	ta zai xue zong mi le lu	他在雪中迷了路	她在雪中迷了路|它在雪中迷了路	z/zh；原 ta zai xue zhong mi le lu
+fz05	模糊音	xiaohe	tatoeba:7781504	-	wo men hui zun si dao ma	我们会准时到吗		z/zh、s/sh；原 wo men hui zhun shi dao ma
+fz06	模糊音	quanpin	tatoeba:1413682	-	ce su de fan fa you hen duo	测速的方法有很多		an/ang；原 ce su de fang fa you hen duo
+fz07	模糊音	xiaohe	tatoeba:1944158	-	wo hen dan xin ni de jian kan	我很担心你的健康		an/ang；原 wo hen dan xin ni de jian kang
+fz08	模糊音	quanpin	tatoeba:1779159	-	ta suang kuai de tong yi le	他爽快地同意了	她爽快地同意了|它爽快地同意了	s/sh；原 ta shuang kuai de tong yi le
+fz09	模糊音	xiaohe	tatoeba:2298232	-	ni jin wan ci le sen me	你今晚吃了什么		c/ch、s/sh；原 ni jin wan chi le shen me
+fz10	模糊音	quanpin	tatoeba:347257	-	sen dan kuai dao le	圣诞快到了		s/sh、en/eng；原 sheng dan kuai dao le
+fz11	模糊音	xiaohe	tatoeba:4408172	-	ta zi dao ta zai jiang sen me	他知道他在讲什么	他知道她在讲什么|他知道它在讲什么|她知道他在讲什么|她知道她在讲什么|她知道它在讲什么|它知道他在讲什么|它知道她在讲什么|它知道它在讲什么	z/zh、s/sh；原 ta zhi dao ta zai jiang shen me
+fz12	模糊音	quanpin	tatoeba:852002	-	ta da fan de dao qian	她大方地道歉	他大方地道歉|它大方地道歉	an/ang；原 ta da fang de dao qian
+fz13	模糊音	xiaohe	tatoeba:10749947	-	ta men si wo pen you	他们是我朋友	她们是我朋友|它们是我朋友	s/sh、en/eng；原 ta men shi wo peng you
+fz14	模糊音	quanpin	tatoeba:617747	-	ze ge wen ti hen nan hui da	这个问题很难回答		z/zh；原 zhe ge wen ti hen nan hui da
+fz15	模糊音	xiaohe	tatoeba:2357640	-	wo bu gao xin kan dian si	我不高兴看电视		in/ing、s/sh；原 wo bu gao xing kan dian shi
+fz16	模糊音	quanpin	tatoeba:824547	-	wo you hen duo cai nen	我有很多才能		en/eng；原 wo you hen duo cai neng
+fz17	模糊音	xiaohe	tatoeba:9728948	-	wu jia gao zan	物价高涨		z/zh、an/ang；原 wu jia gao zhang
+fz18	模糊音	quanpin	tatoeba:335035	-	ji san nin de an quan dai	系上您的安全带		s/sh、an/ang；原 ji shang nin de an quan dai
+fz19	模糊音	xiaohe	tatoeba:1323412	-	su ye bian huang le	树叶变黄了		s/sh；原 shu ye bian huang le
+fz20	模糊音	quanpin	tatoeba:6940046	-	wo bu min bai ta de xiang fa	我不明白他的想法	我不明白她的想法|我不明白它的想法	in/ing；原 wo bu ming bai ta de xiang fa
+fz21	模糊音	xiaohe	tatoeba:3378113	-	wo men jiao ni suo yin yu	我们教你说英语		s/sh、in/ing；原 wo men jiao ni shuo ying yu
+fz22	模糊音	quanpin	tatoeba:10062427	-	nin xi huan cen zi ma	您喜欢橙汁吗	您喜欢橙子吗	c/ch、en/eng、z/zh；原 nin xi huan cheng zhi ma；模糊音下本来同音、句子也通，另一种也算对（11-09 核）
+fz23	模糊音	xiaohe	tatoeba:332435	-	ta si ta de yi qie	她是他的一切	他是他的一切|他是她的一切|他是它的一切|她是她的一切|她是它的一切|它是他的一切|它是她的一切|它是它的一切	s/sh；原 ta shi ta de yi qie
+fz24	模糊音	quanpin	tatoeba:846673	-	zai mei guo suo yin yu	在美国说英语		s/sh、in/ing；原 zai mei guo shuo ying yu
+fz25	模糊音	xiaohe	tatoeba:5581772	-	ta men dou si yi su jia	他们都是艺术家	她们都是艺术家|它们都是艺术家	s/sh；原 ta men dou shi yi shu jia
+fz26	模糊音	quanpin	tatoeba:788643	-	wo hui qin ni	我会请你		in/ing；原 wo hui qing ni
+fz27	模糊音	xiaohe	tatoeba:760833	-	hua ban fu zai sui mian san	花瓣浮在水面上		s/sh、an/ang；原 hua ban fu zai shui mian shang
+fz28	模糊音	quanpin	tatoeba:10699401	-	wo you ai zi bin	我有艾滋病		in/ing；原 wo you ai zi bing
+fz29	模糊音	xiaohe	tatoeba:2363158	-	ta wei sen me mei lai	她为什么没来	他为什么没来|它为什么没来	s/sh；原 ta wei shen me mei lai
+fz30	模糊音	quanpin	tatoeba:2188423	-	ta yu cun qie huang miu	他愚蠢且荒谬	她愚蠢且荒谬|它愚蠢且荒谬	c/ch；原 ta yu chun qie huang miu
+fz31	模糊音	xiaohe	tatoeba:335542	-	xia yu si wo wu fa cu men	下雨使我无法出门		s/sh、c/ch；原 xia yu shi wo wu fa chu men
+fz32	模糊音	quanpin	tatoeba:5945152	-	xian zai du ze ge	现在读这个		z/zh；原 xian zai du zhe ge
+fz33	模糊音	xiaohe	tatoeba:3078823	-	wo hui jie sou ta de qin qiu	我会接受他的请求	我会接受她的请求|我会接受它的请求	s/sh、in/ing；原 wo hui jie shou ta de qing qiu
+fz34	模糊音	quanpin	tatoeba:10273859	-	ta si ge nei ba zi	她是个内八字	他是个内八字|它是个内八字	s/sh；原 ta shi ge nei ba zi
+fz35	模糊音	xiaohe	tatoeba:1174610	-	wo du zi fei can e	我肚子非常饿		c/ch、an/ang；原 wo du zi fei chang e
+fz36	模糊音	quanpin	tatoeba:1413683	-	ni zuan gong sen me lin yu	你专攻什么领域		z/zh、s/sh、in/ing；原 ni zhuan gong shen me ling yu
+fz37	模糊音	xiaohe	tatoeba:2694365	-	ni kan qi lai bu gao xin	你看起来不高兴		in/ing；原 ni kan qi lai bu gao xing
+fz38	模糊音	quanpin	tatoeba:1456431	-	sen huo di yi	生活第一		s/sh、en/eng；原 sheng huo di yi
+fz39	模糊音	xiaohe	tatoeba:736301	-	ta men bao cun le ze jian zu	他们保存了这建筑	她们保存了这建筑|它们保存了这建筑	z/zh；原 ta men bao cun le zhe jian zhu
+fz40	模糊音	quanpin	tatoeba:1408004	-	ta zen yao qu gou wu	她正要去购物	他正要去购物|它正要去购物	z/zh、en/eng；原 ta zheng yao qu gou wu
+fz41	模糊音	xiaohe	tatoeba:1160771	-	ta zai kan su	他在看书	她在看书|它在看书	s/sh；原 ta zai kan shu
+fz42	模糊音	quanpin	tatoeba:2411930	-	you ren ren si ta ma	有人认识他吗	有人认识她吗|有人认识它吗	s/sh；原 you ren ren shi ta ma
+fz43	模糊音	xiaohe	tatoeba:9958555	-	wo zen de xiang tin xia lai	我真的想停下来		z/zh、in/ing；原 wo zhen de xiang ting xia lai
+fz44	模糊音	quanpin	tatoeba:4099442	-	wo zi xu yao ban su	我只需要半数	我只需要半熟	z/zh、s/sh；原 wo zhi xu yao ban shu；模糊音下本来同音、句子也通，另一种也算对（11-09 核）
+fz45	模糊音	xiaohe	tatoeba:10484053	-	wo de su zi zai na li ne	我的梳子在哪里呢		s/sh；原 wo de shu zi zai na li ne
+fz46	模糊音	quanpin	tatoeba:469441	-	wo gai zuo sen me	我该做什么		s/sh；原 wo gai zuo shen me
+fz47	模糊音	xiaohe	tatoeba:2487763	-	xiao min de lian zong ai cu you	小明的脸总爱出油		in/ing、c/ch；原 xiao ming de lian zong ai chu you
+fz48	模糊音	quanpin	tatoeba:11254302	-	cen ba si gen sen qian	乘巴士更省钱		c/ch、en/eng、s/sh；原 cheng ba shi geng sheng qian
+fz49	模糊音	xiaohe	tatoeba:406370	-	min nian xia tian wo xiang qu xia wei yi	明年夏天我想去夏威夷		in/ing；原 ming nian xia tian wo xiang qu xia wei yi
+fz50	模糊音	quanpin	tatoeba:333491	-	wo de pen you si qi sui le	我的朋友十七岁了		en/eng、s/sh；原 wo de peng you shi qi sui le
+fz51	模糊音	xiaohe	tatoeba:10749961	-	zao ni suo de qu zuo	照你说的去做		z/zh、s/sh；原 zhao ni shuo de qu zuo
+fz52	模糊音	quanpin	tatoeba:1545676	-	wo si zi xue ze men yu yan de	我是自学这门语言的		s/sh、z/zh；原 wo shi zi xue zhe men yu yan de
+fz53	模糊音	xiaohe	tatoeba:715832	-	wo min tian bi xu zao zou	我明天必须早走		in/ing；原 wo ming tian bi xu zao zou
+fz54	模糊音	quanpin	tatoeba:8932583	-	zai tu su guan li xue xi	在图书馆里学习		s/sh；原 zai tu shu guan li xue xi
+fz55	模糊音	xiaohe	tatoeba:957652	-	qin guan bi yin qin	请关闭引擎		in/ing；原 qing guan bi yin qing
+fz56	模糊音	quanpin	tatoeba:9970229	-	wo zi dao ni zai he ta yi qi gong zuo	我知道你在和她一起工作	我知道你在和他一起工作|我知道你在和它一起工作	z/zh；原 wo zhi dao ni zai he ta yi qi gong zuo
+fz57	模糊音	xiaohe	tatoeba:13071606	-	wo ren wei ze ke yi sa xie yan	我认为这可以撒些盐		z/zh；原 wo ren wei zhe ke yi sa xie yan
+fz58	模糊音	quanpin	tatoeba:6130421	-	min nian wo de he tong yao dao qi le	明年我的合同要到期了		in/ing；原 ming nian wo de he tong yao dao qi le
+fz59	模糊音	xiaohe	tatoeba:778980	-	ze ge wan zan kan qi lai bu cuo	这个网站看起来不错		z/zh、an/ang；原 zhe ge wang zhan kan qi lai bu cuo
+fz60	模糊音	quanpin	tatoeba:389413	-	zong xiao qi ye yao lei jin ku dai cai nen cun huo	中小企业要勒紧裤带才能存活		z/zh、en/eng；原 zhong xiao qi ye yao lei jin ku dai cai neng cun huo

@@ -1,0 +1,1938 @@
+{
+ "base": "~/DigUpTestbed/vidore-en",
+ "lang": "en",
+ "kind": "pdf",
+ "queries": [
+  {
+   "id": "hr-222",
+   "q": "Is the part-time employment rate higher than 70% for EU movers according to the European Commission's 2024 report?",
+   "expect": [
+    "Documents/report 1444.pdf@62-62",
+    "Documents/report 1444.pdf@63-63"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "boolean"
+  },
+  {
+   "id": "hr-39",
+   "q": "Does the reliability of Eurostat's data assessments influence the observed labor mobility trends in Ireland?",
+   "expect": [
+    "Documents/report 5957.pdf@21-21",
+    "Documents/report 5957.pdf@44-44"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "boolean"
+  },
+  {
+   "id": "hr-68",
+   "q": "Is the prevalence of undeclared work in non-care domestic tasks higher than in care-related services across European countries?",
+   "expect": [
+    "Documents/report 9878.pdf@17-17",
+    "Documents/report 9878.pdf@60-60",
+    "Documents/report 9878.pdf@61-61",
+    "Downloads/document (8230).pdf@23-23"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "boolean"
+  },
+  {
+   "id": "hr-267",
+   "q": "Do green and digital jobs offer wage premiums due to scarcity and productivity in the EU?",
+   "expect": [
+    "Documents/scan_3902.pdf@52-52",
+    "Documents/scan_3902.pdf@65-65"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "boolean"
+  },
+  {
+   "id": "hr-134",
+   "q": "Is it expected that the green transition under the European Green Deal will generate up to 2.5 million jobs in the EU by 2030?",
+   "expect": [
+    "Downloads/document (3980).pdf@11-11"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "boolean"
+  },
+  {
+   "id": "hr-291",
+   "q": "How do the employment rates after the pandemic in Greece and Ireland differ from each other, according to the European Commission's 2024 Annual Review?",
+   "expect": [
+    "Documents/scan_3902.pdf@19-19",
+    "Documents/scan_3902.pdf@116-116",
+    "Documents/scan_3902.pdf@117-117"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-77",
+   "q": "Compare the effectiveness of training participation and job transition rates for older workers in leading versus lagging EU countries based on recent trends.",
+   "expect": [
+    "Documents/scan_3902.pdf@88-88"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-64",
+   "q": "employment rate change Greece Portugal 2019-2023",
+   "expect": [
+    "Documents/scan_3902.pdf@20-20",
+    "Documents/scan_3902.pdf@117-117",
+    "Documents/scan_3902.pdf@131-131"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-59",
+   "q": "Compare training participation rates between AI-exposed occupations and traditional service industries in the EU labor market",
+   "expect": [
+    "Downloads/document (3980).pdf@42-42",
+    "Downloads/document (3980).pdf@46-46"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-116",
+   "q": "Compare the effectiveness of voucher systems and tax incentives in reducing undeclared domestic work across EU Member States, highlighting differences in coverage and equity impacts.",
+   "expect": [
+    "Documents/report 9878.pdf@63-63",
+    "Documents/report 9878.pdf@64-64",
+    "Documents/report 9878.pdf@65-65",
+    "Downloads/document (8230).pdf@36-36",
+    "Downloads/document (8230).pdf@37-37"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-149",
+   "q": "In what ways do Belgium-FOREM and Denmark's strategies for digital inclusion of vulnerable jobseekers vary regarding outreach methods and the delivery of services?",
+   "expect": [
+    "Downloads/document (2247).pdf@17-17"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-292",
+   "q": "Difference in percentage of children at risk and not at risk of poverty's participation in ECEC in 2019",
+   "expect": [
+    "Downloads/document (5776).pdf@93-93"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-187",
+   "q": "2022 EU Corporate profits vs. labor share",
+   "expect": [
+    "Documents/scan_3902.pdf@12-12",
+    "Documents/scan_3902.pdf@61-61",
+    "Documents/scan_3902.pdf@64-64",
+    "Documents/scan_3902.pdf@67-67"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "hr-205",
+   "q": "State the EU nations with a labor market participation rate exceeding 70%.",
+   "expect": [
+    "Documents/scan_3902.pdf@25-25",
+    "Documents/scan_3902.pdf@110-110",
+    "Documents/scan_3902.pdf@112-112",
+    "Documents/scan_3902.pdf@114-114",
+    "Documents/scan_3902.pdf@118-118",
+    "Documents/scan_3902.pdf@120-120",
+    "Documents/scan_3902.pdf@123-123",
+    "Documents/scan_3902.pdf@124-124",
+    "Documents/scan_3902.pdf@125-125",
+    "Documents/scan_3902.pdf@126-126",
+    "Documents/scan_3902.pdf@127-127",
+    "Documents/scan_3902.pdf@129-129",
+    "Documents/scan_3902.pdf@131-131",
+    "Documents/scan_3902.pdf@133-133",
+    "Documents/scan_3902.pdf@134-134",
+    "Documents/scan_3902.pdf@135-135",
+    "Documents/scan_3902.pdf@136-136"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-170",
+   "q": "Determine the name of countries that exhibit a homogenous working-age population.",
+   "expect": [
+    "Documents/report 1444.pdf@43-43"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-1812",
+   "q": "Which 3 countries have the highest rate of old-aged people employed?",
+   "expect": [
+    "Documents/scan_3902.pdf@82-82"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-285",
+   "q": "Which initiative plans and promotes social inclusion in the EU?",
+   "expect": [
+    "Documents/report 1444.pdf@66-66",
+    "Documents/report 1444.pdf@77-77",
+    "Documents/report 1444.pdf@87-87",
+    "Documents/report 1444.pdf@89-89"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-163",
+   "q": "What are the countries in Europe that report the highest rates of part-time workers in 2024?",
+   "expect": [
+    "Documents/report 1444.pdf@68-68",
+    "Documents/report 1444.pdf@182-182"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-82",
+   "q": "Using labour market data from 2022 to 2024, determine two countries where rises in statutory minimum wages resulted in real wage growth and two countries where high inflation diminished these gains.",
+   "expect": [
+    "Documents/scan_3902.pdf@12-12",
+    "Documents/scan_3902.pdf@50-50",
+    "Documents/scan_3902.pdf@51-51",
+    "Documents/scan_3902.pdf@54-54",
+    "Documents/scan_3902.pdf@58-58",
+    "Documents/scan_3902.pdf@66-66",
+    "Documents/scan_3902.pdf@67-67",
+    "Documents/scan_3902.pdf@70-70"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-247",
+   "q": "2016 EU movers breakdown as personal care workers across countries",
+   "expect": [
+    "Documents/report 1444.pdf@103-103"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-48",
+   "q": "What measures are part of the EU's 2024 Action Plan on Labour and Skills Shortages aimed at tackling workforce imbalances?",
+   "expect": [
+    "Documents/scan_3902.pdf@12-12",
+    "Documents/scan_3902.pdf@13-13",
+    "Documents/scan_3902.pdf@14-14",
+    "Documents/scan_3902.pdf@36-36",
+    "Documents/scan_3902.pdf@37-37",
+    "Documents/scan_3902.pdf@68-68",
+    "Documents/scan_3902.pdf@69-69",
+    "Documents/scan_3902.pdf@70-70",
+    "Documents/scan_3902.pdf@79-79",
+    "Documents/scan_3902.pdf@94-94"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-80",
+   "q": "What are the predominant third-country nationalities involved in worker postings within the EU, and in which main sectors are they employed across different member states?",
+   "expect": [
+    "Documents/report 5729.pdf@10-10",
+    "Documents/report 5729.pdf@11-11",
+    "Documents/report 5729.pdf@13-13",
+    "Documents/report 5729.pdf@21-21",
+    "Documents/report 5729.pdf@28-28",
+    "Documents/report 5729.pdf@34-34",
+    "Documents/report 5729.pdf@38-38",
+    "Documents/report 5729.pdf@41-41",
+    "Documents/report 5729.pdf@43-43",
+    "Documents/report 5729.pdf@44-44",
+    "Documents/report 5729.pdf@49-49"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "enumerative"
+  },
+  {
+   "id": "hr-197",
+   "q": "What was Romania’s employment rate for people aged 15 to 24 in 2020?",
+   "expect": [
+    "Documents/scan_3902.pdf@132-132"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-164",
+   "q": "What is the average age of miners in Poland?",
+   "expect": [
+    "Documents/report 5957.pdf@41-41"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-81",
+   "q": "percentage of individuals with digital skills in Bulgaria",
+   "expect": [
+    "Downloads/document (5776).pdf@8-8",
+    "Downloads/document (5776).pdf@32-32",
+    "Downloads/document (5776).pdf@42-42",
+    "Downloads/document (5776).pdf@56-56",
+    "Downloads/document (5776).pdf@71-71",
+    "Downloads/document (5776).pdf@117-117",
+    "Downloads/document (5776).pdf@147-147",
+    "Downloads/document (5776).pdf@151-151"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-253",
+   "q": "How many domestic workers make up the workforce per EU-27?",
+   "expect": [
+    "Documents/report 9878.pdf@13-13",
+    "Documents/report 9878.pdf@18-18",
+    "Documents/report 9878.pdf@23-23",
+    "Documents/report 9878.pdf@24-24",
+    "Documents/report 9878.pdf@74-74",
+    "Documents/report 9878.pdf@75-75",
+    "Documents/report 9878.pdf@93-93"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-38",
+   "q": "female employment rate European Union 2023",
+   "expect": [
+    "Documents/scan_1724.pdf@4-4",
+    "Documents/scan_1724.pdf@12-12",
+    "Documents/scan_1724.pdf@22-22",
+    "Documents/scan_1724.pdf@25-25",
+    "Documents/scan_1724.pdf@52-52",
+    "Documents/scan_1724.pdf@53-53",
+    "Documents/scan_1724.pdf@69-69"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-268",
+   "q": "What was the share of Italian adults with at least basic digital skills in 2023?",
+   "expect": [
+    "Downloads/document (5776).pdf@34-34",
+    "Downloads/document (5776).pdf@58-58",
+    "Downloads/document (5776).pdf@127-127",
+    "Downloads/document (5776).pdf@147-147"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-245",
+   "q": "What percentage of digital shortage jobs (LST-D) are held by women?",
+   "expect": [
+    "Downloads/document (3980).pdf@19-19"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-257",
+   "q": "What percentage of workers in Cyprus put in less than 40 hours a week?",
+   "expect": [
+    "Documents/report 9878.pdf@96-96"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-269",
+   "q": "Which country in Europe had the highest self-employment rate?",
+   "expect": [
+    "Documents/report 1444.pdf@59-59"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "extractive"
+  },
+  {
+   "id": "hr-124",
+   "q": "How might differences in fixed-term employment rates between third-country nationals and host-country nationals in Spain, France, and Italy influence overall labour market integration in the EU?",
+   "expect": [
+    "Documents/report 1444.pdf@51-51",
+    "Documents/report 1444.pdf@60-60",
+    "Documents/report 1444.pdf@63-63",
+    "Documents/report 1444.pdf@68-68",
+    "Documents/report 1444.pdf@84-84",
+    "Documents/report 1444.pdf@85-85"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "multi-hop"
+  },
+  {
+   "id": "hr-184",
+   "q": "Summarize how ERA4FutureWork and the Green transition have benefited research and innovation for the betterment of work in the EU.",
+   "expect": [
+    "Downloads/document (5590).pdf@5-5",
+    "Downloads/document (5590).pdf@7-7",
+    "Downloads/document (5590).pdf@8-8",
+    "Downloads/document (5590).pdf@9-9",
+    "Downloads/document (5590).pdf@10-10",
+    "Downloads/document (5590).pdf@11-11",
+    "Downloads/document (5590).pdf@15-15",
+    "Downloads/document (5590).pdf@28-28",
+    "Downloads/document (5590).pdf@37-37"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "multi-hop"
+  },
+  {
+   "id": "hr-229",
+   "q": "Examine the share of workers registered in all EU member states through prior declaration tools for the Information and Communication sector as a proportion of total employment in 2022.",
+   "expect": [
+    "Documents/report 5729.pdf@21-21",
+    "Documents/report 5729.pdf@35-35",
+    "Documents/report 5729.pdf@38-38",
+    "Documents/report 5729.pdf@39-39",
+    "Documents/report 5729.pdf@48-48",
+    "Documents/report 5729.pdf@50-50"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "numerical"
+  },
+  {
+   "id": "hr-120",
+   "q": "Determine the annual percentage increase in ICT specialist employment necessary for the EU to reach its 2030 goal of 20 million specialists.",
+   "expect": [
+    "Downloads/document (5776).pdf@42-42",
+    "Downloads/document (5776).pdf@59-59"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "numerical"
+  },
+  {
+   "id": "hr-41",
+   "q": "How many years had the European Network of Public Employment Services been operational by the time the 2024 Annual Report was published?",
+   "expect": [
+    "Downloads/document (2247).pdf@2-2",
+    "Downloads/document (2247).pdf@6-6",
+    "Downloads/document (2247).pdf@7-7",
+    "Downloads/document (2247).pdf@16-16",
+    "Downloads/document (2247).pdf@17-17",
+    "Downloads/document (2247).pdf@18-18",
+    "Downloads/document (2247).pdf@20-20",
+    "Downloads/document (2247).pdf@21-21",
+    "Downloads/document (2247).pdf@22-22",
+    "Downloads/document (2247).pdf@24-24",
+    "Downloads/document (2247).pdf@25-25",
+    "Downloads/document (2247).pdf@26-26",
+    "Downloads/document (2247).pdf@27-27"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "numerical"
+  },
+  {
+   "id": "hr-237",
+   "q": "EU's Vulnerable groups' housing allowance exclusion risks.",
+   "expect": [
+    "Documents/scan_1724.pdf@87-87",
+    "Documents/scan_1724.pdf@88-88",
+    "Documents/scan_1724.pdf@89-89",
+    "Documents/scan_1724.pdf@90-90",
+    "Documents/scan_1724.pdf@93-93"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-16",
+   "q": "Examine how gender disparities in technical and digital occupations affect the long-term adaptability of the labor market, taking into account the unequal access to training outlined in the report.",
+   "expect": [
+    "Downloads/document (3980).pdf@6-6",
+    "Downloads/document (3980).pdf@17-17",
+    "Downloads/document (3980).pdf@18-18",
+    "Downloads/document (3980).pdf@19-19",
+    "Downloads/document (3980).pdf@20-20",
+    "Downloads/document (3980).pdf@22-22",
+    "Downloads/document (3980).pdf@23-23",
+    "Downloads/document (3980).pdf@25-25",
+    "Downloads/document (3980).pdf@29-29",
+    "Downloads/document (3980).pdf@42-42",
+    "Downloads/document (3980).pdf@46-46"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-154",
+   "q": "How does the EU27 labor market represent an aging workforce?",
+   "expect": [
+    "Documents/report 5957.pdf@16-16",
+    "Documents/report 5957.pdf@19-19",
+    "Documents/report 5957.pdf@31-31",
+    "Documents/report 5957.pdf@32-32",
+    "Documents/report 5957.pdf@40-40"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-46",
+   "q": "factors contributing to EU labour market resilience amid economic slowdown",
+   "expect": [
+    "Documents/scan_2794.pdf@5-5",
+    "Documents/scan_2794.pdf@7-7",
+    "Documents/scan_2794.pdf@10-10"
+   ],
+   "tag": "hr/bm25-miss",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-97",
+   "q": "Examine how the emphasis on digital and green competencies in career guidance mirrors wider economic and technological transformations in European labor markets.",
+   "expect": [
+    "Downloads/document (2247).pdf@5-5",
+    "Downloads/document (2247).pdf@6-6",
+    "Downloads/document (2247).pdf@7-7",
+    "Downloads/document (2247).pdf@8-8",
+    "Downloads/document (2247).pdf@9-9",
+    "Downloads/document (2247).pdf@13-13",
+    "Downloads/document (2247).pdf@15-15",
+    "Downloads/document (2247).pdf@16-16",
+    "Downloads/document (2247).pdf@17-17",
+    "Downloads/document (2247).pdf@18-18",
+    "Downloads/document (2247).pdf@19-19",
+    "Downloads/document (2247).pdf@20-20",
+    "Downloads/document (2247).pdf@26-26",
+    "Downloads/document (2247).pdf@27-27",
+    "Downloads/document (2247).pdf@28-28",
+    "Downloads/document (2247).pdf@29-29"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-182",
+   "q": "How did Spain's October 2022 law expand social protection for domestic workers?",
+   "expect": [
+    "Documents/report 9878.pdf@34-34",
+    "Documents/report 9878.pdf@37-37",
+    "Documents/report 9878.pdf@50-50",
+    "Documents/report 9878.pdf@63-63",
+    "Documents/report 9878.pdf@68-68",
+    "Documents/report 9878.pdf@70-70"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-103",
+   "q": "Analyze how the green transition impacts labour market dynamics in EU transforming sectors",
+   "expect": [
+    "Documents/report 5957.pdf@3-3",
+    "Documents/report 5957.pdf@8-8",
+    "Documents/report 5957.pdf@9-9",
+    "Documents/report 5957.pdf@10-10",
+    "Documents/report 5957.pdf@11-11",
+    "Documents/report 5957.pdf@12-12",
+    "Documents/report 5957.pdf@13-13",
+    "Documents/report 5957.pdf@18-18",
+    "Documents/report 5957.pdf@19-19",
+    "Documents/report 5957.pdf@20-20",
+    "Documents/report 5957.pdf@23-23",
+    "Documents/report 5957.pdf@27-27",
+    "Documents/report 5957.pdf@28-28",
+    "Documents/report 5957.pdf@30-30",
+    "Documents/report 5957.pdf@31-31",
+    "Documents/report 5957.pdf@32-32",
+    "Documents/report 5957.pdf@33-33",
+    "Documents/report 5957.pdf@42-42",
+    "Documents/report 5957.pdf@43-43"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-96",
+   "q": "What underlying reasons explain the limited job mobility among employees in energy-intensive sectors across the European Union?",
+   "expect": [
+    "Documents/report 5957.pdf@3-3",
+    "Documents/report 5957.pdf@8-8",
+    "Documents/report 5957.pdf@9-9",
+    "Documents/report 5957.pdf@10-10",
+    "Documents/report 5957.pdf@11-11",
+    "Documents/report 5957.pdf@12-12",
+    "Documents/report 5957.pdf@14-14",
+    "Documents/report 5957.pdf@15-15",
+    "Documents/report 5957.pdf@16-16",
+    "Documents/report 5957.pdf@17-17",
+    "Documents/report 5957.pdf@18-18",
+    "Documents/report 5957.pdf@19-19",
+    "Documents/report 5957.pdf@20-20",
+    "Documents/report 5957.pdf@21-21",
+    "Documents/report 5957.pdf@22-22",
+    "Documents/report 5957.pdf@23-23",
+    "Documents/report 5957.pdf@31-31",
+    "Documents/report 5957.pdf@32-32",
+    "Documents/report 5957.pdf@33-33"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "hr-17",
+   "q": "Assess the impact of gender disparities across sectors on labor market trends amid the European Union's shift toward sustainable energy.",
+   "expect": [
+    "Documents/report 5957.pdf@3-3",
+    "Documents/report 5957.pdf@9-9",
+    "Documents/report 5957.pdf@15-15",
+    "Documents/report 5957.pdf@21-21",
+    "Documents/report 5957.pdf@31-31",
+    "Documents/report 5957.pdf@32-32",
+    "Downloads/document (5590).pdf@8-8",
+    "Downloads/document (5590).pdf@10-10",
+    "Downloads/document (5590).pdf@17-17",
+    "Downloads/document (5590).pdf@20-20",
+    "Downloads/document (5590).pdf@22-22",
+    "Downloads/document (5590).pdf@33-33",
+    "Downloads/document (5590).pdf@34-34"
+   ],
+   "tag": "hr/bm25-top10",
+   "domain": "hr",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-183",
+   "q": "Did Citigroup’s Services segment report more than $800 billion in deposits?",
+   "expect": [
+    "Documents/scan_7396.pdf@18-18",
+    "Documents/scan_7396.pdf@19-19",
+    "Documents/scan_7396.pdf@98-98",
+    "Documents/scan_7396.pdf@99-99"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-163",
+   "q": "Did Citigroup leverage revenue growth and cost management to fund a $20 billion share repurchase program in 2024?",
+   "expect": [
+    "Documents/scan_7396.pdf@8-8",
+    "Documents/scan_7396.pdf@9-9",
+    "Documents/scan_7396.pdf@25-25",
+    "Documents/scan_7396.pdf@34-34",
+    "Documents/scan_7396.pdf@171-171"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-207",
+   "q": "Does FICC intermediation include municipal securities?",
+   "expect": [
+    "Downloads/document (1164).pdf@7-7",
+    "Downloads/document (1164).pdf@76-76"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-119",
+   "q": "Did Citigroup’s collateral for securities financing exceed $320 billion?",
+   "expect": [
+    "Documents/scan_7396.pdf@18-18",
+    "Documents/scan_7396.pdf@144-144",
+    "Documents/scan_7396.pdf@199-199",
+    "Documents/scan_7396.pdf@274-274",
+    "Documents/scan_7396.pdf@278-278",
+    "Documents/scan_7396.pdf@288-288",
+    "Documents/scan_7396.pdf@293-293"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-148",
+   "q": "Can Goldman Sachs or an affiliate purchase a Limited Partner's interest after their death?",
+   "expect": [
+    "Downloads/document (1164).pdf@532-532",
+    "Downloads/document (1164).pdf@536-536"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-37",
+   "q": "Is the majority of Citigroup's Allowance for Credit Losses allocated to consumer loans as of 2024?",
+   "expect": [
+    "Documents/scan_7396.pdf@88-88",
+    "Documents/scan_7396.pdf@90-90",
+    "Documents/scan_7396.pdf@131-131",
+    "Documents/scan_7396.pdf@133-133",
+    "Documents/scan_7396.pdf@144-144",
+    "Documents/scan_7396.pdf@231-231"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "boolean"
+  },
+  {
+   "id": "finance_en-200",
+   "q": "What are the differences in voting rights between board directors and newly appointed directors on the Series C preferred stock?",
+   "expect": [
+    "Downloads/document (1164).pdf@271-271",
+    "Downloads/document (1164).pdf@301-301"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-63",
+   "q": "How might a visual comparison of credit loss allowance trends between the two banks illustrate differences in their approaches to credit risk provisioning?",
+   "expect": [
+    "Downloads/document (1164).pdf@80-80",
+    "Documents/report 3282.pdf@58-58",
+    "Documents/report 3282.pdf@66-66",
+    "Documents/report 3282.pdf@77-77",
+    "Documents/report 3282.pdf@83-83",
+    "Documents/report 3282.pdf@88-88",
+    "Documents/report 3282.pdf@124-124",
+    "Documents/report 3282.pdf@129-129",
+    "Documents/report 3282.pdf@137-137",
+    "Documents/report 3282.pdf@177-177",
+    "Documents/report 3282.pdf@241-241",
+    "Documents/report 3282.pdf@246-246"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-85",
+   "q": "Compare the risk exposure and management strategies for commercial real estate office loans versus consumer loans at Bank of America in 2024, focusing on credit quality trends and mitigation actions taken",
+   "expect": [
+    "Downloads/document (1276).pdf@42-42",
+    "Downloads/document (1276).pdf@66-66",
+    "Downloads/document (1276).pdf@98-98",
+    "Downloads/document (1276).pdf@118-118",
+    "Downloads/document (1276).pdf@122-122",
+    "Downloads/document (1276).pdf@126-126"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-90",
+   "q": "compare dividend rates and payment dates for Bank of America preferred stock series GG and HH",
+   "expect": [
+    "Downloads/document (1276).pdf@141-141"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-84",
+   "q": "How did revenue growth in Citigroup's Services and Markets segments compare to Goldman Sachs' Asset & Wealth Management performance in terms of drivers and net income contribution?",
+   "expect": [
+    "Documents/scan_7396.pdf@9-9",
+    "Documents/scan_7396.pdf@17-17",
+    "Documents/scan_7396.pdf@25-25",
+    "Documents/scan_7396.pdf@27-27",
+    "Documents/scan_7396.pdf@74-74",
+    "Documents/scan_7396.pdf@109-109",
+    "Downloads/document (1164).pdf@67-67",
+    "Downloads/document (1164).pdf@75-75",
+    "Downloads/document (1164).pdf@80-80",
+    "Downloads/document (1164).pdf@81-81"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-3",
+   "q": "citigroup 2024 performance comparison banking wealth",
+   "expect": [
+    "Documents/scan_7396.pdf@15-15",
+    "Documents/scan_7396.pdf@17-17",
+    "Documents/scan_7396.pdf@74-74",
+    "Documents/scan_7396.pdf@83-83",
+    "Documents/scan_7396.pdf@86-86",
+    "Documents/scan_7396.pdf@107-107",
+    "Documents/scan_7396.pdf@109-109",
+    "Documents/scan_7396.pdf@117-117",
+    "Documents/scan_7396.pdf@171-171",
+    "Documents/scan_7396.pdf@172-172",
+    "Documents/scan_7396.pdf@176-176",
+    "Documents/scan_7396.pdf@216-216",
+    "Documents/scan_7396.pdf@226-226",
+    "Documents/scan_7396.pdf@242-242",
+    "Documents/scan_7396.pdf@310-310",
+    "Documents/scan_7396.pdf@318-318"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-240",
+   "q": "How do default triggers for acceleration differ between payment deferral breaches and bankruptcy/insolvency events?",
+   "expect": [
+    "Downloads/document (1276).pdf@262-262",
+    "Downloads/document (1276).pdf@275-275",
+    "Downloads/document (1276).pdf@283-283",
+    "Downloads/document (1276).pdf@284-284"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-33",
+   "q": "Compare the risk management strategies of Bank of America and Citigroup.",
+   "expect": [
+    "Downloads/document (1276).pdf@15-15",
+    "Downloads/document (1276).pdf@24-24",
+    "Downloads/document (1276).pdf@25-25",
+    "Downloads/document (1276).pdf@48-48",
+    "Downloads/document (1276).pdf@70-70",
+    "Downloads/document (1276).pdf@74-74",
+    "Downloads/document (1276).pdf@76-76",
+    "Downloads/document (1276).pdf@97-97",
+    "Downloads/document (1276).pdf@108-108",
+    "Documents/scan_7396.pdf@70-70",
+    "Documents/scan_7396.pdf@73-73",
+    "Documents/scan_7396.pdf@76-76",
+    "Documents/scan_7396.pdf@79-79",
+    "Documents/scan_7396.pdf@104-104",
+    "Documents/scan_7396.pdf@121-121",
+    "Documents/scan_7396.pdf@932-932"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "finance_en-15",
+   "q": "What are the key factors affecting Citigroup's net interest income in 2024?",
+   "expect": [
+    "Documents/scan_7396.pdf@9-9",
+    "Documents/scan_7396.pdf@29-29",
+    "Documents/scan_7396.pdf@105-105",
+    "Documents/scan_7396.pdf@106-106",
+    "Documents/scan_7396.pdf@109-109"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "enumerative"
+  },
+  {
+   "id": "finance_en-195",
+   "q": "List down the U.S. states highlighted by Bank of America in 2024 for delinquency concentration of credit cards.",
+   "expect": [
+    "Downloads/document (1276).pdf@64-64"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "enumerative"
+  },
+  {
+   "id": "finance_en-125",
+   "q": "Conditions for Issuance of depositary shares representing Preferred stock.",
+   "expect": [
+    "Downloads/document (1164).pdf@257-257",
+    "Downloads/document (1164).pdf@264-264",
+    "Downloads/document (1164).pdf@265-265",
+    "Downloads/document (1164).pdf@266-266",
+    "Downloads/document (1164).pdf@269-269",
+    "Downloads/document (1164).pdf@273-273",
+    "Downloads/document (1164).pdf@274-274",
+    "Downloads/document (1164).pdf@275-275",
+    "Downloads/document (1164).pdf@278-278",
+    "Downloads/document (1164).pdf@282-282",
+    "Downloads/document (1164).pdf@283-283",
+    "Downloads/document (1164).pdf@302-302",
+    "Downloads/document (1164).pdf@303-303"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "enumerative"
+  },
+  {
+   "id": "finance_en-218",
+   "q": "What fractional voting rights are assigned to different types of Bank of America depositary shares?",
+   "expect": [
+    "Downloads/document (1276).pdf@140-140",
+    "Downloads/document (1276).pdf@181-181",
+    "Downloads/document (1276).pdf@188-188",
+    "Downloads/document (1276).pdf@189-189",
+    "Downloads/document (1276).pdf@210-210",
+    "Downloads/document (1276).pdf@213-213",
+    "Downloads/document (1276).pdf@221-221",
+    "Downloads/document (1276).pdf@222-222",
+    "Downloads/document (1276).pdf@228-228",
+    "Downloads/document (1276).pdf@229-229",
+    "Downloads/document (1276).pdf@230-230",
+    "Downloads/document (1276).pdf@231-231",
+    "Downloads/document (1276).pdf@233-233",
+    "Downloads/document (1276).pdf@234-234",
+    "Downloads/document (1276).pdf@235-235",
+    "Downloads/document (1276).pdf@236-236",
+    "Downloads/document (1276).pdf@237-237",
+    "Downloads/document (1276).pdf@238-238",
+    "Downloads/document (1276).pdf@246-246",
+    "Downloads/document (1276).pdf@261-261"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "enumerative"
+  },
+  {
+   "id": "finance_en-109",
+   "q": "Enumerate the segments into which JPMorgan Chase's sales and trading revenue is segmented.",
+   "expect": [
+    "Downloads/document (1276).pdf@45-45",
+    "Downloads/document (1276).pdf@108-108"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "enumerative"
+  },
+  {
+   "id": "finance_en-47",
+   "q": "What term describes the hypothetical investment value metric used in Morgan Stanley's executive compensation framework to track performance-linked payouts?",
+   "expect": [
+    "Documents/report 3282.pdf@398-398",
+    "Documents/report 3282.pdf@410-410",
+    "Documents/report 2670.pdf@138-138"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-32",
+   "q": "What were the key factors driving the robust growth in Morgan Stanley's Wealth Management segment?",
+   "expect": [
+    "Documents/report 2670.pdf@27-27"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-168",
+   "q": "What was Citigroup’s Supplementary Leverage Ratio (SLR) in 2024?",
+   "expect": [
+    "Documents/scan_7396.pdf@9-9",
+    "Documents/scan_7396.pdf@45-45",
+    "Documents/scan_7396.pdf@48-48",
+    "Documents/scan_7396.pdf@239-239"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-102",
+   "q": "What amount of liabilities faced potential jurisdictional uncertainties in Citigroup’s securities financing transactions?",
+   "expect": [
+    "Downloads/document (1276).pdf@132-132"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-288",
+   "q": "What is the meaning of the voting preferred stock?",
+   "expect": [
+    "Downloads/document (1164).pdf@262-262",
+    "Downloads/document (1164).pdf@263-263",
+    "Downloads/document (1164).pdf@265-265",
+    "Downloads/document (1164).pdf@271-271",
+    "Downloads/document (1164).pdf@272-272",
+    "Downloads/document (1164).pdf@274-274",
+    "Downloads/document (1164).pdf@280-280",
+    "Downloads/document (1164).pdf@281-281",
+    "Downloads/document (1164).pdf@283-283",
+    "Downloads/document (1164).pdf@301-301"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-114",
+   "q": "Retrieve the value of Citigroup’s Level 3 assets and liabilities at year-end 2024.",
+   "expect": [
+    "Documents/scan_7396.pdf@139-139",
+    "Documents/scan_7396.pdf@189-189",
+    "Documents/scan_7396.pdf@190-190",
+    "Documents/scan_7396.pdf@274-274",
+    "Documents/scan_7396.pdf@275-275",
+    "Documents/scan_7396.pdf@282-282",
+    "Documents/scan_7396.pdf@286-286",
+    "Documents/scan_7396.pdf@287-287"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-17",
+   "q": "Bank of America Series 5 Preferred Stock redemption value per share",
+   "expect": [
+    "Downloads/document (1276).pdf@141-141",
+    "Downloads/document (1276).pdf@234-234"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-60",
+   "q": "Extract the firm's Common Equity Tier 1 (CET1) capital ratio as part of its strategic priorities under Basel III requirements.",
+   "expect": [
+    "Documents/report 3282.pdf@57-57",
+    "Documents/report 3282.pdf@101-101",
+    "Documents/report 3282.pdf@103-103",
+    "Documents/report 3282.pdf@105-105",
+    "Documents/report 3282.pdf@303-303",
+    "Documents/report 3282.pdf@304-304"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-181",
+   "q": "What were Morgan Stanley's total deposit amounts and the value of uninsured deposits in 2024?",
+   "expect": [
+    "Documents/report 2670.pdf@49-49",
+    "Documents/report 2670.pdf@120-120"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-242",
+   "q": "State the amount of Citigroup's share repurchase program highlighted in the 2024 combined 10-K filing.",
+   "expect": [
+    "Downloads/document (1276).pdf@140-140",
+    "Documents/scan_7396.pdf@8-8",
+    "Documents/scan_7396.pdf@9-9",
+    "Documents/scan_7396.pdf@15-15",
+    "Documents/scan_7396.pdf@34-34",
+    "Documents/scan_7396.pdf@316-316"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-69",
+   "q": "What was Citigroup's net interest margin in 2024?",
+   "expect": [
+    "Documents/scan_7396.pdf@108-108",
+    "Documents/scan_7396.pdf@109-109"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-42",
+   "q": "JPMorgan Chase supplementary leverage ratio 2024",
+   "expect": [
+    "Downloads/document (1276).pdf@34-34",
+    "Downloads/document (1276).pdf@35-35",
+    "Documents/report 3282.pdf@53-53",
+    "Documents/report 3282.pdf@104-104",
+    "Documents/report 3282.pdf@107-107"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-257",
+   "q": "On what date did Wells Fargo announce its common stock repurchase program in December 2024?",
+   "expect": [
+    "Documents/scan_6181.pdf@190-190"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-215",
+   "q": "Identify and extract the number of Citigroup employees in Ukraine.",
+   "expect": [
+    "Documents/scan_7396.pdf@127-127"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-26",
+   "q": "What were the total nonperforming balances and credit card charge-offs for Bank of America in 2024?",
+   "expect": [
+    "Downloads/document (1276).pdf@61-61",
+    "Downloads/document (1276).pdf@69-69",
+    "Downloads/document (1276).pdf@116-116",
+    "Downloads/document (1276).pdf@117-117",
+    "Downloads/document (1276).pdf@120-120",
+    "Downloads/document (1276).pdf@126-126"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "extractive"
+  },
+  {
+   "id": "finance_en-27",
+   "q": "How did changes in commercial loans and consumer loans contribute to the overall decrease in Wells Fargo's total loans from 2023 to 2024?",
+   "expect": [
+    "Documents/scan_6181.pdf@150-150",
+    "Documents/scan_6181.pdf@299-299"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "multi-hop"
+  },
+  {
+   "id": "finance_en-1756",
+   "q": "What is the NYSE ticker symbol for APEX depositary shares, and what is the stated liquidation amount under the Trust Indenture Act provisions for those securities?",
+   "expect": [
+    "Downloads/document (1164).pdf@265-265",
+    "Downloads/document (1164).pdf@274-274",
+    "Downloads/document (1164).pdf@283-283",
+    "Downloads/document (1164).pdf@285-285"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "multi-hop"
+  },
+  {
+   "id": "finance_en-1768",
+   "q": "Identify who is prohibited from trading in firm securities, and explain the conditions under which window list personnel may trade in such securities.",
+   "expect": [
+    "Documents/report 3282.pdf@421-421",
+    "Documents/report 3282.pdf@422-422",
+    "Documents/report 3282.pdf@423-423",
+    "Documents/report 3282.pdf@424-424",
+    "Documents/report 3282.pdf@426-426",
+    "Documents/report 3282.pdf@427-427"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "multi-hop"
+  },
+  {
+   "id": "finance_en-178",
+   "q": "What is the total sum of the percentages of the asset management fees and transactional revenues in Morgan Stanley 2024?",
+   "expect": [
+    "Documents/report 2670.pdf@36-36",
+    "Documents/report 2670.pdf@39-39"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "numerical"
+  },
+  {
+   "id": "finance_en-8",
+   "q": "What are the key risk management challenges faced by Bank of America in 2024 according to its 10-K filing?",
+   "expect": [
+    "Downloads/document (1276).pdf@11-11",
+    "Downloads/document (1276).pdf@12-12",
+    "Downloads/document (1276).pdf@21-21",
+    "Downloads/document (1276).pdf@25-25",
+    "Downloads/document (1276).pdf@50-50"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-235",
+   "q": "Use of fair value hierarchy for retained securitization residuals.",
+   "expect": [
+    "Downloads/document (1276).pdf@100-100",
+    "Downloads/document (1276).pdf@101-101",
+    "Downloads/document (1276).pdf@108-108",
+    "Downloads/document (1276).pdf@127-127",
+    "Downloads/document (1276).pdf@129-129",
+    "Documents/report 2670.pdf@43-43",
+    "Documents/report 2670.pdf@86-86"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-7",
+   "q": "impact of commercial real estate on Bank of America's Global Banking segment",
+   "expect": [
+    "Downloads/document (1276).pdf@15-15",
+    "Downloads/document (1276).pdf@32-32",
+    "Downloads/document (1276).pdf@125-125"
+   ],
+   "tag": "finance_en/bm25-miss",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-1755",
+   "q": "Explain how the firm's Fair Value aligns with the accounting guidance regarding contractual sale restrictions on equity securities, and describe the role of the VCG in the process.",
+   "expect": [
+    "Documents/report 3282.pdf@168-168",
+    "Documents/report 3282.pdf@184-184"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-73",
+   "q": "What factors contributed to the increase in Citigroup's valuation allowances for deferred tax assets in 2024?",
+   "expect": [
+    "Documents/scan_7396.pdf@54-54",
+    "Documents/scan_7396.pdf@134-134",
+    "Documents/scan_7396.pdf@135-135",
+    "Documents/scan_7396.pdf@197-197"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-158",
+   "q": "How does Bank of America manage climate risk as outlined in its 2024 10-K?",
+   "expect": [
+    "Downloads/document (1276).pdf@83-83"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "finance_en-68",
+   "q": "Explain how the reorganization of JPMorgan's business segments in 2024 aligns with its strategic goals for operational efficiency and capital management.",
+   "expect": [
+    "Documents/report 3282.pdf@55-55",
+    "Documents/report 3282.pdf@59-59",
+    "Documents/report 3282.pdf@73-73",
+    "Documents/report 3282.pdf@74-74",
+    "Documents/report 3282.pdf@100-100",
+    "Documents/report 3282.pdf@107-107",
+    "Documents/report 3282.pdf@316-316",
+    "Documents/report 3282.pdf@317-317"
+   ],
+   "tag": "finance_en/bm25-top10",
+   "domain": "finance_en",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-207",
+   "q": "Do TO 00-25-172CL-3 prioritize fire prevention through Halon extinguishers and engine shutdowns as per USAF technical manuals and orders?",
+   "expect": [
+    "Documents/report 6906.pdf@28-28",
+    "Documents/report 6906.pdf@48-48"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-261",
+   "q": "Does too much pressure break the cotter pin or spring the plier jaws according to the USAF technical manuals and orders?",
+   "expect": [
+    "Documents/report 9543.pdf@138-138"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-156",
+   "q": "Is non-wetting or de-wetting in the overlap area considered an acceptable condition?",
+   "expect": [
+    "Documents/report 4528.pdf@112-112",
+    "Documents/report 4528.pdf@162-162",
+    "Documents/report 4528.pdf@165-165",
+    "Documents/report 4528.pdf@183-183",
+    "Documents/report 4528.pdf@187-187",
+    "Documents/report 4528.pdf@324-324",
+    "Documents/report 4528.pdf@409-409",
+    "Documents/report 4528.pdf@466-466",
+    "Documents/report 4528.pdf@609-609",
+    "Documents/report 4528.pdf@635-635",
+    "Documents/report 4528.pdf@642-642",
+    "Documents/report 4528.pdf@644-644",
+    "Documents/report 4528.pdf@662-662",
+    "Documents/report 4528.pdf@663-663",
+    "Documents/report 4528.pdf@791-791"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-151",
+   "q": "Can crazing be caused by the paints used in a plastic panel paint restoration process?",
+   "expect": [
+    "Documents/report 4528.pdf@477-477",
+    "Documents/report 4528.pdf@685-685"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-89",
+   "q": "Contrast the role of visual aids in the aircraft fuel servicing manual and the UID asset marking manual, focusing on how each type of aid supports procedural accuracy in high-risk operations.",
+   "expect": [
+    "Documents/report 3715.pdf@19-19",
+    "Documents/report 3715.pdf@59-59",
+    "Documents/report 3715.pdf@92-92",
+    "Documents/scan_6062.pdf@44-44"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "industrial-35",
+   "q": "How do the hand signals for indicating a malfunction and signaling an immediate stop differ in their application during aircraft servicing operations?",
+   "expect": [
+    "Documents/scan_8952.pdf@15-15"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "industrial-43",
+   "q": "AFTF maintenance schedules mechanical components vs electrical systems",
+   "expect": [
+    "Documents/scan_9034.pdf@61-61"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "industrial-244",
+   "q": "Identify the order difference between white and black paint application in these instructions for a USAF plastic panel paint restoration procedure.",
+   "expect": [
+    "Documents/report 4528.pdf@685-685"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "compare-contrast"
+  },
+  {
+   "id": "industrial-81",
+   "q": "List all safety measures required to prevent electrical hazards during aircraft fuel servicing using hydrant vehicles, including any model-specific precautions mentioned in technical manuals.",
+   "expect": [
+    "Documents/scan_8952.pdf@19-19",
+    "Documents/scan_8952.pdf@24-24",
+    "Documents/scan_8952.pdf@26-26",
+    "Documents/scan_8952.pdf@35-35",
+    "Documents/scan_8952.pdf@44-44",
+    "Documents/scan_8952.pdf@71-71"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-22",
+   "q": "List all safety precautions mentioned in the document that address the risks of fuel flammability and toxicity during aircraft refueling operations.",
+   "expect": [
+    "Documents/report 6906.pdf@23-23",
+    "Documents/report 6906.pdf@25-25",
+    "Documents/report 6906.pdf@27-27",
+    "Documents/report 6906.pdf@28-28",
+    "Documents/report 6906.pdf@36-36",
+    "Documents/report 6906.pdf@40-40",
+    "Documents/report 6906.pdf@41-41",
+    "Documents/report 6906.pdf@42-42",
+    "Documents/report 6906.pdf@47-47",
+    "Documents/report 6906.pdf@49-49",
+    "Documents/report 6906.pdf@50-50",
+    "Documents/report 6906.pdf@55-55",
+    "Documents/report 6906.pdf@57-57",
+    "Documents/report 6906.pdf@58-58",
+    "Documents/report 6906.pdf@60-60"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-105",
+   "q": "Describe the key elements typically included in corrosion risk checklists used for Air Force equipment maintenance.",
+   "expect": [
+    "Documents/report 5825.pdf@18-18",
+    "Documents/report 5825.pdf@44-44",
+    "Documents/report 5825.pdf@65-65",
+    "Documents/report 5825.pdf@115-115",
+    "Documents/report 5825.pdf@128-128",
+    "Documents/report 5825.pdf@159-159",
+    "Documents/report 5825.pdf@194-194",
+    "Documents/report 5825.pdf@202-202",
+    "Documents/report 5825.pdf@206-206",
+    "Documents/report 5825.pdf@207-207",
+    "Documents/report 5825.pdf@279-279"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-1582",
+   "q": "List the processes in included in the Equipment Painting and list the precautions to be considered during surface painting.",
+   "expect": [
+    "Downloads/document (6259).pdf@5-5",
+    "Downloads/document (6259).pdf@6-6",
+    "Downloads/document (6259).pdf@7-7"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-180",
+   "q": "State the main functional parts of a hand drill.",
+   "expect": [
+    "Documents/report 9543.pdf@207-207",
+    "Documents/report 9543.pdf@431-431"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-133",
+   "q": "List two acceptable conditions for the shield termination of a braid clamp.",
+   "expect": [
+    "Documents/report 4528.pdf@885-885"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-189",
+   "q": "What are the preparations and pre-operation checks performed for the R-11 vehicle during the hot refueling process per the USAF technical manuals?",
+   "expect": [
+    "Documents/report 3715.pdf@19-19",
+    "Documents/report 3715.pdf@21-21",
+    "Documents/report 3715.pdf@46-46",
+    "Documents/report 3715.pdf@47-47",
+    "Documents/report 3715.pdf@63-63",
+    "Documents/report 3715.pdf@85-85",
+    "Documents/report 3715.pdf@90-90",
+    "Documents/report 3715.pdf@91-91",
+    "Documents/report 3715.pdf@92-92"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-1586",
+   "q": "Enumerate the three types of instrumentation that allow for an extended TUS interval, and analyze the maximum allowable working pressure (PSIA) for 1 1/2-inch pipe at Schedule 80 and 160.",
+   "expect": [
+    "Documents/scan_1696.pdf@42-42",
+    "Documents/scan_1696.pdf@49-49",
+    "Downloads/document (6174).pdf@37-37",
+    "Downloads/document (6174).pdf@38-38",
+    "Downloads/document (6174).pdf@157-157"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-91",
+   "q": "Which asset marking technique is emphasized for maintaining durability in harsh environmental conditions during UID compliance processes?",
+   "expect": [
+    "Documents/scan_6062.pdf@39-39"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-51",
+   "q": "What type of fire extinguisher is required to be visible to aircrew during aircraft fueling operations?",
+   "expect": [
+    "Documents/report 3715.pdf@30-30",
+    "Documents/report 3715.pdf@32-32",
+    "Documents/report 3715.pdf@44-44",
+    "Documents/report 3715.pdf@51-51",
+    "Documents/report 3715.pdf@52-52",
+    "Documents/report 3715.pdf@70-70"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-228",
+   "q": "What is the purpose of specialized PPE in ensuring hazard mitigation?",
+   "expect": [
+    "Documents/scan_3639.pdf@25-25",
+    "Documents/scan_3639.pdf@28-28",
+    "Documents/scan_3639.pdf@38-38",
+    "Documents/scan_3639.pdf@58-58",
+    "Documents/scan_1696.pdf@23-23",
+    "Documents/scan_1696.pdf@24-24",
+    "Documents/scan_1696.pdf@25-25",
+    "Documents/scan_1696.pdf@35-35",
+    "Documents/scan_1696.pdf@188-188",
+    "Documents/scan_1696.pdf@194-194",
+    "Documents/report 7715.pdf@14-14",
+    "Documents/report 7715.pdf@15-15",
+    "Documents/report 7715.pdf@31-31",
+    "Documents/report 7715.pdf@32-32",
+    "Documents/report 7715.pdf@71-71",
+    "Documents/report 7715.pdf@94-94",
+    "Documents/report 7715.pdf@177-177",
+    "Documents/report 7715.pdf@197-197",
+    "Documents/report 7715.pdf@198-198",
+    "Documents/report 7715.pdf@201-201",
+    "Documents/report 7715.pdf@204-204",
+    "Documents/report 7715.pdf@205-205",
+    "Documents/report 7715.pdf@206-206"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-57",
+   "q": "What type of fire suppression system is specifically mentioned for use during emergency refueling of Navy aircraft at Air Force bases?",
+   "expect": [
+    "Documents/report 6906.pdf@5-5",
+    "Documents/report 4599.pdf@55-55",
+    "Documents/report 4599.pdf@94-94",
+    "Documents/report 4599.pdf@163-163"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-16",
+   "q": "number of hose installation diagrams pressure systems manual",
+   "expect": [
+    "Documents/scan_1696.pdf@134-134",
+    "Documents/scan_1696.pdf@149-149",
+    "Documents/scan_1696.pdf@150-150",
+    "Documents/scan_1696.pdf@152-152",
+    "Documents/scan_1696.pdf@170-170",
+    "Documents/scan_1696.pdf@172-172",
+    "Documents/scan_1696.pdf@173-173",
+    "Documents/scan_1696.pdf@174-174"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-141",
+   "q": "Which item should follow the TO 00-25-234 guidelines with handling marked by a specific symbol as per the USAF technical manuals and orders?",
+   "expect": [
+    "Documents/report 9087.pdf@8-8"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-40",
+   "q": "AFTF emergency shutdown response time requirement",
+   "expect": [
+    "Documents/scan_9034.pdf@62-62"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-148",
+   "q": "Titanium percent range in Hastelloy Alloy R-235 Nickel Base Corrosion Resistant Alloy",
+   "expect": [
+    "Downloads/document (6174).pdf@85-85"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-97",
+   "q": "What is the maximum refueling pressure allowed for the AV-8 aircraft during hot refueling operations?",
+   "expect": [
+    "Documents/report 6906.pdf@55-55",
+    "Documents/report 6906.pdf@58-58",
+    "Documents/report 6906.pdf@59-59"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-8",
+   "q": "What type of airflow is required to maintain ultra-clean environments in aerospace operations?",
+   "expect": [
+    "Documents/scan_3639.pdf@14-14",
+    "Documents/scan_3639.pdf@35-35",
+    "Documents/scan_3639.pdf@36-36"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-127",
+   "q": "Operations that Mattocks are designed for.",
+   "expect": [
+    "Documents/report 9543.pdf@363-363"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-192",
+   "q": "Describe the key safety steps and servicing procedures for concurrent servicing of the R-12 HSV as per the USAF technical manuals and orders.",
+   "expect": [
+    "Documents/scan_8952.pdf@5-5",
+    "Documents/scan_8952.pdf@76-76"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "multi-hop"
+  },
+  {
+   "id": "industrial-87",
+   "q": "Calculate the total annual maintenance cost for propane pump inspections assuming a rate of $200 per inspection, given the document's specified intervals.",
+   "expect": [
+    "Documents/scan_9034.pdf@61-61",
+    "Documents/scan_9034.pdf@62-62"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "multi-hop"
+  },
+  {
+   "id": "industrial-1577",
+   "q": "Explain the risks of using the wrong lubricants and how different lubricants are applied and maintained.",
+   "expect": [
+    "Documents/report 2078.pdf@44-44",
+    "Documents/report 2078.pdf@101-101",
+    "Documents/report 2078.pdf@102-102",
+    "Documents/report 2078.pdf@103-103",
+    "Documents/report 2078.pdf@106-106",
+    "Documents/report 2078.pdf@227-227",
+    "Documents/report 2078.pdf@230-230",
+    "Documents/report 2078.pdf@305-305"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "multi-hop"
+  },
+  {
+   "id": "industrial-6",
+   "q": "How do visual indicators in technical diagrams communicate revision updates according to the manual's documentation standards?",
+   "expect": [
+    "Documents/report 4548.pdf@2-2"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-46",
+   "q": "Describe the relationship between pressure management and equipment integrity during aircraft refueling operations",
+   "expect": [
+    "Documents/scan_8952.pdf@33-33",
+    "Documents/scan_8952.pdf@45-45",
+    "Documents/scan_8952.pdf@46-46",
+    "Documents/scan_8952.pdf@62-62",
+    "Documents/scan_8952.pdf@63-63",
+    "Documents/scan_8952.pdf@70-70",
+    "Documents/scan_8952.pdf@77-77"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-111",
+   "q": "Effects of environmental changes on the United States Air Force.",
+   "expect": [
+    "Documents/report 5825.pdf@65-65",
+    "Documents/report 5825.pdf@66-66",
+    "Documents/report 5825.pdf@156-156",
+    "Documents/report 5825.pdf@194-194"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-4",
+   "q": "Explain how the manual addresses safety risks associated with refueling military aircraft while their engines remain operational.",
+   "expect": [
+    "Documents/report 6906.pdf@5-5",
+    "Documents/report 6906.pdf@12-12",
+    "Documents/report 6906.pdf@17-17",
+    "Documents/report 6906.pdf@20-20",
+    "Documents/report 6906.pdf@23-23",
+    "Documents/report 6906.pdf@25-25",
+    "Documents/report 6906.pdf@28-28",
+    "Documents/report 6906.pdf@29-29",
+    "Documents/report 6906.pdf@30-30",
+    "Documents/report 6906.pdf@36-36",
+    "Documents/report 6906.pdf@37-37",
+    "Documents/report 6906.pdf@39-39",
+    "Documents/report 6906.pdf@41-41",
+    "Documents/report 6906.pdf@42-42",
+    "Documents/report 6906.pdf@49-49",
+    "Documents/report 6906.pdf@56-56",
+    "Documents/report 6906.pdf@59-59"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-49",
+   "q": "Explain how visual communication methods like hand signals are integrated into emergency shutdown procedures during aircraft fuel servicing, as illustrated in the manual's operational diagrams.",
+   "expect": [
+    "Documents/scan_8952.pdf@34-34"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-123",
+   "q": "What are the proper greasing instructions for ratchet lever jacks?",
+   "expect": [
+    "Documents/report 9543.pdf@165-165"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-75",
+   "q": "mechanical locking mechanism function aircraft refueling",
+   "expect": [
+    "Documents/report 6906.pdf@29-29",
+    "Documents/report 6906.pdf@39-39",
+    "Documents/report 6906.pdf@43-43",
+    "Documents/report 6906.pdf@49-49",
+    "Documents/report 6906.pdf@55-55",
+    "Documents/report 6906.pdf@57-57",
+    "Documents/report 6906.pdf@58-58",
+    "Documents/report 6906.pdf@59-59",
+    "Documents/report 6906.pdf@60-60",
+    "Documents/report 6906.pdf@61-61"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-79",
+   "q": "How does circular perimeter design enhance aircraft fire simulation realism",
+   "expect": [
+    "Documents/scan_9034.pdf@15-15",
+    "Documents/scan_9034.pdf@141-141",
+    "Documents/scan_9034.pdf@143-143",
+    "Documents/scan_9034.pdf@144-144",
+    "Documents/scan_9034.pdf@150-150",
+    "Documents/scan_9034.pdf@167-167",
+    "Documents/scan_9034.pdf@179-179",
+    "Documents/scan_9034.pdf@180-180",
+    "Documents/scan_9034.pdf@183-183",
+    "Documents/scan_9034.pdf@186-186",
+    "Documents/scan_9034.pdf@187-187",
+    "Documents/scan_9034.pdf@188-188",
+    "Documents/scan_9034.pdf@189-189",
+    "Documents/scan_9034.pdf@197-197",
+    "Documents/scan_9034.pdf@209-209",
+    "Documents/scan_9034.pdf@220-220",
+    "Documents/scan_9034.pdf@240-240"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-149",
+   "q": "According to the guidelines, should plumb bobs be used as hammers or levers?",
+   "expect": [
+    "Documents/report 9543.pdf@83-83"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "extractive"
+  },
+  {
+   "id": "industrial-176",
+   "q": "When searching Technical Order numbers in the ETIMS catalog, should the operator use a wildcard (*) after typing the TO number?",
+   "expect": [
+    "Documents/report 2078.pdf@16-16"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-13",
+   "q": "Are Aircraft Rescue and Firefighting vehicles required whenever passengers are present during fueling operations involving JP-4 or Jet B fuel?",
+   "expect": [
+    "Documents/report 9087.pdf@11-11",
+    "Documents/report 9087.pdf@16-16",
+    "Documents/report 9087.pdf@21-21"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-26",
+   "q": "How many Boeing aircraft models are explicitly covered in the concurrent fueling protocols outlined in TO 00-25-172CL-1?",
+   "expect": [
+    "Documents/report 9087.pdf@1-1",
+    "Documents/report 9087.pdf@12-12",
+    "Documents/report 9087.pdf@20-20",
+    "Documents/report 9087.pdf@22-22"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "enumerative"
+  },
+  {
+   "id": "industrial-135",
+   "q": "Does the AFTF technical manual prohibit substitutions for ignition cables?",
+   "expect": [
+    "Documents/scan_9034.pdf@24-24",
+    "Documents/scan_9034.pdf@70-70",
+    "Documents/scan_9034.pdf@127-127"
+   ],
+   "tag": "industrial/bm25-miss",
+   "domain": "industrial",
+   "type": "boolean"
+  },
+  {
+   "id": "industrial-30",
+   "q": "What factors influence the choice of materials for upgraded burner grating designs in fire training facilities?",
+   "expect": [
+    "Documents/scan_9034.pdf@15-15",
+    "Documents/scan_9034.pdf@79-79",
+    "Documents/scan_9034.pdf@240-240"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "open-ended"
+  },
+  {
+   "id": "industrial-90",
+   "q": "Explain the key factors that contribute to effective contamination control in aerospace manufacturing settings.",
+   "expect": [
+    "Documents/scan_3639.pdf@18-18",
+    "Documents/scan_3639.pdf@22-22",
+    "Documents/scan_3639.pdf@27-27",
+    "Documents/scan_3639.pdf@28-28",
+    "Documents/scan_3639.pdf@30-30",
+    "Documents/scan_3639.pdf@31-31",
+    "Documents/scan_3639.pdf@40-40",
+    "Documents/scan_3639.pdf@41-41",
+    "Documents/scan_3639.pdf@46-46",
+    "Documents/scan_3639.pdf@55-55",
+    "Documents/scan_3639.pdf@59-59",
+    "Documents/scan_3639.pdf@61-61",
+    "Documents/scan_3639.pdf@63-63",
+    "Documents/scan_3639.pdf@66-66"
+   ],
+   "tag": "industrial/bm25-top10",
+   "domain": "industrial",
+   "type": "open-ended"
+  }
+ ]
+}

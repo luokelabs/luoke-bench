@@ -1,0 +1,40 @@
+{
+ "question": "48-card_notice-cmb.eml",
+ "tests": "招行 每日通知",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "11-Jul-2021 21:33:39 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2021-07",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2021-07-10",
+    "desc": "消费 美团-美团特约商户",
+    "currency": "CNY",
+    "amount": 1.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2021-07-10",
+    "desc": "消费 支付宝-口腔EL",
+    "currency": "CNY",
+    "amount": 823.96,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2021-07-10",
+    "desc": "消费 财付通-商户EM",
+    "currency": "CNY",
+    "amount": 21.4,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 184
+}

@@ -1,0 +1,19 @@
+{
+ "question": "29-card_summary-spdb.eml",
+ "tests": "浦发 无需还款",
+ "issuer": "浦发银行",
+ "kind": "card_summary",
+ "sender": "estmtservice@eb.spdbccc.com.cn",
+ "received": "12-Mar-2019 10:48:44 +0800",
+ "verdict": "read",
+ "not_judged": {
+  "period": "正文里没有印账单月份（解析器给的 2019-03 是收信日期的月份，模型看不到），这题不判 period"
+ },
+ "expected": {
+  "period": null,
+  "currency": "CNY",
+  "balance": 0.0,
+  "transactions": []
+ },
+ "chars": 57
+}

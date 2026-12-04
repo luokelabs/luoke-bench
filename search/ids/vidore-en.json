@@ -1,0 +1,567 @@
+{
+ "block": "vidore-en",
+ "seed": 20261109,
+ "source": {
+  "vidore/vidore_v3_hr": "vidore/vidore_v3_hr@0cdf0979f2c5a0fd3e335e6373b9da48a9fe3bc3",
+  "vidore/vidore_v3_finance_en": "vidore/vidore_v3_finance_en@7f432c176d82e27546501ad8064a713ac3071809",
+  "vidore/vidore_v3_industrial": "vidore/vidore_v3_industrial@e26c864724f5dd71a3d7d739272d95637764cee9"
+ },
+ "corpus_files": 45,
+ "questions": [
+  "hr-222",
+  "hr-39",
+  "hr-68",
+  "hr-267",
+  "hr-134",
+  "hr-291",
+  "hr-77",
+  "hr-64",
+  "hr-59",
+  "hr-116",
+  "hr-149",
+  "hr-292",
+  "hr-187",
+  "hr-205",
+  "hr-170",
+  "hr-1812",
+  "hr-285",
+  "hr-163",
+  "hr-82",
+  "hr-247",
+  "hr-48",
+  "hr-80",
+  "hr-197",
+  "hr-164",
+  "hr-81",
+  "hr-253",
+  "hr-38",
+  "hr-268",
+  "hr-245",
+  "hr-257",
+  "hr-269",
+  "hr-124",
+  "hr-184",
+  "hr-229",
+  "hr-120",
+  "hr-41",
+  "hr-237",
+  "hr-16",
+  "hr-154",
+  "hr-46",
+  "hr-97",
+  "hr-182",
+  "hr-103",
+  "hr-96",
+  "hr-17",
+  "finance_en-183",
+  "finance_en-163",
+  "finance_en-207",
+  "finance_en-119",
+  "finance_en-148",
+  "finance_en-37",
+  "finance_en-200",
+  "finance_en-63",
+  "finance_en-85",
+  "finance_en-90",
+  "finance_en-84",
+  "finance_en-3",
+  "finance_en-240",
+  "finance_en-33",
+  "finance_en-15",
+  "finance_en-195",
+  "finance_en-125",
+  "finance_en-218",
+  "finance_en-109",
+  "finance_en-47",
+  "finance_en-32",
+  "finance_en-168",
+  "finance_en-102",
+  "finance_en-288",
+  "finance_en-114",
+  "finance_en-17",
+  "finance_en-60",
+  "finance_en-181",
+  "finance_en-242",
+  "finance_en-69",
+  "finance_en-42",
+  "finance_en-257",
+  "finance_en-215",
+  "finance_en-26",
+  "finance_en-27",
+  "finance_en-1756",
+  "finance_en-1768",
+  "finance_en-178",
+  "finance_en-8",
+  "finance_en-235",
+  "finance_en-7",
+  "finance_en-1755",
+  "finance_en-73",
+  "finance_en-158",
+  "finance_en-68",
+  "industrial-207",
+  "industrial-261",
+  "industrial-156",
+  "industrial-151",
+  "industrial-89",
+  "industrial-35",
+  "industrial-43",
+  "industrial-244",
+  "industrial-81",
+  "industrial-22",
+  "industrial-105",
+  "industrial-1582",
+  "industrial-180",
+  "industrial-133",
+  "industrial-189",
+  "industrial-1586",
+  "industrial-91",
+  "industrial-51",
+  "industrial-228",
+  "industrial-57",
+  "industrial-16",
+  "industrial-141",
+  "industrial-40",
+  "industrial-148",
+  "industrial-97",
+  "industrial-8",
+  "industrial-127",
+  "industrial-192",
+  "industrial-87",
+  "industrial-1577",
+  "industrial-6",
+  "industrial-46",
+  "industrial-111",
+  "industrial-4",
+  "industrial-49",
+  "industrial-123",
+  "industrial-75",
+  "industrial-79",
+  "industrial-149",
+  "industrial-176",
+  "industrial-13",
+  "industrial-26",
+  "industrial-135",
+  "industrial-30",
+  "industrial-90"
+ ],
+ "no_answer": [
+  "hr-159",
+  "hr-147",
+  "hr-180",
+  "hr-167",
+  "hr-21",
+  "finance_en-133",
+  "finance_en-165",
+  "finance_en-123",
+  "finance_en-254",
+  "finance_en-222",
+  "industrial-107",
+  "industrial-239",
+  "industrial-78",
+  "industrial-73",
+  "industrial-173"
+ ],
+ "files": {
+  "finance_en/bank_of_america_2024": {
+   "file": "Downloads/document (1276).pdf",
+   "pages": 302,
+   "source_pages": 305,
+   "removed_pages": [
+    40,
+    74,
+    117
+   ],
+   "license": "Public Domain (Website section of https://www.sec.gov/about/privacy-information)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000070858/000007085825000139/0000070858-25-000139-index.html"
+  },
+  "finance_en/citigroup_2024": {
+   "file": "Documents/scan_7396.pdf",
+   "pages": 963,
+   "source_pages": 963,
+   "removed_pages": [],
+   "license": "Public Domain (Website section of https://www.sec.gov/about/privacy-information)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000831001/000083100125000067/0000831001-25-000067-index.html"
+  },
+  "finance_en/goldman_sachs_2024": {
+   "file": "Downloads/document (1164).pdf",
+   "pages": 611,
+   "source_pages": 614,
+   "removed_pages": [
+    86,
+    183,
+    185
+   ],
+   "license": "Public Domain (Website section of https://www.sec.gov/about/privacy-information)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000886982/000088698225000005/0000886982-25-000005-index.html"
+  },
+  "finance_en/jpmorgan_chase_2024": {
+   "file": "Documents/report 3282.pdf",
+   "pages": 437,
+   "source_pages": 437,
+   "removed_pages": [],
+   "license": "Public Domain (Website section of https://www.sec.gov/about/privacy-information)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019617/000001961725000270/0000019617-25-000270-index.html"
+  },
+  "finance_en/morgan_stanley_2024": {
+   "file": "Documents/report 2670.pdf",
+   "pages": 267,
+   "source_pages": 268,
+   "removed_pages": [
+    166
+   ],
+   "license": "Public Domain (Website section of https://www.sec.gov/about/privacy-information)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000895421/000089542125000304/0000895421-25-000304-index.html"
+  },
+  "finance_en/wells_fargo_2024": {
+   "file": "Documents/scan_6181.pdf",
+   "pages": 355,
+   "source_pages": 355,
+   "removed_pages": [],
+   "license": "Public Domain (Website section of https://www.sec.gov/about/privacy-information)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000072971/000007297125000066/0000072971-25-000066-index.html"
+  },
+  "hr/a_demographic_perspective_on_the_future_of_european-KJ0125152ENN": {
+   "file": "Documents/report 3167.pdf",
+   "pages": 20,
+   "source_pages": 20,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/a73475cb-f4d1-11ef-b7db-01aa75ed71a1"
+  },
+  "hr/access_for_domestic_workers_to_labour_and_social_protection-KE0124002ENN": {
+   "file": "Documents/report 9878.pdf",
+   "pages": 116,
+   "source_pages": 116,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/fr/publication-detail/-/publication/1865b26e-b12c-11ef-acb1-01aa75ed71a1/language-en"
+  },
+  "hr/annual_report_on_intra-eu_labour_mobility-KE0125029ENN": {
+   "file": "Documents/report 1444.pdf",
+   "pages": 201,
+   "source_pages": 202,
+   "removed_pages": [
+    59
+   ],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/18e1e399-e50c-11ef-bc1c-01aa75ed71a1/language-en"
+  },
+  "hr/employment_and_social_developments_in_europe-KE0125067ENN": {
+   "file": "Documents/scan_2794.pdf",
+   "pages": 24,
+   "source_pages": 25,
+   "removed_pages": [
+    11
+   ],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/0d3a6893-15b9-11f0-b1a3-01aa75ed71a1/language-en"
+  },
+  "hr/employment_and_social_developments_in_europe_2024-KEBD24002ENN": {
+   "file": "Documents/scan_1724.pdf",
+   "pages": 109,
+   "source_pages": 111,
+   "removed_pages": [
+    26,
+    45
+   ],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/17b34170-8138-11ef-a67d-01aa75ed71a1/language-en"
+  },
+  "hr/estimating_labour_market_transitions_and_skills_investment-KE0125066ENN": {
+   "file": "Documents/report 5957.pdf",
+   "pages": 47,
+   "source_pages": 47,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/fr/publication-detail/-/publication/4826f429-0545-11f0-b1a3-01aa75ed71a1/language-en"
+  },
+  "hr/european_network_of_public_employment_services_annual-KE0124024ENN": {
+   "file": "Downloads/document (2247).pdf",
+   "pages": 31,
+   "source_pages": 31,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/4784df9c-ee71-11ef-b5e9-01aa75ed71a1/language-en"
+  },
+  "hr/future-oriented_occupations_in_the_eu-KE0125043ENN": {
+   "file": "Downloads/document (3980).pdf",
+   "pages": 51,
+   "source_pages": 51,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/fr/publication-detail/-/publication/5ca1d094-08b0-11f0-b1a3-01aa75ed71a1/language-en"
+  },
+  "hr/joint_employment_report_2025-KE0125018ENN": {
+   "file": "Downloads/document (5776).pdf",
+   "pages": 174,
+   "source_pages": 174,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/b33bffec-e241-11ef-be2a-01aa75ed71a1/language-en"
+  },
+  "hr/labour_market_and_wage_developments_in_europe-KEBN24001ENN": {
+   "file": "Documents/scan_3902.pdf",
+   "pages": 140,
+   "source_pages": 140,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/fr/publication-detail/-/publication/057f23e9-bdc5-11ef-91ed-01aa75ed71a1/language-en"
+  },
+  "hr/posting_of_workers-KE0224850ENN": {
+   "file": "Documents/report 5729.pdf",
+   "pages": 53,
+   "source_pages": 53,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/fr/publication-detail/-/publication/384d8554-4e1c-11ef-acbc-01aa75ed71a1/language-en"
+  },
+  "hr/recruitment_working_conditions_career_development-KI0124000ENN": {
+   "file": "Documents/report 5763.pdf",
+   "pages": 49,
+   "source_pages": 50,
+   "removed_pages": [
+    47
+   ],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/59cac2b3-70b0-11ef-a8ba-01aa75ed71a1/language-en"
+  },
+  "hr/research_perspectives_on_the_future_of_work-KI0124087ENN": {
+   "file": "Downloads/document (5590).pdf",
+   "pages": 37,
+   "source_pages": 38,
+   "removed_pages": [
+    36
+   ],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/56fbf6a4-defd-11ef-be2a-01aa75ed71a1/language-en"
+  },
+  "hr/undeclared_care_work_in_the_eu-TJ0125004ENN": {
+   "file": "Downloads/document (8230).pdf",
+   "pages": 52,
+   "source_pages": 52,
+   "removed_pages": [],
+   "license": "cc-by-4.0",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/4d072e4f-0ac0-11f0-b1a3-01aa75ed71a1/language-en"
+  },
+  "industrial/AFD-091005-056": {
+   "file": "Documents/report 4548.pdf",
+   "pages": 18,
+   "source_pages": 18,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/AFD-091005-056.pdf?ver=2016-06-28-114037-443"
+  },
+  "industrial/AFD-091005-062": {
+   "file": "Downloads/document (5482).pdf",
+   "pages": 2,
+   "source_pages": 2,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/AFD-091005-062.pdf?ver=2016-06-28-113934-647"
+  },
+  "industrial/AFD-100607-009": {
+   "file": "Documents/scan_9034.pdf",
+   "pages": 255,
+   "source_pages": 256,
+   "removed_pages": [
+    7
+   ],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/AFD-100607-009.pdf?ver=2016-06-28-120714-900"
+  },
+  "industrial/TO_00-25-172": {
+   "file": "Documents/report 7893.pdf",
+   "pages": 114,
+   "source_pages": 114,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/5%20August_TO_00-25-172.pdf"
+  },
+  "industrial/TO_00-25-172CL-1": {
+   "file": "Documents/report 9087.pdf",
+   "pages": 28,
+   "source_pages": 28,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/00-25-172CL-1.pdf"
+  },
+  "industrial/TO_00-25-172CL-3": {
+   "file": "Documents/report 6906.pdf",
+   "pages": 67,
+   "source_pages": 68,
+   "removed_pages": [
+    66
+   ],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/00-25-172CL-3.pdf?ver=2017-05-02-132336-000"
+  },
+  "industrial/TO_00-25-172CL-4": {
+   "file": "Documents/report 3715.pdf",
+   "pages": 92,
+   "source_pages": 92,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/3%20Oct_%20TO%2000-25-172CL-4.pdf"
+  },
+  "industrial/TO_00-25-172CL-5": {
+   "file": "Documents/scan_8952.pdf",
+   "pages": 79,
+   "source_pages": 82,
+   "removed_pages": [
+    20,
+    45,
+    79
+   ],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/16%20Sept_TO_00-25-172CL-5_1.pdf"
+  },
+  "industrial/TO_00-25-203": {
+   "file": "Documents/scan_3639.pdf",
+   "pages": 76,
+   "source_pages": 76,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/00-25-203.pdf?ver=2020-03-24-131226-370"
+  },
+  "industrial/TO_00-25-223": {
+   "file": "Documents/scan_1696.pdf",
+   "pages": 352,
+   "source_pages": 352,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/00-25-223.pdf"
+  },
+  "industrial/TO_00-25-234": {
+   "file": "Documents/report 7715.pdf",
+   "pages": 226,
+   "source_pages": 226,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/24%20March_TO_00-25-234.pdf"
+  },
+  "industrial/TO_00-25-245_1": {
+   "file": "Documents/scan_1804.pdf",
+   "pages": 50,
+   "source_pages": 50,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/6%20May%202023_%20TO%2000-25-245_1.pdf"
+  },
+  "industrial/TO_00-25-259": {
+   "file": "Documents/report 4528.pdf",
+   "pages": 889,
+   "source_pages": 892,
+   "removed_pages": [
+    514,
+    611,
+    638
+   ],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/12%20April_TO%2000-25-259.pdf"
+  },
+  "industrial/TO_00-25-260": {
+   "file": "Documents/scan_6062.pdf",
+   "pages": 46,
+   "source_pages": 46,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/00-25-260.pdf"
+  },
+  "industrial/TO_00-5-15": {
+   "file": "Downloads/document (5434).pdf",
+   "pages": 130,
+   "source_pages": 130,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/18%20April_TO%2000-5-15.pdf"
+  },
+  "industrial/TO_1-1-3": {
+   "file": "Documents/report 4599.pdf",
+   "pages": 270,
+   "source_pages": 270,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/29%20Oct_TO%201-1-3.pdf"
+  },
+  "industrial/TO_1-1-686_1": {
+   "file": "Documents/report 2268.pdf",
+   "pages": 124,
+   "source_pages": 124,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/8%20Dec%202023_TO%201-1-686_1.pdf"
+  },
+  "industrial/TO_1-1-691": {
+   "file": "Documents/report 2078.pdf",
+   "pages": 410,
+   "source_pages": 410,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/4%20Feb_TO_1-1-691.pdf"
+  },
+  "industrial/TO_1-1-700": {
+   "file": "Documents/report 5825.pdf",
+   "pages": 284,
+   "source_pages": 284,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/1-1-700.pdf?ver=2EKWXYkUefAyxSNYSYpGYw%3d%3d"
+  },
+  "industrial/TO_1-1-8": {
+   "file": "Downloads/document (5384).pdf",
+   "pages": 222,
+   "source_pages": 222,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/25%20Sept%202023_TO%201-1-8.pdf"
+  },
+  "industrial/TO_1-1A-9": {
+   "file": "Downloads/document (6174).pdf",
+   "pages": 360,
+   "source_pages": 360,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/8%20July_TO_1-1A-9.pdf"
+  },
+  "industrial/TO_32-1-101": {
+   "file": "Documents/report 9543.pdf",
+   "pages": 490,
+   "source_pages": 490,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/6%20June_TO%2032-1-101.pdf"
+  },
+  "industrial/TO_32B14-3-1-101": {
+   "file": "Downloads/document (4453).pdf",
+   "pages": 34,
+   "source_pages": 34,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/26%20Sept%202023_TO%2032B14-3-1-101.PDF"
+  },
+  "industrial/TO_34-1-3": {
+   "file": "Downloads/document (6259).pdf",
+   "pages": 12,
+   "source_pages": 12,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/9%20Sept_TO_34-1-3.pdf"
+  },
+  "industrial/TO_35-1-3": {
+   "file": "Documents/report 5281.pdf",
+   "pages": 104,
+   "source_pages": 104,
+   "removed_pages": [],
+   "license": "DISTRIBUTION STATEMENT A: : All technical orders (TOs) posted here are approved for public release; distribution is unlimited, as certified by Public Affairs (PA) Case Number displayed on each document. These manuals describe assorted, common industrial and manufacturing processes and practices, plus methods and procedures for USAF equipment modifications and inspections. Reasonable effort is made to ensure accuracy and currency, but neither the site manager nor the USAF is responsible for issues or actions resulting from use of data obtained at this site. Report problems with this page to AFLCMC.LZPTP.RobinsAFTOMS@us.af.mil. Check https://www.robins.af.mil/About-Us/Technical-Orders/",
+   "url": "https://www.robins.af.mil/Portals/59/documents/technicalorders/35-1-3.pdf?ver=gVbp6KnnicsfJxUACHrGuQ%3D%3D"
+  }
+ },
+ "skipped_documents": {
+  "hr": [],
+  "finance_en": [],
+  "industrial": [
+   "TO_35-1-18",
+   "TO_36-1-191"
+  ]
+ }
+}

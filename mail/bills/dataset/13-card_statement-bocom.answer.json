@@ -1,0 +1,725 @@
+{
+ "question": "13-card_statement-bocom.eml",
+ "tests": "交行 2022 版（长）",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "14-Apr-2022 21:11:08 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2022-04",
+  "due": "2022-05-07",
+  "currency": "CNY",
+  "balance": 11200.42,
+  "minimum": 2793.72,
+  "last": 0.0,
+  "credits": 1550.43,
+  "transactions": [
+   {
+    "date": "2022-03-25",
+    "desc": "青禾商户GE 青禾商户GF 03/25",
+    "currency": "CNY",
+    "amount": -10.0,
+    "type": "还款或退款",
+    "printed": 10.0
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "青禾商户GE “笔笔返”活动支付宝微信比抵扣 03/26",
+    "currency": "CNY",
+    "amount": -2.32,
+    "type": "还款或退款",
+    "printed": 2.32
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "青禾商户GE “笔笔返”活动支付宝微信比抵扣 03/26",
+    "currency": "CNY",
+    "amount": -2.68,
+    "type": "还款或退款",
+    "printed": 2.68
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "青禾商户GG 青禾商户GH 03/26",
+    "currency": "CNY",
+    "amount": -20.0,
+    "type": "还款或退款",
+    "printed": 20.0
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "青禾商户GG 青禾商户GJ 4 青禾商户GK 04/01",
+    "currency": "CNY",
+    "amount": -5.0,
+    "type": "还款或退款",
+    "printed": 5.0
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "青禾商户GE 青禾商户GL 04/01 消",
+    "currency": "CNY",
+    "amount": -0.1,
+    "type": "还款或退款",
+    "printed": 0.1
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "青禾商户GG 青禾商户GH 04/03",
+    "currency": "CNY",
+    "amount": -10.0,
+    "type": "还款或退款",
+    "printed": 10.0
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "青禾商户GG 青禾商户GH 04/03",
+    "currency": "CNY",
+    "amount": -5.0,
+    "type": "还款或退款",
+    "printed": 5.0
+   },
+   {
+    "date": "2022-04-07",
+    "desc": "青禾商户GE 青禾商户GF 04/07",
+    "currency": "CNY",
+    "amount": -9.61,
+    "type": "还款或退款",
+    "printed": 9.61
+   },
+   {
+    "date": "2022-04-07",
+    "desc": "青禾商户GE 青禾商户GF 04/07",
+    "currency": "CNY",
+    "amount": -0.39,
+    "type": "还款或退款",
+    "printed": 0.39
+   },
+   {
+    "date": "2022-04-07",
+    "desc": "青禾商户GE 青禾商户GL 04/07 消",
+    "currency": "CNY",
+    "amount": -0.1,
+    "type": "还款或退款",
+    "printed": 0.1
+   },
+   {
+    "date": "2022-04-09",
+    "desc": "退货 支付宝 - 商户GM",
+    "currency": "CNY",
+    "amount": -1479.63,
+    "type": "还款或退款",
+    "printed": 1479.63
+   },
+   {
+    "date": "2022-04-10",
+    "desc": "青禾商户GG 青禾商户GJ 4 青禾商户GK 04/10",
+    "currency": "CNY",
+    "amount": -5.0,
+    "type": "还款或退款",
+    "printed": 5.0
+   },
+   {
+    "date": "2022-04-10",
+    "desc": "青禾商户GE 青禾商户GL 04/10 消",
+    "currency": "CNY",
+    "amount": -0.6,
+    "type": "还款或退款",
+    "printed": 0.6
+   },
+   {
+    "date": "2022-03-25",
+    "desc": "消费 中国石化店GN",
+    "currency": "CNY",
+    "amount": 450.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "消费 微信支付（财付通） - 杏林商户GP",
+    "currency": "CNY",
+    "amount": 492.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "消费 微信支付（财付通） - 鸡GQ",
+    "currency": "CNY",
+    "amount": 73.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "消费 微信支付（财付通） - 梧桐果业GR",
+    "currency": "CNY",
+    "amount": 23.2,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-03-26",
+    "desc": "消费 微信支付（财付通） - 商户GS 26 饼GT",
+    "currency": "CNY",
+    "amount": 18.1,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-27",
+    "desc": "消费 微信支付（财付通） - 古茗店GU",
+    "currency": "CNY",
+    "amount": 13.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-29",
+    "desc": "消费 微信支付（财付通） - 竹溪餐GV",
+    "currency": "CNY",
+    "amount": 6.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-29",
+    "desc": "消费 支付宝 - 中移动DB",
+    "currency": "CNY",
+    "amount": 22.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2022-03-30",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-03-30",
+    "desc": "消费 微信支付（财付通） - 小吃GX",
+    "currency": "CNY",
+    "amount": 22.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-30",
+    "desc": "消费 微信支付（财付通） - 面GY",
+    "currency": "CNY",
+    "amount": 14.2,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-31",
+    "desc": "消费 微信支付（财付通） -LAWSON",
+    "currency": "CNY",
+    "amount": 7.9,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-03-31",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-03-31",
+    "desc": "消费 微信支付（财付通） - 商户GZ 30 面HA",
+    "currency": "CNY",
+    "amount": 29.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-31",
+    "desc": "消费 微信支付（财付通） - 联华HB",
+    "currency": "CNY",
+    "amount": 12.9,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-03-31",
+    "desc": "消费 支付宝 - 松岚拉扎斯HC",
+    "currency": "CNY",
+    "amount": 0.01,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-03-31",
+    "desc": "消费 支付宝 - 拉扎斯EZ",
+    "currency": "CNY",
+    "amount": 35.7,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "消费 微信支付（财付通） - 餐EK",
+    "currency": "CNY",
+    "amount": 24.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "消费 微信支付（财付通） - 糕HD",
+    "currency": "CNY",
+    "amount": 41.69,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "消费 微信支付（财付通） - 面HE",
+    "currency": "CNY",
+    "amount": 28.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-01",
+    "desc": "消费 中国石化店GN",
+    "currency": "CNY",
+    "amount": 450.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-02",
+    "desc": "消费 兰亭燃气HF",
+    "currency": "CNY",
+    "amount": 93.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2022-04-02",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-02",
+    "desc": "消费 微信支付（财付通） - 商户FV",
+    "currency": "CNY",
+    "amount": 27.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-02",
+    "desc": "消费 支付宝 - 拉扎斯EZ",
+    "currency": "CNY",
+    "amount": 14.68,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-02",
+    "desc": "消费 电费BK",
+    "currency": "CNY",
+    "amount": 37.62,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 支付宝 - 枫桥十足HG",
+    "currency": "CNY",
+    "amount": 1.0,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 枫桥十足HG",
+    "currency": "CNY",
+    "amount": 8.0,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 微信支付（财付通） - 鸭HH",
+    "currency": "CNY",
+    "amount": 31.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 微信支付（财付通） - 停车HJ",
+    "currency": "CNY",
+    "amount": 9.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 美团 - 美团特约商户",
+    "currency": "CNY",
+    "amount": 129.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 支付宝 - 联华FW",
+    "currency": "CNY",
+    "amount": 383.12,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-03",
+    "desc": "消费 支付宝 - 桂苑购物中心HK",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2022-04-04",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 16.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-04",
+    "desc": "消费 美团 - 美团特约商户",
+    "currency": "CNY",
+    "amount": 332.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-04",
+    "desc": "消费 微信支付（财付通） - 张伟",
+    "currency": "CNY",
+    "amount": 60.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2022-04-05",
+    "desc": "消费 微信支付（财付通） - 叮咚买菜",
+    "currency": "CNY",
+    "amount": 77.88,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-05",
+    "desc": "消费 微信支付（财付通） - 美团平台商户",
+    "currency": "CNY",
+    "amount": 52.04,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-05",
+    "desc": "消费 支付宝 - 机场HM",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-05",
+    "desc": "消费 支付宝 - 商户GM",
+    "currency": "CNY",
+    "amount": 3831.46,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-05",
+    "desc": "消费 支付宝 - 商户GM",
+    "currency": "CNY",
+    "amount": 1.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-06",
+    "desc": "消费 微信支付（财付通） - 京东EQ",
+    "currency": "CNY",
+    "amount": 140.32,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2022-04-06",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-06",
+    "desc": "消费 微信支付（财付通） - 陈静",
+    "currency": "CNY",
+    "amount": 17.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2022-04-06",
+    "desc": "消费 微信支付（财付通） - 商户GS 26 饼GT",
+    "currency": "CNY",
+    "amount": 30.7,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-07",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-07",
+    "desc": "消费 支付宝 - 商户HP",
+    "currency": "CNY",
+    "amount": 76.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-07",
+    "desc": "消费 支付宝 - 韩梅梅",
+    "currency": "CNY",
+    "amount": 206.89,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2022-04-08",
+    "desc": "消费 支付宝 - 青禾供电EB",
+    "currency": "CNY",
+    "amount": 173.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2022-04-08",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-08",
+    "desc": "消费 微信支付（财付通） - 商户GZ 30 面HA",
+    "currency": "CNY",
+    "amount": 28.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-08",
+    "desc": "消费 支付宝 - 商户HR",
+    "currency": "CNY",
+    "amount": 2369.51,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-08",
+    "desc": "消费 微信支付（财付通） - 云杉地铁BU",
+    "currency": "CNY",
+    "amount": 23.3,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-08",
+    "desc": "消费 中国石化店GN",
+    "currency": "CNY",
+    "amount": 450.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-09",
+    "desc": "消费 支付宝 - 云杉果品R",
+    "currency": "CNY",
+    "amount": 18.6,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-09",
+    "desc": "消费 支付宝 - 柏舟水产HS",
+    "currency": "CNY",
+    "amount": 38.96,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-09",
+    "desc": "消费 支付宝 - 十足Z",
+    "currency": "CNY",
+    "amount": 5.0,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2022-04-09",
+    "desc": "消费 支付宝 - 商户HT",
+    "currency": "CNY",
+    "amount": 18.66,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-09",
+    "desc": "消费 美团 - 美团特约商户",
+    "currency": "CNY",
+    "amount": 138.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-10",
+    "desc": "消费 微信支付（财付通） - 枫桥餐AH",
+    "currency": "CNY",
+    "amount": 86.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-10",
+    "desc": "消费 支付宝 - 杏林商户HU",
+    "currency": "CNY",
+    "amount": 7.17,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-10",
+    "desc": "消费 支付宝 - 百度网讯HV",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "娱乐"
+   },
+   {
+    "date": "2022-04-11",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-11",
+    "desc": "消费 微信支付（财付通） - 竹溪餐GV",
+    "currency": "CNY",
+    "amount": 6.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-11",
+    "desc": "消费 微信支付（财付通） - 竹溪餐GV",
+    "currency": "CNY",
+    "amount": 19.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-11",
+    "desc": "消费 支付宝 - 拉扎斯EZ",
+    "currency": "CNY",
+    "amount": 33.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-11",
+    "desc": "消费 微信支付（财付通） - 美团平台商户",
+    "currency": "CNY",
+    "amount": 25.2,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2022-04-12",
+    "desc": "商户分期 消费 拼多多店HW - 拼多多店HX <00/03>",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "分期原价，不计入",
+    "printed": 5469.0
+   },
+   {
+    "date": "2022-04-12",
+    "desc": "消费 支付宝 - 桂苑市政设施监管中心GW ( 上海市",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2022-04-12",
+    "desc": "消费 微信支付（财付通） - 竹溪餐GV",
+    "currency": "CNY",
+    "amount": 17.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-12",
+    "desc": "消费 微信支付（财付通） - 商户GZ 30 面HA",
+    "currency": "CNY",
+    "amount": 31.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2022-04-13",
+    "desc": "商户分期 商户HY 拼多多店HW - 拼多多店HX <01/03>",
+    "currency": "CNY",
+    "amount": 1823.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2022-04-13",
+    "desc": "商户分期手续费",
+    "currency": "CNY",
+    "amount": 36.64,
+    "type": "消费",
+    "category": "金融保险"
+   }
+  ]
+ },
+ "chars": 7048
+}

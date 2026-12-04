@@ -1,0 +1,921 @@
+{
+ "cul_bi.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:MET_11_190_240_11842.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/25/MET_11_190_240_11842.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_bianlian.jpg": {
+  "author": "行人三",
+  "license": "CC BY 2.5 cn",
+  "license_url": "https://creativecommons.org/licenses/by/2.5/cn/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Bian_lian.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bian_lian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_bingmayong.jpg": {
+  "author": "Gary Todd",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Qin_Shihuang_Terracotta_Army%2C_Pit_1.jpg/1280px-Qin_Shihuang_Terracotta_Army%2C_Pit_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_caocao.jpg": {
+  "author": "Shizhao",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cao_Cao_in_Beijing_Opera.JPG",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cao_Cao_in_Beijing_Opera.JPG/1280px-Cao_Cao_in_Beijing_Opera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_caoshu.jpg": {
+  "author": "Huaisu",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E6%87%B7%E7%B4%A0%E8%87%AA%E6%95%98%E5%B8%96_%E5%8D%B7.png",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E5%94%90%E6%87%B7%E7%B4%A0%E8%87%AA%E6%95%98%E5%B8%96_%E5%8D%B7.png/1280px-%E5%94%90%E6%87%B7%E7%B4%A0%E8%87%AA%E6%95%98%E5%B8%96_%E5%8D%B7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_caoshu_main.jpg": {
+  "author": "Huaisu",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E6%87%B7%E7%B4%A0%E8%87%AA%E6%95%98%E5%B8%96_%E5%8D%B7.png",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E5%94%90%E6%87%B7%E7%B4%A0%E8%87%AA%E6%95%98%E5%B8%96_%E5%8D%B7.png/1280px-%E5%94%90%E6%87%B7%E7%B4%A0%E8%87%AA%E6%95%98%E5%B8%96_%E5%8D%B7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "crop_of": "cul_caoshu.jpg",
+  "modified": "从 cul_caoshu.jpg 裁出 [0, 0, 740, 690]（原图像素），去掉右边乾隆的行楷题跋和底下写着帖名的色卡（gen_own_culture.py）"
+ },
+ "cul_celadon.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:MET_DP335590.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MET_DP335590.jpg/1280px-MET_DP335590.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_changcheng.jpg": {
+  "author": "Arian Zwegers",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mutianyu_Great_Wall_(6222519140).jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Mutianyu_Great_Wall_%286222519140%29.jpg/1280px-Mutianyu_Great_Wall_%286222519140%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_cloisonne.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:MET_DP242371.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MET_DP242371.jpg/1280px-MET_DP242371.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_cong.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%9F%B3%E5%99%A8%E6%97%B6%E4%BB%A3%E8%89%AF%E6%B8%9A%E6%96%87%E5%8C%96_%E7%8E%89%E7%90%AE-Ritual_Object_(Cong)_MET_DP161556.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%E6%96%B0%E7%9F%B3%E5%99%A8%E6%97%B6%E4%BB%A3%E8%89%AF%E6%B8%9A%E6%96%87%E5%8C%96_%E7%8E%89%E7%90%AE-Ritual_Object_%28Cong%29_MET_DP161556.jpg/1280px-%E6%96%B0%E7%9F%B3%E5%99%A8%E6%97%B6%E4%BB%A3%E8%89%AF%E6%B8%9A%E6%96%87%E5%8C%96_%E7%8E%89%E7%90%AE-Ritual_Object_%28Cong%29_MET_DP161556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_ding.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%95%86_%E9%9D%92%E9%8A%85%E9%BC%8E-Tripod_Cauldron_(Ding)_MET_DP140776.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%E5%95%86_%E9%9D%92%E9%8A%85%E9%BC%8E-Tripod_Cauldron_%28Ding%29_MET_DP140776.jpg/1280px-%E5%95%86_%E9%9D%92%E9%8A%85%E9%BC%8E-Tripod_Cauldron_%28Ding%29_MET_DP140776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_dongfangmingzhu.jpg": {
+  "author": "Dottie Day",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_2012.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Oriental_Pearl_Tower_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_duojiao.jpg": {
+  "author": "Steamed fish head in chili sauce",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_steamed_fish_head_in_chili_sauce.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hunan_cuisine%2C_steamed_fish_head_in_chili_sauce.jpg/1280px-Hunan_cuisine%2C_steamed_fish_head_in_chili_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_gu.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%95%86_%E9%9D%92%E9%8A%85%E8%A7%9A-Wine_Beaker_(Gu)_MET_DP140739.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/%E5%95%86_%E9%9D%92%E9%8A%85%E8%A7%9A-Wine_Beaker_%28Gu%29_MET_DP140739.jpg/1280px-%E5%95%86_%E9%9D%92%E9%8A%85%E8%A7%9A-Wine_Beaker_%28Gu%29_MET_DP140739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_guchenghui.jpg": {
+  "author": "图秋。",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E3%80%8A%E5%8F%A4%E5%9F%8E%E4%BC%9A%E3%80%8B%E4%BA%AC%E9%9F%B5%E5%A4%A7%E8%88%9E%E5%8F%B0.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E3%80%8A%E5%8F%A4%E5%9F%8E%E4%BC%9A%E3%80%8B%E4%BA%AC%E9%9F%B5%E5%A4%A7%E8%88%9E%E5%8F%B0.jpg/1280px-%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E3%80%8A%E5%8F%A4%E5%9F%8E%E4%BC%9A%E3%80%8B%E4%BA%AC%E9%9F%B5%E5%A4%A7%E8%88%9E%E5%8F%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_guilin.jpg": {
+  "author": "Huangdan2060",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Li_River_and_mountains_in_Yangshuo_County,_Guilin2.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Li_River_and_mountains_in_Yangshuo_County%2C_Guilin2.jpg/1280px-Li_River_and_mountains_in_Yangshuo_County%2C_Guilin2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_hanfu2.jpg": {
+  "author": "The original uploader was 赵里昱 at English Wikipedia .",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Han_clothing_Hanfu_movement.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Han_clothing_Hanfu_movement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_hotpot.jpg": {
+  "author": "Hawyih",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Chongqing_hotpot_2.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Chongqing_hotpot_2.jpg/1280px-Chongqing_hotpot_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_hukou.jpg": {
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hukou_Waterfall_%E5%A3%BA%E5%8F%A3%E7%80%91%E5%B8%83_-_panoramio.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Hukou_Waterfall_%E5%A3%BA%E5%8F%A3%E7%80%91%E5%B8%83_-_panoramio.jpg/1280px-Hukou_Waterfall_%E5%A3%BA%E5%8F%A3%E7%80%91%E5%B8%83_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_jianbing.jpg": {
+  "author": "Ernie from beijing, china",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jianbing_1.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jianbing_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_jingju.jpg": {
+  "author": "陈文 https://www.flickr.com/photos/univers-finder/",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Changban_Peking_Opera_3.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Battle_of_Changban_Peking_Opera_3.jpg/1280px-Battle_of_Changban_Peking_Opera_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_jue.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%95%86_%E9%9D%92%E9%8A%85%E7%88%B5-Wine_Vessel_(Jue)_MET_DP140741.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E5%95%86_%E9%9D%92%E9%8A%85%E7%88%B5-Wine_Vessel_%28Jue%29_MET_DP140741.jpg/1280px-%E5%95%86_%E9%9D%92%E9%8A%85%E7%88%B5-Wine_Vessel_%28Jue%29_MET_DP140741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_kaishu.jpg": {
+  "author": "Yan Zhenqing",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_18.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_18.jpg/1280px-%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_kuilei.jpg": {
+  "author": "ruanj2008",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%87%B8%E7%B5%B2%E5%82%80%E5%84%A1_%EC%A4%91%EA%B5%AD_%EC%A4%84%EC%9D%B8%ED%98%95.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%87%B8%E7%B5%B2%E5%82%80%E5%84%A1_%EC%A4%91%EA%B5%AD_%EC%A4%84%EC%9D%B8%ED%98%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_kunqu_dan.jpg": {
+  "author": "栾盛杰",
+  "license": "CC BY 2.5 cn",
+  "license_url": "https://creativecommons.org/licenses/by/2.5/cn/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Kunqu_-_Dan.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kunqu_-_Dan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_leifeng.jpg": {
+  "author": "Haluk Comertel",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:West_lake_and_Leifeng_pagoda_-Hangzhou-China_-_panoramio.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/West_lake_and_Leifeng_pagoda_-Hangzhou-China_-_panoramio.jpg/1280px-West_lake_and_Leifeng_pagoda_-Hangzhou-China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_leshan.jpg": {
+  "author": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_(2).jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Leshan_Giant_Buddha_%282%29.jpg/1280px-Leshan_Giant_Buddha_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_lishu.jpg": {
+  "author": "Unknown author Unknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%9B%B9%E5%85%A8%E7%A2%91.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%E6%9B%B9%E5%85%A8%E7%A2%91.jpg/1280px-%E6%9B%B9%E5%85%A8%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_lubu.jpg": {
+  "author": "陈文 https://www.flickr.com/photos/univers-finder",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lu_Bu_Kunqu_2.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lu_Bu_Kunqu_2.jpg/1280px-Lu_Bu_Kunqu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_miao.jpg": {
+  "author": "Arian Zwegers",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Danjiang,_Miao_village,_women_at_festival.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Danjiang%2C_Miao_village%2C_women_at_festival.jpg/1280px-Danjiang%2C_Miao_village%2C_women_at_festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_mooncake.jpg": {
+  "author": "Choo Yut Shing",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mooncake_-_53183866684.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mooncake_-_53183866684.jpg/1280px-Mooncake_-_53183866684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_piying2.jpg": {
+  "author": "Gary Todd",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_Henan_Shadow_Puppets.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Southern_Henan_Shadow_Puppets.jpg/1280px-Southern_Henan_Shadow_Puppets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_potala.jpg": {
+  "author": "Ondřej Žváček",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/1280px-Potala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_qibaishi_xia.jpg": {
+  "author": "Qi Baishi",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%A2%A8%E8%9D%A6%E5%9C%96.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E5%A2%A8%E8%9D%A6%E5%9C%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_qibaishi_ying.jpg": {
+  "author": "Qi Baishi",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Qi_Baishi_Eagle.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/81/Qi_Baishi_Eagle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_qinghua.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:MET_DP342705_(cropped).jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/MET_DP342705_%28cropped%29.jpg/1280px-MET_DP342705_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_qipao.jpg": {
+  "author": "非主流影像派",
+  "license": "CC BY 2.5 cn",
+  "license_url": "https://creativecommons.org/licenses/by/2.5/cn/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Qipao_woman.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/84/Qipao_woman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_reganmian.jpg": {
+  "author": "Nature42",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E7%83%AD%E5%B9%B2%E9%9D%A2.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%E7%83%AD%E5%B9%B2%E9%9D%A2.jpg/1280px-%E7%83%AD%E5%B9%B2%E9%9D%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_sancai.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90_%E4%B8%89%E5%BD%A9%E9%A8%8E%E9%A6%AC%E4%BF%91-Horse_and_rider_MET_DT328118.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E5%94%90_%E4%B8%89%E5%BD%A9%E9%A8%8E%E9%A6%AC%E4%BF%91-Horse_and_rider_MET_DT328118.jpg/1280px-%E5%94%90_%E4%B8%89%E5%BD%A9%E9%A8%8E%E9%A6%AC%E4%BF%91-Horse_and_rider_MET_DT328118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_shanshui.jpg": {
+  "author": "Fan Kuan",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg/1280px-Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_shaseng.jpg": {
+  "author": "Shizhao",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sha_Wujing_in_Beijing_opera.JPG",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sha_Wujing_in_Beijing_opera.JPG/1280px-Sha_Wujing_in_Beijing_opera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_tanghulu.jpg": {
+  "author": "Popo le Chien",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:TangHuLu.JPG",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/TangHuLu.JPG/1280px-TangHuLu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_tiantan.jpg": {
+  "author": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_01_(cropped).jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_01_%28cropped%29.jpg/1280px-Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_tihong.jpg": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E6%B0%B8%E6%A8%82_%E5%89%94%E7%B4%85%E7%89%A1%E4%B8%B9%E7%B4%8B%E7%9B%92-Box_with_peonies_MET_DP255465.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E6%98%8E_%E6%B0%B8%E6%A8%82_%E5%89%94%E7%B4%85%E7%89%A1%E4%B8%B9%E7%B4%8B%E7%9B%92-Box_with_peonies_MET_DP255465.jpg/1280px-%E6%98%8E_%E6%B0%B8%E6%A8%82_%E5%89%94%E7%B4%85%E7%89%A1%E4%B8%B9%E7%B4%8B%E7%9B%92-Box_with_peonies_MET_DP255465.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_wukong2.jpg": {
+  "author": "Tom Thai from new york, usa",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beijing_Opera_(%E4%BA%AC%E5%89%A7)_(3590073500).jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Beijing_Opera_%28%E4%BA%AC%E5%89%A7%29_%283590073500%29.jpg/1280px-Beijing_Opera_%28%E4%BA%AC%E5%89%A7%29_%283590073500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_xiaolongbao.jpg": {
+  "author": "Junhao!",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Xiao_Long_Bao_by_Junhao!.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Xiao_Long_Bao_by_Junhao%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_xingshu.jpg": {
+  "author": "Su Shi",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Su_shi-calligraphy.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/df/Su_shi-calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "cul_xubeihong_ma.jpg": {
+  "author": "Xu Beihong",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%82%B2%E9%B4%BB_%E4%B8%89%E9%A7%BF%E5%9C%96_1941.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E5%BE%90%E6%82%B2%E9%B4%BB_%E4%B8%89%E9%A7%BF%E5%9C%96_1941.jpg/1280px-%E5%BE%90%E6%82%B2%E9%B4%BB_%E4%B8%89%E9%A7%BF%E5%9C%96_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_xubeihong_ma_main.jpg": {
+  "author": "Xu Beihong",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%82%B2%E9%B4%BB_%E4%B8%89%E9%A7%BF%E5%9C%96_1941.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E5%BE%90%E6%82%B2%E9%B4%BB_%E4%B8%89%E9%A7%BF%E5%9C%96_1941.jpg/1280px-%E5%BE%90%E6%82%B2%E9%B4%BB_%E4%B8%89%E9%A7%BF%E5%9C%96_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "crop_of": "cul_xubeihong_ma.jpg",
+  "modified": "从 cul_xubeihong_ma.jpg 裁出 [150, 0, 982, 1024]（原图像素），去掉左边写着「悲鸿」的题款（gen_own_culture.py）"
+ },
+ "cul_zhangjiajie.jpg": {
+  "author": "Lianguanlun",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandstone_spire_forest_Zhangjiajie_Hunan.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sandstone_spire_forest_Zhangjiajie_Hunan.jpg/1280px-Sandstone_spire_forest_Zhangjiajie_Hunan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_zhu.jpg": {
+  "author": "Xia Chang",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E5%A4%8F%E6%98%B6_%E6%B8%85%E9%A2%A8%E9%AB%98%E7%AF%80%E5%9C%96_%E8%BB%B8-Bamboo_in_Wind_MET_DP154126.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E6%98%8E_%E5%A4%8F%E6%98%B6_%E6%B8%85%E9%A2%A8%E9%AB%98%E7%AF%80%E5%9C%96_%E8%BB%B8-Bamboo_in_Wind_MET_DP154126.jpg/1280px-%E6%98%8E_%E5%A4%8F%E6%98%B6_%E6%B8%85%E9%A2%A8%E9%AB%98%E7%AF%80%E5%9C%96_%E8%BB%B8-Bamboo_in_Wind_MET_DP154126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cul_zhu_main.jpg": {
+  "author": "Xia Chang",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E5%A4%8F%E6%98%B6_%E6%B8%85%E9%A2%A8%E9%AB%98%E7%AF%80%E5%9C%96_%E8%BB%B8-Bamboo_in_Wind_MET_DP154126.jpg",
+  "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E6%98%8E_%E5%A4%8F%E6%98%B6_%E6%B8%85%E9%A2%A8%E9%AB%98%E7%AF%80%E5%9C%96_%E8%BB%B8-Bamboo_in_Wind_MET_DP154126.jpg/1280px-%E6%98%8E_%E5%A4%8F%E6%98%B6_%E6%B8%85%E9%A2%A8%E9%AB%98%E7%AF%80%E5%9C%96_%E8%BB%B8-Bamboo_in_Wind_MET_DP154126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "crop_of": "cul_zhu.jpg",
+  "modified": "从 cul_zhu.jpg 裁出 [195, 192, 490, 1005]（原图像素），去掉上方写着「清風高節」的题字和题跋（gen_own_culture.py）"
+ },
+ "cul_zhuanshu.jpg": {
+  "author": "Deng Shiru",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Ancient_prose_from_the_Xunzi,_in_seal_script.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ancient_prose_from_the_Xunzi%2C_in_seal_script.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "oh_01.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_02.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_03.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_04.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_05.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_06.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_07.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_08.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_09.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_10.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_11.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_12.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_13.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_14.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_15.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_16.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_17.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_18.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_19.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_20.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_21.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_hallu.py"
+ },
+ "oh_22.jpg": {
+  "author": "Frode Ramone",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/froderamone/16721997997/",
+  "dataset": "Crossmodal-3600",
+  "modified": "原图，只缩放（gen_own_hallu.py）"
+ },
+ "oh_23.jpg": {
+  "author": "Frode Ramone",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/froderamone/16721997997/",
+  "dataset": "Crossmodal-3600",
+  "modified": "左右翻转（gen_own_hallu.py）"
+ },
+ "oh_24.jpg": {
+  "author": "NosLidawiki .",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/99791367@N06/9649050482",
+  "dataset": "Crossmodal-3600",
+  "modified": "绿色部分换成红色（gen_own_hallu.py）"
+ },
+ "oh_25.jpg": {
+  "author": "Vyacheslav Argenberg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/argenberg/307611324",
+  "dataset": "Crossmodal-3600",
+  "modified": "最大那个柠檬的黄色换成蓝色（gen_own_hallu.py）"
+ },
+ "oh_26.jpg": {
+  "author": "Evo Flash",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/evoflash/6887117142",
+  "dataset": "Crossmodal-3600",
+  "modified": "裁成三帧拼在一起，加了 1、2、3 标签（gen_own_hallu.py）"
+ },
+ "oh_27.jpg": {
+  "author": "Evo Flash",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/evoflash/6887117142",
+  "dataset": "Crossmodal-3600",
+  "modified": "裁成三帧拼在一起，加了 1、2、3 标签（gen_own_hallu.py）"
+ },
+ "oh_28.jpg": {
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "dataset": "Crossmodal-3600",
+  "modified": "六张照片缩小拼成六宫格（gen_own_hallu.py）",
+  "parts": [
+   {
+    "author": "Thanate Tan",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/thanate_tan/16153303383",
+    "id": "594a2f6d73511c55"
+   },
+   {
+    "author": "Johan Lange",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/langecom/5859006919",
+    "id": "4a273dd6ec3efc58"
+   },
+   {
+    "author": "Frode Ramone",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/froderamone/16087776583",
+    "id": "49135f224973c24f"
+   },
+   {
+    "author": "Roberto Severo",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/rsevero/6062928257",
+    "id": "57f94f44dffb085a"
+   },
+   {
+    "author": "Kentaro Ohno",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/inucara/4592144594",
+    "id": "52d57d0ad3897023"
+   },
+   {
+    "author": "Ari Helminen",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/picsoflife/6313398381",
+    "id": "e8683b6f42c2dbf4"
+   }
+  ]
+ },
+ "omc_cmp_color.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_mc.py"
+ },
+ "omc_cmp_size.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_mc.py"
+ },
+ "omc_map_a.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_mc.py"
+ },
+ "omc_map_b.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_mc.py"
+ },
+ "omc_q_bright.jpg": {
+  "author": "AnnaKika",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ullkika/19753604415",
+  "dataset": "Crossmodal-3600",
+  "modified": "同一张照片放两份，图1 调暗到 91%，加了「图1」「图2」标签（gen_own_mc.py）"
+ },
+ "omc_q_color.jpg": {
+  "author": "Evo Flash",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/evoflash/6887117142",
+  "dataset": "Crossmodal-3600",
+  "modified": "同一张照片放两份，图2 饱和度降到 80%，加了标签（gen_own_mc.py）"
+ },
+ "omc_q_grid.jpg": {
+  "author": "Anna &amp; Michal",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/michalo/10500497176",
+  "dataset": "Crossmodal-3600",
+  "modified": "缩小后 2×2 放四份，各调了不同的饱和度（gen_own_mc.py）"
+ },
+ "omc_q_sharp.jpg": {
+  "author": "Sankara Subramanian",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sankaracs/7871666526",
+  "dataset": "Crossmodal-3600",
+  "modified": "同一张照片放两份，图1 高斯模糊（半径 0.8），加了标签（gen_own_mc.py）"
+ },
+ "omc_shape_nonagon.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_mc.py"
+ },
+ "omc_shapes.png": {
+  "author": "Luoke Labs",
+  "license": "own",
+  "source": "vision/photo/gen/gen_own_mc.py"
+ },
+ "xm_02400d99c2eaf5cc.jpg": {
+  "author": "Savio Sebastian",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/savioseb/5204008897",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_09657edae4f69497.jpg": {
+  "author": "Kai Hendry",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/hendry/13862075564",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_0f2358e793950ca0.jpg": {
+  "author": "Stig Nygaard",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stignygaard/9141188655",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_143099b8f96d2791.jpg": {
+  "author": "inger maaike",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ingermaaike2/9407835345",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_1fc0cdfb7619ec1a.jpg": {
+  "author": "Vyacheslav Argenberg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/argenberg/307611324",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_3517ab573c83ea4b.jpg": {
+  "author": "Thijs Knaap",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/thijs/2964573490",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_3a4b31bca6d0df2e.jpg": {
+  "author": "とおる。",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/torus/752184472",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_3af2bd1dd1f8f837.jpg": {
+  "author": "Tristan Schmurr",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kewl/6897297015",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_3c27666c417ee021.jpg": {
+  "author": "inger maaike",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ingermaaike2/11851910316",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_45e77539ace27f7b.jpg": {
+  "author": "epicbeer",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/epicbeer/6811047167",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_478a7e6513ac2346.jpg": {
+  "author": "Tim Lucas",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/toolmantim/6015294617",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_480d7ac4493a248c.jpg": {
+  "author": "Guillaume Paumier",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gpaumier/6155954368",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_490984b5a87aa392.jpg": {
+  "author": "Lucy Chambers",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pineapple_orchard/21547274719",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_496dda72a44c9822.jpg": {
+  "author": "David Orban",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/davidorban/4984029768",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_5077cda50f5c52cd.jpg": {
+  "author": "NosLidawiki .",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/99791367@N06/9649050482",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_52d57d0ad3897023.jpg": {
+  "author": "Kentaro Ohno",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/inucara/4592144594",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_52f78ca3a7751362.jpg": {
+  "author": "Artem Svetlov",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/trolleway/16080691039",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_55afdc0c49acce4a.jpg": {
+  "author": "Jean-Pierre Dalbéra",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dalbera/13909864069",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_58f8b4c98e47de0e.jpg": {
+  "author": "Henrik Palm",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/henrikpalm/6784100661",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_61ab3979fb9ad758.jpg": {
+  "author": "George M. Groutas",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jorge-11/2450817843",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_6ac3142b2b29ab6b.jpg": {
+  "author": "tomasz przechlewski",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tprzechlewski/4739430402",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_6be244c61a761336.jpg": {
+  "author": "Bernt Rostad",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/brostad/14982741097",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_6e8c4cbfbd596121.jpg": {
+  "author": "Reuel Mark Delez",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kamalayan/5410790626",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_6f76b4c1f1b56cd2.jpg": {
+  "author": "Tom Lianza",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lianza/16946150866",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_70c0984ef199b0aa.jpg": {
+  "author": "Takahiro Yamagiwa",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yama2k/11362306154",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_81a540a8b12bff0d.jpg": {
+  "author": "Taras Kalapun",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/xslim/4840059608",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_884ab313fd8be9dd.jpg": {
+  "author": "Daniela",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/80429160@N07/7596744378",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_888b626759e95d02.jpg": {
+  "author": "Mads Bødker",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/boedker/8468680866",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_9062daf97a40e5ea.jpg": {
+  "author": "Dan Brickley",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/danbri/6803039862",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_914679c643da1854.jpg": {
+  "author": "Nano Anderson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nanderson/15108823181",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_9868071039e8ce52.jpg": {
+  "author": "Simon Schoeters",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/schoeters/2871586034",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_9b91794d298ab120.jpg": {
+  "author": "Horia Varlan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/horiavarlan/4277528972",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_9dd50a1d071ea61e.jpg": {
+  "author": "HelMet-kirjasto",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/helmetkirjasto/8029022889",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_a2d9d4eb28ca3be2.jpg": {
+  "author": "Alexandru Panoiu",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/alexpanoiu/5039700966",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_ac1e47a644d5c9db.jpg": {
+  "author": "Rizki Ekananda",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/11005409@N06/9738787675",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_afe738eb45ef5ca9.jpg": {
+  "author": "George M. Groutas",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jorge-11/2897498897",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_b3e7dff6dc838386.jpg": {
+  "author": "Greger Ravik",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gregerravik/14416625008",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_b8f630974ba874bb.jpg": {
+  "author": "Frode Ramone",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/froderamone/16721997997/",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_c26e97a541b18d7e.jpg": {
+  "author": "E. Dronkert",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dnet/6835768366",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_c70bd6670ced2053.jpg": {
+  "author": "Rolf F. Katzenberger",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rfkatzenberger/8734851698",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_c9cb6dea5678d078.jpg": {
+  "author": "Su--May",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/su-may/10401466385",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_ca836c786f15ab43.jpg": {
+  "author": "y_ogagaga",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/y_ogagaga/8719787043",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_cdbb5b7c3e9f96a3.jpg": {
+  "author": "Juanedc",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/juanedc/21367751362",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_d19a1a9f1475e67b.jpg": {
+  "author": "teralaser",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/teralaser/8490626552/",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_d7dc85b4608af0f9.jpg": {
+  "author": "macronix",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/macronix/4435555713",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_d9f5f595c60cbabf.jpg": {
+  "author": "Sugar Ray Banister",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/srbanister/21282223634",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_efa4b7184a64bb13.jpg": {
+  "author": "Bjørn Heidenstrøm",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mobilephotosheidenstrom/5508514579",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_f92682601f9b6684.jpg": {
+  "author": "Ahmad Rithauddin",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/extrumedia/7978234007",
+  "dataset": "Crossmodal-3600"
+ },
+ "xm_fafed2aae2ee3f5a.jpg": {
+  "author": "Rae Allen",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/raeallen/8463303111",
+  "dataset": "Crossmodal-3600"
+ }
+}

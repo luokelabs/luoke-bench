@@ -1,0 +1,104 @@
+# 真人、众包录音（各人自己的设备和环境）：Common Voice 17.0 zh-CN 测试集（CC0），取自 fsicoli/common_voice_17_0@8262c16。
+# 只要纯汉字、6–30 字、赞成票不少于 2 且没有反对票的句子；每个说话人最多一条，抽 100 人，种子 20261109。原始音频是 48 kHz mp3。
+# 注意：Common Voice 也是照稿念的，比 AISHELL 杂（口音、设备、底噪），但不是即兴说话。重抽：fetch.py --parts cv。
+id	cat	ref	source	secs	pcm_sha256	note
+c001	cv	默塞德福尔斯是位于美国加利福尼亚州默塞德县的一个非建制地区。	common_voice_zh-CN_18626875.mp3	8.9	c04320bf734dd758	male_masculine twenties 出生地：51四川省
+c002	cv	罗威·迪恩是一名加拿大男导演、制片人、编剧、剪辑师和演员。	common_voice_zh-CN_18652435.mp3	9.02	87748ad50f3e7ad9	
+c003	cv	香里有佐是日本的女性声优，大阪府出身。	common_voice_zh-CN_18714679.mp3	6.02	1569c76e52b95fab	
+c004	cv	其他印度媒体亦有类似的挂念。	common_voice_zh-CN_18776305.mp3	5.3	24c316cc9459e912	
+c005	cv	在《漫步华尔街》中，麦基尔也频繁提到领航投资。	common_voice_zh-CN_18776985.mp3	5.38	e3f93ae371f151a3	
+c006	cv	火柴由火柴头摩擦点火。	common_voice_zh-CN_18978264.mp3	5.35	0a0601eb449bd17f	
+c007	cv	丰明交流道是位于爱知县丰明市的伊势湾岸自动车道之交流道。	common_voice_zh-CN_18978375.mp3	9.48	fff02c743517a50f	
+c008	cv	楼上为书院的课室和宿舍。	common_voice_zh-CN_18978614.mp3	6.79	1ae419dc425a842a	
+c009	cv	筒冠花为唇形科筒冠花属下的一个种。	common_voice_zh-CN_18980800.mp3	7.1	4c0d1b4e5178f406	
+c010	cv	不过大致上要在数十公里的距离以上才算。	common_voice_zh-CN_18983694.mp3	6.0	c001e1e1b1ab9c78	
+c011	cv	它是跨性别人群中性别不安的治疗的一部分。	common_voice_zh-CN_18984031.mp3	5.38	4582e4f556bd5872	
+c012	cv	管弄蝶属是弄蝶科弄蝶亚科中的一个属。	common_voice_zh-CN_18985301.mp3	6.5	7ec5fb2453c3901e	
+c013	cv	焰火中用氯化铜来产生蓝绿色光。	common_voice_zh-CN_18986634.mp3	6.84	75e5d16a3a5b1e2a	
+c014	cv	武藏人口变化图示	common_voice_zh-CN_18986936.mp3	3.86	2ebaf4e8ae2103cf	
+c015	cv	豪斯鲁克地区埃舍瑙是奥地利上奥地利州格里斯基尔兴县的一个市镇。	common_voice_zh-CN_18987820.mp3	8.21	0f0101e50b4c48a2	
+c016	cv	白喉带鹀是雀形目鹀科的一种麻雀。	common_voice_zh-CN_18988194.mp3	7.2	77da693a045f35bd	
+c017	cv	动物们仍然相信他们的生活比在琼斯统治下的生活好多了。	common_voice_zh-CN_18990920.mp3	10.49	8c4be7e3146b6185	
+c018	cv	中国人民解放军少将军衔。	common_voice_zh-CN_18995715.mp3	5.04	2e98e30b613eb5f4	
+c019	cv	元资料的主要目的是帮助用户寻找相关资讯并探索资源。	common_voice_zh-CN_18997074.mp3	6.79	0490cd7f0050b98f	
+c020	cv	远程过程调用是一个计算机通信协议。	common_voice_zh-CN_19499578.mp3	8.81	2a7b5cc83b5ba8d9	
+c021	cv	是世界上第一位绘出四大洲地图的人。	common_voice_zh-CN_19725669.mp3	5.11	a7235eae5da1273c	
+c022	cv	同时卡尔萨的军事力量也在不断地扩大。	common_voice_zh-CN_20453534.mp3	4.9	ed1adcd92f1729ad	male_masculine twenties 出生地：42湖北省
+c023	cv	圣约翰座堂是加拿大西部圣公会的发源地。	common_voice_zh-CN_21229723.mp3	5.86	81d4873142530b30	
+c024	cv	大眼蝠属等之数种哺乳动物。	common_voice_zh-CN_21426665.mp3	5.42	cecd507f2d900c3e	
+c025	cv	近卫内前在享保十三年的长子。	common_voice_zh-CN_21974865.mp3	5.14	1fbda0871661724f	
+c026	cv	渐渐行动不便	common_voice_zh-CN_22006851.mp3	3.82	4a4b279e13cbf638	
+c027	cv	目的基因与载体的数量过量都会造成不利影响。	common_voice_zh-CN_22020029.mp3	10.13	65cfd702385a1bf0	
+c028	cv	伯德特是一个位于美国阿肯色州密西西比县的城镇。	common_voice_zh-CN_22038034.mp3	8.95	5da069ec150d87d8	
+c029	cv	产品的分类和选择也集成于检测功能中。	common_voice_zh-CN_22050339.mp3	6.07	652aa8a9c1fc5321	male_masculine thirties 出生地：22吉林省
+c030	cv	明末清初文学家顾景星曾祖。	common_voice_zh-CN_22052739.mp3	5.78	07688b2cc4c36e94	twenties
+c031	cv	四哩海滩的格罗布斯特的神秘海洋生物尸体。	common_voice_zh-CN_22054903.mp3	7.61	f2609b0ab2295fb5	
+c032	cv	此时必须通报警察才能解除闪红灯。	common_voice_zh-CN_22055234.mp3	8.74	1522014267f04e31	male_masculine fifties
+c033	cv	有金擎天等四人为传说原型的说法。	common_voice_zh-CN_22058223.mp3	5.4	13c6415e3890ac83	male_masculine twenties 出生地：44广东省
+c034	cv	比利牛斯国家公园是法国的一个国家公园。	common_voice_zh-CN_22061108.mp3	7.51	13789fc324722c6a	
+c035	cv	尚布里人口变化图示	common_voice_zh-CN_22061323.mp3	3.98	892c01cec553daa3	
+c036	cv	库玛丽塔什维利的意外令各界关注冬奥会运动员的安全问题。	common_voice_zh-CN_22061483.mp3	6.34	a0b202490149ea48	male_masculine twenties 出生地：41河南省
+c037	cv	父亲乃当私塾先生为生。	common_voice_zh-CN_22063023.mp3	7.08	064fcd79d83714cc	
+c038	cv	利用天气调控来确保会议可以在良好天气下进行。	common_voice_zh-CN_22063561.mp3	6.5	8e2723af645d8a2e	
+c039	cv	本届进博会参展销售的所有进口展品同时实行税收优惠政策。	common_voice_zh-CN_22063961.mp3	6.96	7734516fc0cb5ef9	
+c040	cv	其得名于摔跤手在比赛前需将全身浸满橄榄油。	common_voice_zh-CN_22065161.mp3	6.14	2dcef207ac89ac0b	
+c041	cv	它最初是由柏林自由大学一同开发的。	common_voice_zh-CN_22069063.mp3	5.06	b96432226a146118	
+c042	cv	邦尼拜的足球生涯在家乡球会以青年球员的身份展开。	common_voice_zh-CN_22069236.mp3	8.33	9d94dc73ce577a56	
+c043	cv	教授级高级工程师。	common_voice_zh-CN_22070239.mp3	3.7	41541e3757e9f1b7	
+c044	cv	换乘方式类似港铁的观塘线及荃湾线的太子站及旺角站。	common_voice_zh-CN_22071305.mp3	6.98	4d4cc0b2ef90b0b6	
+c045	cv	圣热纳维耶夫。	common_voice_zh-CN_22072796.mp3	3.34	22fce9236461206c	
+c046	cv	槽果扁莎为莎草科扁莎属下的一个种。	common_voice_zh-CN_22073283.mp3	6.05	d6c2d6a433c1942e	
+c047	cv	毛杜迪则认为利息支出不利于生产力。	common_voice_zh-CN_22073552.mp3	6.7	1d35a406da7d103d	male_masculine twenties 出生地：12天津市
+c048	cv	并曾经在四年级的时候担任学报的编辑。	common_voice_zh-CN_22073688.mp3	5.66	586c02d1be0e681e	
+c049	cv	圣朗人口变化图示	common_voice_zh-CN_22074154.mp3	5.38	69ce6d0f026f8043	
+c050	cv	临床药学是药学的一个分支。	common_voice_zh-CN_22074625.mp3	8.02	3c53fe9c03466c50	
+c051	cv	明太祖只好在洪武十三年将玉印送还茅山。	common_voice_zh-CN_22087446.mp3	5.86	b248594fe2a6ac56	
+c052	cv	这部电脑可是超前时代五年！	common_voice_zh-CN_22097422.mp3	4.44	a01c02d59b38ae25	
+c053	cv	后来被并入果亚教区。	common_voice_zh-CN_22104265.mp3	3.82	17f1b240dc95eedb	
+c054	cv	田恩沛目前自己开公司从事进出口贸易。	common_voice_zh-CN_22104643.mp3	7.32	e066b20876629e1d	
+c055	cv	中国国家重点保护动物二级。	common_voice_zh-CN_22107013.mp3	3.86	d539f6738d758693	
+c056	cv	郭瑶琪曾任行政院公共工程委员会主任委员。	common_voice_zh-CN_22107409.mp3	6.98	3cfcd1e05f61205b	
+c057	cv	葵涌至今仍有石梨头地名。	common_voice_zh-CN_22113690.mp3	3.89	ef951164e3a0696b	
+c058	cv	她是东斯拉夫唯一一位童贞圣人。	common_voice_zh-CN_22116448.mp3	5.02	3cbe184d41632c64	
+c059	cv	尽管芭芭拉也因此获得卡素尔勋爵夫人。	common_voice_zh-CN_22116583.mp3	9.05	1198b6d1c307bcf2	
+c060	cv	该市为他们建立了纪念碑。	common_voice_zh-CN_22117044.mp3	3.43	6d71645d1c21279d	
+c061	cv	某些病毒感染可导致婴儿良性抽搐。	common_voice_zh-CN_22119125.mp3	6.5	44eb68954936c761	
+c062	cv	为中国国家二级保护动物。	common_voice_zh-CN_22120631.mp3	4.46	accccb61d254a23a	
+c063	cv	他是反对后三头同盟的焦点人物。	common_voice_zh-CN_22121468.mp3	4.78	ec54ed70113ae475	
+c064	cv	一开始我是赢钱的	common_voice_zh-CN_22125277.mp3	3.86	568b4117f1762052	male_masculine twenties 出生地：31上海市
+c065	cv	最终以袁术及其仲氏政权败亡而告终。	common_voice_zh-CN_22126167.mp3	6.86	75a04a80de74c072	
+c066	cv	波兰人口变化图示	common_voice_zh-CN_22144064.mp3	6.94	7bb2737b89814ae3	
+c067	cv	大部分被称为巴布亚人。	common_voice_zh-CN_22144747.mp3	4.78	15771351eea1b0d7	
+c068	cv	每天陪她到医院做复健	common_voice_zh-CN_22144807.mp3	3.7	03d25d83a3e38597	
+c069	cv	梁静毕业于中国人民解放军艺术学院戏剧表演系。	common_voice_zh-CN_22147273.mp3	8.83	d9e601646b80ed9c	
+c070	cv	免疫球蛋白类型转换的生物学机制。	common_voice_zh-CN_22147582.mp3	5.54	e5e6bbf5fbd638f9	
+c071	cv	南木藓为塔藓科南木藓属下的一个种。	common_voice_zh-CN_22152583.mp3	5.62	eceffbd9298b67bd	
+c072	cv	哈欣胡先出生于马来西亚柔佛州的一个乡下。	common_voice_zh-CN_22157773.mp3	7.1	1ae998d897a9bbb8	
+c073	cv	遗传学家是指研究遗传学的科学家。	common_voice_zh-CN_22157870.mp3	6.48	af5487d8f6011005	
+c074	cv	陈玉珍任校长。	common_voice_zh-CN_22159821.mp3	2.98	07a802c3c7f87f66	
+c075	cv	东纵军政干校旧址的历史年代为抗日战争时期。	common_voice_zh-CN_22182210.mp3	7.42	fd2c40908cfb406d	
+c076	cv	全缘叶蓝刺头为菊科蓝刺头属的植物。	common_voice_zh-CN_22183029.mp3	8.35	df5651e6abce1e86	
+c077	cv	应天乡试第十九名。	common_voice_zh-CN_22185183.mp3	3.55	4e899c9d9cc0c02e	
+c078	cv	营址高于齐齐哈尔土城西南隅。	common_voice_zh-CN_22186061.mp3	8.9	417412eab7c0ef23	
+c079	cv	尊韩山童妻杨氏为皇太后。	common_voice_zh-CN_22190127.mp3	4.85	4aa225a28a8c6640	
+c080	cv	这症状持续三到五天。	common_voice_zh-CN_22194143.mp3	5.3	3c1cd985fea9fcee	
+c081	cv	他也是丰山申氏始祖。	common_voice_zh-CN_22208715.mp3	4.46	bfd8a6ff3c4654f8	
+c082	cv	由权利人投保义务人的信用风险。	common_voice_zh-CN_22210925.mp3	5.45	cdd489d55225391c	
+c083	cv	奇盛主要业务为生产及销售金属产品。	common_voice_zh-CN_22211641.mp3	5.57	a3f09e6b648f3e83	
+c084	cv	宣德八年登进士。	common_voice_zh-CN_22212848.mp3	3.0	dfce58ab0bdc5131	
+c085	cv	她有两个哥哥。	common_voice_zh-CN_22214370.mp3	3.0	07c92db4bfd4a6bf	
+c086	cv	其兄德太郎也是海军军人。	common_voice_zh-CN_22215275.mp3	4.68	7f56853b6d040783	
+c087	cv	岩墙群是一种厚度比较稳定的近直立的板状岩浆侵入体的集合体。	common_voice_zh-CN_22219290.mp3	10.03	f8621f62bd343d0c	male_masculine fourties 出生地：37山东省
+c088	cv	是中国第一条投入商业运营的导轨电车线路。	common_voice_zh-CN_22307481.mp3	8.26	c466671501ae9157	
+c089	cv	幼虫寄主为豆科蝶形花亚科植物。	common_voice_zh-CN_22757718.mp3	6.09	bd889f96296eacee	
+c090	cv	杉津停车区是位于福井县敦贺市的北陆自动车道之休息站。	common_voice_zh-CN_23412402.mp3	6.86	95f6e8d01ad53221	
+c091	cv	符号表是一个在符号名称与它们的记忆体位置间的查询表格。	common_voice_zh-CN_23606296.mp3	8.86	6a04e2b0739dc479	
+c092	cv	济州樱是一种樱花属植物。	common_voice_zh-CN_23607133.mp3	5.14	d73b4bb36fda702b	male_masculine teens
+c093	cv	在日本每日新闻中得到高等评价。	common_voice_zh-CN_23860891.mp3	4.06	069392329d6e2fdc	
+c094	cv	北迪亚曼蒂是巴西巴拉那州的一个市镇。	common_voice_zh-CN_32981375.mp3	4.18	7b43e854be135dc5	
+c095	cv	拱网核果木为大戟科核果木属下的一个种。	common_voice_zh-CN_33046514.mp3	2.27	f63e87c2a671f7d4	
+c096	cv	隋唐之后此类武器多称为枪。	common_voice_zh-CN_33051420.mp3	3.78	b5b4e9aea4c58c39	
+c097	cv	张国伟是中国前寒武纪地质学家。	common_voice_zh-CN_33113747.mp3	6.66	b927cd9573a4609d	
+c098	cv	本列表为中华民国驻圣克里斯多福及尼维斯历任大使名录。	common_voice_zh-CN_33145198.mp3	8.64	f777711a7339253f	
+c099	cv	现在的越南文字已经看不出汉字的痕迹了。	common_voice_zh-CN_33370147.mp3	6.3	5ffe73ec5b554158	
+c100	cv	蚌埠站位于中国安徽省蚌埠市淮河路。	common_voice_zh-CN_33553464.mp3	5.4	533f879fad149384	

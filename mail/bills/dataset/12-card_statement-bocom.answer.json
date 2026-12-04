@@ -1,0 +1,69 @@
+{
+ "question": "12-card_statement-bocom.eml",
+ "tests": "交行 账单",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "5-Mar-2026 00:42:02 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-02",
+  "due": "2026-03-07",
+  "currency": "CNY",
+  "balance": 11073.75,
+  "minimum": 553.69,
+  "last": 730.55,
+  "credits": 1461.1,
+  "transactions": [
+   {
+    "date": "2026-01-30",
+    "desc": "信用卡还款 转账还款-银联-某某 0005",
+    "currency": "CNY",
+    "amount": -730.55,
+    "type": "还款或退款",
+    "printed": 730.55
+   },
+   {
+    "date": "2026-01-30",
+    "desc": "信用卡还款 转账还款-银联-某某 0005",
+    "currency": "CNY",
+    "amount": -730.55,
+    "type": "还款或退款",
+    "printed": 730.55
+   },
+   {
+    "date": "2026-02-03",
+    "desc": "消费 财付通-商户FP",
+    "currency": "CNY",
+    "amount": 11624.3,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-01-17",
+    "desc": "消费 支付宝-青禾高速FQ",
+    "currency": "CNY",
+    "amount": 8.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2026-01-25",
+    "desc": "消费 支付宝-青禾高速FR",
+    "currency": "CNY",
+    "amount": 78.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2026-01-25",
+    "desc": "消费 支付宝-青禾高速FS",
+    "currency": "CNY",
+    "amount": 94.0,
+    "type": "消费",
+    "category": "出行"
+   }
+  ]
+ },
+ "chars": 2710
+}

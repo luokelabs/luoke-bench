@@ -1,0 +1,24 @@
+{
+ "question": "54-card_notice-cmb.eml",
+ "tests": "招行 每日通知，外币（9B 曾把日元当人民币）",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "17-Apr-2026 14:19:03 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-04",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2026-04-16",
+    "desc": "消费 商户JL Tokyo JPNJP",
+    "currency": "JPY",
+    "amount": 1620.0,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 119
+}

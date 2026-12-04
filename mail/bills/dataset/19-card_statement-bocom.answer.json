@@ -1,0 +1,1133 @@
+{
+ "question": "19-card_statement-bocom.eml",
+ "tests": "交行 同一份账单寄两次 ②",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "23-Jan-2024 00:43:54 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2024-01",
+  "due": "2024-02-07",
+  "currency": "CNY",
+  "balance": 6364.46,
+  "minimum": 318.22,
+  "last": 9793.42,
+  "credits": 9877.12,
+  "transactions": [
+   {
+    "date": "2023-12-16",
+    "desc": "退货 美团-美团特约商户-",
+    "currency": "CNY",
+    "amount": -95.0,
+    "type": "还款或退款",
+    "printed": 95.0
+   },
+   {
+    "date": "2023-12-19",
+    "desc": "退货 支付宝-柏舟迅销JW",
+    "currency": "CNY",
+    "amount": -82.12,
+    "type": "还款或退款",
+    "printed": 82.12
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "信用卡还款 还款-人行-某某 0003 转入卡0003 招商银行",
+    "currency": "CNY",
+    "amount": -1600.0,
+    "type": "还款或退款",
+    "printed": 1600.0
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "信用卡还款 还款-人行-某某 0012 转入卡0012 深圳前海微众银行",
+    "currency": "CNY",
+    "amount": -8100.0,
+    "type": "还款或退款",
+    "printed": 8100.0
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "自动购汇还款 自动购汇还款 桂苑购汇LF",
+    "currency": "USD",
+    "amount": -15.41,
+    "type": "还款或退款",
+    "printed": 15.41
+   },
+   {
+    "date": "2023-12-14",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-14",
+    "desc": "消费 微信支付（财付通）-饭JX",
+    "currency": "CNY",
+    "amount": 29.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-14",
+    "desc": "消费 微信支付（财付通）-商户T",
+    "currency": "CNY",
+    "amount": 26.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-14",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 40.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-15",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-15",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 55.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-15",
+    "desc": "消费 支付宝-枫桥啤AN",
+    "currency": "CNY",
+    "amount": 252.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-15",
+    "desc": "消费 支付宝-云杉果品R",
+    "currency": "CNY",
+    "amount": 14.6,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2023-12-15",
+    "desc": "消费 支付宝-云杉果品R",
+    "currency": "CNY",
+    "amount": 11.2,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2023-12-16",
+    "desc": "消费 支付宝-柏舟迅销JW",
+    "currency": "CNY",
+    "amount": 82.12,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2023-12-16",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 128.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-17",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-17",
+    "desc": "消费 支付宝-面JY",
+    "currency": "CNY",
+    "amount": 24.8,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-17",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-17",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 38.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-17",
+    "desc": "消费 支付宝-十足JZ",
+    "currency": "CNY",
+    "amount": 15.9,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2023-12-18",
+    "desc": "消费 微信支付（财付通）-韩梅梅",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2023-12-18",
+    "desc": "消费 支付宝-云杉停车KA-云杉停车KA",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-18",
+    "desc": "消费 支付宝-中国电信店L",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2023-12-18",
+    "desc": "消费 支付宝-梧桐食府Y",
+    "currency": "CNY",
+    "amount": 13.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-18",
+    "desc": "消费 微信支付（财付通）-桂苑小吃BR",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-19",
+    "desc": "消费 微信支付（财付通）-巴比V",
+    "currency": "CNY",
+    "amount": 8.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-19",
+    "desc": "消费 支付宝-虾KB",
+    "currency": "CNY",
+    "amount": 300.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-19",
+    "desc": "消费 支付宝-商户CA",
+    "currency": "CNY",
+    "amount": 25.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-19",
+    "desc": "消费 支付宝-餐BQ",
+    "currency": "CNY",
+    "amount": 26.34,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-20",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-20",
+    "desc": "消费 支付宝-商户KC",
+    "currency": "CNY",
+    "amount": 320.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-20",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-20",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 285.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-21",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-21",
+    "desc": "消费 微信支付（财付通）-巴比V",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-21",
+    "desc": "消费 支付宝-梧桐商户BF",
+    "currency": "CNY",
+    "amount": 22.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-21",
+    "desc": "消费 支付宝-面AE",
+    "currency": "CNY",
+    "amount": 29.64,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-22",
+    "desc": "消费 支付宝-巴比V",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-22",
+    "desc": "消费 支付宝-中国联通",
+    "currency": "CNY",
+    "amount": 199.74,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2023-12-22",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 22.79,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-22",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 52.96,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-22",
+    "desc": "消费 支付宝-松岚商户KD",
+    "currency": "CNY",
+    "amount": 16.25,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-23",
+    "desc": "消费 微信支付（财付通）-瑞幸店K",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-23",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 3.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-23",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 97.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-23",
+    "desc": "消费 支付宝-云杉奥特莱斯KE",
+    "currency": "CNY",
+    "amount": 36.74,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2023-12-23",
+    "desc": "消费 支付宝-体育KF",
+    "currency": "CNY",
+    "amount": 242.45,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2023-12-24",
+    "desc": "消费 支付宝-柏舟食品AD",
+    "currency": "CNY",
+    "amount": 2.6,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2023-12-25",
+    "desc": "消费 支付宝-柏舟市政设施监管中心KG",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-25",
+    "desc": "消费 支付宝-中国电信店L",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2023-12-25",
+    "desc": "消费 支付宝-商户AR",
+    "currency": "CNY",
+    "amount": 42.29,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-25",
+    "desc": "消费 支付宝-面KH",
+    "currency": "CNY",
+    "amount": 25.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-25",
+    "desc": "消费 微信支付（财付通）-霸王茶姬店KJ",
+    "currency": "CNY",
+    "amount": 42.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-26",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-26",
+    "desc": "消费 支付宝-餐BQ",
+    "currency": "CNY",
+    "amount": 25.99,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-26",
+    "desc": "消费 微信支付（财付通）-叮咚买菜",
+    "currency": "CNY",
+    "amount": 59.7,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2023-12-26",
+    "desc": "消费 微信支付（财付通）-桂苑小吃BR",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-27",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-27",
+    "desc": "消费 支付宝-韩梅梅",
+    "currency": "CNY",
+    "amount": 39.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2023-12-27",
+    "desc": "消费 微信支付（财付通）-杏林鸭AG",
+    "currency": "CNY",
+    "amount": 31.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-27",
+    "desc": "消费 支付宝-竹溪麻辣KK",
+    "currency": "CNY",
+    "amount": 26.21,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-27",
+    "desc": "消费 支付宝-商户KL",
+    "currency": "CNY",
+    "amount": 27.3,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-28",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 2.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-28",
+    "desc": "消费 支付宝-餐BQ",
+    "currency": "CNY",
+    "amount": 22.24,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-28",
+    "desc": "消费 支付宝-梧桐食府Y",
+    "currency": "CNY",
+    "amount": 21.48,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-28",
+    "desc": "消费 支付宝-杏林麻辣BE",
+    "currency": "CNY",
+    "amount": 26.8,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-特约商户",
+    "currency": "CNY",
+    "amount": 65.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-特约商户",
+    "currency": "CNY",
+    "amount": 65.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-松岚风景名胜KM",
+    "currency": "CNY",
+    "amount": 39.9,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-松岚风景名胜KM",
+    "currency": "CNY",
+    "amount": 40.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-云上艾珀AS",
+    "currency": "CNY",
+    "amount": 6.0,
+    "type": "消费",
+    "category": "娱乐"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-巴比V",
+    "currency": "CNY",
+    "amount": 3.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-餐BQ",
+    "currency": "CNY",
+    "amount": 24.2,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-梧桐食府Y",
+    "currency": "CNY",
+    "amount": 5.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-梧桐食府Y",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-12-29",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 3.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-梧桐大药房KN",
+    "currency": "CNY",
+    "amount": 156.9,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-十足JZ",
+    "currency": "CNY",
+    "amount": 6.0,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-深圳通KP",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-深圳通KP",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-沃尔玛店KQ",
+    "currency": "CNY",
+    "amount": 278.6,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-商户KR",
+    "currency": "CNY",
+    "amount": 25.43,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 支付宝-商户KS",
+    "currency": "CNY",
+    "amount": 60.15,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-31",
+    "desc": "消费 支付宝-商户KR",
+    "currency": "CNY",
+    "amount": 8.75,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-31",
+    "desc": "消费 支付宝-商户KT",
+    "currency": "CNY",
+    "amount": 62.89,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-31",
+    "desc": "消费 支付宝-商户KR",
+    "currency": "CNY",
+    "amount": 8.75,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-03",
+    "desc": "消费 支付宝-电力局KU",
+    "currency": "CNY",
+    "amount": 71.21,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2024-01-03",
+    "desc": "消费 支付宝-商户KS",
+    "currency": "CNY",
+    "amount": 22.29,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-04",
+    "desc": "消费 电费BK",
+    "currency": "CNY",
+    "amount": 21.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2024-01-04",
+    "desc": "消费 支付宝-商户KS",
+    "currency": "CNY",
+    "amount": 15.25,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-04",
+    "desc": "消费 支付宝-商户KS",
+    "currency": "CNY",
+    "amount": 20.37,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-05",
+    "desc": "消费 支付宝-商户KT",
+    "currency": "CNY",
+    "amount": 259.27,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-05",
+    "desc": "消费 支付宝-商户KV",
+    "currency": "CNY",
+    "amount": 326.54,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-深圳通KP",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-深圳通KP",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-商户KW",
+    "currency": "CNY",
+    "amount": 15.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-青禾咖啡KX",
+    "currency": "CNY",
+    "amount": 44.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 兰亭燃气HF",
+    "currency": "CNY",
+    "amount": 13.2,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-深圳通KP",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-深圳通KP",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-06",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "消费 支付宝-商户KY",
+    "currency": "CNY",
+    "amount": 19.9,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "消费 支付宝-陈静",
+    "currency": "CNY",
+    "amount": 242.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 27.96,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "消费 微信支付（财付通）-桂苑小吃BR",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-07",
+    "desc": "消费 支付宝-松岚商户KD",
+    "currency": "CNY",
+    "amount": 45.52,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-08",
+    "desc": "消费 支付宝-巴比V",
+    "currency": "CNY",
+    "amount": 8.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-08",
+    "desc": "消费 支付宝-云杉地铁P",
+    "currency": "CNY",
+    "amount": 3.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-08",
+    "desc": "消费 支付宝-梧桐食府Y",
+    "currency": "CNY",
+    "amount": 26.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-08",
+    "desc": "消费 支付宝-杏林麻辣BE",
+    "currency": "CNY",
+    "amount": 29.5,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-09",
+    "desc": "消费 支付宝-巴比V",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-09",
+    "desc": "消费 支付宝-韩梅梅",
+    "currency": "CNY",
+    "amount": 12.0,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2024-01-09",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 40.56,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-09",
+    "desc": "消费 微信支付（财付通）-面AE",
+    "currency": "CNY",
+    "amount": 21.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-10",
+    "desc": "消费 支付宝-云杉停车KZ",
+    "currency": "CNY",
+    "amount": 13.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2024-01-10",
+    "desc": "消费 支付宝-中国电信店L",
+    "currency": "CNY",
+    "amount": 200.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 支付宝-中国移动",
+    "currency": "CNY",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "居住"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 支付宝-陈静",
+    "currency": "CNY",
+    "amount": 59.92,
+    "type": "消费",
+    "category": "转账给个人"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 16.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 微信支付（财付通）-美团平台商户",
+    "currency": "CNY",
+    "amount": 30.4,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 美团-粉LB-粉LB",
+    "currency": "CNY",
+    "amount": 33.6,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-11",
+    "desc": "消费 支付宝-梧桐健康LC",
+    "currency": "CNY",
+    "amount": 74.0,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2024-01-12",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 4.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-12",
+    "desc": "消费 支付宝-杏林鸭AG",
+    "currency": "CNY",
+    "amount": 29.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-12",
+    "desc": "消费 支付宝-云杉果品R",
+    "currency": "CNY",
+    "amount": 20.4,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 支付宝-Apple店BZ",
+    "currency": "CNY",
+    "amount": 15.0,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 196.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 支付宝-松岚小吃LD",
+    "currency": "CNY",
+    "amount": 87.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 7.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 支付宝-商户LE",
+    "currency": "CNY",
+    "amount": 11.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 95.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "松岚购汇CB 松岚购汇CB 桂苑购汇LF",
+    "currency": "CNY",
+    "amount": 110.76,
+    "type": "消费",
+    "category": "境外消费"
+   },
+   {
+    "date": "2024-01-13",
+    "desc": "消费 支付宝-支付宝（中国）网络技术有限公司",
+    "currency": "CNY",
+    "amount": 30.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "消费 TWITTER PAID 商户CD +13800000002 USA",
+    "currency": "USD",
+    "amount": 15.18,
+    "type": "消费",
+    "category": "娱乐"
+   },
+   {
+    "date": "2023-12-30",
+    "desc": "代收货币转换费 代收货币转换费",
+    "currency": "USD",
+    "amount": 0.23,
+    "type": "消费",
+    "category": "金融保险"
+   }
+  ]
+ },
+ "chars": 10183
+}

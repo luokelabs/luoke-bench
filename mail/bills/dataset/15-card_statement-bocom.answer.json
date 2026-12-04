@@ -1,0 +1,101 @@
+{
+ "question": "15-card_statement-bocom.eml",
+ "tests": "交行 外币交易",
+ "issuer": "交通银行",
+ "kind": "card_statement",
+ "sender": "pccc@bocomcc.com",
+ "received": "14-Mar-2024 08:08:03 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2024-03",
+  "due": "2024-04-07",
+  "currency": "CNY",
+  "balance": 2721.02,
+  "minimum": 136.05,
+  "last": 8940.52,
+  "credits": 8973.3,
+  "transactions": [
+   {
+    "date": "2024-02-20",
+    "desc": "退货 支付宝-李雷",
+    "currency": "CNY",
+    "amount": -173.3,
+    "type": "还款或退款",
+    "printed": 173.3
+   },
+   {
+    "date": "2024-03-08",
+    "desc": "信用卡还款 还款-人行-某某 0003 转入卡0003 招商银行",
+    "currency": "CNY",
+    "amount": -8800.0,
+    "type": "还款或退款",
+    "printed": 8800.0
+   },
+   {
+    "date": "2024-03-13",
+    "desc": "自动购汇还款 自动购汇还款 松岚购汇JA",
+    "currency": "USD",
+    "amount": -135.88,
+    "type": "还款或退款",
+    "printed": 135.88
+   },
+   {
+    "date": "2024-02-18",
+    "desc": "消费 （特约）京东支付-网银在线（北京）科技有",
+    "currency": "CNY",
+    "amount": 1389.01,
+    "type": "消费",
+    "category": "购物"
+   },
+   {
+    "date": "2024-02-24",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 158.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-02",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 49.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-09",
+    "desc": "消费 美团-美团特约商户-美团特约商户",
+    "currency": "CNY",
+    "amount": 178.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2024-03-13",
+    "desc": "松岚购汇CB 松岚购汇CB 松岚购汇JA",
+    "currency": "CNY",
+    "amount": 979.79,
+    "type": "消费",
+    "category": "境外消费"
+   },
+   {
+    "date": "2024-02-18",
+    "desc": "消费 商户JB 商户JC +6594653598 SGP",
+    "currency": "USD",
+    "amount": 100.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2024-03-07",
+    "desc": "消费 商户JD TRIAL OVER +13800000005 CAN",
+    "currency": "USD",
+    "amount": 35.88,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 3214
+}

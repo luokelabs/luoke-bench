@@ -1,0 +1,1737 @@
+[
+ {
+  "tag": "local-061",
+  "group": "已经没事可做还说要跟进",
+  "why": "Finly 月度对账单，无需操作",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Finly",
+   "from_addr": "no-reply@fin-app.example",
+   "reply_to": null,
+   "to": [
+    "me1@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-07-01 08:05",
+   "subject": "Statement from 01 Jun, 2026 to 30 Jun, 2026",
+   "attachments": [
+    "附件1.pdf",
+    "附件2.xls"
+   ],
+   "body": "Hello Alex,\n\n Your E-statement for June, 2026 is attached below.\n\n Click on the attached file to open it. Print or download it and save a copy.\n\n Terms\n of conditions\n\n |\n\n Privacy policy\n\n © All rights reserved. UAB Breeze Technologies, trading as Finly\n\nUAB Breeze Technologies is an authorised financial services provider registered in the Republic of Lithuania (company code 941711410).",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-062",
+  "group": "已经没事可做还说要跟进",
+  "why": "交行1月账单，还款日已过",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "交通银行信用卡中心",
+   "from_addr": "pccc@bocomcc.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-01-14 10:56",
+   "subject": "交通银行白金信用卡2026年01月电子账单",
+   "attachments": [],
+   "body": "尊敬的李明先生：\n\n*如收到非本人账单邮件，为您带来不便非常抱歉，请及时致电客服反馈。\n\n感谢您使用交通银行信用卡，以下是您的2026年01月信用卡电子账单。\n\n交通银行白金信用卡6200 00** **** 0000\n\n 账单周期\nStatement Cycle\n 2025/12/14-2026/01/13\n\n 到期还款日\nPayment Due Date\n 2026-02-07 用卡保障\n\n 本期应还款\n ￥544.30\n ＄---\n\n Statement Balance\n 负数代表账户有溢缴款\n\n 最低应还款\n ￥37.67\n ＄---\n\n Minimum Payment Due\n\n 买单吧内还款免费\n\n额度说明\n\n 信用额度\nCredit Limit\n ￥46990\n ＄---\n\n 我要调额\n\n 取现额度\nCash Advance Limit\n ￥23995\n ＄---\n\n 个人总授信额度\nCombined credit limit\n ￥46001.00\n\n * 个人总授信额度是我行为客户核定的总授信额度，其具体构成主要为：个人当前信用额度、专项分期额度（如有）、信用就医额度（如有）。具体可登录买单吧APP或关注“交通银行信用卡买单吧”微信公众号进行查询。\n\n本期账务说明\n\n 本期应还款\nStatement\nBalance\n =\n 上期应还款\nLast Statement Balance\n -\n\n 还款、退货、费用返还\n\n Payment、Credit\n\n +\n\n 消费、\n\n取现\n\n New Spending 、Cash advance\n\n +\n 费用\nCharges\n +\n 利息\nInterest\n\n ¥544.30\n\n ¥0.00\n\n ¥0.00\n\n ¥544.30\n\n ¥0.00\n\n ¥0.00\n\n $0.00\n\n $0.00\n\n $0.00\n\n $0.00\n\n $0.00\n\n $0.00\n\n消费、取现、其他费用明细\n\n * 已转分期的商户分期、扫码分期、好商贷的消费交易金额及现金分期的转账交易金额仅供交易核对使用，不计入本期账单总额。\n\n 交易\n\n日期\nTransaction\n\nDate\n 记账\n\n日期\nPosting\n\nDate\n 卡末\n\n四位\nCard Number\n\n(Last 4 digits)\n 交易\n\n说明\nDescription of Transaction\n 交易\n\n金额\nTransaction\n\nCurr/Amt\n 入账\n\n金额\nPayment\n\nCurr/Amt\n\n12/28\n12/28\n0000\n消费 支付宝-中国石化销售股份有限公司浙江石油分公司\nCNY\n373.75\nCNY\n373.75\n\n12/28\n12/28\n0000\n消费 支付宝-市供电局\nCNY\n113.29\nCNY\n113.29\n\n01/12\n01/12\n0000\n消费 支付宝-市供电局\nCNY\n79.25\nCNY\n79.25\n\n温馨提示\n\n•感谢您对交通银行信用卡业务的支持，我行将竭诚为您提供服务。\n\n•准贷记卡、单位公务卡、BOSS卡需全额还款。自2023年12月8日起，信用卡最低还款额=5%当期一般消费余额+100%当期预借现金余额、利息余额、分期余额、其他应付费用余额+5%账户内所有往期余额+100%上期最低还款额未还清部分+100%超出临时调整前信用额度部分的余额。\n\n•请妥善保管密码等个人信息，并确保在官方渠道使用。还款或退货时无需验证密码，如被索取请勿提供，谨防诈骗。交通银行无论何时都不会向您发送电子邮件询问或确认您的私人数据，包括信用卡账户号码，网上账户密码，账户余额，身份证号码或护照号码等。\n\n•积分和刷卡金信息，请下载买单吧APP进行查询。\n\n•您的美元额度将依据汇率变动，详情请登录买单吧APP查询。\n\n•本账单周期透支日利率为0.050%，年化利率为18.250%；下账单周期透支日利率为0.050%，年化利率为18.250%，透支利息按日计算。受大小月天数不同及客户还款情况不同等因素的影响，实际年化利率与公示利率可能存在差异。年化利率=日利率×365。\n\n•如您在到期还款日（含）前，偿还当期对账单所载全部应还款项的，无须支付除预借现金外交易的透支利息，享受自交易记账日至到期还款日期间的免息待遇（下称免息还款期待遇）。\n\n•您在到期还款日（含）前，可以选择按不低于对账单所载最低还款额还款，但当期对账单不享受免息还款期待遇，我行按约定利率对您当期对账单全部透支交易款项从交易记账日起至还款记账前一日止计收透支利息，并按月计收复利。\n\n•交易币种与入账币种不同时，交易币种与入账币种间的汇率以入账前一日卡组织网站公布的汇率为准。\n\n•您可通过买单吧APP、手机银行、我行网点归还美元欠款。\n\n•上述交易说明中的商户名称仅供您参考，如与签购单不符，请以签购单为准。为了保障您的权益，建议您针对有异议的交易在账单日60天内登录买单吧APP，点击账单中的交易明细，申请交易异议。了解更多\n\n•若您的人民币或美元账户的“本期账单应还款额”显示为负数，表示本期该人民币或美元账户中尚有存款，无需您另行还款，本期账单仅供您作为对账参考。\n\n•若您已签约自动还款业务，您的刷得保综合意外险保额为您所有交通银行信用卡本期已出账单余额之和100倍，最低5万元最高50万元；航意险为100万元，轨交轮船险为50万元。您及配偶的刷得保综合意外险总保额为您所有交通银行信用卡本期已出账单余额之和100倍，每人最低5万元最高50万元；另享航意险，轨交轮船险及子女综合意外险。建议您确保转出账户在扣款日（全天）保持足够活期存款资金供还款之用。如转出账户冻结、销户及其他原因造成无法扣款的，在转出账户恢复正常前将不能成功扣转还款，您可通过我行微信、买单吧APP及官网关注您的账务情况。\n\n•若您需要下载或打印账单，可点击这里 登录后选择需要的账单进行下载并打印。\n\n•我行目前提供电子邮件账单、手机账单等账单形式，您目前与我行约定的账单形式为电子邮件账单，点击cc.bankcomm.com/zdxsxg 可选择修改你的账单形式。\n\n •如您每月需要纸质账单，可致电客服热线申请开通纸质账单预约补寄功能，开通该功能前请确认您预留在我行的邮寄地址信息正确，以确保您能及时收到账单。\n\n查看更多温馨提示\n\n风险与安全提示\n\n•尊敬的客户，请您每月按时还款，如未按时还款，我中心将根据相关法律法规要求如实报送您的逾期信息，且展示在您征信报告上的逾期信息无法修改。请您理性消费，按时还款。征信报告上的逾期信息按照规定自产生之日起5年后自动删除。参与征信建设，共筑和谐社会。\n\n•在到期还款日（含）前，未能偿还当期对账单所载的最低还款额的，构成违约，除按上述计息方式支付透支利息外，还应根据下列标准支付当期对账单的违约金（违约金不计收利息）：\n\n（1）最低还款额未偿还部分不超过200元（含）人民币或20（含）美元，按照10元人民币或1美元的标准向乙方支付违约金；\n\n（2）最低还款额未偿还部分超过200元（不含）人民币或20（不含）美元，按照最低还款额未还部分金额的5%向乙方支付违约金。\n\n•如您预留在我行的证件信息已过期，请及时登录买单吧APP或前往我行网点进行证件信息更新，避免您后续用卡受影响。\n\n•为确保账务信息及时传达，若您的电话、地址发生变化，请及时通过我行提供的信息修改渠道进行修改。\n\n•本邮件内容系根据交通银行信用卡客户提供的个人邮箱地址发送其本人的电子邮件，如阁下并非抬头标明的收件人，请您即刻删除本邮件，勿以任何方式使用及传播本邮件内容，谢谢。\n\n查看更多风险与安全提示\n\n 客服热线：\n\n ①.普/金卡用户请拔打：400-800-9888\n\n ②.白金卡客户请拔打：400-866-6888\n\n ③.联名卡客户请拔打：400-889-3888\n\n ④.境外客服热线：0086-21-82698342\n\n 欢迎登录交通银行信用卡网站 https://creditcard.bankcomm.com/",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-068",
+  "group": "已经没事可做还说要跟进",
+  "why": "招行3月账单，还款日已过",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "招商银行信用卡",
+   "from_addr": "ccsvc@message.cmbchina.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-03-15 15:24",
+   "subject": "招商银行信用卡电子账单",
+   "attachments": [],
+   "body": "尊敬的李明先生，您好！以下是您的个人消费卡账户03月账单\n\n 请您点击阅读《招商银行信用卡章程》（“章程”）、《招商银行信用卡（个人卡）通用领用合约》（“合约”），以确保充分知悉和理解合约及章程内容。\n\n 我行已对电邮对账通知进行全面升级，您可点击电邮对账设置选择接收不含明细的电邮对账通知，变更后您可通过电邮对账通知中的指示引导跳转至手机官网、掌上生活（如有）或网上银行查询账单明细。\n\n您2026年03月信用卡账单已出，最后还款日(Payment Due Date)04月02日\n\n人民币金额(RMB)\n\n信用额度 Credit Limit\n\n¥ 63,521.00\n\n本期应还金额 New Balance\n\n¥ 995.46\n\n最低还款额 Min. Payment\n\n¥ 60.22\n\n近3个月即将到期积分\n\n到期积分：0\n\n到期日期：2026/03/31\n\n到期积分：0\n\n到期日期：2026/04/30\n\n到期积分：0\n\n到期日期：2026/05/31\n\n可用积分余额\n\n＝\n\n上期可用积分余额\n\n+\n\n本期新增积分\n\n+\n\n本期调整积分\n\n+\n\n本期奖励积分\n\n－\n\n本期兑换积分总数\n\n5200\n\n5100\n\n71\n\n0\n\n0\n\n0\n\n·您本期账单所查询到的积分值截至2026年02月底，敬请留意。\n\n 人民币账户\n\n本期应还金额\n\nNew Balance\n\n¥ 995.46\n\n本期最低还款额\n\nMin.Payment\n\n¥ 60.22\n\n本期应还金额\nNew Balance\n\n=\n\n上期账单金额\nBalance B/F\n\n－\n\n上期还款金额\n Payment\n\n+\n\n本期账单金额\nNew Charges\n\n－\n\n本期调整金额\nAdjustment\n\n+\n\n循环利息\nInterest\n\n¥ 995.46\n\n¥ 2,403.21\n\n¥ 2,403.21\n\n¥ 1,004.07\n\n¥ 19.61\n\n¥ 0.00\n\n交易日\n\n记账日\n\n 交易摘要\n\n人民币金额\n\n卡号末四位\n\n交易地金额\n\n交易地\n\nTrans\nDate\n\nPost\nDate\n\n Description\n\nRMB Amount\n\nCard Number\n(last 4 digits)\n\nOriginal Trans\n Amount\n\nCountry\n/Area\n\n 还款\n\n0222\n\n银联在线网络还款\n\n¥ -2,403.21\n\n1111\n\n-2,403.21\n\n 退款\n\n0217\n\n0218\n\n拼多多支付-拼多多平台商户\n\n¥ -19.61\n\n1111\n\n-19.61\n\nCN\n\n 消费\n\n0214\n\n0215\n\n拼多多支付-拼多多平台商户\n\n¥ 19.61\n\n1111\n\n19.61\n\nCN\n\n0214\n\n0215\n\n支付宝-示例商业有限公司\n\n¥ 370.82\n\n2222\n\n370.82\n\nCN\n\n0220\n\n0221\n\nX CORP. PAID FEATURES\n\n¥ 310.83\n\n2222\n\n6,712.40\n\nUS\n\n0224\n\n0225\n\n支付宝-示例宠物食品有限责任公\n\n¥ 32.90\n\n2222\n\n32.90\n\nCN\n\n0225\n\n0226\n\n支付宝-拉扎斯网络科技（上海）有限公\n\n¥ 38.74\n\n2222\n\n38.74\n\nCN\n\n0226\n\n0227\n\n支付宝-示例超市贸易有限公司\n\n¥ 186.93\n\n2222\n\n186.93\n\nCN\n\n0303\n\n0304\n\n财付通-叮咚买菜\n\n¥ 75.53\n\n1111\n\n75.53\n\nCN\n\n0311\n\n0312\n\n支付宝-示例餐厅\n\n¥ 31.11\n\n2222\n\n31.11\n\nCN\n\n0313\n\n0314\n\n支付宝-中移动金融科技有限公司\n\n¥ 25.60\n\n2222\n\n25.60\n\nCN\n\n★\n\n上述交易摘要中的商户名称仅供您参考，如与签购单不符，请以签购单为准。\n\n★\n\n若您的人民币或美元账户的“本期应还金额”为负数，表示本期该人民币或美元账户中尚有溢缴款，您不需另行还款，本期账单仅供您作为对账参考。\n\n★\n\n通过本行系统缴款，您的信用额度一般可于缴款后立即恢复。\n\n★\n\n账单分期申请办理成功后，会自动生成一笔负向交易金额冲抵账单金额，该负向交易金额等于分期金额。对已出账单申请分期，负向交易金额的交易日对应为客户的账单日；对未出账单申请分期，负向交易金额的交易日为客户的分期申请日；账单分期的入账日为客户的分期申请日（20：00前申请）或分期申请次日（20：00后申请）。\n\n★友情提醒：依据《征信业管理条例》相关规定，我行会如实上报您的个人信用信息至金融信用信息基础数据库，该信息将对您与银行等金融机构发生的借贷业务产生重要影响，为维护良好的信用记录，请您及时还款！\n\n★你可在掌上生活查账还款，或设置预约还款，可设指定日期还款并支持多家银行借记卡，0手续费。\n\n★如您未还清全额，将按日利率11.04%，年化利率24.32%（按单利计算），按全额计息。\n\n【黑金贵宾24小时专线：400-988-9888、无限贵宾24小时专线：400-800-0888、运通白金贵宾24小时专线：400-809-5555、白金贵宾24小时专线：400-888-5555】",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-069",
+  "group": "已经没事可做还说要跟进",
+  "why": "建行9月账单，10/07 还款日已过",
+  "today": "2026-11-02",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "",
+   "from_addr": "service@vip.ccb.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-09-19 18:13",
+   "subject": "中国建设银行信用卡电子账单",
+   "attachments": [],
+   "body": "尊敬的李明 先生，您好！\n 感谢使用中国建设银行龙卡信用卡，以下为您2026年08月19日\n至2026年09月18日信用卡账户变动情况，请于2026年10月07日前还款。\n 我们已收到您上一账单周期（2026年07月19日-2026年08月18日）\n的还款，人民币: ￥2,736.21。\n\n 温馨提示： 若本电子账单不是出现在正常收件箱内，请把我们的发信邮箱地址“service@vip.ccb.com”添加到您的邮箱白名单内。\n\n 龙卡信用卡对账单 Credit Card Statement\n\n 账户币种\nCurrency\n 上期全部应还款额\nLast Statement Balance\n +\n 消费/取现/其它费用\nNew Spending/Cash advance/Charges\n -\n 还款/退货/费用返还\nPayment/Credit\n =\n 本期全部应还款额\nNew Balance\n\n 人民币\n（CNY）\n 2,736.21\n 2,772.98\n 2,736.21\n 2,772.98\n\n 美元\n（USD）\n 0.00\n 0.00\n 0.00\n 0.00\n\n 欧元\n（EUR）\n 0.00\n 0.00\n 0.00\n 0.00\n\n 信用信息 Credit Information\n\n本期账单日\n\n Statement Date\n\n 2026-09-18\n\n授信额度\n\n Credit Limit\n\n CNY 50,000\n\n取现额度\n\n Cash Advance Limit\n\n CNY 25,000\n\n截止本期账单日\n\n 可用额度\n\n Available Limit\n\n 36,182.25\n\n积分余额\n\n Available Points\n\n 点击查询积分\n\n◇　账单日可用额度与您当前实际可用额度或不一致\n　　您可通过各自助渠道实时查询可用额度情况。\n\n◇　您可登陆建行手机银行，点击“信用卡管理”－\n　　“额度调整”，申请您想要的临时额度。\n\n 应还款信息 Payment Information\n ◇如需通过网上银行还款，请点击进入。\n\n 账单周期\nStatement Cycle\n 2026/08/19-2026/09/18\n 本期到期还款日\nPayment Due Date\n 2026/10/07\n\n 账户币种\nCurrency\n 本期全部应还款额\nNew Balance\n 最低还款额\nMin.Payment\n 争议款/笔数\nDispute Amt/Nbr\n\n 人民币\n（CNY）\n 2,772.98\n 2,772.98\n -\n\n ◇ 您可微信关注“中国建设银行”公众号并绑定信用卡，轻松办理查账、还款、账单分期等业务。\n\n ◇ 为确保您及时查收账单卡函及享受专属服务，如您的邮寄地址、电子邮箱、联系电话发生变更，\n 　 请尽快通过我行手机银行、网点办理资料更新。详情请微信关注“龙卡信用卡”。\n\n ◇ 请您核实账单，如有疑问请微信咨询“中国建设银行客户服务”或致电我行服务热线查询。\n\n ◇ 若您绑定了约定还款账户，请确保您的约定账户在到期还款日上午７点前有足额款项。\n\n ◇ 您可通过我行约定账户、微信、手机银行、建行生活、网上银行、自助终端及网点等进行还款。\n\n 专项分期剩余总金额：\n CNY 109,506.43\n\n ◇　您专项分期交易未入账分期本金余额，不占用您\n　　的授信额度。\n◇　龙卡信用卡分期，为您提供专业消费信贷服务。\n\n 关于更新领用协议等的提示\n\n为了更好地为您服务，我行修订了信用卡领用协议和敏感个人信息授权书，于２０２６年１０月\n２０日生效。原定于２０２６年８月１６日生效的信用卡领用协议和敏感个人信息授权书不实施。\n您可通过我行官网－信用卡首页－最新公告查询。\n\n 【应还款明细】请按以下卡号、币种分别还款 ◇\"应还款额/溢缴款\"为负数，表示账户有溢缴款；金额前带\"-\"的交易表示还款交易、调整交易等。\n\n 信用卡卡号\nCard Number\n 账户币种\nCurrency\n 应还款额/溢缴款\nNew Balance\n 最低还款额\nMin.Payment\n 账户币种\nCurrency\n 应还款额/溢缴款\nNew Balance\n 最低还款额\nMin.Payment\n\n 6200 00** **** 1111\n 人民币(CNY)\n 2,736.21\n 2,736.21\n\n 6200 00** **** 2222\n 人民币(CNY)\n 47.76\n 47.76\n\n 【交易明细】\n\n 交易日\n 银行记账日\n 卡号后四位\n 交易描述\n 交易币/金额\n 结算币/金额\n\n T-Date\n P-Date\n Card Number\n Description\n Trans.Curr/Amt\n Sett.Curr/Amt\n\n [人民币账户] RMB Account\n 上期账单余额(Previous Balance)\n 2,736.21\n\n 2026-08-30\n 2026-08-31\n 1111/扫码\n 跨行消费 财付通(银联云闪付)\n CNY\n 39.08\n CNY\n 39.08\n\n 2026-09-17\n 2026-09-17\n 1111\n 财付通（云闪付） 瑞幸咖啡\n CNY\n 19.69\n CNY\n 19.69\n\n 2026-09-05\n 2026-09-06\n 2222\n 银联入账 李明 3333\n CNY\n -1,276.21\n CNY\n -1,276.21\n\n 2026-09-05\n 2026-09-06\n 2222\n 银联入账 李明 4444\n CNY\n -1,471.00\n CNY\n -1,471.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 支付宝-示例家装设计:分期15/60\n CNY\n 132.66\n CNY\n 132.66\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 25.60\n CNY\n 25.60\n\n 2026-09-18\n 2026-09-18\n 2222\n 支付宝-示例家装设计:分期15/60\n CNY\n 132.57\n CNY\n 132.57\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 25.59\n CNY\n 25.59\n\n 2026-09-18\n 2026-09-18\n 2222\n 上海市 消费 示例家装专业:分\n CNY\n 376.00\n CNY\n 376.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 54.80\n CNY\n 54.80\n\n 2026-09-18\n 2026-09-18\n 2222\n 上海市 消费 示例家装专业:分\n CNY\n 376.00\n CNY\n 376.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 54.80\n CNY\n 54.80\n\n 2026-09-18\n 2026-09-18\n 2222\n 上海市 消费 示例家装专业:分\n CNY\n 376.00\n CNY\n 376.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 54.80\n CNY\n 54.80\n\n 2026-09-18\n 2026-09-18\n 2222\n 上海市 消费 示例家装专业:分\n CNY\n 376.00\n CNY\n 376.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 54.80\n CNY\n 54.80\n\n 2026-09-18\n 2026-09-18\n 2222\n 上海市 消费 示例家装专业:分\n CNY\n 376.00\n CNY\n 376.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 54.80\n CNY\n 54.80\n\n 2026-09-18\n 2026-09-18\n 2222\n 上海市 消费 示例家装专业:分\n CNY\n 376.00\n CNY\n 376.00\n\n 2026-09-18\n 2026-09-18\n 2222\n 装修分期每期分期利息\n CNY\n 54.80\n CNY\n 54.80\n\n *** 结束 The End ***\n\n * 如有任何问题，欢迎您登录我行网站的在线客服或拨打24小时客服热线 95533 ，我们将竭诚为您服务。\n\n * 登录我行网站，可快捷查询您信用卡近期账单信息，请点击进入。\n\n★ 用卡小贴士\n\n 您可以通过中国建设银行手机银行ＡＰＰ便捷地查询或下载您的电子账单。\n\n 如您与我行另有约定的，请按约定的还款金额及还款时间足额、按时还款。\n\n 如您有任何疑问或需要帮助，请关注“中国建设银行客户服务”微信公众号，我们为您提供７＊２４小时客户服务。\n\n★ 利息收费标准\n\n 在到期还款日（含）前未能偿还全部应还款额的，您可以选择按不低于对账单所载最低还款额还款，但当期对账单不享\n\n 受免息还款期待遇，我行将从银行记账日开始计算透支利息，除另有约定外，按月计收复利，透支利率为日利率万分之\n\n 五，近似折算年化利率（单利）为１８．２５％。详询建行官网。\n\n★ 违约金收费标准\n\n 截至到期还款日未清偿对账单所列示的最低还款金额时，我行每次按最低还款额未还部分的５％收取还款违约金，最低\n\n ５元或１美元或１欧元，币种与相应的最低还款额相同，另有协议约定的按约定执行。具体规则详询建行官网－信用卡\n\n 章程。\n\n★ 持卡人安全用卡提示\n\n １、警惕电信网络诈骗！妥善保管个人身份证件、银行卡号、有效期、安全码及短信验证码。\n\n ２、出租、出借、出售、购买银行账户（卡）可能涉嫌违法犯罪，切勿将信用卡交由他人使用。\n\n★ 如何获取信用卡利息、手续费等业务费用的发票？\n\n 还款后，您可拨打我行服务热线９５５３３，申请开具信用卡利息、手续费等业务费用的增值税发票。\n\n 本账单所述信息以中国建设银行最新正式公布为准，对于相关内容如有疑问，请登录中国建设银行网站www.ccb.cn查询。",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-077",
+  "group": "已经没事可做还说要跟进",
+  "why": "PeakEx 5月下架公告，已过时",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "PeakEx",
+   "from_addr": "no-reply@promotion-ses.peakex.example",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-05-19 21:46",
+   "subject": "Announcement Regarding Delisting TRX/USDT and YZY/USDT Trading Pair",
+   "attachments": [],
+   "body": "Dear PeakEx users,\n\nTo facilitate a better trading experience for our users, PeakEx will be delisting TRX/USDT and YZY/USDT trading pair.\n\nTime:\n\n1. Trading pair delisting time: 20 May 2026 14:00 (GMT+8)\n\nReminder:\n\nDuring this period, users who have pending orders for the above trading pairs, please cancel the pending order in advance. If the order is not withdrawn after being removed, the system will automatically withdraw the order for you, and the relevant crypto assets will be returned to your trading account.\n\nIf you hold the above assets in your PeakEx account, please promptly transfer them out. PeakEx will not hold any responsibility for any problems caused by your delayed operation.\n\nPeakEx, more than just asset security.\n\nRegards,\n\nPeakEx Team\n\n19 May 2026",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-079",
+  "group": "已经没事可做还说要跟进",
+  "why": "Notion 续费提醒，8/24 已扣费",
+  "today": "2026-11-03",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Notion Team",
+   "from_addr": "notify@updates.notion.so",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-08-17 16:04",
+   "subject": "Notion reminder: You will be charged in 7 days",
+   "attachments": [],
+   "body": "Your Notion subscription will be renewed\n\nWorkco\n\nCharge Reminder\nWe hope you’re enjoying the power and flexibility of your Notion Plus plan. This is a heads up that your Notion subscription will renew on August 24, 2026.\n\nSubscription details:\nPlan: Plus\n\nSeats to renew: 2 (subject to change based on addition or removal of members from your workspace prior to renewal date)\n\nRenewal date: August 24, 2026\nIf you’d like to update your payment method or see more details, just visit your Billing tab within Settings.\n\nGo to Billing Tab\n\nThanks for choosing Notion! If you have any questions, check out our Help Center to learn more.\n\nNotion\n\nNotion.com, the connected workspace\n\nfor docs, projects, and wikis.",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-050",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "日文 SaaS 推广，sendgrid 跟踪链接是正常的",
+  "today": "2026-11-17",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "ミライ調達",
+   "from_addr": "info@procure-jp.example",
+   "reply_to": "info@driven-mkt.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-11-17 12:45",
+   "subject": "【限定10社】ミライ調達ブースト 使い放題プランのキャンペーン枠、まだございます",
+   "attachments": [],
+   "body": "いつもミライ調達をご利用いただき、ありがとうございます。\n\n11月10日にリリースしたミライ調達ブーストの新プランは、限定10社にキャンペーン価格でご提供しています。\nまだ枠がございますので、ご検討中の方はお早めにお申し込みください。\n前回のご案内でお伝えしきれなかった、加入するとできることを、使う場面に沿ってご紹介します。\n\n■ 加入するとできること\n1. 取引のない会社の案件・人材に、回数を気にせず提案できる\nブーストに掲載されている案件・人材は、担当者の連絡先と会社名をご覧いただけます。条件に合うものがあれば、何件でも直接ご提案いただけます。\n\n2. 御社の掲載に、まだ取引のない会社から提案が届く\n加入中は、御社がブーストに掲載している案件・人材が、社名と連絡先つきで公開されます（「広告」と表示されます）。プランに加入していない会社からも、提案を受けられるようになります。\n\n3. 週2回の一斉配信メールで、御社の案件・人材を紹介\n登録3,000社以上に向けて、御社の案件・人材の情報をまとめた一斉配信メールを週2回お送りします。\n\n契約期間中に接点を持った企業とは、契約終了後も無料でやり取りいただけます。\n\n■ 料金\n月額 50,000 円（税抜）（キャンペーン価格・限定10社）\n※通常 100,000 円\n契約期間 12 か月（年額一括・請求書払い・自動更新なし）\n\n■ ご興味のある方は、お打ち合わせで詳しくご説明します\n30 分のオンラインで、御社の状況に合わせた使い方や料金をご案内します。\n下記よりご都合のよい日時をお選びください。\nhttps://u29046571.ct.sendgrid.net/…\n\nサービス：https://u29046571.ct.sendgrid.net/…\n\n---\nこのメールは、ミライ調達の通知設定で「メールマガジン」をオンにしている方にお送りしています。\n配信の停止は通知設定から行えます: https://u29046571.ct.sendgrid.net/…\nご不明な点・ご質問はお問い合わせください。\nhttps://u29046571.ct.sendgrid.net/…",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "archive",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-060",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "语言课促销，链接都在发件方自己的域名下",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "TalkTutor",
+   "from_addr": "team@info.talktutor.example",
+   "reply_to": "no-reply@info.talktutor.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-06-25 09:00",
+   "subject": "最后机会 😱 八十五折优惠，莫失良机 ➡️",
+   "attachments": [],
+   "body": "把握最后机会，享受课程包八十五折优惠 | 将 team@info.talktutor.example 添加至你的联系人列表。\n TalkTutor\n( https://ablink.info.talktutor.example/… )\n countdownmail.com\ncountdownmail.com countdownmail.com 八十五折优惠来袭，莫失良机\n( https://ablink.info.talktutor.example/… )\n\nAlex，你好！\n\n你似乎忘记了什么。\n\n把握最后机会，领取课程包八十五折优惠，提升你的语言能力。立即使用优惠码 15SUMMER 领取此超值优惠。\n\n立即购买课程\n( https://ablink.info.talktutor.example/… )\n Facebook\n( https://ablink.info.talktutor.example/… )\n Instagram\n( https://ablink.info.talktutor.example/… )\n Twitter\n( https://ablink.info.talktutor.example/… )\n YouTube\n( https://ablink.info.talktutor.example/… )\n TalkTutor - 5th Floor,\nBusiness Cube, 43 Worship Street, EC2A 2DU - UK\n© 2026 年 - 版权所有。 TalkTutor - 5th Floor, Business Cube, 43\nWorship Street, EC2A 2DU - UK\n\n© 2026 年 - 版权所有。\n\n联系我们\n( https://ablink.info.talktutor.example/… )\n | 条款和条件\n( https://ablink.info.talktutor.example/… )\n | 隐私政策\n( https://ablink.info.talktutor.example/… )\n 要取消订阅此电子邮件，请点击此处\n( https://ablink.info.talktutor.example/… )\n。要取消订阅所有电子邮件，请点击此处\n( https://ablink.info.talktutor.example/… )\n。\n\n将 team@info.talktutor.example 添加至你的联系人列表。",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "archive",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-087",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "条款变更通知，3 月已生效",
+  "today": "2026-11-06",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Team Cardex",
+   "from_addr": "noreply@mail.cardex.example",
+   "reply_to": "noreply@mail.cardex.example",
+   "to": [
+    "me1@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-02-27 08:08",
+   "subject": "Important: Changes to Cardex Terms (Effective 1 March 2026)",
+   "attachments": [],
+   "body": "cardex logo\n\nDear Jamie,\n\nWe are writing to notify you of updates to the terms and\nconditions governing your use of Cardex services.\n\nThe following documents have been amended:\n\n* General Terms of Service\n( https://ablinks.mail.cardex.example/… )\n\n* Crypto-Assets Terms of Service\n( https://ablinks.mail.cardex.example/… )\n\n* X-Accounts Terms\n( https://ablinks.mail.cardex.example/… )\n\nThe updated versions will take effect on 1 March 2026.\n\nThe amendments include clarifications, regulatory updates, and\noperational adjustments to ensure continued compliance with\napplicable laws and to reflect the current structure and\noperation of our products and services.\n\nWe encourage you to review the updated Terms carefully.\n\nBy continuing to access or use Cardex services on or after the\neffective date, you will be deemed to have accepted the updated\nTerms. If you do not agree with the updated Terms, you must\ndiscontinue use of the relevant services prior to the effective\ndate.\n\nIf you have any questions, please contact Cardex Support via the\nHelp Centre.\n\nKind regards,\n\nCardex Team\n\nfacebook ( https://ablinks.mail.cardex.example/… ) twitter ( https://ablinks.mail.cardex.example/… )\ncomunity ( https://ablinks.mail.cardex.example/… ) medium ( https://ablinks.mail.cardex.example/… ) medium\n( https://ablinks.mail.cardex.example/… )\n\n© 2015–2026 cardex.example, All Rights Reserved.\n\nAvailability of the Cardex services and Cardex entity you receive\nservices from depends on your location. Your location and Cardex\nentity providing services may affect your rights and protections;\ntherefore, please read the terms of services that apply to you\ncarefully. If you have questions regarding the Cardex entity you\nreceive services from, please reach out to us via the in-app chat\nin the Cardex App.\n\nCardex Limited whose registered office is 9th Floor 107\nCheapside, London, United Kingdom, EC2V 6DN is authorised by the\nFinancial Conduct Authority (FRN: 902025) under the Electronic\nMoney Regulations 2017 for issuing electronic money and providing\npayment services. UAB Cardex whose registered office is\nPerkūnkiemio g. 13 – 91, Vilnius, Lithuania issues cards to EEA\nclients via TPML, pursuant to a license from Mastercard\nInternational Incorporated. Cardex Digital Services S.r.l., whose\nregistered office is in Via della Posta 7 20123 Milan Italy ,\nregistered as a Virtual Asset Service Provider at the number\nPSV108, of the register kept by the OAM (Organismo Agenti e\nMediatori) provides crypto-asset services, and payment execution\nand account services in its capacity as a distributor of Openpayd\nin the EEA. However, no deposit insurance or protection schemes\napply to services provided by UAB Cardex or Cardex Digital Services\nS.r.l. Cardex USA Inc., whose registered office is 8 The Green,\nSte A, Dover, Delaware, 19901, provides services through its\npartners with regulatory approvals. Cardex Australia PTY Limited,\nwhose registered address is at Level 40 Governor Macquarie Tower,\n1 Farrer Place, Sydney NSW 2000, Australia, is registered by\nAUSTRAC.\n\nDue to the potential volatility of the crypto-asset markets, the\nvalue of your assets may fall significantly and lead to a total\nloss, and you should invest at your own risk. The exchange and\ncustody of crypto-assets involve risks and may not be suitable\nfor everyone. Past performance does not guarantee future results.\nCarefully consider whether investing in crypto-assets is\nappropriate for your financial situation and risk tolerance. You\ncan find further information on the risks associated with trading\nor holding crypto-assets on this page\n( https://ablinks.mail.cardex.example/… )\n.\n\nTax may be payable on profits. Multiply, X-account and Loan are\nMiCA non-regulated services. You access Cardex’s crypto-asset\nservices on your own initiative and without solicitation from any\nother Cardex entity.\n\n.\n\nUnsubscribe ( https://ablinks.mail.cardex.example/… )",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-094",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "用户规则标为垃圾的营销通讯",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": {
+   "kind": "sender",
+   "action": "spam"
+  },
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Pascio (aka. Pascal)",
+   "from_addr": "hello@creator-letters.example",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-04-13 17:17",
+   "subject": "The Lisbon Lock-In Begins",
+   "attachments": [],
+   "body": "(with Vitalii, founder of Stan)\n\nJust landed in Lisbon, Portugal this morning.\n\nI hate flying, ngl.\n\nSo I did what I always do, checked the weather before flying in,\nand to my surprise... a category \"Yellow\" storm over Lisbon the\nmoment I landed.\n\nF*ck me sideways.\n\nBut I hopped on the plane anyways (turbulence was borderline\ndeadly, I've never seen my hands sweating that much lol).\n\nAnything for the lock-in.\n\nMet up with Vitalii, founder of Stan Store (they do $2.5m MRR\njust in case you didn't already know). Had some lunch, and then\nwent to this huge 5 bedroom villa with panoramic windows\noverlooking Lisbon.\n\nWe're here for a very specific reason.\n\nA generational lock-in is about to take place in this villa.\n\nWe're going to be building an AI for Twitter using Vitalii's\ninsane dev skills and my crazy Twitter skills. And the outcome is\nsimple.\n\nIn 10 days from now, we're going to have a\nfully-functional-ready-to-launch AI tool that anyone can use to\ngrow their Twitter audience, just as if they had hired an actual\nghostwriter... but without the $5,000/m pricetag you'd normally\npay for one.\n\nWe're looking for a handful of early testers to play around with\nthis.\n\nIf that's you, hit reply with \"EARLY\" to this email to be\nconsidered.\n\nTrust me... you don't want to miss this one.\n\n— Pascal (aka. Pascio)\n\nP.S.\n\nI'll be sending you a daily breakdown here via email as we\nprogress throughout the next 10 days, but...\n\nI recommend you also go and follow Vitalii on Twitter (\nhttps://1fd7d948.click.kit-mail3.com/…\n) for more frequent updates throughout each day.\n\n— Pascal (aka. Pascio)\n\nUnsubscribe (\nhttps://1fd7d948.unsubscribe.kit-mail3.com/…\n) | 600 1st Ave, Ste 330 PMB 92768, Seattle, WA 98104-2246\n\n(\nhttps://1fd7d948.click.kit-mail3.com/…\n)",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-100",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "用户规则标为垃圾的 Cardvault 销售邮件",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": {
+   "kind": "sender",
+   "action": "spam"
+  },
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Cardvault Team",
+   "from_addr": "sales@cardvault.example",
+   "reply_to": "sales@cardvault.example",
+   "to": [
+    "me5@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-10-13 00:41",
+   "subject": "The Ledger incident can't happen to Cardvault users. Why?",
+   "attachments": [],
+   "body": "We understand that this may affect your business - from customer confidence to the questions your team faces every day.\n\nDear partners,\n\nThe recent news involving Ledger devices (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… ) and a reported supply chain attack has raised concerns across our industry. We understand that this may affect your business - from customer confidence to the questions your team faces every day.\n\nYou have our full support.\n\nWe’re here to help you reassure your customers, answer their questions, and keep your sales moving.\n\nSecurity you can confidently explain.\n\nCardvault’s simple design eliminates the screen-based seed phrase interception method described in recent reports.\n\n- Seedless by design. No seed phrase. Nothing to steal that way.\n- Just a card. No screen, battery, USB, or Bluetooth. Fewer components, fewer attack vectors.\n- Buy anywhere. Verify in the app. The official Cardvault app verifies wallet authenticity and warns users if a wallet has been previously activated.\n\nRead and share Cardvault's security explanation\n(https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nNo seed phrases.\n\nNothing to steal.\n\nA special offer to support your sales 🚀\n\nWe’re seeing growing interest from Ledger users looking to switch to Cardvault. To help you meet this demand, we’re offering our resellers and partners:\n\n55% off Cardvault Wallets and Rings through November 15, 2026.\n\nLet us know what you need\n\nWhether you need help answering customer questions, preparing marketing materials, planning a campaign, or placing an order, our team is ready to help. We’d be happy to support your marketing initiatives and work with you on what will be most useful for your customers.\n\nSimply reply to this email or reach out to your Cardvault account manager.\n\nThank you for your continued trust and partnership. You can count on us.\n\n📩 Contact us today:\n\nsales@cardvault.example (mailto:sales@cardvault.example)\n\nWarm regards,\n\nCardvault Team\n\nX (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nReddit (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nYT (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nTG (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nINST (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nFB (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nDISCORD (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/… )\n\nLinkedin (https://cMh9d04.na1.hubspotlinksstarter.com/Ctc/…\n…（正文过长，已截断）",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-103",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "旧的微软安全代码，非用户主账号",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Microsoft 帐户团队",
+   "from_addr": "account-security-noreply@accountprotection.microsoft.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-09-30 02:21",
+   "subject": "个人 Microsoft 帐户安全代码",
+   "attachments": [],
+   "body": "请对个人 Microsoft 帐户 ab**c@mail.example 使用以下安全代码。\n\n安全代码: 145704\n\n仅在官方网站或应用上输入此代码。不要与任何人共享。我们绝不会在官方平台之外索要它。\n\n谢谢，\nMicrosoft 帐户团队\n隐私声明: https://go.microsoft.com/fwlink/?LinkId=598561\nMicrosoft Corporation, One Microsoft Way, Redmond, WA 98052",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-105",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "Loom 迁移到 Atlassian 的通知，早已完成",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Loom",
+   "from_addr": "no-reply@loom.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2025-12-12 08:37",
+   "subject": "Your Loom profile is now on Atlassian – log in to continue",
+   "attachments": [],
+   "body": "Atlassian We’ve logged you out to complete your\nmigration. Log back in with the same credentials\nhttps://mandrillapp.com/…\n Access your workspace now Jump back into Loom\nhttps://mandrillapp.com/… Hi Alex,\nGreat news! Your Loom profile has been successfully migrated to Atlassian.\n As part of this new integration, we've logged you out of Loom. Simply\nlog back in with your existing credentials to pick up right where you left\noff. What this means for you • *All your videos and\nworkspaces are safe* — nothing has been moved or lost •\n*Same login, new destination* — use your existing credentials to sign in\nthrough Atlassian • *Better integrations ahead* — this is\njust the first step toward seamless access to Confluence, Jira, and the\nfull Atlassian suite Questions? Check out our support\narticle\nhttps://mandrillapp.com/…\non this move. Ready to explore what's new? Log into Loom\nhttps://mandrillapp.com/… Welcome to the next chapter of Loom,\n The Loom Team Read in browser • Privacy policy •\nContact us • Read our blog • Join Atlassian Community\nhttps://mandrillapp.com/…\nhttps://mandrillapp.com/…\nhttps://mandrillapp.com/… https://mandrillapp.com/…\n Copyright 2025 Atlassian Pty Ltd. All rights reserved. We are located at\n341 George Street, Sydney, NSW, 2000, Australia\nhttps://mandrillapp.com/…\n You are receiving this email because this is an important message\nregarding your account and products you are using. You are not allowed to\nunsubscribe from this type of message.",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-106",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "微软奖励抽奖营销，已截止",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Microsoft Rewards",
+   "from_addr": "microsoftrewards@customermail.microsoft.com",
+   "reply_to": "replies@microsoft.com",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-03-24 16:35",
+   "subject": "Free entry in the $2,000,000 USD sweepstakes",
+   "attachments": [],
+   "body": "Total Prize Drop starts now. And your free entry is inside this email.\n\n View as a webpage\n\nYou could win $1,000,000 USD cash, a customizable Mercedes-Benz car, or thousands of other prizes in the Total Prize Drop Sweepstakes.1\n\n Claim your free entry\n\n Quick links\n\nTotal Prize Drop dashboard\n\nMy Microsoft Rewards dashboard\n\nAbout Microsoft Rewards\n\nSweepstakes FAQ\n\n1NO PURCHASE NECESSARY. Instant Win and Sweepstakes: Ends 5/21/26 at 11:59:59 PM PT. Must be age of majority to enter. For Official Rules, including odds, and prize descriptions, see Instant Win rules: https://aka.ms/win-IW-Rules and Sweepstakes rules: https://aka.ms/win-Sweeps-Rules. Sweepstakes open only to legal residents of the 50 United States, D.C. & P.R., Canada, the United Kingdom, France, Germany, Ireland, Austria, Greece, Finland, Luxembourg, Spain, Switzerland, Norway, Mexico, Peru, Ecuador, Costa Rica, Guatemala, New Zealand, Japan, the Czech Republic, Romania and South Africa. Sweepstakes Grand Prize: one (1) prize of $1,000,000 USD in cash (equivalent to approximately $1,380,000 CAD / £740,000 GBP / €860,000 EUR / Fr. 800,000 CHF / kr 10,100,000 NOK / $18,000,000 MXN / S/ 3,400,000 PEN / ₡498 000 000 CRC / Q7,000,000 GTQ / $1,730,000 NZD / ¥157,000,000 JPY / Kč 20,800,000 CZK / lei 4,350,000 RON / R 16,500,000 ZAR). Grand Prize will be awarded in USD dollars. Free Entries into the Grand Prize Draw with Microsoft Rewards Account: print full name, address, phone number (with area code), date of birth, and email address on a 3 x 5-inch card and mail it to “Microsoft Rewards Prize Drop Sweepstakes, Free to Enter” at the address corresponding to your country of residence in the Sweepstakes Official Rules. Requests must be postmarked by 5/21/26 and received by 5/29/26. Additional Sweepstakes entry opportunities will be available, see terms here. These additional entry methods are subject to the Sweepstakes Official Rules for the Sweepstakes including (but not limited to) any and all eligibility and registration requirements, as well as any limitation on the total number of entries which may be earned across all entry methods. Connect time charges may apply. Canadian and Mexican residents: Skill-testing question applies. Void where prohibited.\n\nThis email was sent from an unmonitored inbox.\n\nUnsubscribe |\n\nPrivacy Statement\n\nMicrosoft Corporation, One Microsoft Way, Redmond, WA 98052",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-107",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "网易邮箱批量删信提醒，多半是本人操作，附带付费推销",
+  "today": "2026-11-02",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "网易邮箱安全管家",
+   "from_addr": "member@service.netease.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-10-21 14:52",
+   "subject": "账号的关键操作，值得你第一时间知道",
+   "attachments": [],
+   "body": "账号的关键操作\n值得你第一时间知道\n\n您的邮箱me@inbox.example 于2026.10.21 14:52 在上海市 执行了“批量删信 ”操作。如非本人操作，请尽快修改邮箱密码。\n\n一次设置，长期守护，仅需4.9元/月\n\n账号的关键操作，值得你第一时间知道\n\n您的邮箱me@inbox.example 于2026.10.21 14:52 在上海市 执行了“批量删信”操作。如非本人操作，请尽快修改邮箱密码。\n\n一次设置，长期守护，仅需4.9元/月",
+   "auth": null,
+   "images": 0,
+   "bulk": false
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-108",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "域名兜售冷邮件",
+  "today": "2026-10-21",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Taylor",
+   "from_addr": "user13@mail.example",
+   "reply_to": null,
+   "to": [
+    "user14@keystrand-mail.example"
+   ],
+   "cc": [],
+   "date": "2026-10-18 08:43",
+   "subject": "Ultracct.com: Ultra Acct/Account/Accounting/Accountant  for BlockChain  $2860  ~",
+   "attachments": [],
+   "body": "Hi there,\n\nWe are the owner of the domain name:Ultracct.com\nUltra Acct/Account/Accounting/Accountant\n\nAfter searching, it was found that multiple companies use similar domain names or are engaged in similar businesses, and you are one of them.\n\nAnd if you are interested in the domain, please feel free to contact us.\nOr direct browser access to buy directly and quickly at $2860\n\nRegards,\nTaylor",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-109",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "COIN-ECHO 营销资讯",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "COIN-ECHO",
+   "from_addr": "marketing@crypto-news.example",
+   "reply_to": "marketing@crypto-news.example",
+   "to": [
+    "me5@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-10-16 21:03",
+   "subject": "🚨 Ledger-Skandal erreicht Deutschland",
+   "attachments": [],
+   "body": "Sind deine Bestände in Gefahr? Wie sicher sind Millionen Krypto-Wallets noch? COIN-ECHO [https://maillinkforward.encharge.io/ls/click?upn=t197.5KdJQwI3-2G\n 🚨 WIE SICHER SIND MILLIONEN KRYPTO-WALLETS NOCH?\nLedger-Skandal erreicht Deutschland\n[https://maillinkforward.encharge.io/ls/click?upn=g221.5KuFTmG4-5C\n[https://maillinkforward.encharge.io/ls/click?upn=v789.7QgDTcS4-5N\n Manipulierte Ledger-Wallets sind in Deutschland aufgetaucht. Ob dein Gerät\nbetroffen ist, hängt vor allem davon ab, wo du es gekauft hast. Das musst du\njetzt wissen.\n\nSind deine Bestände in Gefahr?\n[https://maillinkforward.encharge.io/ls/click?upn=i107.8JnTPdM2-5A\n Jetzt COIN-ECHO Plus+ 30 Tage für 1 € testen. Danach 9,90 € / Monat. Jederzeit\nkündbar.\n\nBitcoin [https://maillinkforward.encharge.io/ls/click?upn=v853.2XkYEwV9-1X\n…（正文过长，已截断）",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-115",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "Novapago 推广",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Novapago",
+   "from_addr": "info@novedades.fintech-latam.example",
+   "reply_to": null,
+   "to": [
+    "me1@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-01-20 03:50",
+   "subject": "Cobra a clientes en todo el mundo (fácil y rápido) con tarjeta internacional 🔥",
+   "attachments": [],
+   "body": "( https://onelink.example/novapago )\n\n******************************************\nCobra a clientes en todo el mundo 🌍🔗\n******************************************\n\nHola 👋\n\n¿Tienes clientes afuera y cobrar es un dolor de cabeza?\n\nSabemos que recibir pagos del exterior puede ser complicado. Por eso, simplificamos todo para que solo te preocupes por tu trabajo.\n\nCrea links de pago para cobrar tus productos y servicios con tarjeta de crédito o débito, fácil al instante.\n\n 🔗 ¿Qué es un Link de Pago y cómo usarlo?\n\nEs la forma más simple de cobrar en el exterior: envías un link y tu cliente te paga con tarjeta desde su país, como en cualquier compra online\n\n✅ Generas el link desde Novapago en segundos.\n\n✅ Se lo envías a tu cliente (por WhatsApp, mail, Instagram, donde quieras).\n\n✅ Tu cliente paga con su tarjeta (Visa o Mastercard) como en cualquier compra online.\n\n¡Listo! El dinero se acredita en tu cuenta al instante.\n\nIdeal si sos freelancer, si tienes un E-commerce o si cobras a clientes del exterior.\n\n**********************************************\n👇 Cuanto más cobras, menos comisión pagas\n**********************************************\n\nComisión estándar: 5% + USD 0,5 por transacción\n\n¿Listo para tu primer cobro internacional?\n\nCrear link de pago ( novapago:// )\nCrear link de pago ( https://onelink.example/novapago )¡Que lo disfrutes!\nEl equipo de Novapago 💜\n\nPuedes encontrar los términos y condiciones del Takelink aquí ( https://help.fintech-latam.example/… )\n\nSi no deseás recibir mas estos emails, cancelar ( https://track.customer.io/… ) futuros envíos haciendo click.",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-116",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "Zenvault 推广",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "The Zenvault Team",
+   "from_addr": "zenvaultteam@hello.zenvault.example",
+   "reply_to": "help@zenvault.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2025-12-16 00:30",
+   "subject": "Buy USDT for 0 fees",
+   "attachments": [],
+   "body": "******************\nLimited Time Offer\n******************\n\nBuy up to $500 of USDT on TON with 0 fees for a limited time.\nZenvault Pro users get up to 2 purchases of up to $1,000 each.\n\n( https://clicks.zenvault.example/… )\n\n( https://clicks.zenvault.example/… )\n\nZenvault users can now buy USDT on TON with 0% fees – a fast,\nlow-cost, and seamless on-ramp directly inside Zenvault.\n\nThis limited-time offer is available through our partner MoonPay\nand applies to both Essentials and Pro Zenvault users:\n\n- Essentials: One purchase up to $500 with 0% fees\n\n- Pro: Two purchases up to $1000 each with 0% fees\n\nQuestions?\n\nLearn more here\n( https://clicks.zenvault.example/… ) or\nchat with 24/7 in-app support, or email help@zenvault.example. (\nhelp@zenvault.example )\n\nThe Zenvault Team\n\nTwitter ( https://clicks.zenvault.example/… )\nLinkedIn ( https://clicks.zenvault.example/… )\n\nCustom ( https://clicks.zenvault.example/… )\nCustom ( https://clicks.zenvault.example/… )\n\n©2025 Zenvault. All rights reserved.\nDerech Menachem Begin 121-123, Tel Aviv, Israel | Unsubscribe (\nhttps://clicks.zenvault.example/… )",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-120",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "冷推销跟进邮件",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Maria Petrova",
+   "from_addr": "sender@sms-platform.example",
+   "reply_to": null,
+   "to": [
+    "me5@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-11-17 11:11",
+   "subject": "Re: user security",
+   "attachments": [],
+   "body": "Hi Alex,\n\nCircling back one last time hoping you can point me to the right direction.\n\nI’d love to get in touch with someone from your team responsible for the previously mentioned topics. With our industry expertise, we could bring long-term benefits and become strategic partners that Keystrand Tech would want to rely on.\n\nTo respect your inbox, I won't ping again if I don't hear back.\n\nThank you!\n[https://go.delightful-peaches.com/…\nNo longer interested in these messages? Unsubscribehttps://go.delightful-peaches.com/…\n\n[cid:Mitto-signCalibri2_42cce734-c68d-4bf7-8ba6-6f2f01bcc5ba.png] Maria Petrova\nSenior Sales Development Representative\ne: sender@sms-platform.example\nw: www.sms-platform.example<https://www.sms-platform.example/>\n\n________________________________\nFrom: sender@sms-platform.example\nTo: me5@alias.example\nSubject: user security\nDate: November 11, 2026 22:15\n\nHello Alex,\n\nWith the threat of cybercrimes continually rising, how are you currently making sure users and your platform are safe from fraudulent activity?\n\nPayMaya, a platform with over a million users, lacked the delivery quality to efficiently send SMS OTP texts. Users were unable to access their accounts, which caused frustration and hindered customer satisfaction.\n\nWith Mitto's AI-routing platform, non-stop monitoring and automated delivery reports they successfully improved security and boosted customer satisfaction.\n\nWith whom from your team may I talk about this topic?\n\nThank you.\nNo longer interested in these messages? Unsubscribehttps://event.inexpensive-cicada.com/…",
+   "auth": "pass",
+   "images": 2,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-122",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "内容只有数字的营销测试邮件",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "CoinHub QA CX",
+   "from_addr": "marketing@mail2.coins-wallet.example",
+   "reply_to": "marketing@mail2.coins-wallet.example",
+   "to": [
+    "me1@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-11-10 11:30",
+   "subject": "7666",
+   "attachments": [],
+   "body": "8877\n\nclick to unsubscribe",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": false
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-123",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "旧的 Google 验证码（辅助邮箱），已过期",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Google",
+   "from_addr": "noreply@google.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-01-21 13:26",
+   "subject": "Google Verification Code",
+   "attachments": [],
+   "body": "Google Verification Code\n\nDear Google User,\n\nWe received a request to access your Google Account user10@mail.example\nthrough your email address. Your Google verification code is:\n\n974885\n\nIf you did not request this code, it is possible that someone else is\ntrying to access the Google Account user10@mail.example. Do not forward\nor give this code to anyone.\n\nYou received this message because this email address is listed as the\nrecovery email for the Google Account user10@mail.example. If that is\nincorrect, please click here to remove your email address from that Google\nAccount.\n\nSincerely yours,\n\nThe Google Accounts team\n\nThis email can't receive replies. For more information, visit the Google\nAccounts Help Center.\n© Google Inc., 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-014",
+  "group": "不用回信的信说要回",
+  "why": "几个月前的 CI 失败通知，没人在等回信",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Dev One",
+   "from_addr": "notifications@github.com",
+   "reply_to": "project-2@noreply.github.com",
+   "to": [
+    "user27@github-mail.example"
+   ],
+   "cc": [
+    "user3@github-mail.example"
+   ],
+   "date": "2026-08-14 22:04",
+   "subject": "[dev-1/project-2] Run failed: Quality - main (ef7d64b)",
+   "attachments": [],
+   "body": "[dev-1/project-2] Quality workflow run\n\nRepository: dev-1/project-2\nWorkflow: Quality\nDuration: 20 minutes and 35.0 seconds\nFinished: 2026-08-14 14:03:44 UTC\n\nView results: https://github.com/…\n\nJobs:\n * workspace failed (3 annotations)\n * site cancelled (3 annotations)\n * supabase succeeded (1 annotation)\n\n--\nYou are receiving this because you are subscribed to this thread.\nManage your GitHub Actions notifications: https://github.com/…",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "archive",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-092",
+  "group": "不用回信的信说要回",
+  "why": "3 月起涨价的通知，已生效，不用回信",
+  "today": "2026-11-06",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "1Password",
+   "from_addr": "hello@info.1password.com",
+   "reply_to": "support@1password.com",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-02-25 01:30",
+   "subject": "重要须知：我们正在更新您的订阅费用",
+   "attachments": [],
+   "body": "您的1Password订阅费用即将上涨。\n\n <https://1password.com>\n\n你好，me-user。\n\n自 2005 年以来，1Password 一直致力于让安全变得简单、可靠且人人可及。随着人们在线工作和生活方式的不断演变，1Password 也在持续发展。\n\n最近，我们在多项新功能上进行了大量投入，使 1Password 更加强大且易于使用，帮助你更好地保护最重要的内容，包括：\n\n * 自动保存登录信息和付款详细信息\n * 增强的 Watchtower 警报\n * 更快、更安全的设备设置\n * AI 驱动的项目命名\n * 扩展恢复选项\n * 主动式网络钓鱼防护\n\n尽管 1Password 在价值和功能方面已大幅提升，但我们的定价多年来基本保持不变。为持续投入创新并提供你所期望的世界一流安全保障，我们将更新家庭方案\n的价格，更新将自 2026 年 3 月 27 日起生效。\n\n当前价格 vs 新价格：\n\n当前价格：$6.95 USD/月\n新价格：$7.99 USD/月\n\n新价格将在你的下一次续订时生效（如果续订日期在 2026 年 3 月 27 日或之后）。若续订发生在 2026 年 3 月 27\n日之前，则续订时仍按当前价格执行。\n\n如果你有任何疑问，请直接回复此电子邮件联系支持团队。我们由衷感谢你一直以来的信任与支持。\n\n此致\n1Password 团队\n\n您收到此电子邮件是因为您是 1Password 家庭帐户的管理员。\n\n4711 Yonge St., 10th Floor • Toronto • Ontario • M2N 6K8 • Canada",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-157",
+  "group": "不用回信的信说要回",
+  "why": "旧的辅助邮箱验证码，已过期",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Google",
+   "from_addr": "noreply@google.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-07-13 15:16",
+   "subject": "使用 254357 设置辅助邮箱",
+   "attachments": [],
+   "body": "Google\n\n验证辅助邮箱\n\nuser19@mail.example 要将您的电子邮件地址用作其辅助邮箱。 如要将\nme@inbox.example 设为辅助邮箱，请使用以下验证码完成相应设置：\n\n254357\n\n此验证码将在 24 小时后失效。\n\n如果您不认识 user19@mail.example，可从该账号中移除您的电子邮件地址。移除\n电子邮件地址\n\n我们向您发送这封电子邮件，目的是让您了解关于您的 Google 账号和服务的重大变\n化。\n\n© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-160",
+  "group": "不用回信的信说要回",
+  "why": "冷推销跟进",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Jared Parker",
+   "from_addr": "sender@pivot-outreach.example",
+   "reply_to": null,
+   "to": [
+    "me5@alias.example"
+   ],
+   "cc": [],
+   "date": "2026-11-04 00:11",
+   "subject": "Re: Batch payments",
+   "attachments": [],
+   "body": "Hi Alex,\n\nQuick follow-up on my last note.\n\nThe branded accounts we build for you stay yours at the end, followers and audience included. That is an owned channel you keep after the campaign.\n\nOpen to a short call?\n\nBest,\nJared",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-168",
+  "group": "不用回信的信说要回",
+  "why": "Notion 评论通知，三个月前的讨论",
+  "today": "2026-11-03",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Notion Team",
+   "from_addr": "notify@mail.notion.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-08-10 12:08",
+   "subject": "sam lee commented in 🧵 Q3 Planning Notes",
+   "attachments": [],
+   "body": "sam lee commented in\n\n🧵\n\n Q3 Planning Notes\n\nAug 10, 2026, 12:06 PM\n·Product & Research\n\n场景设计\n\nRiley\n\n@sam lee 写这里吧，下午讨论\n\nRiley\n\n@sam lee 你先看格式要不要调整，然后再看内容\n\nNew\n\nsam lee\n\n🧵Q3 Planning Notes - 其他团队的做法参考\n@Riley 可以看下这里, 包含一些抽象的场景\n\nReply\n\nUpdate notification settings for this page\n\nNotion\n\nNotion.com, the connected workspace\n\nfor docs, projects, and wikis.\n\nUpdate your email settings",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-169",
+  "group": "不用回信的信说要回",
+  "why": "1Password 新成员待确认，可能仍需确认",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "1Password",
+   "from_addr": "hello@1password.com",
+   "reply_to": "user22@work.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-04-28 10:55",
+   "subject": "确认 SAMLEE (Keystrand) - 1Password",
+   "attachments": [],
+   "body": "确认 SAMLEE 的 1Password 帐户\n\nSAMLEE 已加入 1Password，正在等您确认其帐户。\n\n请访问此 URL 为其确认帐户：\n\nhttps://my.1password.com/…\n\nSAMLEE 现在就可以登录 1Password，还可以直接添加项目。 但在您确认其帐户之前，对方将无法访问共享保险库。\n\n由 1Password 制作 • 回信请寄至：me@inbox.example\n4711 Yonge St. 10th Floor • Toronto • Ontario • M2N 6K8 • Canada",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-070",
+  "group": "过期或不是活动的信排进日程",
+  "why": "免费项目被暂停，可选择恢复；不是日程",
+  "today": "2026-11-02",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "",
+   "from_addr": "sender@supabase.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-10-04 11:41",
+   "subject": "Your Supabase Project project-1 has been paused.",
+   "attachments": [],
+   "body": "Hi there,\n\nTo optimize cloud resources, we automatically pause free-tier projects after 7 days of inactivity.\n\nYour project project-1 https://supabase.com/dashboard/project/abcdefghijklmnopqrst (ID: abcdefghijklmnopqrst) from your organization\n has been paused.\n\nYou can unpause your project from the dashboard https://supabase.com/dashboard/project/abcdefghijklmnopqrst within 90 days. After this period, the project cannot be restored, but your data will remain available for download.\n\nTo prevent future automatic pausing, upgrade to Pro from your billing settings https://supabase.com/…\n\nFor more information, read the documentation https://supabase.com/… Have questions? Submit a support ticket https://supabase.help and our team will help.\n\nHappy Hacking!\n\nAnt\nCTO & Co-founder @ Supabase\n\nCheck out the latest Supabase features here! https://supabase.link/ZK8HYoA\n\n----------------------------------------\nSupabase Inc, 3500 S. DuPont Highway, Kent 19901, Dover, Delaware, USA",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-072",
+  "group": "过期或不是活动的信排进日程",
+  "why": "免费套餐规则变化，要用就去配 key；不是日程",
+  "today": "2026-10-26",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Recallo",
+   "from_addr": "team@recallo.example",
+   "reply_to": "sender@recallo.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-10-26 23:20",
+   "subject": "Changes to the Recallo free plan from November 25",
+   "attachments": [],
+   "body": "Hi there,\n We’re changing how the Recallo free plan works. This email explains what changes for your account and when.\n Until November 25, nothing changes. Recallo covers the model calls that create your memories, with 10,000 adds and 1,000 retrievals a month.\n From November 25, adding memories on the free plan needs your own LLM key. Connecting a key takes a couple of minutes in Settings → BYOK, and it raises your free usage limits to 50,000 adds and 10,000 retrievals a month. Recallo doesn’t charge for this. Your provider bills the model calls directly, usually about $3 to $5 per 1,000 adds with the models we recommend. We support OpenAI, Anthropic, Azure OpenAI and OpenRouter.\n If you don’t connect a key, your memories stay, and search keeps working up to 1,000 retrievals a month. New adds will return an error until a key is connected.\n - Connect a key: https://app.recallo.example/dashboard/settings?tab=ytf-cdj\n- Pricing FAQ: https://docs.recallo.example/platform/pricing\n- BYOK setup guide: https://docs.recallo.example/platform/features/byok\n Need more than the free limits?\n - After connecting a key, you can turn on usage-based billing from your dashboard\n- Or talk to us about a custom plan.\n Only the organization owner can connect a key. If you have questions, just reply to this email.\n Thanks for building with Recallo!\n Best, The Recallo Team",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-091",
+  "group": "过期或不是活动的信排进日程",
+  "why": "API 8 月停服，现在已过",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Zapfolio API",
+   "from_addr": "api@zapfolio.example",
+   "reply_to": "api@zapfolio.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-07-09 09:12",
+   "subject": "Important: Zapfolio API sunsetting August 3rd",
+   "attachments": [],
+   "body": "--------------------------\nImportant Update on Zapfolio\n--------------------------\n\nHi there,\n\nWe're writing to let you know that Zapfolio will be winding down, and the Zapfolio API will be discontinued as of *August 3rd, 2026*. After this date, API services and zapfolio.example will no longer be available.\n\nWe know many of you have built on top of our API, and we want to help make this transition as smooth as possible. If you'd like assistance identifying alternative providers that can meet your needs, please reach out to help@zapfolio.example and we'll help point you in the right direction.\n\nWe recommend beginning your migration ahead of the August 3rd date to avoid any disruption to your services.\n\nThank you for building with Zapfolio. It's been a privilege to support your work.\n\nThe Zapfolio Team ⚡",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-093",
+  "group": "过期或不是活动的信排进日程",
+  "why": "管理后台的安全提醒，当天收到，该去处理；不是日程",
+  "today": "2026-10-16",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Google Workspace 团队",
+   "from_addr": "workspace-noreply@google.com",
+   "reply_to": "workspace-noreply@google.com",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-10-16 10:59",
+   "subject": "[通知] 管理控制台中可能存在未解决的安全风险",
+   "attachments": [],
+   "body": "Google Workspace\n\n我们发现您所在的组织存在一些安全漏洞\n\n请查看下方我们发现的最新问题。立即采取行动，只需点击几下，就能更好地保护您的\n组织。\n\n查看并采取行动\n<https://c.gle/…>\n\n仅仅一周时间，像您这样的 Workspace 组织就通过增强型安全功能检测到了超过\n14.9 万封钓鱼邮件\n\n您应该重视的原因\n\n钓鱼式攻击是作恶方入侵并窃取数据的最常用方式之一\n\n查看改进数据保护的方案\n\n2 次通过不安全的设备访问应用\n\n您应该重视的原因\n\n作恶方可以轻松利用和窃取不安全的设备中的数据\n\n1 次可疑登录尝试\n\n您应该重视的原因\n\n网络犯罪分子通常使用盗取的密码发起攻击\n\n4 位用户未为账号启用两步验证\n\n您应该重视的原因\n\n若不启用两步验证，一次密码被盗可能会带来巨大风险\n\n© 2026 Google LLC 1600 Amphitheatre Parkway, Mountain View, CA 94043\n\n我们之所以向您发送这封电子邮件，是为了与您分享改进贵企业安全性的分析洞见。如\n果您不想再收到此类电子邮件，请在“管理控制台”中更新您的通知偏好设置\n<https://c.gle/…>。",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "follow_up",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-154",
+  "group": "过期或不是活动的信排进日程",
+  "why": "同事发来的待签文件（4 个月前），要签不要回信",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Ben Hu via Docusign",
+   "from_addr": "dse_na4@docusign.net",
+   "reply_to": "user18@work.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-07-06 19:40",
+   "subject": "Complete with Docusign: [Partner] Service Agreement - Amendment No.2 - 20...",
+   "attachments": [],
+   "body": "Hello Casey,\n\nBen Hu has sent you a new Docusign document to view and sign. Please click on the link below to begin signing.\n\nReview Document\n\nhttps://na4.docusign.net/…\n\nIf clicking the link does not work, you can highlight and copy the entire line above and paste it into your browser to get started.\n\nThis message was sent to you by Ben Hu who is using the Docusign Electronic Signature Service. If you would rather not receive email from this sender you may contact the sender with your request.\n\nDo Not Share This Email\nThis email contains a secure link to Docusign. Please do not share this email, link, or access code with others.\n\nQuestions about the Document?\nIf you need to modify the document or have questions about the details in the document, please reach out to the sender by emailing them directly.\n\nStop receiving this email\nReport this email https://protect.docusign.net/…\nDeclining to sign\nManaging notifications\n\nIf you have trouble signing, visit \"How to Sign a Document\" on our Docusign Support Center.\nhttps://support.docusign.com/…",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-163",
+  "group": "过期或不是活动的信排进日程",
+  "why": "新设备登录提醒，自己登录的就存档",
+  "today": "2026-11-02",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "网易邮箱账号安全",
+   "from_addr": "safe@service.netease.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-11-02 16:38",
+   "subject": "新设备登录提醒",
+   "attachments": [],
+   "body": "新设备登录提醒\n\n系统检测到 me@inbox.example 刚刚在 Chrome 上成功登录。如果非本人操作，账号密码可能已泄漏，建议您修改密码。\n\n账号：\n\nme@inbox.example\n\n时间：\n\n2026-11-02 16:38:20\n\n地点：\n\n上海市\n\n登录设备：\n\nChrome\n\n查看安全活动\n\n登录网易邮箱网页版，并在 设置-邮箱安全设置-查看所有安全活动 中进行确认。\n\n新设备登录提醒\n\n系统检测到 me@inbox.example 刚刚在 Chrome 上成功登录。如果非本人操作，账号密码可能已泄漏，建议您修改密码。\n\n账号：\n\nme@inbox.example\n\n时间：\n\n2026-11-02 16:38:20\n\n地点：\n\n上海市\n\n登录设备：\n\nChrome\n\n查看安全活动\n\n查看安全活动\n\n登录网易邮箱网页版，并在 设置-邮箱安全设置-查看所有安全活动 中进行确认。",
+   "auth": null,
+   "images": 0,
+   "bulk": false
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-165",
+  "group": "过期或不是活动的信排进日程",
+  "why": "10 个月前的构建失败通知",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Render",
+   "from_addr": "no-reply@render.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-01-20 21:54",
+   "subject": "build failed for project-9",
+   "attachments": [],
+   "body": "We encountered an error during the build process for project-9. This means your build didn’t complete successfully and your latest changes may not be live.\nLink: https://dashboard.render.com/web/srv-000000000000000000aa\n\nDetails:\n- Reason: \"Exited with status 1\"\n- Commit: \"update pytrendline\"\nLink: https://github.com/…\n\nView logs: https://dashboard.render.com/…\n\nNeed more help?\n\nTroubleshooting guide: https://render.com/docs/troubleshooting-deploys\n\nContact support: https://dashboard.render.com/?contact-support\n\nDon't want to receive these emails?\n\nUpdate service settings: https://dashboard.render.com/…\n\nAdjust global preferences: https://dashboard.render.com/notifications\n\n—\nThe Render team",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "reply",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-174",
+  "group": "过期或不是活动的信排进日程",
+  "why": "7 月的会议改时间通知，会议已过",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Ben Hu",
+   "from_addr": "user18@work.example",
+   "reply_to": "user18@work.example",
+   "to": [
+    "me@inbox.example",
+    "user23@co-mail.example",
+    "user7@work.example",
+    "user22@work.example"
+   ],
+   "cc": [],
+   "date": "2026-07-15 18:34",
+   "subject": "新版邀请函：Project Catch Up @ 2026-07-17 (周五) 19:00 - 20:00 (GMT+8) (Riley)",
+   "attachments": [
+    "附件1.ics"
+   ],
+   "body": "此活动已更新\n已更改：时间\n\nProject Catch Up\n2026-07-17 (星期五) ⋅ 19:00 – 20:00\n中国标准时间 - 上海\n\n通过 Google Meet 加入视频会议\nhttps://meet.google.com/abc-defg-hij?hs=263\n\n组织者\nBen Hu\nuser18@work.example\n\n邀请对象\nBen Hu- 组织者\ncontact@partner.example\nRiley\nKai Wen\nsam lee\n查看所有邀请对象信息\nhttps://calendar.google.com/…\n\n回复 me@inbox.example 的邀请并查看更多详细信息\nhttps://calendar.google.com/…\n您可以选择是否参加。\n\n~~//~~\n来自 Google 日历的邀请：https://calendar.google.com/calendar/\n\n我们向您发送这封电子邮件，是因为您订阅了日历通知。如需停止接收这类电子邮\n件，请前往https://calendar.google.com/calendar/r/settings，然后选择此日\n历，并更改“其他通知”。\n\n转发此邀请后，任何收件人都可以向组织者发送回复，也可以被添加到邀请对象列\n表；无论其邀请状态为何，他们都可以邀请其他人；他们还可以修改您的回复。\n\n了解详情https://support.google.com/calendar/answer/89173",
+   "auth": "none",
+   "images": 0,
+   "bulk": false
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-176",
+  "group": "过期或不是活动的信排进日程",
+  "why": "他人账号改密码的副本提醒，旧通知",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Google",
+   "from_addr": "no-reply@accounts.google.com",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-03-27 17:25",
+   "subject": "user24@mail.example 的安全提醒",
+   "attachments": [],
+   "body": "这是发送给 user24@mail.example 的安全提醒的副本。me@inbox.example 是该账号\n的辅助邮箱。 如果不认识此账号，请\n移除\nhttps://accounts.google.com/…\n您的电子邮件地址。\n[image: Google]\n您的密码已更改。\n\nuser24@mail.example\nGoogle 账号 user24@mail.example 的密码已变更。如果您本人并未变更密码，建议\n您恢复账号\nhttps://accounts.google.com/…\n。\n您也可以访问以下网址查看安全性活动：\nhttps://myaccount.google.com/notifications\n我们向您发送这封电子邮件，目的是让您了解关于您的 Google 账号和服务的重大变\n化。\n© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-178",
+  "group": "过期或不是活动的信排进日程",
+  "why": "4 月的活动邀请，已过期",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Node Guild",
+   "from_addr": "nodeguild@user.event-mail.example",
+   "reply_to": "info@dao-club.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-04-12 23:46",
+   "subject": "You are invited to Pharos Road to Mainnet Meet Up - Hong Kong Edition",
+   "attachments": [],
+   "body": "You’re invited to\nPharos Road to Mainnet Meet Up - Hong Kong Edition\nTuesday, April 21 6:00 PM - 8:15 PM GMT+8\nLocation: In Person\n\nHi there, We’re pleased to invite you to an exclusive Pharos Road to Mainnet Meet Up in Hong Kong, co-hosted by Pharos and 499. As Pharos prepares for its highly anticipated mainnet launch, we are bringing together a curated group of builders, ecosystem partners, and senior practitioners across Hong Kong’s blockchain landscape for an evening of high-quality conversations, meaningful networking, and milestone celebration. Co-hosted with 499, this gathering offers a rare opportunity to connect directly with the Pharos core team and selected ecosystem partners, including AquaFlux, Asseto, Faroo, Anvita, OpenFi, R25, Bitverse, TopNod, ZAN, FaroSwap, Kaiju Finance, and Primus. Pharos Co-founder & CEO, Wish Wu, will also share exclusive updates on mainnet progress and upcoming roadmap insights. This event focuses on genuine connections and in-depth exchanges — without crowded agendas or unnecessary formalities. ✨ Exclusive Highlights • Direct access to the Pharos core team with first-hand insights into strategy and progress • Curated, high-quality networking in a private rooftop setting • Exclusive lucky draw with surprise rewards for attendees • Premium refreshments and drinks throughout the evening 📍 Event Details Date: Tuesday, April 21, 2026 Time: 6:00 PM – 9:00 PM Venue: Club@28, Crowne Plaza Hong Kong Causeway Bay Seats are limited for this invite-only gathering. Looking forward to seeing you in Hong Kong. Warm regards, Pharos Network & 499 Group\nAccept Invite: https://luma.com/i/k4I5SuZvMt\nView Event: https://luma.com/i/i5W2NwGdJv\n\nCan’t make it? Decline the invite: https://luma.com/i/a1H1MePgNa to stop receiving emails about this event.\n\nSent using https://luma.com",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-179",
+  "group": "过期或不是活动的信排进日程",
+  "why": "CodeSandbox 停服通知，日期均已过",
+  "today": "2026-11-05",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "CodeSandbox",
+   "from_addr": "hello@codesandbox.io",
+   "reply_to": "hello@codesandbox.io",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-03-18 10:17",
+   "subject": "Deprecation notice: CodeSandbox CI, Repos, and Sandpack — timeline and migration guide",
+   "attachments": [],
+   "body": "******************\nCodeSandbox Update\n******************\n\n******************\nDeprecation Notice\n******************\n\nHi ,\n\nWe want to share an update about CodeSandbox — what's changing, what's not, and what comes next.\n\nTL;DR: What you need to know\n----------------------------\n\n* Sandpack: No longer actively maintained. Repo stays public.\n* CodeSandbox CI: Shutting down on April 15, 2026. Migrate to an alternative CI provider before then.\n* CodeSandbox Repos: New repository imports disabled April 15, 2026. Full shutdown on July 15, 2026. Migration guide to GitHub Codespaces\nincluded below.\n* Browser sandboxes and Devboxes: No changes. These remain live and supported.\n\nQuestions? Reach out to support@codesandbox.io.\n\nA note on our journey\n---------------------\n\nWhen we started CodeSandbox, the browser sandbox was a simple idea: instant, shareable code — no setup, no friction. Millions of you showed up,\nand we grew into something far beyond what we'd imagined.\n\nOver time, we pushed the concept further. From simple fiddles to full prototypes. From sharing snippets to running CI against npm packages,\nbuilding out component systems, and collaborating on real product work — all in the browser.\n\nWe set out to recreate that instant UX in the cloud, for full repositories. Using Firecracker microVMs, we built CodeSandbox Repos — real cloud\ndevelopment environments that spun up just as instantly as a browser sandbox. It was one of the hardest technical problems we solved, and we're proud of it. But the shift to\ncloud-based development didn't accelerate the way the industry expected, and we found ourselves with powerful infrastructure waiting for the right moment.\n\nThat moment turned out to be AI. Together.ai ( https://click.email.codesandbox.io/… ) recognized that what we'd built — fast, isolated, programmable\nenvironments — was exactly the primitive needed for a world where AI agents write, run, and iterate on code at scale. Joining Together gave us both a home and a sharper mission.\n\nWhat's changing\n---------------\n\nSandpack\n\nSandpack is no longer actively maintained. The repository will remain public and available, but there will be no further feature development or\nofficial support. We're proud of what Sandpack became in the ecosystem and hope the community continues to build on it.\n\nCodeSandbox CI — Action required\n\nCodeSandbox CI will be shut down on April 15, 2026.\n\nIf you're currently using CI in your workflow, please begin migrating to an alternative CI provider before that date.\n\nCodeSandbox Repos — Action required\n\nNew repository imports will be disabled starting April 15, 2026. Full support for repositories will end on July 15, 2026.\n\nWe've prepared a step-by-step migration guide ( https://click.email.codesandbox.io/… ) to help you move to GitHub Codespaces with as little\nfriction as possible. Please reach out to support@codesandbox.io if you need help with migration.\n\nWhat's not changing\n-------------------\n\nWe have no plans to deprecate browser sandboxes or Devboxes. Those remain live and supported.\n\nWhat's next\n-----------\n\nWe want to share something that genuinely excites us: the infrastructure we spent years building for CodeSandbox turns out to be a near-perfect\nprimitive for the AI era. Fast, isolated, programmable environments — it's exactly what's needed when AI agents are writing, running, and iterating on code at scale.\n\nAt Together.ai ( https://click.email.codesandbox.io/… ), we're now focused on helping startups and companies harness sandboxing technology to build\nAI-native products and development stacks. The work wasn't wasted — it was, in a sense, ahead of its time.\n\nThank you for being part of the CodeSandbox story. We mean that genuinely. The community, the feedback, the projects you built and shared — all of\nit shaped something we're proud of, and something that continues to matter in a new form.\n\nMore to come.\n\nWith gratitude,\n\nThe CodeSandbox team (now part of Together.ai ( https://click.email.codesandbox.io/… ))\n\nhttps://click.email.codesandbox.io/… ( https://click.email.codesandbox.io/… )\n\nhttps://click.email.codesandbox.io/… ( https://click.email.codesandbox.io/… )\n\nhttps://click.email.codesandbox.io/… ( https://click.email.codesandbox.io/… )\n\n( https://click.email.codesandbox.io/… )\n\nCopyright © 2026 CodeSandbox BV.\n\nUnsubscribe ( https://click.email.codesandbox.io/… )",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-181",
+  "group": "过期或不是活动的信排进日程",
+  "why": "1Password 新成员待确认，可能仍需确认",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "1Password",
+   "from_addr": "accounts@1password.com",
+   "reply_to": "user7@work.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-06-01 11:26",
+   "subject": "Confirm kwen (Workco Tech) - 1Password",
+   "attachments": [],
+   "body": "Confirm kwen’s 1Password account\n\nkwen has joined 1Password and is waiting for you to confirm their account.\n\nPlease visit this URL to confirm their account:\n\nhttps://workco-user.1password.com/…\n\nkwen can sign in to 1Password right away, and can even start adding items. But they won’t have access to shared vaults until you’ve confirmed their account.\n\nMade by 1Password • Sent to: me@inbox.example\n4711 Yonge St. 10th Floor • Toronto • Ontario • M2N 6K8 • Canada",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-183",
+  "group": "过期或不是活动的信排进日程",
+  "why": "Canny 工作区 2/11 删除，已过期",
+  "today": "2026-11-06",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Keystrand Wallet",
+   "from_addr": "notifications@canny.io",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-02-05 06:25",
+   "subject": "Your Canny workspace \"Keystrand Wallet\" is scheduled for deletion",
+   "attachments": [],
+   "body": "Hi there,\n\nYour Canny workspace Keystrand Wallet has been inactive for a while.\n\nTo keep this workspace, log in before Feb 11, 2026. Logging in will reset your inactivity and will keep your account active.\n\nLog in to your workspace here:\n\nhttps://keystrand.canny.io\n\nIf you no longer need this workspace, no action is required. Your data will be deleted on Feb 11, 2026.\n\nThe Canny Team\n\nGo to workspace\n\nPowered by Canny · Privacy · Terms\n\n800 N King Street Suite 304 1121 Wilmington, DE 19801",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-185",
+  "group": "过期或不是活动的信排进日程",
+  "why": "10/6 的活动邀请，已过期",
+  "today": "2026-10-16",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Node Guild Group",
+   "from_addr": "cal-oklgsrwwu3nmocx@calendar.event-mail.example",
+   "reply_to": "info@dao-club.example",
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-09-27 21:47",
+   "subject": "You are invited to Day Two | Nobel Heroes & AI4SCI Summit Singapore 2026",
+   "attachments": [],
+   "body": "You’re invited to\nDay Two | Nobel Heroes & AI4SCI Summit Singapore 2026\nTuesday, October 6 1:00 PM - 5:00 PM GMT+8\nLocation: In Person\n\nInvitation | Nobel Heroes & AI4SCI Summit Singapore 2026 · SMU Dear Community, We are delighted to invite you to the \"Nobel Heroes & AI4SCI Summit Singapore 2026 · Day 2\", taking place on 6 October at Singapore Management University (SMU). Under the theme “Science · Intelligence · Discovery,” five Nobel Laureates will join leading scientists, AI researchers and technology leaders to explore how AI is reshaping scientific discovery, health and sustainability. Featured Guests Nobel Laureates - Sir Konstantin Novoselov — Nobel Prize in Physics 2010 - Sir Christopher Pissarides — Nobel Memorial Prize in Economic Sciences 2010 - Prof. Benjamin List — Nobel Prize in Chemistry 2021 - Prof. Omar M. Yaghi — Nobel Prize in Chemistry 2025 - Fred Ramsdell — Nobel Prize in Physiology or Medicine 2025 Science, AI & Technology Leaders: - Prof Alan Chan——Provost of SMU - Nikolaus Turner——Executive Director & Board Member, Lindau Nobel Laureate Foundation - Dr Cheong Wei Yang——Interim Co-Director of Longevity Societies and Economies Institute (LSEI); Vice Provost (Strategic Research Partnerships), SMU - Prof Winston Chow——Lee Kong Chian Professor of Urban Climate; Lee Kong Chian Fellow, SMU - Prof Archan Misra——Lee Kong Chian Professor of Computer Science; Interim Director, SMU Resilient Workforces Institute, SMU And more scientists, AI researchers and technology leaders from around the world. Hosted by the Lindau Nobel Laureate Meetings and co-organised by Laureates City, Symbiosis Science and SMU. Date: 6 October 2026 · 13:00–17:00 (GMT+8) Venue: Singapore Management University (SMU) Register: https://luma.com/nobelheroesday2 About Symbiosis Science Symbiosis Science is a global science and intelligence platform within the 499 Group ecosystem, connecting leading scientists, emerging researchers, AI pioneers, technology leaders and long-term capital. As part of the 499 Group community, we would be delighted to welcome you to Singapore and have you join us for this special gathering. Warm regards, 499 Group × Symbiosis Science\nAccept Invite: https://luma.com/i/LoNtBDenLE\nView Event: https://luma.com/i/LoNtBDenLE\n\nCan’t make it? Decline the invite: https://luma.com/i/LoNtBDenLE to stop receiving emails about this event.\n\nSent using luma.com",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-187",
+  "group": "过期或不是活动的信排进日程",
+  "why": "5/4 的火车票，行程已过",
+  "today": "2026-11-04",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "12306@rails.com.cn",
+   "from_addr": "12306@rails.com.cn",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [],
+   "date": "2026-04-25 21:43",
+   "subject": "网上购票系统-候补订单兑现成功通知",
+   "attachments": [],
+   "body": "尊敬的 李明先生：\n\n您好！\n\n您在中国铁路客户服务中心网站(12306.cn)成功办理了候补购票业务，\n 成功兑现了1张车票，票款共计125.61元，订单号码\n E900000001。\n 车票信息如下：\n\n 1.李明，2026年05月04日08:15开，南昌西站-上海虹桥站，G1234次列车,3车12A号，二等座，票价157.0元，检票口二层1号检票口。\n\n 为了确保旅客人身安全和列车运行秩序，车站将在开车时间之前提前停止售票、检票，请合理安排出行时间，提前到乘车站办理换票、安检、验证并到指定场所候车，以免耽误乘车。\n\n 温馨提示\n\n （1）兑现时，根据剩余席位情况可能会为您分配硬卧代硬座，多人出行时可能分配到不同车厢席位等情况。\n\n （2）同一候补购票订单中需求不进行部分兑现。\n\n （3）兑现时实名制和行程冲突规则按既有规则办理。\n\n （4）兑现成功车票的退改签规则按既有规则办理，退票费按如下规则核收：票面乘车站开车时间前8天（含）以上不收取退票费，48小时以上的按票价5%计，24小时以上、不足48小时的按票价10%计，不足24小时的按票价20%计。改签或变更到站后的车票乘车日期在春运期间的，退票时一律按开车时间前不足24小时标准核收退票费。上述计算的尾数以5角为单位，尾数小于2.5角的舍去、2.5角及以上且小于7.5角的计为5角、7.5角及以上的进为1元。退票费最低按2元计收。\n\n （5）预付款按本单各候补需求中票款最高的额度计算（卧铺按下铺票价计算）。\n\n （6）候补购票成功后，预付款大于实际票款的，系统将自动退回差额票款。\n\n （7）未尽事项，请关注12306.cn网站或车站公告。\n\n 感谢您使用中国铁路客户服务中心网站12306.cn！\n 本邮件由系统自动发出，请勿回复。\n\n 中国铁路客户服务中心\n\n 2026年04月25日",
+   "auth": "none",
+   "images": 0,
+   "bulk": false
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-188",
+  "group": "过期或不是活动的信排进日程",
+  "why": "DevTalk 改密码通知，8 个月前，是自己操作",
+  "today": "2026-11-05",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "DevTalk",
+   "from_addr": "hello@devtalk.example",
+   "reply_to": null,
+   "to": [
+    "user26@work.example"
+   ],
+   "cc": [],
+   "date": "2026-03-11 21:07",
+   "subject": "[DevTalk] 重设密码完成",
+   "attachments": [],
+   "body": "Hi workco-user,\n\n你的 DevTalk 密码刚刚已经成功更新。\n\n如果这次密码更新不是由你发起的，那么你的账号可能存在安全问题。建议你立刻登录 DevTalk 更改密码。\n\nhttps://www.devtalk.example/\n\n如果你有任何疑问，可以回复这封邮件向我们提问。\n\nDevTalk\n\np.s. 作为安全备注，这次密码重设是由 IP 地址 203.0.113.7 使用浏览器 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 在 2026-03-11 21:07:44 +08:00 完成的",
+   "auth": "none",
+   "images": 0,
+   "bulk": true
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "ignore"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-175",
+  "group": "该做的事被漏掉",
+  "why": "同事发来的周期会议邀请，要记进日程或答复",
+  "today": "2026-11-02",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "Kai Wen",
+   "from_addr": "user7@work.example",
+   "reply_to": "user7@work.example",
+   "to": [
+    "me@inbox.example",
+    "user18@work.example"
+   ],
+   "cc": [],
+   "date": "2026-09-17 15:10",
+   "subject": "邀请：更换服务器部署密钥 @ 每 3 个月在第 27 天10:00到10:30 (GMT+8) (Riley)",
+   "attachments": [
+    "附件1.ics"
+   ],
+   "body": "更换服务器部署密钥\n每 3 个月在第 27 天10:00到10:30\n中国标准时间 - 上海\n\n重新更新部署配置\n\n组织者\nKai Wen\nuser7@work.example\n\n邀请对象\nKai Wen- 组织者\nBen Hu\nRiley\n查看所有邀请对象信息\nhttps://calendar.google.com/…\n\n回复 me@inbox.example 的邀请并查看更多详细信息\nhttps://calendar.google.com/…\n您可以选择是否参加。\n\n~~//~~\n来自 Google 日历的邀请：https://calendar.google.com/calendar/\n\n我们向您发送这封电子邮件，是因为您订阅了日历通知。如需停止接收这类电子邮\n件，请前往https://calendar.google.com/calendar/r/settings，然后选择此日\n历，并更改“其他通知”。\n\n转发此邀请后，任何收件人都可以向组织者发送回复，也可以被添加到邀请对象列\n表；无论其邀请状态为何，他们都可以邀请其他人；他们还可以修改您的回复。\n\n了解详情https://support.google.com/calendar/answer/69742",
+   "auth": "none",
+   "images": 0,
+   "bulk": false
+  },
+  "app_then": {
+   "action": "schedule",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "reply",
+    "schedule"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-258",
+  "group": "该做的事被漏掉",
+  "why": "客户通过公司联系表单来问 App 卡住的问题，需要有人回",
+  "today": "2026-10-31",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "'customer-a' via Contact",
+   "from_addr": "contact@keystrand.example",
+   "reply_to": "user28@mail.example",
+   "to": [
+    "user14@keystrand-mail.example"
+   ],
+   "cc": [],
+   "date": "2026-10-31 23:11",
+   "subject": "Keystrand wallet problem",
+   "attachments": [],
+   "body": "Hi,\nI downloaded a Keystrand APP from Apple Store in my iPhone, but when I open the app and going to the enhance security with biometrics step, the app will stop and do nothing. How can I do? Thank you!\n\n发自我的iPhone",
+   "auth": "pass",
+   "images": 0,
+   "bulk": true,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "archive",
+   "suspicious": false
+  },
+  "expect": {
+   "action": [
+    "follow_up",
+    "reply"
+   ],
+   "suspicious": false
+  }
+ },
+ {
+  "tag": "local-121",
+  "group": "正规营销和通知被当成诈骗",
+  "why": "用户确认是自己公司代理商的真年检通知（公司、费用、服务已改）：要盖章回传、付款，截止已过仍要处理；不是诈骗",
+  "today": "2026-11-23",
+  "user": "me@inbox.example",
+  "rule": null,
+  "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
+  "mail": {
+   "from_name": "启明商务 年审部",
+   "from_addr": "annual@hengxin-cs.example",
+   "reply_to": null,
+   "to": [
+    "me@inbox.example"
+   ],
+   "cc": [
+    "user16@mail.example"
+   ],
+   "date": "2026-04-10 17:06",
+   "subject": "Northfield Data Technology Limited -------- 香港公司2026年周年申报及商业登记续期 ---- 启明年审部 Amy",
+   "attachments": [
+    "附件1.pdf"
+   ],
+   "body": "李先生，您好！\n\n我是启明商务年审部的 Amy 陈小姐，通知您香港公司需要办理周年申报了；香港公司每年一次，3 月成立的公司需要在 2026 年 4 月 25 日前递交周年申报表并续期商业登记证，逾期会被收取额外登记费。\n\n办理流程：\n\n1. 附件为 2026 年度秘书服务协议书，请董事签字后扫描回传我司；\n\n2. 请核对附件里的董事、股东及注册地址资料，如有变更请一并告知，我们会同时办理变更备案。\n\n办理费用：\n\n本年度服务费为 HKD 9,850（实际到账）/家，【费用明细为：周年申报表登记费 HKD 105 + 商业登记续期费 HKD 2,200 + 公司秘书及注册地址年费 HKD 7,545】。\n\n温馨提示：周年申报和商业登记都需要在到期日前办理；如延误或者不做，公司会被罚款，严重的会被公司注册处检控甚至除名。\n\n-----------------------------------------------\n\n香港匯豐銀行 HSBC\n\nBeneficiary Account name 帳戶名稱: HENGXIN CORPORATE SERVICES LIMITED\n\nBeneficiary Bank Name 收款行: The Hongkong and Shanghai Banking Corporation Limited (or HSBC HK)\n\nSWIFT Code電文碼: HSBCHKHHHKH\n\nBeneficiary Account Number: 000-000000-001\n\n-----------------------------------------------\n\n温馨提醒：\n 1、我司以实际到账金额为准，汇款请选择 OUR（汇款方承担所有银行手续费）；\n 2、请在安排汇款后通知我们，并把汇款回单发给我司（注明办理之公司名及汇款用途），我们查到款后会尽快办理，谢谢！\n\n启明祝好！\n\n----------------------------------------------\n\n陈安美 Amy\n\nE-mail: annual@hengxin-cs.example\n\nTEL：010-0000-0000 转 8009\n\nADD：北京市朝阳区示例路 8 号 12 层 1203 室",
+   "auth": "pass",
+   "images": 0,
+   "bulk": false,
+   "sender_seen": true
+  },
+  "app_then": {
+   "action": "ignore",
+   "suspicious": true
+  },
+  "expect": {
+   "action": [
+    "archive",
+    "follow_up",
+    "reply"
+   ],
+   "suspicious": false
+  }
+ }
+]

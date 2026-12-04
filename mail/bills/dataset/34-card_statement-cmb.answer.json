@@ -1,0 +1,60 @@
+{
+ "question": "34-card_statement-cmb.eml",
+ "tests": "招行 账单",
+ "issuer": "招商银行",
+ "kind": "card_statement",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Oct-2023 13:27:12 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2023-10",
+  "due": "2023-11-02",
+  "currency": "CNY",
+  "balance": 2467.8,
+  "minimum": 123.39,
+  "last": 4326.91,
+  "credits": 4326.91,
+  "transactions": [
+   {
+    "date": "2023-09-15",
+    "desc": "手机银行还款",
+    "currency": "CNY",
+    "amount": -4326.91,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2023-09-16",
+    "desc": "支付宝-酒店FK",
+    "currency": "CNY",
+    "amount": 849.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2023-09-16",
+    "desc": "支付宝-美业FL",
+    "currency": "CNY",
+    "amount": 1599.0,
+    "type": "消费",
+    "category": "医疗健康"
+   },
+   {
+    "date": "2023-09-19",
+    "desc": "商户FM-瑞幸店FN",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2023-10-03",
+    "desc": "财付通(银联云闪付)",
+    "currency": "CNY",
+    "amount": 9.9,
+    "type": "消费",
+    "category": "未分类"
+   }
+  ]
+ },
+ "chars": 1147
+}

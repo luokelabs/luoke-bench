@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="shot" content="phone"><meta name="shot-full" content="no"><title>零钱包</title><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;-webkit-font-smoothing:antialiased;width:390px;height:844px;overflow:hidden;background:#f3f4f6;position:relative;color:#111}
+.sb{height:47px;display:flex;justify-content:space-between;align-items:center;padding:6px 26px 0 34px;font-size:16px;font-weight:600;flex:none}
+.sbi{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:600}
+.sig{display:inline-flex;align-items:flex-end;gap:1.5px;height:11px}.sig s{display:block;width:3px;background:currentColor;border-radius:1px}
+.sig s:nth-child(1){height:4px}.sig s:nth-child(2){height:6px}.sig s:nth-child(3){height:8px}.sig s:nth-child(4){height:10.5px}
+.bat{display:inline-block;width:24px;height:12px;border:1.2px solid currentColor;border-radius:3.5px;padding:1px;opacity:.9;position:relative}
+.bat s{display:block;height:100%;background:currentColor;border-radius:1.5px}
+.bat:after{content:"";position:absolute;right:-3.5px;top:3px;width:2px;height:4px;background:currentColor;border-radius:0 1px 1px 0}
+.home{position:absolute;left:0;right:0;bottom:0;height:30px;display:flex;justify-content:center;align-items:center}.home i{width:134px;height:5px;border-radius:3px;background:#111}
+.nav{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:17px}
+.nav b{font-weight:600;font-size:17px;max-width:250px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nav span{font-size:16px;color:#333;min-width:40px}
+.nav span:last-child{text-align:right}
+.tabbar{position:absolute;left:0;right:0;bottom:0;display:flex;border-top:.5px solid #d8d8d8;background:#fafafa;padding:6px 0 26px}
+.tabbar div{flex:1;text-align:center;font-size:10.5px;color:#999}.tabbar div b{display:block;font-size:20px;font-weight:400;line-height:25px}
+.tabbar div.cur{color:var(--ac,#007aff)}
+.av{display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:600;flex:none}
+
+.hdr{color:#fff;padding-bottom:22px}
+.st{text-align:center;padding-top:8px}.st .ok{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.22);display:inline-flex;align-items:center;justify-content:center;font-size:30px}
+.st b{display:block;font-size:19px;margin-top:8px}.st .amt{font-size:38px;font-weight:700;margin-top:4px}.st .sub{font-size:13px;opacity:.9;margin-top:4px}
+.box{background:#fff;margin:10px 12px;border-radius:12px;padding:6px 14px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;font-size:14px;border-bottom:.5px solid #f0f0f0}.row:last-child{border:none}
+.row span:first-child{color:#888;flex:none}.row span:last-child{text-align:right}
+.itm{display:flex;gap:10px;padding:10px 0;border-bottom:.5px solid #f0f0f0}.itm .ph{width:64px;height:64px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:32px;flex:none}
+.itm .c{flex:1;font-size:14px;line-height:1.4}.itm .c i{font-style:normal;color:#999;font-size:12px;display:block}.itm .pr{font-size:14px;text-align:right}
+.btns{display:flex;gap:10px;margin:12px}.btns span{flex:1;height:40px;border-radius:20px;border:1px solid #ccc;display:flex;align-items:center;justify-content:center;font-size:14px;background:#fff}
+.btns span.p{border-color:var(--c);color:var(--c)}
+.rec h4{font-size:14px;color:#666;text-align:center;margin:6px 0}.rec .g{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 12px}
+.rec .g div{background:#fff;border-radius:8px;overflow:hidden;font-size:12.5px}.rec .g .im{height:92px;display:flex;align-items:center;justify-content:center;font-size:36px}
+.rec .g p{padding:5px 8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rec .g b{display:block;color:#ff4d4f;padding:2px 8px 6px}
+.note{margin:0 14px;font-size:12px;color:#999;line-height:1.6}
+.map{height:200px;position:relative;overflow:hidden;background:#e8eef0}
+.map .rd{position:absolute;background:#fff}.map .rt{position:absolute;border:4px solid #2fb36b;border-radius:30px}
+.map .pin{position:absolute;font-size:11px;background:#fff;padding:2px 7px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.big{font-size:15px;line-height:1.5;padding:12px 0;border-bottom:.5px solid #f0f0f0}.big b{display:block;font-size:20px}
+.dot{display:flex;gap:8px;align-items:center;font-size:15px;padding:5px 0}.dot i{width:8px;height:8px;border-radius:50%;flex:none}
+</style></head><body><div class="hdr" style="background:#1aad5f"><div class="sb" style="color:#fff"><span>13:30</span><span class="sbi"><i class="sig"><s></s><s></s><s></s><s></s></i>5G<i class="bat"><s style="width:92%"></s></i></span></div><div class="nav" style="color:#fff"><span>‹</span><b>零钱包</b><span>⋯</span></div><div class="st"><span class="ok">✓</span><b>支付成功</b><div class="amt">¥412.00</div><div class="sub">鱼凫人家 农家菜（温江店）</div></div></div><div class="box"><div class="row"><span>支付时间</span><span>2026-11-23 13:26</span></div><div class="row"><span>支付方式</span><span>零钱 余额</span></div><div class="row"><span>交易单号</span><span>4200 0026 1123 1326 0952</span></div><div class="row"><span>发票</span><span>可开电子发票</span></div></div><div class="btns" style="--c:#1aad5f"><span class="p">完成</span></div></body></html>

@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="shot" content="1440x1420"><meta name="shot-full" content="no"><meta name="now" content="2026-11-24 10:00"><title>火车票订单 · E2611230588</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1680px;height:1050px;overflow:hidden}
+body{font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;font-size:13px;line-height:1.45;color:#1d1d1f;-webkit-font-smoothing:antialiased;position:relative}
+a{color:inherit;text-decoration:none}
+.av{display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:none;font-weight:500;line-height:1}
+.wall{position:absolute;inset:0}
+.mbar{position:absolute;left:0;top:0;right:0;height:26px;background:rgba(246,246,248,.86);border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;padding:0 14px;font-size:13.5px;z-index:900;gap:19px;color:#111}
+.mbar b{font-weight:700}.mbar .r{margin-left:auto;display:flex;gap:16px;align-items:center}
+.mbar svg{display:block}
+.dock{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);height:70px;padding:7px 10px;background:rgba(240,240,245,.62);border:1px solid rgba(255,255,255,.5);border-radius:20px;display:flex;gap:7px;z-index:900;box-shadow:0 4px 20px rgba(0,0,0,.18)}
+.dock .ic{width:54px;height:54px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:29px;position:relative;box-shadow:0 1px 3px rgba(0,0,0,.25);font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;color:#fff;font-weight:700}
+.dock .ic.dk{font-size:19px;color:#9fe39f}
+.dock .ic i{position:absolute;bottom:-7px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#333}
+.dock .sep{width:1px;background:rgba(0,0,0,.2);margin:4px 2px}
+.dock .ic em{position:absolute;top:-5px;right:-5px;background:#ff3b30;color:#fff;font-size:11px;font-style:normal;border-radius:9px;padding:0 5px;line-height:17px;font-weight:600;font-family:"PingFang SC", "Hiragino Sans GB", sans-serif}
+.dicon{position:absolute;width:86px;text-align:center;color:#fff;font-size:12px;text-shadow:0 1px 2px rgba(0,0,0,.6);z-index:1}
+.dicon div{width:56px;height:56px;margin:0 auto 4px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:34px}
+.win{position:absolute;border-radius:11px;overflow:hidden;background:#fff;box-shadow:0 22px 60px rgba(0,0,0,.38),0 0 0 .5px rgba(0,0,0,.35)}
+.win.inact{box-shadow:0 12px 32px rgba(0,0,0,.22),0 0 0 .5px rgba(0,0,0,.25)}
+.win>.body{position:absolute;inset:0;overflow:hidden}
+.lights{position:absolute;left:13px;display:flex;gap:8px;z-index:50}
+.lights i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}
+.inact .lights i{background:#d5d5d8!important}
+.tbar{background:#ececef;border-bottom:1px solid #d4d4d8}
+.inact .tbar{background:#f5f5f7;color:#8a8a8e}
+.std-tb{height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#333}
+.inact .std-tb{color:#aaa}
+.note{position:absolute;right:12px;width:356px;background:rgba(246,246,248,.96);border-radius:15px;padding:11px 13px;display:flex;gap:10px;box-shadow:0 8px 28px rgba(0,0,0,.25);z-index:950;font-size:13px}
+.note .ni{width:36px;height:36px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px}
+.note .ntt{display:flex;justify-content:space-between;align-items:baseline}.note .ntt b{font-size:13px}.note .ntt span{color:#8a8a8e;font-size:12px}
+.note .nb{color:#333;line-height:1.4;margin-top:1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+.bw{position:absolute;inset:0;display:flex;flex-direction:column;background:#fff}
+.bw-tabs{height:38px;display:flex;align-items:flex-end;padding:0 8px 0 84px;gap:1px;background:#dcdde2;border-bottom:none}
+.inact .bw-tabs{background:#e9e9ec}
+.bw-tab{flex:1 1 0;min-width:0;max-width:210px;height:31px;display:flex;align-items:center;gap:6px;padding:0 9px;font-size:12px;color:#444;border-radius:8px 8px 0 0;position:relative;white-space:nowrap}
+.bw-tab+.bw-tab:before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:1px;background:#b9bac0}
+.bw-tab.on{background:#fff;color:#111}.bw-tab.on:before,.bw-tab.on+.bw-tab:before{display:none}
+.bw-tab .fv{width:14px;height:14px;border-radius:3px;flex:none;font-size:9px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bw-tab .tt{overflow:hidden;text-overflow:ellipsis;flex:1}.bw-tab .x{color:#888;font-size:11px}
+.bw-plus{width:28px;height:31px;display:flex;align-items:center;justify-content:center;color:#555;font-size:17px}
+.bw-nav{height:38px;display:flex;align-items:center;gap:12px;padding:0 12px;border-bottom:1px solid #e3e3e6;color:#555;font-size:15px}
+.bw-url{flex:1;height:28px;border-radius:14px;background:#f0f1f4;display:flex;align-items:center;padding:0 14px;font-size:13px;color:#222;gap:8px}
+.bw-url .h{color:#888}
+.bw-bm{height:28px;display:flex;align-items:center;gap:16px;padding:0 14px;border-bottom:1px solid #e3e3e6;font-size:12px;color:#444;white-space:nowrap;overflow:hidden}
+.bw-pg{flex:1;overflow:hidden;position:relative}
+
+.st{font-size:13px;color:#222;background:#f3f4f6;min-height:100%}
+.st-top{height:28px;background:#2b2f36;color:#b9bec7;font-size:12px;display:flex;align-items:center;gap:16px;padding:0 32px}
+.st-top .r{margin-left:auto;display:flex;gap:14px}
+.st-hd{background:#fff;display:flex;align-items:center;gap:26px;padding:0 32px;height:58px;border-bottom:1px solid #e3e5e8}
+.st-hd.dk{background:var(--c);color:#fff;border:none}.st-hd.dk .st-logo{color:#fff}.st-hd.dk .st-nav{color:#eef}.st-hd.dk .st-nav .on{color:#fff;border-color:#fff}
+.st-hd.dk .st-sch{background:rgba(255,255,255,.18);border:none;color:#e6e6f0}
+.st-logo{font-size:21px;font-weight:800;color:var(--c);white-space:nowrap}.st-logo small{font-size:12px;color:#999;font-weight:400;margin-left:6px}
+.st-nav{display:flex;gap:22px;font-size:14px;color:#333;white-space:nowrap}.st-nav span{padding:18px 0 16px;border-bottom:2px solid transparent}.st-nav .on{color:var(--c);font-weight:600;border-color:var(--c)}
+.st-sch{margin-left:auto;width:250px;height:30px;border:1px solid #dcdcdc;border-radius:15px;padding:0 12px;display:flex;align-items:center;color:#aaa;font-size:12px;flex:none}
+.st-u{display:flex;align-items:center;gap:6px;font-size:13px;white-space:nowrap}
+.st-crumb{padding:10px 32px 0;font-size:12px;color:#888}
+.st-b{display:flex;gap:16px;padding:10px 32px 16px;align-items:flex-start}
+.st-l{width:210px;flex:none}.st-m{flex:1;min-width:0}.st-r{width:300px;flex:none}
+.cd{background:#fff;border:1px solid #e4e6ea;border-radius:6px;padding:14px 18px;margin-bottom:12px}
+.cd h1{font-size:20px;line-height:1.4;margin-bottom:6px}.cd h3{font-size:15px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:baseline}
+.cd h3 span{font-size:12px;color:#999;font-weight:400}
+.meta{font-size:12px;color:#888;display:flex;gap:16px;margin-bottom:8px;flex-wrap:wrap}
+.cd p{font-size:13.5px;line-height:1.75;margin:5px 0}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:7px 12px;font-size:13.5px;line-height:1.5}.kv b{color:#888;font-weight:400}
+table.tb{width:100%;border-collapse:collapse;font-size:12.5px}table.tb th{background:#f5f6f8;color:#666;font-weight:500;text-align:left;padding:7px 8px;border-bottom:1px solid #e6e6e6;white-space:nowrap}
+table.tb td{padding:7px 8px;border-bottom:1px solid #f0f0f0;vertical-align:top}table.tb tr.k td{background:#fffbe8}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:3px;white-space:nowrap}
+.t-ok{background:#e8f7ee;color:#2a9d55}.t-w{background:#fff3e0;color:#d97706}.t-x{background:#f2f2f2;color:#888}.t-b{background:#e6f0ff;color:#2f6fde}.t-r{background:#fdecec;color:#d9363e}
+.stt{display:flex;gap:14px;align-items:center;border-radius:6px;padding:12px 16px;margin-bottom:12px}.stt .ic{font-size:28px}.stt b{font-size:16px;display:block}.stt span{font-size:12.5px;opacity:.85}
+.li{font-size:12.5px;line-height:23px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#444;display:flex;gap:8px}.li .t{flex:1;overflow:hidden;text-overflow:ellipsis}.li .d{color:#999;flex:none}
+.ad{border-radius:6px;padding:14px 16px;color:#fff;margin-bottom:12px;position:relative}.ad b{font-size:16px;display:block}.ad p{font-size:12.5px;margin:4px 0 8px}
+.ad span{background:#fff;color:#333;padding:2px 12px;border-radius:12px;font-size:12px}.ad i{position:absolute;right:6px;bottom:4px;font-size:10px;font-style:normal;opacity:.75}
+.sn{background:#fff;border:1px solid #e4e6ea;border-radius:6px;padding:8px 0;margin-bottom:12px}.sn h6{font-size:12px;color:#999;font-weight:400;padding:8px 16px 4px}
+.sn div{padding:6px 16px;font-size:13px;color:#444}.sn div.on{background:var(--cl);color:var(--c);font-weight:600;border-left:3px solid var(--c);padding-left:13px}
+.btn{display:inline-block;padding:6px 18px;border-radius:4px;background:var(--c);color:#fff;font-size:13px;margin-right:8px}.btn.g{background:#fff;color:#555;border:1px solid #ccc}
+.st-ft{background:#2b2f36;color:#9aa0a8;font-size:12px;text-align:center;line-height:1.9;padding:16px}
+.tl{border-left:2px solid #e3e3e3;margin-left:6px;padding-left:16px}.tl div{position:relative;font-size:13px;padding:3px 0 9px;color:#666}
+.tl div:before{content:"";position:absolute;left:-22px;top:8px;width:10px;height:10px;border-radius:50%;background:#ccc}.tl div.on{color:#222}.tl div.on:before{background:var(--c)}.tl div i{font-style:normal;color:#999;font-size:12px;margin-right:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pc{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px}.pc .im{width:56px;height:56px;border-radius:4px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px}
+.pc b{font-weight:500;display:block;line-height:1.4}.pc em{font-style:normal;color:#e4393c}
+html,body{width:1440px;height:1420px;overflow:hidden}</style></head><body><div class="win" style="left:0;top:0;width:1440px;height:1420px;border-radius:0;box-shadow:none"><div class="lights" style="top:13px"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><div class="body"><div class="bw"><div class="tbar bw-tabs"><div class="bw-tab on"><span class="fv" style="background:hsl(163,55%,48%)">火</span><span class="tt">火车票订单 · E2611230588</span><span class=x>✕</span></div><div class="bw-tab"><span class="fv" style="background:hsl(193,55%,48%)">1</span><span class="tt">12月行程安排.docx - 在线文档</span></div><div class="bw-tab"><span class="fv" style="background:hsl(189,55%,48%)">社</span><span class="tt">社区 - 前端技术交流</span></div><div class="bw-tab"><span class="fv" style="background:hsl(226,55%,48%)">翻</span><span class="tt">翻译 - 云岫翻译</span></div><div class="bw-tab"><span class="fv" style="background:hsl(348,55%,48%)">期</span><span class="tt">期末复习资料 - 网盘</span></div><div class="bw-tab"><span class="fv" style="background:hsl(207,55%,48%)">在</span><span class="tt">在线表格：部门预算</span></div><div class="bw-tab"><span class="fv" style="background:hsl(134,55%,48%)">车</span><span class="tt">车次查询 - 行旅出行</span></div><div class="bw-tab"><span class="fv" style="background:hsl(90,55%,48%)">帮</span><span class="tt">帮助中心 - 数据同步说明</span></div><div class="bw-tab"><span class="fv" style="background:hsl(23,55%,48%)">招</span><span class="tt">招聘 | 高级产品经理</span></div><div class="bw-tab"><span class="fv" style="background:hsl(186,55%,48%)">快</span><span class="tt">快递查询 - 运单详情</span></div><div class="bw-tab"><span class="fv" style="background:hsl(34,55%,48%)">电</span><span class="tt">电影《北方的雪》- 购票</span></div><div class="bw-tab"><span class="fv" style="background:hsl(233,55%,48%)">租</span><span class="tt">租房 | 杭州拱墅区两居室</span></div><div class="bw-tab"><span class="fv" style="background:hsl(58,55%,48%)">知</span><span class="tt">知识问答：电暖器哪种省电</span></div><div class="bw-plus">+</div></div><div class="bw-nav"><span>←</span><span style="color:#bbb">→</span><span>↻</span><div class="bw-url"><span style="font-size:11px">🔒</span><span>trains.xinglv.example<span class="h">/order/E2611230588</span></span><span style="margin-left:auto;color:#888">☆</span></div><span>⬇</span><span>⋯</span><span class="av" style="width:24px;height:24px;border-radius:50%;background:#7a8fd1;font-size:11px">林</span></div><div class="bw-bm"><span>📁 工作</span><span>📁 常用</span><span>东方快讯</span><span>青岚邮箱</span><span>运营后台</span><span>📁 学习</span><span>在线文档</span><span>行旅出行</span><span>网盘</span><span>📁 购物</span><span>地图</span><span>翻译</span><span>📁 其他</span></div><div class="bw-pg"><div class="st" style="--c:#2f6fde;--cl:#e8f0fd"><div class="st-top"><span>首页</span><span>手机版</span><span>帮助中心</span><div class="r"><span>客服热线 000-0000-0000</span><span>消息 3</span><span>退出</span></div></div><div class="st-hd"><div class="st-logo">行旅出行<small>xinglv.example</small></div><div class="st-nav"><span class="on">首页</span><span class="">火车票</span><span class="">机票</span><span class="">酒店</span><span class="">我的订单</span></div><div class="st-sch">🔍 搜索</div><div class="st-u"><span class="av" style="width:26px;height:26px;border-radius:50%;font-size:10px;background:hsl(321,42%,58%)">林舟</span><span>林舟 ▾</span></div></div><div class="st-crumb">我的订单 › 火车票 › 订单详情</div><div class="st-b"><div class=st-l><div class="sn"><h6>我的订单</h6><div class="on">火车票</div><div class="">机票</div><div class="">酒店</div><div class="">汽车票</div><h6>我的</h6><div class="">常用乘车人</div><div class="">优惠券</div><div class="">出行积分</div><div class="">账户设置</div></div></div><div class="st-m"><div class="cd"><h1>火车票订单 · E2611230588</h1><div class="stt" style="background:#e8f0fd;color:#2f6fde"><span class="ic">🚄</span><div><b>已出票 · 12月5日（周六）杭州站 07:12 → 黄山北 09:28</b><span>G1374 次 · 2 位乘车人 · 请携带身份证原件检票</span></div></div></div><div class="grid2"><div class="cd"><h3>出票进度<span></span></h3><div class="tl"><div class="on"><i>11-23 21:16</i>出票成功，座位 6 车 07A、07B</div><div class=""><i>11-23 21:15</i>支付成功 ¥318.00</div><div class=""><i>11-23 21:13</i>提交订单</div></div></div><div class="cd"><h3>订单信息<span></span></h3><div class="kv"><b>车次</b><span>G1374</span><b>出发</b><span>12月5日 07:12 杭州站</span><b>到达</b><span>09:28 黄山北</span><b>乘车人</b><span>林舟、周小雨</span><b>检票口</b><span>开车前 1 小时公布</span><b>订单金额</b><span>¥318.00</span></div></div></div><div class="cd"><h3>车票<span></span></h3><div class="pc"><div class="im" style="background:hsl(33,40%,90%)">💺</div><div style="flex:1"><b>二等座 · 林舟（本人）</b><span style="color:#999">6 车 07A</span></div><div><em>¥159.00</em></div></div><div class="pc"><div class="im" style="background:hsl(42,40%,90%)">💺</div><div style="flex:1"><b>二等座 · 周小雨</b><span style="color:#999">6 车 07B</span></div><div><em>¥159.00</em></div></div></div><div class="cd"><h3>最近的订单<span>全部订单 ›</span></h3><table class="tb"><tr><th>订单号</th><th>内容</th><th>金额</th><th>下单时间</th><th>状态</th></tr><tr class=""><td>E2611090142</td><td>上海 → 杭州 G7375</td><td>¥73.00</td><td>11-09 17:20</td><td><span class="tag t-x">已出行</span></td></tr><tr class=""><td>E2610300377</td><td>杭州 → 南京 G7646</td><td>¥117.00</td><td>10-30 09:02</td><td><span class="tag t-x">已出行</span></td></tr><tr class=""><td>E2610010058</td><td>杭州 → 宁波 G7501</td><td>¥84.50</td><td>09-28 20:40</td><td><span class="tag t-x">已退票</span></td></tr></table></div><div class="cd"><h3>常见问题<span></span></h3><p>改签：开车前可在本页办理改签，开车前 48 小时以上改签免手续费。</p><p>退票：开车前 8 天以上退票不收手续费；48 小时以上、不足 8 天收 5%；24 小时以上、不足 48 小时收 10%。</p><p>取纸质报销凭证：开车前或乘车后 180 天内，持身份证到车站窗口打印。</p></div></div><div class=st-r><div class="cd"><h3>猜你喜欢<span></span></h3><div class="pc"><div class="im" style="background:hsl(14,45%,88%)">🏨</div><div><b>黄山 温泉酒店 · 12月5日入住</b><em>¥468 起</em></div></div><div class="pc"><div class="im" style="background:hsl(164,45%,88%)">🚌</div><div><b>黄山北站 → 景区 大巴</b><em>¥25</em></div></div><div class="pc"><div class="im" style="background:hsl(38,45%,88%)">🎟</div><div><b>黄山风景区 门票</b><em>¥190</em></div></div></div><div class="ad" style="background:linear-gradient(135deg,#2f6fde,#6fa2f0)"><b>会员日</b><p>每周三 火车票改签手续费 5 折</p><span>去看看</span><i>广告</i></div></div></div><div class="st-ft"><div style="display:flex;justify-content:center;gap:90px;padding-bottom:10px;margin-bottom:8px;border-bottom:1px solid #3a3f47;text-align:left"><div><b style="color:#d0d4da;font-weight:500">新手上路</b><div>注册登录</div><div>账号安全</div><div>常见问题</div><div>使用指南</div></div><div><b style="color:#d0d4da;font-weight:500">服务支持</b><div>在线客服</div><div>投诉建议</div><div>退款说明</div><div>发票说明</div></div><div><b style="color:#d0d4da;font-weight:500">关于我们</b><div>公司介绍</div><div>加入我们</div><div>合作伙伴</div><div>媒体报道</div></div><div><b style="color:#d0d4da;font-weight:500">下载 App</b><div>手机版</div><div>平板版</div><div>电脑客户端</div><div>小程序</div></div></div>关于我们 | 联系我们 | 隐私政策 | 用户协议 | 意见反馈 | 网站地图<br>© 2016-2026 行旅出行 xinglv.example 版权所有 · 示例ICP备00000000号</div></div></div></div></div></div></body></html>

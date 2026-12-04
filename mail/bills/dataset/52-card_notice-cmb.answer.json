@@ -1,0 +1,24 @@
+{
+ "question": "52-card_notice-cmb.eml",
+ "tests": "招行 每日通知",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "23-May-2021 01:42:43 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2021-05",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2021-05-21",
+    "desc": "消费 财付通-咖啡GC",
+    "currency": "CNY",
+    "amount": 23.0,
+    "type": "消费",
+    "category": "餐饮"
+   }
+  ]
+ },
+ "chars": 122
+}

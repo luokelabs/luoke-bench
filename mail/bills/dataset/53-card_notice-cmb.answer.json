@@ -1,0 +1,32 @@
+{
+ "question": "53-card_notice-cmb.eml",
+ "tests": "招行 每日通知",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "30-Jul-2021 21:16:45 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2021-07",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2021-07-29",
+    "desc": "消费 美团-超市GD",
+    "currency": "CNY",
+    "amount": 54.2,
+    "type": "消费",
+    "category": "日用超市"
+   },
+   {
+    "date": "2021-07-29",
+    "desc": "消费 美团-超市GD",
+    "currency": "CNY",
+    "amount": 55.2,
+    "type": "消费",
+    "category": "日用超市"
+   }
+  ]
+ },
+ "chars": 145
+}

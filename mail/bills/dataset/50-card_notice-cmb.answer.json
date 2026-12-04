@@ -1,0 +1,32 @@
+{
+ "question": "50-card_notice-cmb.eml",
+ "tests": "招行 每日通知",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "25-Oct-2026 15:07:56 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2026-10",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2026-10-24",
+    "desc": "消费 财付通-商户FY",
+    "currency": "CNY",
+    "amount": 5.0,
+    "type": "消费",
+    "category": "未分类"
+   },
+   {
+    "date": "2026-10-24",
+    "desc": "消费 财付通-水果CK",
+    "currency": "CNY",
+    "amount": 65.8,
+    "type": "消费",
+    "category": "日用超市"
+   }
+  ]
+ },
+ "chars": 152
+}

@@ -1,0 +1,44 @@
+{
+ "question": "36-card_statement-cmb.eml",
+ "tests": "招行 账单，有费用",
+ "issuer": "招商银行",
+ "kind": "card_statement",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "15-Apr-2023 11:52:15 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2023-04",
+  "due": "2023-05-02",
+  "currency": "CNY",
+  "balance": 0.0,
+  "minimum": 0.0,
+  "last": 1030.58,
+  "credits": 1030.58,
+  "transactions": [
+   {
+    "date": "2023-03-30",
+    "desc": "手机银行还款",
+    "currency": "CNY",
+    "amount": -1030.58,
+    "type": "还款或退款"
+   },
+   {
+    "date": "2023-04-01",
+    "desc": "年费 300.00元",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "消费",
+    "category": "金融保险"
+   },
+   {
+    "date": "2023-04-01",
+    "desc": "刷卡 6次免年费 300.00元",
+    "currency": "CNY",
+    "amount": 0.0,
+    "type": "消费",
+    "category": "金融保险"
+   }
+  ]
+ },
+ "chars": 1028
+}

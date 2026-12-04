@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="shot" content="1440x1757"><meta name="shot-full" content="no"><title>公司要裁员，N+1到底怎么算？有哪些坑要注意？</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1680px;height:1050px;overflow:hidden}
+body{font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;font-size:13px;line-height:1.45;color:#1d1d1f;-webkit-font-smoothing:antialiased;position:relative}
+a{color:inherit;text-decoration:none}
+.av{display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:none;font-weight:500;line-height:1}
+.wall{position:absolute;inset:0}
+.mbar{position:absolute;left:0;top:0;right:0;height:26px;background:rgba(246,246,248,.86);border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;padding:0 14px;font-size:13.5px;z-index:900;gap:19px;color:#111}
+.mbar b{font-weight:700}.mbar .r{margin-left:auto;display:flex;gap:16px;align-items:center}
+.mbar svg{display:block}
+.dock{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);height:70px;padding:7px 10px;background:rgba(240,240,245,.62);border:1px solid rgba(255,255,255,.5);border-radius:20px;display:flex;gap:7px;z-index:900;box-shadow:0 4px 20px rgba(0,0,0,.18)}
+.dock .ic{width:54px;height:54px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:29px;position:relative;box-shadow:0 1px 3px rgba(0,0,0,.25);font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;color:#fff;font-weight:700}
+.dock .ic.dk{font-size:19px;color:#9fe39f}
+.dock .ic i{position:absolute;bottom:-7px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#333}
+.dock .sep{width:1px;background:rgba(0,0,0,.2);margin:4px 2px}
+.dock .ic em{position:absolute;top:-5px;right:-5px;background:#ff3b30;color:#fff;font-size:11px;font-style:normal;border-radius:9px;padding:0 5px;line-height:17px;font-weight:600;font-family:"PingFang SC", "Hiragino Sans GB", sans-serif}
+.dicon{position:absolute;width:86px;text-align:center;color:#fff;font-size:12px;text-shadow:0 1px 2px rgba(0,0,0,.6);z-index:1}
+.dicon div{width:56px;height:56px;margin:0 auto 4px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:34px}
+.win{position:absolute;border-radius:11px;overflow:hidden;background:#fff;box-shadow:0 22px 60px rgba(0,0,0,.38),0 0 0 .5px rgba(0,0,0,.35)}
+.win.inact{box-shadow:0 12px 32px rgba(0,0,0,.22),0 0 0 .5px rgba(0,0,0,.25)}
+.win>.body{position:absolute;inset:0;overflow:hidden}
+.lights{position:absolute;left:13px;display:flex;gap:8px;z-index:50}
+.lights i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}
+.inact .lights i{background:#d5d5d8!important}
+.tbar{background:#ececef;border-bottom:1px solid #d4d4d8}
+.inact .tbar{background:#f5f5f7;color:#8a8a8e}
+.std-tb{height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#333}
+.inact .std-tb{color:#aaa}
+.note{position:absolute;right:12px;width:356px;background:rgba(246,246,248,.96);border-radius:15px;padding:11px 13px;display:flex;gap:10px;box-shadow:0 8px 28px rgba(0,0,0,.25);z-index:950;font-size:13px}
+.note .ni{width:36px;height:36px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px}
+.note .ntt{display:flex;justify-content:space-between;align-items:baseline}.note .ntt b{font-size:13px}.note .ntt span{color:#8a8a8e;font-size:12px}
+.note .nb{color:#333;line-height:1.4;margin-top:1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+.bw{position:absolute;inset:0;display:flex;flex-direction:column;background:#fff}
+.bw-tabs{height:38px;display:flex;align-items:flex-end;padding:0 8px 0 84px;gap:1px;background:#dcdde2;border-bottom:none}
+.inact .bw-tabs{background:#e9e9ec}
+.bw-tab{flex:1 1 0;min-width:0;max-width:210px;height:31px;display:flex;align-items:center;gap:6px;padding:0 9px;font-size:12px;color:#444;border-radius:8px 8px 0 0;position:relative;white-space:nowrap}
+.bw-tab+.bw-tab:before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:1px;background:#b9bac0}
+.bw-tab.on{background:#fff;color:#111}.bw-tab.on:before,.bw-tab.on+.bw-tab:before{display:none}
+.bw-tab .fv{width:14px;height:14px;border-radius:3px;flex:none;font-size:9px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bw-tab .tt{overflow:hidden;text-overflow:ellipsis;flex:1}.bw-tab .x{color:#888;font-size:11px}
+.bw-plus{width:28px;height:31px;display:flex;align-items:center;justify-content:center;color:#555;font-size:17px}
+.bw-nav{height:38px;display:flex;align-items:center;gap:12px;padding:0 12px;border-bottom:1px solid #e3e3e6;color:#555;font-size:15px}
+.bw-url{flex:1;height:28px;border-radius:14px;background:#f0f1f4;display:flex;align-items:center;padding:0 14px;font-size:13px;color:#222;gap:8px}
+.bw-url .h{color:#888}
+.bw-bm{height:28px;display:flex;align-items:center;gap:16px;padding:0 14px;border-bottom:1px solid #e3e3e6;font-size:12px;color:#444;white-space:nowrap;overflow:hidden}
+.bw-pg{flex:1;overflow:hidden;position:relative}
+
+.art{font-size:16px;line-height:1.8;color:#262626}
+.art p{margin:0 0 14px;text-align:justify}.art h2{font-size:19px;margin:22px 0 10px;color:#111}.art h3{font-size:17px;margin:16px 0 8px}
+.art ul{margin:0 0 14px 22px}.art li{margin:3px 0}
+.art .tb{border-collapse:collapse;width:100%;margin:6px 0 16px;font-size:14px;line-height:1.6}
+.art .tb th,.art .tb td{border:1px solid #dcdcdc;padding:6px 10px;text-align:left}.art .tb th{background:#f3f4f6}
+.art .tip{background:#f6f8fb;border-left:4px solid #8aa6cf;padding:10px 14px;margin:0 0 14px;font-size:15px;color:#333}
+.art figure{margin:4px 0 16px}.art figure div{border-radius:4px}.art figcaption{font-size:13px;color:#888;text-align:center;margin-top:6px}
+.inad{border:1px solid #eee;background:#fffaf3;display:flex;gap:14px;align-items:center;padding:12px 14px;margin:0 0 16px;border-radius:4px;position:relative}
+.inad .pic{width:96px;height:64px;border-radius:4px;flex:none}.inad b{font-size:15px;display:block}.inad span{font-size:13px;color:#777}
+.inad i{position:absolute;right:6px;top:4px;font-style:normal;font-size:11px;color:#aaa;border:1px solid #ddd;padding:0 4px;border-radius:2px}
+
+.qa{background:#f6f6f6;font-size:14px;color:#1a1a1a;padding-bottom:30px}
+.qa-hd{background:#fff;height:54px;display:flex;align-items:center;gap:26px;padding:0 160px;font-size:15px;color:#555;box-shadow:0 1px 3px rgba(0,0,0,.06)}.qa-hd .lg{font-size:24px;font-weight:800}
+.qa-hd .sch{margin-left:auto;width:340px;height:34px;background:#f6f6f6;border-radius:17px;color:#999;font-size:13px;display:flex;align-items:center;padding-left:16px}.qa-hd .ask{color:#fff;padding:6px 18px;border-radius:17px;font-size:14px}
+.qa-q{background:#fff;margin-top:10px;padding:16px 0 14px}.qa-q .w{padding:0 160px}.tg span{background:#eef6f4;color:#0d7d6c;border-radius:12px;padding:3px 10px;font-size:13px;margin-right:8px}
+.qa-q h1{font-size:22px;margin:12px 0 8px;line-height:1.4}.qa-q p{color:#444;font-size:15px;line-height:1.7}.qs{display:flex;gap:16px;align-items:center;margin-top:12px;color:#888;font-size:14px}.qs .fo{color:#fff;padding:6px 16px;border-radius:4px}
+.qa-in{display:flex;gap:12px;padding:10px 160px 0}.qa-m{flex:1;min-width:0;background:#fff;padding:0 20px 10px}.qa-s{width:296px;flex:none}
+.cnt{padding:12px 0;border-bottom:1px solid #eee;font-weight:600}.an{padding:16px 0}.aa{display:flex;gap:10px;align-items:center}.aa b{display:block;font-size:15px}.aa span{font-size:13px;color:#888}
+.ag{font-size:13px;color:#888;margin:10px 0}.at{font-size:13px;color:#999}.ab{display:flex;gap:16px;margin-top:10px;color:#888;align-items:center}.ab span:first-child{padding:5px 12px;border-radius:3px}
+.more{font-weight:600;padding:12px 0;border-top:8px solid #f6f6f6;margin:0 -20px;padding-left:20px}
+.oa{display:flex;gap:10px;padding:12px 0;border-top:1px solid #f0f0f0}.oa b{font-size:14px}.oa span{font-size:12px;color:#999;margin-left:8px}.oa p{margin:6px 0;line-height:1.7;font-size:15px}.oa em{font-style:normal;font-size:12px;color:#999}
+.bx3{background:#fff;padding:12px 16px;margin-bottom:10px}.bx3 h4{font-size:15px;padding-bottom:6px;border-bottom:1px solid #eee}.bx3 div{padding:8px 0;font-size:14px;line-height:1.5;color:#2b3a36}.bx3 div span{display:block;color:#999;font-size:12px}
+.qad{background:#fff;padding:14px 16px;position:relative}.qad b{font-size:16px}.qad p{color:#666;font-size:13px;margin-top:4px}.qad i{position:absolute;right:8px;top:8px;font-style:normal;font-size:11px;color:#999;border:1px solid #ddd;padding:0 4px}
+html,body{width:1440px;height:1757px;overflow:hidden}</style></head><body><div class="win" style="left:0;top:0;width:1440px;height:1757px;border-radius:0;box-shadow:none"><div class="lights" style="top:13px"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><div class="body"><div class="bw"><div class="tbar bw-tabs"><div class="bw-tab"><span class="fv" style="background:hsl(247,55%,48%)">天</span><span class="tt">天气预报 - 上海 7天</span></div><div class="bw-tab"><span class="fv" style="background:hsl(186,55%,48%)">快</span><span class="tt">快递查询 - 运单详情</span></div><div class="bw-tab"><span class="fv" style="background:hsl(134,55%,48%)">车</span><span class="tt">车次查询 - 行旅出行</span></div><div class="bw-tab"><span class="fv" style="background:hsl(261,55%,48%)">菜</span><span class="tt">菜谱：番茄牛腩的做法</span></div><div class="bw-tab"><span class="fv" style="background:hsl(105,55%,48%)">股</span><span class="tt">股票行情 - 财经频道</span></div><div class="bw-tab"><span class="fv" style="background:hsl(347,55%,48%)">东</span><span class="tt">东方快讯 - 新闻首页</span></div><div class="bw-tab"><span class="fv" style="background:hsl(321,55%,48%)">冬</span><span class="tt">冬季羽绒服 - 禾木优选</span></div><div class="bw-tab"><span class="fv" style="background:hsl(168,55%,48%)">新</span><span class="tt">新标签页</span></div><div class="bw-tab on"><span class="fv" style="background:hsl(239,55%,48%)">公</span><span class="tt">公司要裁员，N+1到底怎么算？有哪些 - 答谷</span><span class=x>✕</span></div><div class="bw-tab"><span class="fv" style="background:hsl(207,55%,48%)">在</span><span class="tt">在线表格：部门预算</span></div><div class="bw-plus">+</div></div><div class="bw-nav"><span>←</span><span style="color:#bbb">→</span><span>↻</span><div class="bw-url"><span style="font-size:11px">🔒</span><span>www.dagu.example<span class="h">/question/51029384/answer/133021</span></span><span style="margin-left:auto;color:#888">☆</span></div><span>⬇</span><span>⋯</span><span class="av" style="width:24px;height:24px;border-radius:50%;background:#7a8fd1;font-size:11px">林</span></div><div class="bw-bm"><span>📁 工作</span><span>📁 常用</span><span>东方快讯</span><span>青岚邮箱</span><span>运营后台</span><span>📁 学习</span><span>在线文档</span><span>行旅出行</span><span>网盘</span><span>📁 购物</span><span>地图</span><span>翻译</span><span>📁 其他</span></div><div class="bw-pg"><div style="transform:translateY(-0px)"><div id="pg"><div class="qa"><div class="qa-hd"><span class="lg" style="color:#0d7d6c">答谷</span><span>推荐</span><span>热榜</span><span>话题</span><span>圆桌</span><div class="sch">搜索你感兴趣的内容</div><span class="ask" style="background:#0d7d6c">我要提问</span></div>
+<div class="qa-q"><div class="w"><div class="tg"><span>裁员</span><span>劳动法</span><span>经济补偿</span></div><h1>公司要裁员，N+1到底怎么算？有哪些坑要注意？</h1><p>公司说下个月要“优化”一批人，可能有我。工作了3年8个月，月薪税前18000，想提前了解一下能拿多少补偿。</p>
+<div class="qs"><span class="fo" style="background:#0d7d6c">关注问题</span><span>✎ 我来答</span><span>8921 人关注 · 被浏览 302.7万</span></div></div></div>
+<div class="qa-in"><div class="qa-m"><div class="cnt">641 个回答 · 默认排序</div>
+<div class="an"><div class="aa"><span class="av" style="width:38px;height:38px;border-radius:50%;font-size:17px;background:hsl(59,42%,58%)">劳</span><div><b>劳动法律师周敏</b><span>执业律师 · 劳动争议方向</span></div></div>
+<div class="ag">5597 人觉得这个回答有用</div><div class="art"><p>作为劳动争议方向的执业律师，我把N+1怎么算、常见的坑说一下，最后帮你算一下你的情况。以下按《劳动合同法》的一般规定讲，具体到各地会有一些差别。</p><h2>一、N是什么</h2><p>N是经济补偿，按你在这家公司的工作年限算：<b>每满1年给1个月工资</b>；6个月以上不满1年的，按1年算；不满6个月的，给半个月工资。</p><p>这里的“月工资”，是指你<b>离职前12个月的平均工资</b>，包括基本工资、奖金、津贴、补贴等，是税前的应发工资，不是到手的。很多公司只按基本工资算，这是第一个坑。</p><p>但有一个上限：如果你的月工资高于当地上年度职工月平均工资的3倍，就按3倍算，而且年限最多算12年。</p><h2>二、+1是什么</h2><p>+1是“代通知金”。公司裁员如果没有<b>提前30天书面通知</b>你，就要多给1个月工资。如果提前30天通知了，就没有这个+1，只有N。</p><p>注意，+1的那个月工资，按你上个月的工资标准算，不是12个月平均。</p><h2>三、2N又是什么</h2><p>如果公司<b>违法解除</b>劳动合同，比如没有法定理由就辞退你、或者裁员程序不合法，那你可以要求2N的赔偿金。2N和N+1不能同时拿。</p><h2>四、常见的坑</h2><p><b>坑一：让你签“主动离职”。</b>有的公司会说“你签个辞职申请，我们给你补偿”，签了主动离职，法律上就没有经济补偿了，公司就算答应给，也可能变卦。<b>千万不要签“个人原因离职”</b>，要写“协商一致解除”或者“公司提出解除”。</p><p><b>坑二：补偿里扣了年终奖、年假。</b>未休年假要按日工资的200%另外补；年终奖如果合同或者制度里有约定，按约定发放，这些都不能算在N+1里面。</p><p><b>坑三：先停你的工作，再说你“旷工”。</b>有的公司会突然停掉你的门禁、账号，然后说你旷工。遇到这种情况，要保留证据（拍照、录音、邮件），继续正常要求上班。</p><p><b>坑四：让你当天签字。</b>协议拿到手后可以带回家仔细看，没有法律规定必须当天签。</p><h2>五、算一下你的情况</h2><p>你工作3年8个月，按4年算（8个月超过6个月，按1年算），N=4。</p><p>如果你离职前12个月平均工资是18000元（假设没有奖金），而且这个数没有超过当地平均工资的3倍：</p><ul><li>N = 4 × 18000 = 72000元；</li><li>如果公司没提前30天通知，+1 = 18000元；</li><li>合计N+1 = 90000元。</li></ul><p>另外，如果你今年还有没休的年假，要另外算；经济补偿在当地上年平均工资3倍以内的部分免个人所得税。</p><h2>六、谈不拢怎么办</h2><p>可以向公司所在地的劳动争议仲裁委员会申请仲裁，<b>仲裁是免费的</b>，时效是1年，从离职那天算起。仲裁前可以先咨询12333。</p><h2>补充几个常被问的问题</h2><p><b>问：公司说按“末位淘汰”辞退我，合法吗？</b><br>答：单纯因为考核排名末位就解除劳动合同，一般属于违法解除。公司需要证明你不能胜任工作，并且经过培训或者调整岗位后仍然不能胜任，才能解除，而且要给N（或者N+1）。</p><p><b>问：怀孕期间能被裁吗？</b><br>答：女职工在孕期、产期、哺乳期内，公司不能以裁员、不胜任等理由解除劳动合同。如果公司这样做，属于违法解除，可以要求继续履行合同，或者要求2N的赔偿金。</p><p><b>问：补偿什么时候发？</b><br>答：经济补偿应该在办理工作交接时支付。协议里要写清楚支付的金额和日期，最好约定逾期支付的违约责任。</p><p><b>问：签了协议还能反悔吗？</b><br>答：一般不能。除非能证明签协议时存在欺诈、胁迫或者重大误解，否则协议有效。所以一定要想清楚再签。</p><h2>谈判的时候</h2><p>1. 提前把劳动合同、工资条、银行流水、考勤记录、绩效记录准备好，算清楚自己的N和月工资；<br>2. 谈话时可以录音，作为以后的证据；<br>3. 不要情绪化，也不要当场答应，告诉对方“我回去考虑一下”；<br>4. 可以在法律规定的基础上争取更多，比如多给一个月、年终奖按比例发放，很多公司是有谈判空间的。</p><h2>关于月工资的几个细节</h2><p>1. <b>奖金怎么算：</b>离职前12个月里发的季度奖、年终奖，一般都要算进平均工资。比如年终奖发了3万元，平均到12个月，每月要多算2500元；<br>2. <b>加班费算不算：</b>一般也算，是你实际拿到的劳动报酬；<br>3. <b>工作不满12个月的：</b>按实际工作的月数计算平均工资；<br>4. <b>工资低于最低工资的：</b>按当地最低工资标准计算。</p><p>这些细节加起来，有时候差别很大。建议你把过去12个月的工资条找出来，把每个月的应发工资加起来除以12，自己先算一遍。</p><p>祝你一切顺利，也希望你不在名单里。</p></div><div class="at">发布于 2026-11-03 19:20 · 著作权归作者所有</div>
+<div class="ab"><span style="background:#e6f4f1;color:#0d7d6c">👍 有用 5597</span><span>没用</span><span>💬 371 条评论</span><span>↗ 分享</span><span>☆ 收藏</span></div></div>
+<div class="more">其他回答</div><div class="oa"><span class="av" style="width:30px;height:30px;border-radius:50%;font-size:13px;background:hsl(16,42%,58%)">被</span><div><b>被优化的程序员</b><span>2026-11-04</span><p>我们公司给的是N+3，所以法律规定应该是N+3吧</p><em>有用 2240 · 评论</em></div></div><div class="oa"><span class="av" style="width:30px;height:30px;border-radius:50%;font-size:13px;background:hsl(14,42%,58%)">H</span><div><b>HR李姐</b><span>2026-11-04</span><p>补充：+1可以用提前30天通知代替，很多公司会这么做</p><em>有用 1102 · 评论</em></div></div><div class="oa"><span class="av" style="width:30px;height:30px;border-radius:50%;font-size:13px;background:hsl(178,42%,58%)">打</span><div><b>打工人老王</b><span>2026-11-05</span><p>年终奖算不算进月工资？</p><em>有用 320 · 评论</em></div></div></div>
+<div class="qa-s"><div class="bx3"><h4>相关问题</h4><div>被裁员可以领失业金吗<span>233 个回答</span></div><div>劳动仲裁流程是怎样的<span>172 个回答</span></div><div>试用期被辞退有补偿吗<span>390 个回答</span></div><div>签了竞业协议离职后怎么办<span>368 个回答</span></div></div><div class="qad"><b>劳动维权在线咨询</b><p>律师1对1咨询，首次29元</p><i>广告</i></div></div></div></div></div></div></div></div></div></div></body></html>

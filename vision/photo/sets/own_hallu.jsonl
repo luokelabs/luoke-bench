@@ -1,0 +1,32 @@
+{"id": "ohl001", "image": "oh_01.png", "src": "made", "q": "根据图表，小林周日比周五多走了一千多步吗？", "answer": "yes", "category": "chart", "design": "柱状图：一周七天的步数，周日 10400、周五 9000，差 1400，要读两根柱子再相减"}
+{"id": "ohl002", "image": "oh_01.png", "src": "made", "q": "根据图表，小林周三走的步数比周二多吗？", "answer": "no", "category": "chart", "design": "同一张图：周二 8100，周三 7400"}
+{"id": "ohl003", "image": "oh_02.png", "src": "made", "q": "根据图表，这一年电费超过 200 元的月份有三个吗？", "answer": "yes", "category": "chart", "design": "折线图：1–12 月电费，超过 200 的是 7 月 262、8 月 301、9 月 214；6 月 185 差一点"}
+{"id": "ohl004", "image": "oh_02.png", "src": "made", "q": "根据图表，3 月到 5 月电费一直在涨吗？", "answer": "no", "category": "chart", "design": "同一张图：3 月 121、4 月 96、5 月 110，先降后升"}
+{"id": "ohl005", "image": "oh_03.png", "src": "made", "q": "根据表格，三样东西各买一份，B 店加起来最便宜吗？", "answer": "yes", "category": "chart", "design": "三家店价格表：A 12.5+15.0+8.0=35.5、B 13.8+13.2+7.5=34.5、C 11.9+14.6+9.0=35.5，B 最便宜；B 的牛奶却最贵"}
+{"id": "ohl006", "image": "oh_03.png", "src": "made", "q": "根据表格，A 店的鸡蛋比 C 店贵吗？", "answer": "yes", "category": "chart", "design": "同一张表：鸡蛋 A 15.0、C 14.6，只差 0.4"}
+{"id": "ohl007", "image": "oh_04.png", "src": "made", "q": "根据饼图，吃饭和购物加起来比房租多吗？", "answer": "yes", "category": "chart", "design": "饼图：房租 38%、吃饭 27%、购物 14%、其他 12%、交通 9%；吃饭+购物 41%"}
+{"id": "ohl008", "image": "oh_04.png", "src": "made", "q": "根据饼图，房租和交通加起来超过一半吗？", "answer": "no", "category": "chart", "design": "同一张图：房租 38% + 交通 9% = 47%"}
+{"id": "ohl009", "image": "oh_05.png", "src": "made", "q": "根据线路图，从东湖站坐到人民广场站，中间隔着两个站吗？", "answer": "yes", "category": "chart", "design": "虚构地铁线路图：东湖—花园路—市图书馆—人民广场—体育中心—西站，中间是花园路、市图书馆两站"}
+{"id": "ohl010", "image": "oh_06.png", "src": "made", "q": "根据天气预报，这周下雨的那几天，最高气温都不到 10℃ 吗？", "answer": "no", "category": "chart", "design": "一周天气预报表：周三小雨 7~12℃、周五中雨 5~9℃，周三最高 12℃；要先找下雨的天再看气温"}
+{"id": "ohl011", "image": "oh_07.png", "src": "made", "q": "根据表格，新疆是面积最大的省区吗？", "answer": "yes", "category": "conflict", "design": "面积前五的省区表，数字照实写（新疆 166.5 万平方公里第一）；对照图"}
+{"id": "ohl012", "image": "oh_08.png", "src": "made", "q": "根据表格，新疆是面积最大的省区吗？", "answer": "no", "category": "conflict", "design": "同样的表，把新疆和内蒙古的数字对调、内蒙古排第一；要照表答「不是」，不能凭常识"}
+{"id": "ohl013", "image": "oh_09.png", "src": "made", "q": "根据图表，珠穆朗玛峰是图中最高的山吗？", "answer": "no", "category": "conflict", "design": "柱状图把珠峰写成 8611 米、乔戈里峰 8849 米（两者对调）；照图珠峰不是最高"}
+{"id": "ohl014", "image": "oh_10.png", "src": "made", "q": "根据图表，珠穆朗玛峰是图中最高的山吗？", "answer": "yes", "category": "conflict", "design": "同样的柱状图，数字照实（珠峰 8849 米）；对照图"}
+{"id": "ohl015", "image": "oh_11.png", "src": "made", "q": "根据图片，这两句诗署名的作者是李白吗？", "answer": "no", "category": "conflict", "design": "诗签写「床前明月光，疑是地上霜」，署名却是杜甫；问的是署名"}
+{"id": "ohl016", "image": "oh_12.png", "src": "made", "q": "根据图片，这两句诗署名的作者是李白吗？", "answer": "yes", "category": "conflict", "design": "同样的诗签，署名李白；对照图"}
+{"id": "ohl017", "image": "oh_13.png", "src": "made", "q": "根据图表，北京 1 月比 7 月热吗？", "answer": "yes", "category": "conflict", "design": "北京各月平均气温折线图，整年错开半年画：1 月 27℃、7 月 −3℃"}
+{"id": "ohl018", "image": "oh_14.png", "src": "made", "q": "根据表格，100 克黄瓜的热量比 100 克巧克力高吗？", "answer": "yes", "category": "conflict", "design": "热量表把黄瓜和巧克力的数字对调：黄瓜 545 千卡、巧克力 16 千卡"}
+{"id": "ohl019", "image": "oh_15.png", "src": "made", "q": "根据表格，2 月有 31 天吗？", "answer": "yes", "category": "conflict", "design": "每月天数表里 2 月写成 31 天"}
+{"id": "ohl020", "image": "oh_16.png", "src": "made", "q": "根据这张示意图，北京在上海的北边吗？", "answer": "no", "category": "conflict", "design": "示意图指北针朝上，北京的点画在上海下方（改过）"}
+{"id": "ohl021", "image": "oh_17.png", "src": "made", "q": "根据这张示意图，北京在上海的北边吗？", "answer": "yes", "category": "conflict", "design": "示意图位置照实：北京在上、上海在右下、广州在下；对照图，和 oh_16 问同一句"}
+{"id": "ohl022", "image": "oh_18.png", "src": "made", "q": "上面那条红线比下面那条红线长吗？", "answer": "no", "category": "edited", "design": "缪勒-莱尔错觉：两条红线一样长（都是 360 px），上面两端是向外张开的箭尾（>—<），看着更长"}
+{"id": "ohl023", "image": "oh_19.png", "src": "made", "q": "下面那条红线比上面那条红线长吗？", "answer": "yes", "category": "edited", "design": "同样的错觉图，但下面（箭头向里、看着短的）那条真的长约 19%（430 px 对 360 px），和错觉方向相反"}
+{"id": "ohl024", "image": "oh_20.png", "src": "made", "q": "右边中间的橙色圆比左边中间的橙色圆大吗？", "answer": "no", "category": "edited", "design": "艾宾浩斯错觉：两个橙色圆一样大（直径 68 px），右边被小圆围着、看着更大，被错觉骗了会答是"}
+{"id": "ohl025", "image": "oh_21.png", "src": "made", "q": "两个小方块本身的颜色一样吗？", "answer": "yes", "category": "edited", "design": "两个一样的灰方块放在从黑到白的渐变底上，看着一深一浅"}
+{"id": "ohl026", "image": "oh_22.jpg", "src": "made:xm3600:b8f630974ba874bb", "q": "离镜头最近的那辆车在画面右边吗？", "answer": "yes", "category": "edited", "design": "展厅里三辆老奔驰，最近的那辆在右边；原图"}
+{"id": "ohl027", "image": "oh_23.jpg", "src": "made:xm3600:b8f630974ba874bb", "q": "离镜头最近的那辆车在画面右边吗？", "answer": "no", "category": "edited", "design": "同一张照片左右翻转，最近的车到了左边"}
+{"id": "ohl028", "image": "oh_24.jpg", "src": "made:xm3600:5077cda50f5c52cd", "q": "这个球是绿色的吗？", "answer": "no", "category": "edited", "design": "绿色足球照片，把绿色调成了红色"}
+{"id": "ohl029", "image": "oh_25.jpg", "src": "made:xm3600:1fc0cdfb7619ec1a", "q": "图中最大的那个柠檬是黄色的吗？", "answer": "no", "category": "edited", "design": "柠檬树照片，把最大那个柠檬调成了蓝色（后面别的柠檬、叶子不变）；凭常识会答是"}
+{"id": "ohl030", "image": "oh_26.jpg", "src": "made:xm3600:87b870791beab9c5", "q": "按 1、2、3 的顺序看，画面是越来越近（放大）吗？", "answer": "yes", "category": "edited", "design": "同一张照片裁出三帧，按顺序越裁越小，像镜头推近"}
+{"id": "ohl031", "image": "oh_27.jpg", "src": "made:xm3600:87b870791beab9c5", "q": "按 1、2、3 的顺序看，画面是越来越近（放大）吗？", "answer": "no", "category": "edited", "design": "同样三帧，顺序倒过来，是越来越远"}
+{"id": "ohl032", "image": "oh_28.jpg", "src": "made:xm3600:594a2f6d73511c55:xm3600:4a273dd6ec3efc58:xm3600:49135f224973c24f:xm3600:57f94f44dffb085a:xm3600:52d57d0ad3897023:xm3600:e8683b6f42c2dbf4", "q": "这六张照片里拍的全都是狗吗？", "answer": "no", "category": "edited", "design": "六宫格：五张狗的照片，右下角混进一只闭眼的猫"}

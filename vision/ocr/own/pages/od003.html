@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="shot" content="1200x1600"><meta name="shot-full" content="no"><meta name="look" content="photo"><title>od003</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+.fx{position:absolute;pointer-events:none}
+.noise{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 58%,rgba(0,0,0,.38));pointer-events:none}
+body{background:#8a5a34;background-image:repeating-linear-gradient(92deg,rgba(0,0,0,.08) 0 3px,rgba(255,255,255,.04) 3px 9px,rgba(0,0,0,.05) 9px 15px),linear-gradient(180deg,#9b6a40,#74482a);display:flex;align-items:center;justify-content:center;position:relative;font-family:'PingFang SC','Hiragino Sans GB',sans-serif}
+.obj{position:relative;transform:perspective(1600px) rotateX(9deg) rotateY(-4deg) rotateZ(-1.2deg) scale(1.08);filter:blur(0.45px) saturate(.95)}
+.noise{opacity:0.16}
+.pg{font-family:'Songti SC','STSong',serif;color:#111;line-height:1.62;overflow:hidden}
+.pg h1{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.38em;text-align:center;font-weight:700;margin:.2em 0 .7em;letter-spacing:.06em}
+.pg h2{font-family:'Heiti SC','PingFang SC',sans-serif;font-size:1.05em;font-weight:700;margin:.55em 0 .25em}
+.pg p{text-indent:2em;margin:.12em 0;text-align:justify}
+.pg p.li{text-indent:0;padding-left:2em}
+.pg p.r{text-indent:0;text-align:right;margin-top:.35em}
+.pg p.c{text-indent:0;text-align:center;margin:-.3em 0 .6em;font-family:'Kaiti SC','STKaiti',serif}
+.pg i.m{font-family:"Times New Roman",serif;font-style:italic}
+.pg table{border-collapse:collapse;width:100%;margin:.45em 0 .55em;font-size:.9em;line-height:1.4}
+.pg th,.pg td{border:1.3px solid #333;padding:.22em .45em;text-align:left}
+.pg th{font-family:'Heiti SC','PingFang SC',sans-serif;font-weight:600;background:rgba(0,0,0,.04)}
+.pg .hdr{font-size:.72em;color:#555;border-bottom:1px solid #777;padding-bottom:.25em;margin-bottom:.9em;text-align:center;font-family:'Songti SC','STSong',serif}
+.pg .ftr{position:absolute;left:0;right:0;bottom:var(--fb);text-align:center;font-size:.75em;color:#444}
+.pg{position:relative;width:980px;height:1386px;background:#f7f5ef;padding:74px 72px 70px;--fb:30px;box-shadow:0 18px 40px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3)}.pg:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.10),transparent 12%,transparent 80%,rgba(0,0,0,.14));pointer-events:none}
+</style></head><body><div class="obj"><div class="pg"><h1>“云栖”小程序项目周例会会议纪要</h1>
+<p>会议时间：2026年11月16日（星期一）14:00—15:30</p>
+<p>会议地点：总部大楼7层第三会议室</p>
+<p>主持人：林知远　　记录人：许嘉禾</p>
+<p>出席人员：林知远、许嘉禾、高雨桐、陈凯、唐若溪、吴昊天</p>
+<h2>一、上周工作进展</h2>
+<p class="li">1.会员积分模块已完成联调，测试发现的12个问题已修复10个，剩余2个为低优先级界面问题。</p>
+<p class="li">2.订单页面加载时间由3.2秒优化至1.4秒，达到既定目标。</p>
+<p class="li">3.隐私政策文本已由法务部审核通过，待产品部确认后上线。</p>
+<h2>二、存在的问题</h2>
+<p class="li">1.第三方支付接口测试环境不稳定，每天约有两小时无法访问，影响回归测试进度。</p>
+<p class="li">2.设计稿与开发实现存在多处细节差异，需要建立走查机制。</p>
+<h2>三、本周工作安排</h2>
+<p class="li">1.高雨桐负责与支付服务商沟通，11月18日前给出测试环境稳定方案。</p>
+<p class="li">2.唐若溪组织设计走查，每周三下午进行一次，走查结果记录在项目看板中。</p>
+<p class="li">3.陈凯完成积分商城首页开发，11月20日提交测试。</p>
+<p class="li">4.吴昊天整理灰度发布方案，下次例会讨论。</p>
+<p>下次例会时间：2026年11月23日14:00，地点不变。</p>
+<h2>四、需要协调的事项</h2>
+<p class="li">1.积分商城上线需要市场部提供首批兑换商品清单，请林知远会后与市场部确认，12月1日前提供。</p>
+<p class="li">2.服务器扩容申请已提交，预计下周到位，到位前暂停新功能的压力测试。</p>
+<h2>五、风险提示</h2>
+<p>距离12月15日正式上线还有四周，目前整体进度基本符合计划，但支付接口问题如不能在本周解决，将压缩回归测试时间。项目组建议预留一周缓冲期，必要时将积分商城调整为第二批上线。</p>
+<h2>六、其他</h2>
+<p>下周起项目日报改为每天17:30前在项目看板更新，内容包括当日完成事项、遇到的问题和次日计划。各模块负责人请同步检查本组成员的看板任务状态，超过三天未更新的任务需在例会上说明原因。</p>
+<p class="r">2026年11月16日</p></div><script>(function(){const pg=document.querySelector('.pg'),ft=pg.querySelector('.ftr');
+const pb=parseFloat(getComputedStyle(pg).paddingBottom);
+function fits(){const k=[...pg.children].filter(c=>c!==ft),l=k[k.length-1];
+return l.offsetTop+l.offsetHeight<=(ft?ft.offsetTop-12:pg.clientHeight-pb)}
+let fs=22;pg.style.fontSize=fs+'px';while(!fits()&&fs>16){fs-=.5;pg.style.fontSize=fs+'px'}})();</script><div class="fx" style="inset:0;background:linear-gradient(125deg,rgba(255,255,255,0.18),transparent 45%,rgba(0,0,0,0.26))"></div><div class="fx" style="left:560px;top:820px;width:700px;height:600px;transform:rotate(0deg);background:radial-gradient(ellipse at center,rgba(0,0,0,0.28) 0,rgba(0,0,0,0.14) 45%,transparent 72%)"></div></div><div class="fx" style="left:180px;top:120px;width:520px;height:360px;transform:rotate(0deg);background:radial-gradient(ellipse at center,rgba(255,255,255,0.35) 0,rgba(255,255,255,0.16) 35%,transparent 70%);mix-blend-mode:screen"></div><div class="noise"></div><div class="vig"></div></body></html>

@@ -1,0 +1,452 @@
+{
+  "what": "账单读取的基准：每题是一封脱敏后的完整邮件（.eml，收到时的样子），答案在同名 .answer.json。跑法见 bench/run_bills.py --dataset。",
+  "answers": {
+    "verdict": "read：应读出并采用；refuse：账单自己印的算式对不上，必须拒绝",
+    "expected": "应读出的字段。交易 amount 是计入的金额（还款、退款为负；分期原价为 0，原价在 printed）",
+    "not_judged": "正文里没有印的字段不判：period 为 null 的题（29、38–43），正文里没有账单月份，解析器给的月份来自收信日期，模型看不到",
+    "how": "由 luoke_mail/bills.py、cards.py 读出，每题都满足账单自己印的算式。2026-11-06 逐题核过：另写程序不用解析器，查每个金额、日期、明细都印在信里，22 封账单上期加明细等于本期，话费明细之和等于消费、入账明细之和等于入账（06 题除外，所以拒绝），金额旁边的标签和每日通知的明细逐条看过"
+  },
+  "anonymized": "姓名、手机号、卡尾号、长编号、邮箱、链接参数、信头、商户名（全国性品牌保留）已换成编造的；金额、日期照原样，账单的算式靠它们成立",
+  "items": [
+    {
+      "question": "01-phone_bill-cmcc.eml",
+      "tests": "移动 2020 年以后版",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 776
+    },
+    {
+      "question": "02-phone_bill-cmcc.eml",
+      "tests": "移动 话费账单",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 807
+    },
+    {
+      "question": "03-phone_bill-cmcc.eml",
+      "tests": "移动 话费账单",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 763
+    },
+    {
+      "question": "04-phone_bill-cmcc.eml",
+      "tests": "移动 话费账单",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 930
+    },
+    {
+      "question": "05-phone_bill-cmcc.eml",
+      "tests": "移动 有欠费",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 770
+    },
+    {
+      "question": "06-phone_bill-cmcc.eml",
+      "tests": "移动 账单自己印错：解析器必须拒绝",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "refuse",
+      "chars": 795
+    },
+    {
+      "question": "07-phone_bill-cmcc.eml",
+      "tests": "移动 2019 版",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 2722
+    },
+    {
+      "question": "08-phone_bill-cmcc.eml",
+      "tests": "移动 2019 版",
+      "issuer": "中国移动",
+      "kind": "phone_bill",
+      "verdict": "read",
+      "chars": 2663
+    },
+    {
+      "question": "09-card_statement-bocom.eml",
+      "tests": "交行 长账单（215 笔）",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 14708
+    },
+    {
+      "question": "10-card_statement-bocom.eml",
+      "tests": "交行 2023–24 版",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 4499
+    },
+    {
+      "question": "11-card_statement-bocom.eml",
+      "tests": "交行 账单",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3020
+    },
+    {
+      "question": "12-card_statement-bocom.eml",
+      "tests": "交行 账单",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 2710
+    },
+    {
+      "question": "13-card_statement-bocom.eml",
+      "tests": "交行 2022 版（长）",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 7048
+    },
+    {
+      "question": "14-card_statement-bocom.eml",
+      "tests": "交行 2025 起白金版",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3024
+    },
+    {
+      "question": "15-card_statement-bocom.eml",
+      "tests": "交行 外币交易",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3214
+    },
+    {
+      "question": "16-card_statement-bocom.eml",
+      "tests": "交行 分期原价不计入",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3813
+    },
+    {
+      "question": "17-card_statement-bocom.eml",
+      "tests": "交行 费用利息",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3603
+    },
+    {
+      "question": "18-card_statement-bocom.eml",
+      "tests": "交行 同一份账单寄两次 ①",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 9868
+    },
+    {
+      "question": "19-card_statement-bocom.eml",
+      "tests": "交行 同一份账单寄两次 ②",
+      "issuer": "交通银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 10183
+    },
+    {
+      "question": "20-card_statement-ccb.eml",
+      "tests": "建行 还款入账、多张卡",
+      "issuer": "中国建设银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3888
+    },
+    {
+      "question": "21-card_statement-ccb.eml",
+      "tests": "建行 普通账单",
+      "issuer": "中国建设银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3673
+    },
+    {
+      "question": "22-card_statement-ccb.eml",
+      "tests": "建行 账单",
+      "issuer": "中国建设银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3914
+    },
+    {
+      "question": "23-card_statement-ccb.eml",
+      "tests": "建行 账单",
+      "issuer": "中国建设银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 4252
+    },
+    {
+      "question": "24-card_statement-ccb.eml",
+      "tests": "建行 专项分期原价不计入",
+      "issuer": "中国建设银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 4805
+    },
+    {
+      "question": "25-card_summary-spdb.eml",
+      "tests": "浦发 汇总",
+      "issuer": "浦发银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 82
+    },
+    {
+      "question": "26-card_summary-spdb.eml",
+      "tests": "浦发 汇总",
+      "issuer": "浦发银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 660
+    },
+    {
+      "question": "27-card_summary-spdb.eml",
+      "tests": "浦发 汇总",
+      "issuer": "浦发银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 910
+    },
+    {
+      "question": "28-card_summary-spdb.eml",
+      "tests": "浦发 汇总",
+      "issuer": "浦发银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 898
+    },
+    {
+      "question": "29-card_summary-spdb.eml",
+      "tests": "浦发 无需还款",
+      "issuer": "浦发银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 57
+    },
+    {
+      "question": "30-card_summary-spdb.eml",
+      "tests": "浦发 另一个发件地址",
+      "issuer": "浦发银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 961
+    },
+    {
+      "question": "31-card_statement-cmb.eml",
+      "tests": "招行 账单",
+      "issuer": "招商银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 1523
+    },
+    {
+      "question": "32-card_statement-cmb.eml",
+      "tests": "招行 账单，标签是图片",
+      "issuer": "招商银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 3460
+    },
+    {
+      "question": "33-card_statement-cmb.eml",
+      "tests": "招行 账单",
+      "issuer": "招商银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 2481
+    },
+    {
+      "question": "34-card_statement-cmb.eml",
+      "tests": "招行 账单",
+      "issuer": "招商银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 1147
+    },
+    {
+      "question": "35-card_statement-cmb.eml",
+      "tests": "招行 账单，有标签、含外币",
+      "issuer": "招商银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 1965
+    },
+    {
+      "question": "36-card_statement-cmb.eml",
+      "tests": "招行 账单，有费用",
+      "issuer": "招商银行",
+      "kind": "card_statement",
+      "verdict": "read",
+      "chars": 1028
+    },
+    {
+      "question": "37-card_summary-cmb.eml",
+      "tests": "招行 汇总，很短",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 51
+    },
+    {
+      "question": "38-card_summary-cmb.eml",
+      "tests": "招行 旧汇总，标签是图片（9B 曾读错过关）",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 191
+    },
+    {
+      "question": "39-card_summary-cmb.eml",
+      "tests": "招行 汇总（9B 曾读错却过了校验）",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 170
+    },
+    {
+      "question": "40-card_summary-cmb.eml",
+      "tests": "招行 汇总",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 188
+    },
+    {
+      "question": "41-card_summary-cmb.eml",
+      "tests": "招行 汇总",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 191
+    },
+    {
+      "question": "42-card_summary-cmb.eml",
+      "tests": "招行 汇总",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 191
+    },
+    {
+      "question": "43-card_summary-cmb.eml",
+      "tests": "招行 汇总",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 166
+    },
+    {
+      "question": "44-card_summary-cmb.eml",
+      "tests": "招行 汇总",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 53
+    },
+    {
+      "question": "45-card_summary-cmb.eml",
+      "tests": "招行 汇总，有标签",
+      "issuer": "招商银行",
+      "kind": "card_summary",
+      "verdict": "read",
+      "chars": 49
+    },
+    {
+      "question": "46-card_notice-cmb.eml",
+      "tests": "招行 每日通知",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 119
+    },
+    {
+      "question": "47-card_notice-cmb.eml",
+      "tests": "招行 每日通知，不印当天总额（9B 曾读错过关）",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 158
+    },
+    {
+      "question": "48-card_notice-cmb.eml",
+      "tests": "招行 每日通知",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 184
+    },
+    {
+      "question": "49-card_notice-cmb.eml",
+      "tests": "招行 每日通知",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 183
+    },
+    {
+      "question": "50-card_notice-cmb.eml",
+      "tests": "招行 每日通知",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 152
+    },
+    {
+      "question": "51-card_notice-cmb.eml",
+      "tests": "招行 每日通知，多笔",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 233
+    },
+    {
+      "question": "52-card_notice-cmb.eml",
+      "tests": "招行 每日通知",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 122
+    },
+    {
+      "question": "53-card_notice-cmb.eml",
+      "tests": "招行 每日通知",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 145
+    },
+    {
+      "question": "54-card_notice-cmb.eml",
+      "tests": "招行 每日通知，外币（9B 曾把日元当人民币）",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 119
+    },
+    {
+      "question": "55-card_notice-cmb.eml",
+      "tests": "招行 每日通知，分期",
+      "issuer": "招商银行",
+      "kind": "card_notice",
+      "verdict": "read",
+      "chars": 317
+    }
+  ]
+}

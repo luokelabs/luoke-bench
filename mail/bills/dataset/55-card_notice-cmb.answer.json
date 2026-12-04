@@ -1,0 +1,64 @@
+{
+ "question": "55-card_notice-cmb.eml",
+ "tests": "招行 每日通知，分期",
+ "issuer": "招商银行",
+ "kind": "card_notice",
+ "sender": "ccsvc@message.cmbchina.com",
+ "received": "29-Oct-2021 20:15:54 +0800",
+ "verdict": "read",
+ "expected": {
+  "period": "2021-10",
+  "currency": "CNY",
+  "transactions": [
+   {
+    "date": "2021-10-28",
+    "desc": "消费 支付宝-机场HM",
+    "currency": "CNY",
+    "amount": 10.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2021-10-28",
+    "desc": "消费 支付宝-青禾机场JM",
+    "currency": "CNY",
+    "amount": 20.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2021-10-28",
+    "desc": "消费 支付宝-高德信息JN",
+    "currency": "CNY",
+    "amount": 20.0,
+    "type": "消费",
+    "category": "出行"
+   },
+   {
+    "date": "2021-10-28",
+    "desc": "消费 美团-美团店JP-咖啡JQ",
+    "currency": "CNY",
+    "amount": 50.4,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2021-10-28",
+    "desc": "消费 财付通-餐EK",
+    "currency": "CNY",
+    "amount": 24.0,
+    "type": "消费",
+    "category": "餐饮"
+   },
+   {
+    "date": "2021-10-28",
+    "desc": "消费 (分期交易03期)苹果在线JR",
+    "currency": "CNY",
+    "amount": 13899.0,
+    "type": "消费",
+    "category": "购物"
+   }
+  ]
+ },
+ "chars": 317
+}

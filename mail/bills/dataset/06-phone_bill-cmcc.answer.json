@@ -1,0 +1,80 @@
+{
+ "question": "06-phone_bill-cmcc.eml",
+ "tests": "移动 账单自己印错：解析器必须拒绝",
+ "issuer": "中国移动",
+ "kind": "phone_bill",
+ "sender": "10086@139.com",
+ "received": "4-Aug-2020 07:52:20 +0800",
+ "verdict": "refuse",
+ "why_refuse": [
+  "账户结余对不上",
+  "入账明细之和不等于本月入账"
+ ],
+ "expected": {
+  "period": "2020-07",
+  "layout": "2020",
+  "spend": 68.0,
+  "total": 68.0,
+  "items": [
+   {
+    "name": "校园流量包月费",
+    "paid": 0.0
+   },
+   {
+    "name": "移动数据流量套餐月费",
+    "paid": 20.0
+   },
+   {
+    "name": "飞享套餐基本模组月费",
+    "paid": 8.0
+   },
+   {
+    "name": "国内通话费",
+    "paid": 6.08
+   },
+   {
+    "name": "来电提醒",
+    "paid": 3.0
+   },
+   {
+    "name": "群组成员:member00000002",
+    "paid": 10.0
+   },
+   {
+    "name": "群组保底补足",
+    "paid": 20.92
+   }
+  ],
+  "account": {
+   "balance": 68.0,
+   "last": 0.0,
+   "income": -7.17,
+   "spending": 60.0,
+   "arrears": 15.17
+  },
+  "topups": [
+   {
+    "date": "2020-07-02",
+    "amount": 0.06,
+    "account": "cash"
+   },
+   {
+    "date": "2020-07-02",
+    "amount": 29.94,
+    "account": "cash"
+   },
+   {
+    "date": "2020-07-30",
+    "amount": 29.94,
+    "account": "cash"
+   },
+   {
+    "date": "2020-07-30",
+    "amount": 0.06,
+    "account": "cash"
+   }
+  ]
+ },
+ "chars": 795,
+ "note": "账户信息一行按印的公式对不上，所以拒绝。这一版的列位可能和公式的顺序不同，但模型和用户看到的就是这样印的。明细名字 11-06 人工改过，解析器读出的名字多带了价格"
+}

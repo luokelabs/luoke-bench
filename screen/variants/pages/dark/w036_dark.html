@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="shot" content="desktop"><title>青岚邮箱 - 收件箱</title><style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC", "Hiragino Sans GB", sans-serif;color:#222;-webkit-font-smoothing:antialiased;font-size:14px;line-height:1.5}
+a{color:inherit;text-decoration:none} s{color:#999} .muted{color:#999} .small{font-size:12px}
+
+body{width:1440px;background:#fff}
+.chrome{background:#dfe1e5;padding:8px 10px 0;display:flex;align-items:flex-end;gap:14px;height:42px}
+.lights{display:flex;gap:8px;padding:0 6px 12px}.lights i{width:12px;height:12px;border-radius:50%;display:block}
+.tab{background:#fff;color:#333;border-radius:9px 9px 0 0;padding:8px 14px;font-size:12px;width:240px;display:flex;gap:8px;align-items:center;white-space:nowrap;overflow:hidden}
+.tab.off{background:transparent;color:#555}.tab .fav{width:14px;height:14px;border-radius:3px;display:inline-block;flex:none}
+.addr{background:#fff;color:#666;display:flex;align-items:center;gap:16px;padding:6px 14px;border-bottom:1px solid #e3e3e3;color:#666;font-size:15px}
+.url{flex:1;background:#f1f3f4;border-radius:16px;padding:6px 16px;font-size:13px;color:#333}.url b{color:#888;font-weight:400}
+
+.wm{position:absolute;inset:0;display:flex;flex-direction:column;font-size:13px;color:#222;background:#fff}
+.wm-hd{height:48px;background:#1f5fa8;color:#fff;display:flex;align-items:center;padding:0 16px;gap:22px;flex:none}
+.wm-hd .lg{font-size:18px;font-weight:700}.wm-hd .sb{width:360px;height:30px;border-radius:4px;background:rgba(255,255,255,.2);display:flex;align-items:center;padding-left:10px;color:#dce8f6;font-size:12px}
+.wm-hd .r{margin-left:auto;display:flex;gap:16px;font-size:12px;align-items:center}
+.wm-b{flex:1;display:flex;min-height:0}
+.wm-f{width:176px;flex:none;background:#f4f6f9;border-right:1px solid #e1e5ea;padding:10px 8px;font-size:13px}
+.wm-f .wr{background:#1f5fa8;color:#fff;border-radius:4px;text-align:center;padding:7px 0;margin-bottom:8px}
+.wm-f div.i{display:flex;justify-content:space-between;padding:5px 10px;border-radius:4px}.wm-f div.i.on{background:#dbe7f5;color:#1f5fa8;font-weight:600}
+.wm-f div.i em{font-style:normal;color:#1f5fa8;font-size:12px}.wm-f h6{font-size:12px;color:#888;font-weight:400;padding:10px 10px 2px}
+.wm-l{width:390px;flex:none;border-right:1px solid #e1e5ea;display:flex;flex-direction:column;min-height:0}
+.wm-lt{display:flex;gap:12px;align-items:center;padding:7px 12px;border-bottom:1px solid #e8e8e8;font-size:12px;color:#555;flex:none}
+.wm-lt b{font-size:14px;color:#222}.wm-lt .r{margin-left:auto;color:#888}
+.wm-m{padding:6px 12px 6px 26px;border-bottom:1px solid #f0f0f0;position:relative;line-height:1.45}
+.wm-m.u:before{content:"";position:absolute;left:10px;top:12px;width:7px;height:7px;border-radius:50%;background:#1f5fa8}
+.wm-m.on{background:#e6eef8}
+.wm-m .r1{display:flex;justify-content:space-between;font-size:13px}.wm-m .r1 span{color:#999;font-size:12px;flex:none;margin-left:8px}
+.wm-m .r1 b{font-weight:400;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.wm-m.u .r1 b,.wm-m.u .sj{font-weight:600}
+.wm-m .sj{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wm-m .pv{color:#999;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wm-r{flex:1;min-width:0;padding:14px 22px;overflow:hidden}
+.wm-tl{display:flex;gap:8px;margin-bottom:12px}.wm-tl span{border:1px solid #d6dbe1;border-radius:3px;padding:2px 10px;font-size:12px;color:#444}
+.wm-r h2{font-size:19px;line-height:1.35;margin-bottom:10px}
+.wm-fr{display:flex;gap:10px;align-items:flex-start;padding-bottom:10px;border-bottom:1px solid #eee;font-size:12px;color:#666;line-height:1.6}.wm-fr b{color:#222;font-size:13px}
+.wm-bd{padding-top:12px;font-size:13.5px;line-height:1.75;color:#222}.wm-bd p+p{margin-top:8px}
+.wm-inv{border:1px solid #cfdcec;border-radius:6px;background:#f5f9fd;padding:10px 14px;margin:12px 0;display:flex;gap:14px;align-items:center}
+.wm-inv .d{width:54px;text-align:center;border-radius:5px;overflow:hidden;border:1px solid #cfdcec;background:#fff;flex:none}.wm-inv .d i{display:block;background:#d9534f;color:#fff;font-style:normal;font-size:11px}.wm-inv .d b{font-size:22px}
+.wm-inv .bt{margin-left:auto;display:flex;gap:6px;flex:none}.wm-inv .bt span{border:1px solid #c5ccd5;background:#fff;border-radius:3px;padding:3px 10px;font-size:12px}.wm-inv .bt span:first-child{background:#1f5fa8;color:#fff;border-color:#1f5fa8}
+.wm-at{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}.wm-at div{border:1px solid #e1e5ea;border-radius:4px;padding:6px 10px;font-size:12px;display:flex;gap:8px;align-items:center}
+</style></head><body><div class="chrome"><div class="lights"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div><div class="tab"><span class="fav" style="background:#1f5fa8"></span>青岚邮箱 - 收件箱</div><div class="tab off"><span class="fav" style="background:#bbb"></span>冬季羽绒服 - 禾木优选</div></div><div class="addr"><span>←</span><span>→</span><span>↻</span><div class="url">🔒 mail.qinglan.example<b>/inbox/read?id=90417</b></div><span>☆</span><span>⋮</span></div><div style="position:relative;height:1020px;overflow:hidden"><div class="wm"><div class="wm-hd"><span class="lg">✉ 青岚邮箱</span><div class="sb">🔍 搜索邮件、联系人、附件</div><span>邮箱首页</span><span>通讯录</span><span>日历</span><span>网盘</span><div class="r"><span>lin.xiao@qinglan.example</span><span>设置</span><span>帮助</span><span>退出</span></div></div><div class="wm-b"><div class="wm-f"><div class="wr">✎ 写 信</div><div class="i" style="margin-bottom:4px"><span>收 信</span></div><div class="i on"><span>收件箱</span><em>12</em></div><div class="i"><span>红旗邮件</span><em></em></div><div class="i"><span>待办邮件</span><em>3</em></div><div class="i"><span>已发送</span><em></em></div><div class="i"><span>草稿箱</span><em>2</em></div><div class="i"><span>已删除</span><em></em></div><div class="i"><span>垃圾邮件</span><em>8</em></div><h6>我的文件夹</h6><div class="i"><span>📁 工作</span><em>5</em></div><div class="i"><span>📁 账单</span><em></em></div><div class="i"><span>📁 项目-星澜</span><em>12</em></div><div class="i"><span>📁 订阅</span><em>36</em></div><div class="i"><span>📁 家里</span><em></em></div><h6>其他</h6><div class="i"><span>通讯录</span></div><div class="i"><span>日历</span></div><div class="i"><span>网盘</span></div><div class="i"><span>邮箱设置</span></div></div><div class="wm-l"><div class="wm-lt"><b>收件箱</b><span>(共 2476 封，未读 35 封)</span><span class="r">按时间 ⌄</span></div><div class="wm-m on"><div class="r1"><b>行旅出行</b><span>09:26</span></div><div class="sj">酒店预订确认｜成都 青瓦院酒店（宽窄巷子店）</div><div class="pv">您的酒店订单已确认，订单号 HT2026112400318</div></div><div class="wm-m u"><div class="r1"><b>王怡</b><span>09:22</span></div><div class="sj">关于下周出差的安排</div><div class="pv">高铁票已经订好了，周三早上8点从沈阳出发，酒店在会场附近。</div></div><div class="wm-m u"><div class="r1"><b>行旅出行</b><span>09:02</span></div><div class="sj">机票出票成功｜12月18日 北京大兴—成都天府</div><div class="pv">航班 QX5127 08:35 起飞，请提前 90 分钟到达机场。</div></div><div class="wm-m u"><div class="r1"><b>人力资源部</b><span>08:34</span></div><div class="sj">关于2026年度年假使用的提醒</div><div class="pv">各位同事：今年剩余年假请于12月31日前休完，未休部分不予顺延。</div></div><div class="wm-m"><div class="r1"><b>曹怡海</b><span>07:39</span></div><div class="sj">招聘：高级设计师内推</div><div class="pv">我们组在招高级视觉设计师，有合适的朋友可以推荐一下，有内推奖励。</div></div><div class="wm-m"><div class="r1"><b>松果信息技术</b><span>📎 07:19</span></div><div class="sj">会员到期提醒</div><div class="pv">您的年度会员将于12月1日到期，续费可享8折优惠。</div></div><div class="wm-m"><div class="r1"><b>行政部</b><span>📎 07:06</span></div><div class="sj">办公区本周五下午消防演练通知</div><div class="pv">本周五下午3点进行全员消防演练，请听到警报后从最近的安全出口有序撤离。</div></div><div class="wm-m"><div class="r1"><b>星澜教育</b><span>昨天</span></div><div class="sj">您的快递已到驿站</div><div class="pv">您的包裹已到达小区驿站，取件码 26008，请于3天内取件。</div></div><div class="wm-m"><div class="r1"><b>远山健康</b><span>昨天</span></div><div class="sj">年终大促 · 全场满减</div><div class="pv">年终盛典开启，爆款低至5折，更有满500减80优惠券限时领取。</div></div><div class="wm-m"><div class="r1"><b>物业服务中心</b><span>📎 昨天</span></div><div class="sj">关于冬季供暖试运行的通知</div><div class="pv">小区供暖将于11月28日开始试运行，请业主检查家中阀门是否关闭。</div></div><div class="wm-m"><div class="r1"><b>吕一勇</b><span>昨天</span></div><div class="sj">合同盖章版扫描件</div><div class="pv">附件为双方盖章后的合同扫描件，原件已寄出，请注意查收。</div></div><div class="wm-m"><div class="r1"><b>学校教务处</b><span>昨天</span></div><div class="sj">期末考试安排通知</div><div class="pv">本学期期末考试将于12月22日开始，请各位同学登录系统查看考场安排。</div></div><div class="wm-m"><div class="r1"><b>行旅出行</b><span>昨天</span></div><div class="sj">返程提醒｜12月21日 成都东—重庆北 高铁</div><div class="pv">车次 G8562，11:20 发车，请携带身份证检票。</div></div><div class="wm-m"><div class="r1"><b>蓝鲸教育</b><span>11月21日</span></div><div class="sj">订阅周刊 · 第148期</div><div class="pv">本期内容：冬季如何科学进补；五本值得读的新书；周末去哪儿。</div></div><div class="wm-m"><div class="r1"><b>贾英沐</b><span>11月21日</span></div><div class="sj">方案初稿，请帮忙看看</div><div class="pv">附件是第一版方案，主要改了第二部分的流程图，有问题随时说。</div></div><div class="wm-m"><div class="r1"><b>潘沐雨</b><span>11月19日</span></div><div class="sj">周报模板更新了</div><div class="pv">新版周报模板放在共享盘了，下周起按新模板填，有问题找我。</div></div><div class="wm-m"><div class="r1"><b>知行健康</b><span>📎 11月19日</span></div><div class="sj">您的订单已发货</div><div class="pv">您购买的商品已由快递发出，运单号 SF0000082058，预计2天内送达。</div></div><div class="wm-m"><div class="r1"><b>袁伟伟</b><span>11月19日</span></div><div class="sj">周报 11.17-11.21</div><div class="pv">本周完成：1. 用户访谈整理 2. 原型第二版 3. 数据看板上线。</div></div><div class="wm-m"><div class="r1"><b>孙杰</b><span>11月18日</span></div><div class="sj">Re: Re: 接口文档</div><div class="pv">第三版的字段有变化，我在文档里标黄了，麻烦前端同学看一下。</div></div><div class="wm-m"><div class="r1"><b>沈轩安</b><span>11月17日</span></div><div class="sj">周末聚餐地点定了吗</div><div class="pv">我看了几家，长沙那边的火锅店评价不错，人均一百出头。</div></div><div class="wm-m"><div class="r1"><b>IT 支持</b><span>11月17日</span></div><div class="sj">【工单 #75571】打印机故障已处理</div><div class="pv">您提交的工单已处理完成，如仍有问题请回复本邮件。</div></div><div class="wm-m"><div class="r1"><b>瀚海数据</b><span>11月17日</span></div><div class="sj">11月账单已出</div><div class="pv">您的11月账单金额为 ¥2796.31，最后还款日为12月10日。</div></div></div><div class="wm-r"><div class="wm-tl"><span>↩ 回复</span><span>回复全部</span><span>↪ 转发</span><span>删除</span><span>标记为 ⌄</span><span>移动到 ⌄</span><span>更多 ⌄</span></div><h2>酒店预订确认｜成都 青瓦院酒店（宽窄巷子店）</h2><div class="wm-fr"><span class="av" style="width:38px;height:38px;border-radius:50%;font-size:17px;background:hsl(102,42%,58%)">行</span><div>发件人：<b>行旅出行</b> &lt;noreply@xinglv.example&gt;<br>收件人：林晓 &lt;lin.xiao@qinglan.example&gt;<br>时　间：2026年11月24日（星期二）上午 9:26</div></div><div class="wm-bd"><p>林晓 您好：</p><p>您的酒店订单已确认，订单号 HT2026112400318。</p><p>酒店：青瓦院酒店（宽窄巷子店）<br>地址：成都市青羊区长顺上街 128 号<br>房型：高级大床房 1 间，含双早<br>入住：2026年12月18日（周五）14:00 后<br>退房：2026年12月20日（周日）12:00 前<br>房费：¥568 × 2 晚 = ¥1,136（已在线支付）</p><p>取消政策：12月16日 18:00 前可免费取消；之后取消扣首晚房费；入住当天未到店，按全部房费收取。</p><p>如需发票，请在离店后 30 天内到订单页申请。</p><p>行旅出行 客服 400-000-1234（24 小时）</p></div></div></div></div></div><script>// Dark mode for a page that was made light: run at the end of <body> (screen/variants/gen.py puts it there), before the
+// screenshot. Like a browser's or an app's own dark theme, not a negative: every element's computed colours are mapped
+// one by one: light backgrounds go dark grey, dark text goes light, coloured things (buttons, badges, prices, avatars)
+// keep their hue and get a little darker (backgrounds) or lighter (text) so they still read. Emoji are glyphs and are
+// left alone; there are no photos on our pages (pictures are CSS colour blocks, mapped as backgrounds).
+(function () {
+  function parse(c) {
+    var m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)/.exec(c);
+    return m ? [+m[1], +m[2], +m[3], m[4] === undefined ? 1 : +m[4]] : null;
+  }
+  function hsl(r, g, b) {
+    r /= 255; g /= 255; b /= 255;
+    var mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, h = 0, s = 0, d = mx - mn;
+    if (d) {
+      s = l > .5 ? d / (2 - mx - mn) : d / (mx + mn);
+      h = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      h *= 60;
+    }
+    return [h, s, l];
+  }
+  function out(h, s, l, a) {
+    var c = 'hsl(' + h.toFixed(1) + ',' + (s * 100).toFixed(1) + '%,' + (l * 100).toFixed(1) + '%)';
+    return a < 1 ? c.replace('hsl(', 'hsla(').replace(')', ',' + a + ')') : c;
+  }
+  function bg(c) {
+    var p = parse(c); if (!p || p[3] === 0) return null;
+    var x = hsl(p[0], p[1], p[2]), h = x[0], s = x[1], l = x[2];
+    if (p[3] < 1 && p[0] + p[1] + p[2] < 60) return null;            // black veils (rgba(0,0,0,.5)) stay
+    if (s < .22 || l > .9) {                                          // white and greys: dark greys
+      l = l >= .5 ? .09 + (1 - l) * .42 : Math.min(l, .22) * .9 + .04;
+      s = Math.min(s, .12);
+    } else if (l > .72) {                                             // pale tints: a dark tint of the same hue
+      l = .13 + (1 - l) * .35; s = s * .55;
+    } else {                                                          // real colour: a bit darker, same hue
+      l = Math.min(l, .5) * .85; s = s * .9;
+    }
+    return out(h, s, l, p[3]);
+  }
+  function fg(c) {
+    var p = parse(c); if (!p || p[3] === 0) return null;
+    var x = hsl(p[0], p[1], p[2]), h = x[0], s = x[1], l = x[2];
+    if (s < .22) { if (l <= .55) l = .93 - l * .62; }                 // black and grey text: light; white text stays
+    else if (l < .66) { l = Math.max(.66, l + .12); s = Math.min(s, .85); }   // coloured text: lighter
+    return out(h, s, l, p[3]);
+  }
+  function border(c) {
+    var p = parse(c); if (!p || p[3] === 0) return null;
+    var x = hsl(p[0], p[1], p[2]), h = x[0], s = x[1], l = x[2];
+    if (s < .22 || l > .88) { l = l >= .5 ? .18 + (1 - l) * .4 : .3 + l * .3; s = Math.min(s, .1); }
+    else if (l > .72) { l = .25 + (1 - l) * .3; s *= .6; }
+    else { l = Math.min(Math.max(l, .45), .6); }
+    return out(h, s, l, p[3]);
+  }
+  var all = Array.prototype.slice.call(document.querySelectorAll('*'));
+  var todo = [];
+  all.forEach(function (el) {
+    var cs = getComputedStyle(el), st = {};
+    var b = bg(cs.backgroundColor), r = el.getBoundingClientRect(), pb = parse(cs.backgroundColor);
+    // small dark marks drawn as boxes (signal bars, battery fill, dots, thin rules) are ink, not surfaces
+    if (pb && pb[3] > 0 && r.width * r.height < 900 && r.width * r.height > 0 && hsl(pb[0], pb[1], pb[2])[1] < .22 && hsl(pb[0], pb[1], pb[2])[2] < .5) b = fg(cs.backgroundColor);
+    // switches: an off track (pale grey pill) goes mid grey, a knob (small white circle) stays white, as in iOS dark
+    if (pb && pb[3] > 0 && hsl(pb[0], pb[1], pb[2])[1] < .22 && hsl(pb[0], pb[1], pb[2])[2] > .75) {
+      var rad = parseFloat(cs.borderTopLeftRadius) || 0;
+      if (r.width >= 30 && r.width <= 70 && r.height >= 14 && r.height <= 40 && rad >= r.height / 2 - 1 && r.width > r.height * 1.3) b = 'hsl(240,3%,26%)';
+      else if (r.width <= 34 && Math.abs(r.width - r.height) < 2 && rad >= r.width / 2 - 1 && r.width >= 10) b = 'hsl(0,0%,96%)';
+    }
+    if (b) st.backgroundColor = b;
+    if (cs.backgroundImage && cs.backgroundImage.indexOf('gradient') >= 0)
+      st.backgroundImage = cs.backgroundImage.replace(/rgba?\([^)]*\)/g, function (m) { return bg(m) || m; });
+    var f = fg(cs.color); if (f) st.color = f;
+    ['Top', 'Right', 'Bottom', 'Left'].forEach(function (k) {
+      if (parseFloat(cs['border' + k + 'Width']) > 0) { var d = border(cs['border' + k + 'Color']); if (d) st['border' + k + 'Color'] = d; }
+    });
+    if (cs.outlineStyle !== 'none') { var o = border(cs.outlineColor); if (o) st.outlineColor = o; }
+    if (cs.boxShadow && cs.boxShadow !== 'none') st.boxShadow = cs.boxShadow.replace(/rgba?\([^)]*\)/g, 'rgba(0,0,0,.45)');
+    if (el instanceof SVGElement) {
+      if (cs.fill && cs.fill.indexOf('rgb') === 0) { var fl = parse(cs.fill), xh = hsl(fl[0], fl[1], fl[2]);
+        st.fill = (xh[2] > .85 && xh[1] < .3) ? bg(cs.fill) : fg(cs.fill); }
+      if (cs.stroke && cs.stroke.indexOf('rgb') === 0) st.stroke = fg(cs.stroke);
+    }
+    ['::before', '::after'].forEach(function (ps) {
+      var pc = getComputedStyle(el, ps);
+      if (!pc.content || pc.content === 'none' || pc.content === 'normal') return;
+      // pseudo-elements are marks (battery fill, dots, ticks): a dark grey fill goes light like text
+      var pp = parse(pc.backgroundColor), pb2 = bg(pc.backgroundColor);
+      if (pp && pp[3] > 0) { var ph = hsl(pp[0], pp[1], pp[2]); if (ph[1] < .22 && ph[2] < .5) pb2 = fg(pc.backgroundColor); }
+      todo.push([el, ps, pb2, fg(pc.color), parseFloat(pc.borderTopWidth) > 0 ? border(pc.borderTopColor) : null]);
+    });
+    el.__dk = st;
+  });
+  // set with !important: some pages force a colour with !important in their own CSS
+  all.forEach(function (el) {
+    for (var k in el.__dk) el.style.setProperty(k.replace(/[A-Z]/g, function (c) { return '-' + c.toLowerCase(); }), el.__dk[k], 'important');
+  });
+  var css = '', n = 0;
+  todo.forEach(function (t) {
+    var cls = 'dk' + (n++); t[0].classList.add(cls);
+    var r = [];
+    if (t[2]) r.push('background-color:' + t[2] + ' !important');
+    if (t[3]) r.push('color:' + t[3] + ' !important');
+    if (t[4]) r.push('border-color:' + t[4] + ' !important');
+    if (r.length) css += '.' + cls + t[1] + '{' + r.join(';') + '}';
+  });
+  var root = document.documentElement, body = document.body;
+  if (!parse(getComputedStyle(body).backgroundColor) || parse(getComputedStyle(body).backgroundColor)[3] === 0) body.style.backgroundColor = '#17181a';
+  root.style.backgroundColor = getComputedStyle(body).backgroundColor;
+  root.style.colorScheme = 'dark';
+  var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
+})();
+</script></body></html>
