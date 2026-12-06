@@ -136,8 +136,20 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+# Questions drawn as before but not written: the key can't be told from what the model is shown. Their ids stay taken,
+# so the other questions keep theirs.
+RETIRED = {
+    "mvbench.jsonl": {"mvb009": "口红那段，「putting」和答案「placing」一样说得通（答案只是 Moments in Time 的类名）",
+                      "mvb017": "壶往茶包上倒水，画面看不出水是凉的（Perception Test 的答案是 cold）"},
+    "videovista_zh.jsonl": {"vvc007": "麻将馆的介绍，答案「看到摆宝特饮的牌子并讨论」从视频里推不出来",
+                            "vvc016": "4 分钟的口播，牌子只在说话和一闪而过的字幕里，16 帧里看不出先后"},
+}
+
+
 def write_set(path, rows):
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    gone = RETIRED.get(os.path.basename(path), {})
+    rows = [r for r in rows if r["id"] not in gone]
     with open(path, "w", encoding="utf-8") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -192,20 +204,34 @@ COCO_ANN = "http://images.cocodataset.org/annotations/annotations_trainval2014.z
 COCO_FREE = {4: "CC BY 2.0", 5: "CC BY-SA 2.0", 7: "No known copyright restrictions (Flickr Commons)"}
 
 
-def coco_licenses(raw):
-    """COCO val2014 image -> (license id, Flickr url), from the official annotations (COCO_ANN, unzipped under
-    <raw>/coco/annotations/). COCO does not own the pictures: each keeps its Flickr license."""
+def coco_index(raw):
+    """From the official COCO val2014 annotations (COCO_ANN, unzipped under <raw>/coco/annotations/): image ->
+    (license id, Flickr url), and image -> the object classes annotated in it. COCO does not own the pictures: each
+    keeps its Flickr license."""
     path = os.path.join(raw, "coco", "annotations", "instances_val2014.json")
     if not os.path.exists(path):
         sys.exit(f"need {path}: download {COCO_ANN} and unzip annotations/instances_val2014.json there")
     d = json.load(open(path, encoding="utf-8"))
-    return {i["file_name"].rsplit(".", 1)[0]: (i["license"], i.get("flickr_url") or "") for i in d["images"]}
+    stem = {i["id"]: i["file_name"].rsplit(".", 1)[0] for i in d["images"]}
+    cat = {c["id"]: c["name"] for c in d["categories"]}
+    objects = {}
+    for a in d["annotations"]:
+        objects.setdefault(stem[a["image_id"]], set()).add(cat[a["category_id"]])
+    lic = {i["file_name"].rsplit(".", 1)[0]: (i["license"], i.get("flickr_url") or "") for i in d["images"]}
+    return lic, objects
+
+
+# POPE "yes" questions whose object is in COCO's boxes but not what a person would call it: the "tv" is a computer
+# monitor; the "dining table" box is the whole frame, a plate on cloth with no table to see
+POPE_UNCLEAR = {"COCO_val2014_000000141278", "COCO_val2014_000000379404"}
 
 
 def build_pope(raw, rng):
     """POPE asked in Chinese: 5 yes and 5 no from each of random / popular / adversarial, only on pictures whose
-    Flickr license lets them be passed on (COCO_FREE); each picture's license and source go to pope_attribution.json."""
-    lic = coco_licenses(raw)
+    Flickr license lets them be passed on (COCO_FREE); each picture's license and source go to pope_attribution.json.
+    A "yes" is kept only when COCO annotates that object in the picture (some POPE keys name an object COCO has no box
+    for), and not on the pictures in POPE_UNCLEAR."""
+    lic, objects = coco_index(raw)
     sets, used, credits = [], set(), []
     for split in ("random", "popular", "adversarial"):
         rows = parquet_rows(raw_path(raw, "lmms-lab/POPE", f"Full/{split}-00000-of-00001.parquet"))
@@ -219,6 +245,8 @@ def build_pope(raw, rng):
                 obj = m.group(1)
                 l_id, url = lic.get(r["image_source"], (None, ""))
                 if r["answer"] != want or r["image_source"] in used or obj not in COCO_ZH or l_id not in COCO_FREE:
+                    continue
+                if want == "yes" and (obj not in objects.get(r["image_source"], ()) or r["image_source"] in POPE_UNCLEAR):
                     continue
                 used.add(r["image_source"])
                 qid = f"pope{len(sets) + 1:03d}"

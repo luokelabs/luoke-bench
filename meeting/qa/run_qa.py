@@ -5,6 +5,7 @@
         [--input text|plain|asr:<asr 的 label>] [--sets alimeeting_test,alimeeting_eval,own,vcsum_test] [--types num,who,…]
         [--ids …] [--limit N] [--no-think] [--api-key …]
   python3 meeting/qa/run_qa.py --selftest     # 参考回答满分、乱答不得分；不连模型
+  python3 meeting/qa/run_qa.py --rescore <结果目录>   # 题表或打分改了以后，按存着的回答重判，不连模型
 
 题：sets/qa.jsonl，用 meeting/summary/sets 里 70 场会的转写（会议 40 场每场 3 题、论坛圆桌 30 场每场 1–2 题）。
 输入（--input）照 run_summary.py，转写也用它的 meeting_text 取：
@@ -15,8 +16,8 @@
 能复用前缀缓存）。默认开思考，<think> 去掉再判。
 
 打分（都是规则，不用裁判）：
-- num 找数、who 找人、final 最后结论：short_match（照 vision/vlm.py 的，加一条：汉字数字也不能从更大的数里截出来，二十万里
-  没有十万）：回答规范化后等于某个答案，或包含它且不太长。答案里列了原文写法和常见写法（十万 / 10万 / 10万元…），汉字数字
+- num 找数、who 找人、final 最后结论：short_match（照 vision/vlm.py 的，加两条：整段回答和第一句各比一次；汉字数字也不能从
+  更大的数里截出来，二十万里没有十万）：回答规范化后等于某个答案，或包含它且不太长。答案里列了原文写法和常见写法（十万 / 10万 / 10万元…），汉字数字
   和阿拉伯数字不互换。回答「会上没说到」算错，另记「错拒」。
 - absent 有没有说到（会上确实没提）：回答是「会上没说到」一类（vlm.refused，加上「会上没说到 / 没提到 / 没讨论」等）得分；
   答出内容算「编」（硬性错）。
@@ -39,6 +40,8 @@ MEETING = os.path.dirname(HERE)
 ROOT = os.path.dirname(MEETING)
 sys.path.insert(0, os.path.join(MEETING, "summary"))
 sys.path.insert(0, os.path.join(ROOT, "vision"))
+sys.path.insert(0, os.path.join(ROOT, "mail"))
+import sampling  # noqa: E402
 import run_summary  # noqa: E402
 import vlm  # noqa: E402
 
@@ -70,14 +73,21 @@ def _found(h, a):
     return re.search(pre + re.escape(a) + post, h) is not None
 
 
+def first_sentence(reply):
+    """The reply up to its first 。！？ or line break, ** marks dropped: 「四个节目（开场两个，结尾两个）。」 answers in that sentence."""
+    return re.split(r"[。！？!?\n]", (reply or "").replace("**", "").strip(), maxsplit=1)[0]
+
+
 def short_match(answers, reply):
-    """vlm.short_match (equal to an answer, or holding it with little else around) with the Chinese-number guard above."""
-    for keep in (False, True):
-        h = vlm.norm(reply, keep)
-        for a in answers:
-            a = vlm.norm(a, keep)
-            if a and (h == a or (_found(h, a) and not vlm.negated(h, a) and len(h) <= max(2 * len(a), len(a) + 8))):
-                return True
+    """vlm.short_match (equal to an answer, or holding it with little else around) with the Chinese-number guard above.
+    Tried on the whole reply and on its first sentence, so an answer followed by a sentence of reasons still counts."""
+    for text in (reply, first_sentence(reply)):
+        for keep in (False, True):
+            h = vlm.norm(text, keep)
+            for a in answers:
+                a = vlm.norm(a, keep)
+                if a and (h == a or (_found(h, a) and not vlm.negated(h, a) and len(h) <= max(2 * len(a), len(a) + 12))):
+                    return True
     return False
 
 
@@ -200,6 +210,9 @@ def selftest():
                           ((["两千"], "两千五"), (["一月"], "十一月"), (["两千"], "每人两千元"), (["八点"], "晚上八点以后"))],
            [0.0, 0.0, 1.0, 1.0])
     expect("数-长篇不算", score(num, "预算十万，一等奖五六千，二三等奖两三千，其余一两百元，最后老板发红包")["score"], 0.0)
+    expect("第一句是答案", [score({"type": "num", "answers": ["四个"]}, r)["score"] for r in
+                          ("四个节目（开场两个，结尾两个）。", "**四个**。开场两个，结尾两个，中间穿插抽奖，最后老板讲话。")], [1.0, 1.0])
+    expect("第一句不是答案", score({"type": "final", "answers": ["年后"]}, "先说十二月十八号，大家意见不一。后来改到年后。")["score"], 0.0)
     r = score(num, "会上没说到")
     expect("数-错拒", (r["score"], r["wrong_refusal"]), (0.0, True))
     who = {"type": "who", "answers": ["小王"]}
@@ -239,6 +252,35 @@ def selftest():
     return 0 if ok else 1
 
 
+SCORE_KEYS = ("score", "made_up", "facts_hit", "full", "wrong_refusal")
+
+
+def rescore(path):
+    """按现在的题表和打分重判 path（一个结果目录）里 items.jsonl 存着的回答，改写 items.jsonl 和 summary.json，不连模型。
+    题目问法改过的，items 里的 q 照旧留着当时问的。"""
+    qs = {q["id"]: q for q in load(path=None)[0]}
+    old = [json.loads(line) for line in open(os.path.join(path, "items.jsonl"), encoding="utf-8") if line.strip()]
+    gone = [i["id"] for i in old if i["id"] not in qs]
+    if gone:
+        sys.exit("题表里没有这些题：" + ",".join(gone))
+    items = [{**{k: v for k, v in i.items() if k not in SCORE_KEYS}, **score(qs[i["id"]], i["reply"])} for i in old]
+    sp = os.path.join(path, "summary.json")
+    summary = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {"meta": {"label": os.path.basename(os.path.normpath(path))}}
+    summary["scores"] = summarize(items)
+    summary["meta"]["rescored"] = {"date": dt.datetime.now().isoformat(timespec="seconds"),
+                                   "qa_sha256": hashlib.sha256(open(os.path.join(HERE, "sets", "qa.jsonl"), "rb").read()).hexdigest()[:16]}
+    with open(sp, "w", encoding="utf-8") as fh:
+        json.dump({"scores": summary["scores"], "meta": summary["meta"]}, fh, ensure_ascii=False, indent=1)
+    with open(os.path.join(path, "items.jsonl"), "w", encoding="utf-8") as fh:
+        for it in items:
+            fh.write(json.dumps(it, ensure_ascii=False) + "\n")
+    changed = [(o["id"], o["score"], n["score"]) for o, n in zip(old, items) if o["score"] != n["score"]]
+    for i, a, b in changed:
+        print(f"  {i}: {a:g} → {b:g}")
+    print(f"重判 {len(items)} 题，变了 {len(changed)} 题；合计 {summary['scores']['by_type']['all']['score_pct']}% → {path}")
+    return summary
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--base-url")
@@ -250,12 +292,18 @@ def main():
     ap.add_argument("--types", default=",".join(TYPES))
     ap.add_argument("--ids")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--sample", type=int, help="抽 N 题：按 --seed 抽，每次抽到的一样（mail/sampling.py）")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--no-think", action="store_true")
     ap.add_argument("--out", default=RESULTS)
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--rescore", metavar="DIR", help="按现在的题表和打分重判 DIR 里存着的回答（items.jsonl），改写 items.jsonl 和 summary.json")
     a = ap.parse_args()
     if a.selftest:
         sys.exit(selftest())
+    if a.rescore:
+        rescore(a.rescore)
+        return
     if not (a.base_url and a.model and a.label):
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
     mode, asr = a.input, None
@@ -267,12 +315,14 @@ def main():
     if mode != "text":
         sets = [s for s in sets if s.startswith("alimeeting_")]   # 只有 AliMeeting 有录音
     qs, refs = load(sets, [t for t in a.types.split(",") if t], set(a.ids.split(",")) if a.ids else None, limit=a.limit)
+    if a.sample:
+        qs = sampling.pick(qs, a.sample, a.seed)
     if not qs:
         sys.exit("没有可跑的题：--sets、--types、--ids 选出来是空的")
     items = run(a, qs, refs, mode, asr)
     summary = {"scores": summarize(items), "meta": {
         "label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model, "base_url": a.base_url,
-        "input": a.input, "sets": sets, "questions": len(qs), "think": not a.no_think,
+        "input": a.input, "sets": sets, "questions": len(qs), "sample": a.sample, "seed": a.seed if a.sample else None, "think": not a.no_think,
         "qa_sha256": hashlib.sha256(open(os.path.join(HERE, "sets", "qa.jsonl"), "rb").read()).hexdigest()[:16],
         "prompt_sha256": hashlib.sha256(PROMPT.encode()).hexdigest()[:16],
         "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}}

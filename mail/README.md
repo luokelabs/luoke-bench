@@ -58,6 +58,8 @@ python3 -m unittest discover -s mail/tests
 
 经螺壳主控跑时，`--base-url`、`--model` 换成 `--hub <主控的 socket>`。
 
+判分改了以后，存下的结果可以不问模型重判：`python3 mail/run_text.py --rescore <结果.json> ...`、`python3 mail/run_tasks.py --rescore <结果.json> ...`（`run_tasks.py` 只重判 `draft`、`draft-public`）。文件原地改写，多一项 `rescored`（日期），`set_sha256` 换成现在题集的。
+
 `run_triage.py` 跑邮件分类，默认 `--set all` 一次跑完 225 封；`--set real|rewrite|local` 只跑其中一个文件。`run_text.py` 跑可疑理由、摘要、回复要点。账单用 `bills/run_bills.py`。别的由 `run_tasks.py` 一部分一部分地跑，`coverage.py` 把一个模型跑全了的各部分加在一起：
 
 | 类别 | `--task` |

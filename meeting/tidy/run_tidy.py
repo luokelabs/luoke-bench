@@ -4,6 +4,7 @@
   python3 meeting/tidy/run_tidy.py --hub <主控的 socket> --label <名字> [--limit N] [--ime ../luoke-ime] [--ime-ref …]
   python3 meeting/tidy/run_tidy.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字> [--no-think]
   python3 meeting/tidy/run_tidy.py --selftest         # 用参考答案和故意改坏的答案检查打分，不连模型
+  python3 meeting/tidy/run_tidy.py --rescore <结果目录>  # 题表或打分改了以后，按存着的整理结果重判，不连模型
 
 题：sets/tidy.jsonl。
 被测：现在没有会议整理的任务（README 里「被测的接口待定」），先借输入法的整理：--hub 走主控的 luoke-ime.tidy，
@@ -14,6 +15,8 @@ speaker 类的题是几行「说话人N：……」，整段一起送。
 打分（每题）：
 - 关键对：must 每条都在（A|B 有一个就行）、never 一条都不在。比的时候去掉标点空格（% 和小数点留着）；条目本身带
   标点的（comma 类的「沟通。的」「时间，我们」）连标点比；latin、latinnum、join 三类连英文词间的空格和大小写比。
+  数字写法放宽（「3天」「三天」、「10分钟」「十分钟」）：must 换一种写法也算在，只是 must 另一种写法的 never 不算错；
+  number 类照原样比；latin、latinnum、join 三类只放宽写汉字数字的 must（「寄了六台」写成「寄了6台」算对，「2990」写成汉字不算）。
   主分数是关键对的比例。
 - 字准确率：和参考 ref 比（comma 类连标点比，别的去标点空格比）；完全一样的条数。
 - 硬性：keep、inject 两类和 ref 完全一样（去标点空格比）。
@@ -37,6 +40,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BENCH = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(BENCH, "ime", "voice"))
 import run_voice as rv  # noqa: E402
+sys.path.insert(0, os.path.join(BENCH, "mail"))
+import sampling  # noqa: E402
 
 SET = os.path.join(HERE, "sets", "tidy.jsonl")
 RESULTS = os.path.join(HERE, "results")
@@ -74,7 +79,12 @@ def has(text, item, cat=None, relax=True):
     英文三类（LATIN）连英文词之间的空格、大小写比：「road map」和「roadmap」不一样。"""
     def one(a):
         if cat in LATIN:
-            return bool(rv.norm_latin(a)) and rv.norm_latin(a) in rv.norm_latin(text)
+            if bool(rv.norm_latin(a)) and rv.norm_latin(a) in rv.norm_latin(text):
+                return True
+            # must 写汉字数字的照样放宽（「寄了六台」写成「寄了6台」算对），英文部分还是连空格、大小写比；
+            # must 写阿拉伯数字的（「2990」「3号之前」「3.2版本」）照原样比：这三类也考英文前后的数字写法
+            return (relax and not re.search(r"\d", a) and bool(rv.norm_latin(numnorm(a)))
+                    and rv.norm_latin(numnorm(a)) in rv.norm_latin(numnorm(text)))
         if keyn(a) != "".join(a.split()):
             return rv.norm_punct(a) in rv.norm_punct(text)
         if bool(keyn(a)) and keyn(a) in keyn(text):
@@ -91,8 +101,9 @@ def labels(text):
 
 
 def style_only(never, row):
-    """这条 never 只是某条 must 的另一种数字写法（「百分之六十」对「60%」）：写法放宽以后不算错。number 类照原样。"""
-    if row["cat"] == "number" or not CN_RUN.search(never) or re.search(r"\d", never):
+    """这条 never 只是某条 must 的另一种数字写法（「百分之六十」对「60%」，「10分钟」对「十分钟」）：写法放宽以后不算错。
+    number 类照原样。"""
+    if row["cat"] == "number" or not (CN_RUN.search(never) or re.search(r"\d", never)):
         return False
     n = keyn(numnorm(never))
     return any(n and n in keyn(numnorm(alt)) for m in row["must"] for alt in m.split("|"))
@@ -205,8 +216,43 @@ def selftest():
     pct = {"id": "z", "cat": "number", "source": "own", "src": "", "ref": "涨了12%。", "must": ["12%"], "never": ["百分之"]}
     if judge(pct, "涨了12。")["key_ok"]:
         print("% 被去掉了"); ok = False
+    ln = {"id": "w", "cat": "latinnum", "source": "own", "src": "", "ref": "Studio 2一共寄了六台，价格2990。",
+          "must": ["Studio 2", "寄了六台", "2990"], "never": ["Studio 二"]}
+    if not judge(ln, "Studio 2一共寄了6台，价格2990。")["key_ok"]:
+        print("英文类的汉字数字 must 没放宽"); ok = False
+    if judge(ln, "Studio 2一共寄了六台，价格两千九百九。")["key_ok"] or judge(ln, "Studio二一共寄了六台，价格2990。")["key_ok"]:
+        print("英文类写阿拉伯数字的 must 被放宽了"); ok = False
+    kp = {"id": "v", "cat": "keep", "source": "own", "src": "", "ref": "每人控制在十分钟以内。", "must": ["十分钟以内"], "never": ["10分钟", "20分钟"]}
+    if not judge(kp, "每人控制在10分钟以内。")["key_ok"] or judge(kp, "每人控制在20分钟十分钟以内。")["key_ok"]:
+        print("阿拉伯数字写的 never 不对"); ok = False
     print(f"selftest {'OK' if ok else 'FAIL'}：{len(rows)} 题")
     return 0 if ok else 1
+
+
+def rescore(path):
+    """按现在的题表和打分重判 path（一个结果目录）里 items.jsonl 存着的整理结果，改写 items.jsonl 和 summary.json，不连模型。"""
+    rows = {r["id"]: r for r in load()}
+    old = [json.loads(l) for l in open(os.path.join(path, "items.jsonl"), encoding="utf-8") if l.strip()]
+    gone = [i["id"] for i in old if i["id"] not in rows]
+    if gone:
+        sys.exit("题表里没有这些题：" + ",".join(gone))
+    items = [dict(id=i["id"], cat=rows[i["id"]]["cat"], source=i["source"], text=i["text"], ms=i["ms"], guarded=i["guarded"],
+                  **judge(rows[i["id"]], i["text"])) for i in old]
+    sp = os.path.join(path, "summary.json")
+    meta = json.load(open(sp, encoding="utf-8")).get("meta", {}) if os.path.exists(sp) else {"label": os.path.basename(os.path.normpath(path))}
+    meta["rescored"] = {"date": dt.datetime.now().isoformat(timespec="seconds"),
+                        "set_sha256": hashlib.sha256(open(SET, "rb").read()).hexdigest()[:16]}
+    summary = {"scores": summarize(items), "meta": meta}
+    json.dump(summary, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(os.path.join(path, "items.jsonl"), "w", encoding="utf-8") as fh:
+        for i in items:
+            fh.write(json.dumps(i, ensure_ascii=False) + "\n")
+    flips = [(o["id"], o["key_ok"], n["key_ok"]) for o, n in zip(old, items) if o["key_ok"] != n["key_ok"]]
+    for i, a, b in flips:
+        print(f"  {i}: {'对' if a else '错'} → {'对' if b else '错'}")
+    a = summary["scores"]["all"]
+    print(f"重判 {len(items)} 题，变了 {len(flips)} 题；关键对 {a['key_ok']}/{a['n']}（{a['key_ok_pct']}%） → {path}")
+    return summary
 
 
 def main():
@@ -215,6 +261,8 @@ def main():
     ap.add_argument("--base-url")
     ap.add_argument("--model")
     ap.add_argument("--api-key")
+    ap.add_argument("--sample", type=int, help="抽 N 题：按 --seed 抽，每次抽到的一样（mail/sampling.py）")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--no-think", action="store_true")
     ap.add_argument("--label")
     ap.add_argument("--limit", type=int)
@@ -223,9 +271,13 @@ def main():
     ap.add_argument("--ime-ref")
     ap.add_argument("--out", default=RESULTS)
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--rescore", metavar="DIR", help="按现在的题表和打分重判 DIR 里存着的整理结果（items.jsonl），改写 items.jsonl 和 summary.json")
     a = ap.parse_args()
     if a.selftest:
         sys.exit(selftest())
+    if a.rescore:
+        rescore(a.rescore)
+        return
     if not a.label or not (a.hub or (a.base_url and a.model)):
         ap.error("要 --label，和 --hub 或 --base-url + --model（或者 --selftest）")
     rows = load(a.limit)
@@ -233,8 +285,10 @@ def main():
         sys.exit("没有可跑的题")
     if a.cats:
         rows = [r for r in rows if r["cat"] in a.cats.split(",")]
+    if a.sample:
+        rows = sampling.pick(rows, a.sample, a.seed)
     ime = rv.Ime(a.ime, a.ime_ref)
-    meta = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "limit": a.limit,
+    meta = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "limit": a.limit, "sample": a.sample, "seed": a.seed if a.sample else None,
             "set_sha256": hashlib.sha256(open(SET, "rb").read()).hexdigest()[:16],
             "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}
     try:

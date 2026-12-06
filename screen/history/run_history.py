@@ -19,7 +19,9 @@
 | abstain | 要说没看到过 / 不知道（vlm.refused 加上「没看到」「不记得」这类说法） |
 
 图在 ~/.cache/luoke-bench/screen/img/sh*.png（screen/render.py 从 screen/history/pages 渲染）。
-结果写到 screen/history/results/<label>/：summary.json、items.jsonl、notes.jsonl。只用标准库。没评成退出码 3。
+结果写到 screen/history/results/<label>/：summary.json、items.jsonl、notes.jsonl。只用标准库。某题的请求被服务端拒了
+（HTTP 4xx、5xx，重试后仍是）就记下错误（items 里的 failed），这题不进分数，接着跑；连不上模型、或者每题都被拒，算没评成，
+退出码 3。
 """
 import argparse
 import datetime as dt
@@ -30,6 +32,7 @@ import platform
 import re
 import sys
 import time
+import urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -201,7 +204,8 @@ def run(model, users, rows, modes, notes=None, partial=None):
         for l in open(partial, encoding="utf-8"):
             if l.strip():
                 r = json.loads(l)
-                done_before[(r["mode"], r["id"])] = r
+                if not r.get("failed"):          # a turned-down request is asked again
+                    done_before[(r["mode"], r["id"])] = r
     fh = open(partial, "a", encoding="utf-8") if partial else None
     items = []
     for mode in modes:
@@ -211,7 +215,18 @@ def run(model, users, rows, modes, notes=None, partial=None):
                 items.append(done_before[(mode, item["id"])])
                 continue
             u = unit(item, users, mode, notes.get(item["user"]) if notes else None)
-            rep, ms, usage = model(u["messages"])
+            try:
+                rep, ms, usage = model(u["messages"])
+            except urllib.error.HTTPError as e:   # the server turned this request down (e.g. 400): this one not scored
+                body = e.read().decode("utf-8", "replace")[:300] if hasattr(e, "read") else ""
+                row = {"mode": mode, "id": item["id"], "user": item["user"], "type": item["type"], "score": None,
+                       "failed": f"HTTP {e.code}: {body or e.reason}"}
+                print(f"  {mode}/{item['id']}: {row['failed']}", file=sys.stderr, flush=True)
+                items.append(row)
+                if fh:
+                    fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+                    fh.flush()
+                continue
             s = u["check"](rep)
             cut = vlm.cut(rep, usage)
             row = {"mode": mode, "id": item["id"], "user": item["user"], "type": item["type"],
@@ -222,8 +237,10 @@ def run(model, users, rows, modes, notes=None, partial=None):
             if fh:
                 fh.write(json.dumps(row, ensure_ascii=False) + "\n")
                 fh.flush()
-        done = [i for i in items if i["mode"] == mode]
-        print(f"{mode}: {len(done)} 题  {mean(i['score'] for i in done):.1%}  {time.time() - t0:.0f} s", flush=True)
+        done = [i for i in items if i["mode"] == mode and not i.get("failed")]
+        failed = sum(1 for i in items if i["mode"] == mode and i.get("failed"))
+        print(f"{mode}: {len(done)} 题  {mean(i['score'] for i in done):.1%}  {time.time() - t0:.0f} s"
+              + (f"（{failed} 题请求被拒，没评成）" if failed else ""), flush=True)
     if fh:
         fh.close()
     return items
@@ -235,10 +252,14 @@ def mean(xs):
 
 
 def summarize(items, note_rows=()):
+    """Scores over the questions that were scored; a request the server turned down (`failed`) is left out and listed."""
     out = {"by_mode": {}}
     for mode in sorted({i["mode"] for i in items}):
-        sel = [i for i in items if i["mode"] == mode]
+        failed = [i for i in items if i["mode"] == mode and i.get("failed")]
+        sel = [i for i in items if i["mode"] == mode and not i.get("failed")]
         s = {"items": len(sel), "score_pct": round(100 * mean(i["score"] for i in sel), 1), "by_type": {}, "by_user": {}}
+        if failed:
+            s["failed"] = [{"id": i["id"], "why": i["failed"]} for i in failed]
         for t in ["fact", "update", "time", "aggregate", "abstain"]:
             ts = [i for i in sel if i["type"] == t]
             if ts:
@@ -363,8 +384,12 @@ def main():
             fh.write(json.dumps(i, ensure_ascii=False) + "\n")
     os.remove(partial)
     for mode, s in summary["by_mode"].items():
-        print(f"{mode}: {s['score_pct']}%（{s['items']} 题）  " + "  ".join(f"{t} {v['score_pct']}%" for t, v in s["by_type"].items()))
+        print(f"{mode}: {s['score_pct']}%（{s['items']} 题）  " + "  ".join(f"{t} {v['score_pct']}%" for t, v in s["by_type"].items())
+              + (f"  另有 {len(s['failed'])} 题请求被拒" if s.get("failed") else ""))
     print(f"→ {os.path.relpath(out)}/")
+    if items and all(i.get("failed") for i in items):
+        print("没评成：每题的请求都被拒了", file=sys.stderr)
+        sys.exit(NOT_EVALUATED)
 
 
 if __name__ == "__main__":

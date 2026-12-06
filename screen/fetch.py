@@ -7,8 +7,9 @@ Needs huggingface_hub and pyarrow (a virtual environment of your own). The downl
 Every random choice comes from SEED. Images keep their published bytes. The release (screen-data-v1) is made by
 pack.py together with our own rendered pages.
 
-- VisualWebBench (Apache-2.0): webqa 30 (one per website), element_ocr 20, heading_ocr 10. The screenshots of
-  element_ocr already have the red box drawn on them; the prompts are VisualWebBench's own (run_screen.py).
+- VisualWebBench (Apache-2.0): webqa 30 (one per website), element_ocr 20, heading_ocr 10 drawn; 2 heading_ocr left
+  out and 3 keys changed to what the screenshot shows (VWB_FIX, VWB_DROP). The screenshots of element_ocr already
+  have the red box drawn on them; the prompts are VisualWebBench's own (run_screen.py).
 
 """
 from __future__ import annotations
@@ -52,6 +53,17 @@ def write_set(path, rows):
     print(f"{len(rows):4d}  {os.path.relpath(path, HERE)}")
 
 
+# VisualWebBench keys changed after checking them against the screenshots, and questions left out (still drawn, so the
+# others stay the same)
+VWB_FIX = {
+    "webqa_178": {"answers": ["US States", "50-State Surveys"]},   # 「各州的法律」：两个栏目都说得通
+    "element_ocr_163": {"answers": ["LA’s star-studded dining scene means the celebratory meal options are…"]},   # 框里只露出两行，到「are…」截断
+    "element_ocr_225": {"answers": ["Valvoline Instant Oil Change has over 1,500 locations offering stay-in-your-car vehicle maintenance services from certified technicians. Our no-appointment necessary oil changes only take about 15 minutes and include an 18-point"]},   # 最后的「safety check!」被 cookie 横幅挡住
+}
+VWB_DROP = {"heading_ocr_14": "logo、弹窗、「free shipping」横幅都可能算主标题",
+            "heading_ocr_20": "答案是 h1，顶部横幅和标语的字更大"}
+
+
 def build_vwb(raw, rng):
     import pyarrow.parquet as pq
     os.makedirs(IMG, exist_ok=True)
@@ -81,7 +93,9 @@ def build_vwb(raw, rng):
                 row["q"] = r["question"]
             if r.get("bbox") is not None:
                 row["bbox"] = r["bbox"]
-            rows_out.append(row)
+            row.update(VWB_FIX.get(r["id"], {}))
+            if r["id"] not in VWB_DROP:
+                rows_out.append(row)
     write_set(os.path.join(HERE, "webqa", "sets", "vwb.jsonl"), rows_out)
 
 

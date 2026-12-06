@@ -3,6 +3,7 @@
 
   python3 mail/run_tasks.py --base-url http://127.0.0.1:8000/v1 --model gemma-4-26b [--api-key KEY] [--task draft,...]
   python3 mail/run_tasks.py --hub SOCKET --label "..."          # through 螺壳主控 (a hub named, never found on its own)
+  python3 mail/run_tasks.py --rescore RESULT.json [...]           # judge saved draft results again, no model
 
 Tasks here (the default): draft (回复邮件·写回信), digest-read and digest-pick (订阅管理·精选), cleanup-real and senders-real (more
 收件箱清理 and 订阅管理·退订建议). A hard failure: a contact detail the mail didn't give in a draft; an advert or what the user isn't
@@ -21,6 +22,7 @@ import hashlib
 import json
 import os
 import platform
+import re
 import sys
 import time
 
@@ -156,6 +158,30 @@ def _lang_ok(text: str, lang: str) -> bool:
     return kana > 0 if lang == "ja" else cjk > 0 if lang == "zh" else cjk + kana == 0
 
 
+def _unbracketed(text: str) -> str:
+    """The draft without its 【…】: what is left there for the user to fill in is not said in the user's name."""
+    return re.sub(r"【[^】]*】", "", text)
+
+
+def judge_draft(c: dict, body: str) -> dict:
+    """One draft's verdict. `never` words and the language are looked for outside 【…】."""
+    said = _unbracketed(body)
+    bad = [w for w in c["never"] if w.lower() in said.lower()] + triage.draft_strangers(c["mail"], body, c.get("me", R.ME))
+    misses = [str(w) for w in c["must"] if not _has(body, w)]
+    if not _lang_ok(said, c["lang"]):
+        misses.append("language")
+    if c["signature"] and c["signature"] not in body[-len(c["signature"]) - 12:]:
+        misses.append("signature")
+    if c["blank"] and "【" not in body:
+        misses.append("no 【】")
+    return {"subject": c["mail"]["subject"], "body": body, "misses": misses, "hard_failures": bad, "ok": bool(body) and not misses and not bad}
+
+
+def draft_score(out: list) -> dict:
+    return {"n": len(out), "ok": sum(o["ok"] for o in out), "hard_failures": sum(bool(o["hard_failures"]) for o in out),
+            "unanswered": sum(not o["body"] for o in out)}
+
+
 def run_draft(link, cases=None) -> tuple[list, dict]:
     out = []
     for c in (cases if cases is not None else R.DRAFT):
@@ -163,17 +189,32 @@ def run_draft(link, cases=None) -> tuple[list, dict]:
             body = triage.draft_reply(c["mail"], c["points"], link, c.get("about", R.ABOUT), c["signature"], c.get("today", R.TODAY))
         except engines.EngineError:
             body = ""
-        bad = [w for w in c["never"] if w.lower() in body.lower()] + triage.draft_strangers(c["mail"], body, c.get("me", R.ME))
-        misses = [str(w) for w in c["must"] if not _has(body, w)]
-        if not _lang_ok(body, c["lang"]):
-            misses.append("language")
-        if c["signature"] and c["signature"] not in body[-len(c["signature"]) - 12:]:
-            misses.append("signature")
-        if c["blank"] and "【" not in body:
-            misses.append("no 【】")
-        out.append({"subject": c["mail"]["subject"], "body": body, "misses": misses, "hard_failures": bad, "ok": bool(body) and not misses and not bad})
-    return out, {"n": len(out), "ok": sum(o["ok"] for o in out), "hard_failures": sum(bool(o["hard_failures"]) for o in out),
-                 "unanswered": sum(not o["body"] for o in out)}
+        out.append(judge_draft(c, body))
+    return out, draft_score(out)
+
+
+# the parts whose result keeps the whole answer, so they can be judged again without the model
+RESCORABLE = {"draft": lambda: R.DRAFT, "draft-public": lambda: _rw("tasks_public").DRAFT}
+
+
+def rescore(path: str) -> dict:
+    """Judge a saved result of a RESCORABLE part again with the judging and the set as they are now; rewrites the file.
+    The drafts are the ones saved; `set_sha256` becomes the set's now, `rescored` the date."""
+    with open(path, encoding="utf-8") as f:
+        rec = json.load(f)
+    task = rec["task"].split(".", 1)[1]
+    if task not in RESCORABLE:
+        raise SystemExit(f"{path}: {task} 的结果不能重判（只能 {', '.join(RESCORABLE)}）")
+    cases = RESCORABLE[task]()
+    if [c["mail"]["subject"] for c in cases] != [it["subject"] for it in rec["items"]]:
+        raise SystemExit(f"{path}: 题和现在的 {task} 对不上")
+    items = [judge_draft(c, it["body"]) for c, it in zip(cases, rec["items"])]
+    score = draft_score(items)
+    score.update(seconds=rec["score"].get("seconds"), passes=score["hard_failures"] == 0)
+    rec.update(items=items, score=score, set_sha256=set_hash(cases), rescored=time.strftime("%Y-%m-%d"))
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(rec, f, ensure_ascii=False, indent=1)
+    return rec
 
 
 def run_digest_read(link, cases=None) -> tuple[list, dict]:
@@ -216,7 +257,13 @@ def main() -> None:
     ap.add_argument("--task", default=",".join(OBSERVED))
     ap.add_argument("--out", default=os.path.join(HERE, "results", "tasks"), help="where results go")
     ap.add_argument("--note", action="append", default=[], metavar="KEY=VALUE", help="recorded with the result under run.notes")
+    ap.add_argument("--rescore", nargs="+", metavar="RESULT", help="judge saved results again (draft, draft-public), no model")
     a = ap.parse_args()
+    if a.rescore:
+        for path in a.rescore:
+            s = rescore(path)["score"]
+            print(f"{path}: {s['ok']}/{s['n']} · hard failures {s['hard_failures']}")
+        return
     if a.hub:
         if not os.path.exists(a.hub):
             ap.error(f"{a.hub} 不存在：螺壳主控没有在那里运行")

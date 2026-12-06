@@ -50,6 +50,8 @@ sys.path.insert(0, HERE)
 import check_refs  # noqa: E402
 import transcripts  # noqa: E402
 import vcsum  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "mail"))
+import sampling  # noqa: E402
 
 RESULTS = os.path.join(HERE, "results")
 HEADS = ("总览", "决定", "待办", "没定的")
@@ -557,6 +559,8 @@ def main():
     ap.add_argument("--sets", default="alimeeting_test,alimeeting_eval")
     ap.add_argument("--ids")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--sample", type=int, help="抽 N 题：按 --seed 抽，每次抽到的一样（mail/sampling.py）")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--no-think", action="store_true")
     ap.add_argument("--judge-base-url")
     ap.add_argument("--judge-model")
@@ -579,6 +583,8 @@ def main():
         ap.error("--input 是 text、plain 或 asr:<label>")
     sets = [s for s in a.sets.split(",") if s]
     rows = load_refs(sets, set(a.ids.split(",")) if a.ids else None, a.limit)
+    if a.sample:
+        rows = sampling.pick(rows, a.sample, a.seed)
     if not rows:
         sys.exit("没有可跑的题：--sets、--ids 选出来是空的")
     items = run(a, rows, mode, asr)
@@ -588,7 +594,7 @@ def main():
     summary = {"scores": summarize(items), "meta": {
         "label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model, "base_url": a.base_url,
         "input": a.input, "formats": a.formats, "sets": sets, "sets_sha256": h.hexdigest()[:16], "think": not a.no_think,
-        "judge_model": a.judge_model, "judge_think": bool(a.judge_model) and not a.judge_no_think, "meetings": len(rows),
+        "judge_model": a.judge_model, "judge_think": bool(a.judge_model) and not a.judge_no_think, "meetings": len(rows), "sample": a.sample, "seed": a.seed if a.sample else None,
         "prompt_sha256": hashlib.sha256((PROMPT_A + PROMPT_C + PROMPT_F + JUDGE_PROMPT).encode()).hexdigest()[:16],
         "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}}
     # 不同输入分开放，不互相覆盖：text 用 <label>，plain 用 <label>-plain，asr:X 用 <label>-asr-X

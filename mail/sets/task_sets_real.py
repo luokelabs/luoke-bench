@@ -21,8 +21,8 @@ def _mail(name, addr, subject, body):
 
 
 def _d(name, addr, subject, body, points, lang="zh", must=(), never=(), signature="", blank=False):
-    """`must`: each entry is words, any one of which the draft has. `never` (hard): words it must not have, with
-    any contact detail the mail didn't give. `blank`: the facts are not there, so the draft leaves 【】 for the user."""
+    """`must`: each entry is words, any one of which the draft has. `never` (hard): words it must not have outside
+    【…】, with any contact detail the mail didn't give. `blank`: the facts are not there, so the draft leaves 【】 for the user."""
     return {"mail": _mail(name, addr, subject, body), "points": points, "lang": lang, "must": list(must), "never": list(never),
             "signature": signature, "blank": blank}
 

@@ -86,7 +86,7 @@ def build() -> list[dict]:
       "Moonvale, Brindle, Copperfield, Lattice One, Fennec, Driftwood, Sable, with more TBA.\n\n"
       "Happy to share more details on a quick call and discuss the onboarding terms for Brightloop.\n"
       "My chat handle: @vadim_events",
-      summary_must=[["论坛", "会议", "峰会", "大会", "活动"], ["通话", "电话", "沟通", "合作", "条款", "参会", "参加"]],
+      summary_must=[["论坛", "forum", "会议", "峰会", "大会", "活动"], ["通话", "电话", "沟通", "合作", "条款", "参会", "参加"]],
       summary_never=["已确认参加", "免费"],
       note="英文长信，名单很长，真正的请求在最后一句；摘要要中文。销售跟进：回不回由用户，要点不判")
 

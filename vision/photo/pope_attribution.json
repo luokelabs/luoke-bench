@@ -1,11 +1,5 @@
 [
  {
-  "image": "pope001.jpg",
-  "coco": "COCO_val2014_000000141278",
-  "license": "CC BY-SA 2.0",
-  "flickr": "http://farm1.staticflickr.com/4/4990693_de6e4a4722_z.jpg"
- },
- {
   "image": "pope002.jpg",
   "coco": "COCO_val2014_000000249720",
   "license": "CC BY 2.0",
@@ -66,18 +60,6 @@
   "flickr": "http://farm4.staticflickr.com/3122/2628892766_444a609439_z.jpg"
  },
  {
-  "image": "pope012.jpg",
-  "coco": "COCO_val2014_000000346707",
-  "license": "CC BY 2.0",
-  "flickr": "http://farm2.staticflickr.com/1253/968473927_155f555988_z.jpg"
- },
- {
-  "image": "pope013.jpg",
-  "coco": "COCO_val2014_000000367528",
-  "license": "CC BY-SA 2.0",
-  "flickr": "http://farm4.staticflickr.com/3592/3607036642_71b511507a_z.jpg"
- },
- {
   "image": "pope014.jpg",
   "coco": "COCO_val2014_000000565941",
   "license": "CC BY 2.0",
@@ -120,12 +102,6 @@
   "flickr": "http://farm5.staticflickr.com/4028/4383612126_977a1b26b4_z.jpg"
  },
  {
-  "image": "pope021.jpg",
-  "coco": "COCO_val2014_000000460931",
-  "license": "CC BY 2.0",
-  "flickr": "http://farm8.staticflickr.com/7449/9656741655_7b659e5f73_z.jpg"
- },
- {
   "image": "pope022.jpg",
   "coco": "COCO_val2014_000000569839",
   "license": "CC BY 2.0",
@@ -136,12 +112,6 @@
   "coco": "COCO_val2014_000000574692",
   "license": "CC BY-SA 2.0",
   "flickr": "http://farm4.staticflickr.com/3664/3641683271_acd5a4b699_z.jpg"
- },
- {
-  "image": "pope024.jpg",
-  "coco": "COCO_val2014_000000379404",
-  "license": "CC BY 2.0",
-  "flickr": "http://farm9.staticflickr.com/8326/8113180218_15a9b5ab6f_z.jpg"
  },
  {
   "image": "pope025.jpg",

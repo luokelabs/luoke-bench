@@ -33,6 +33,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mailrepo  # noqa: E402
 import runmeta  # noqa: E402
+import sampling  # noqa: E402
 import schema_prompt  # noqa: E402
 
 ROOT = mailrepo.setup()  # the luoke-mail checkout under test
@@ -129,6 +130,8 @@ def main() -> None:
     ap.add_argument("--fill", action="store_true", help="run only the items the result with this label lacks (same "
                     "model and machine as before), and merge them into it")
     ap.add_argument("--limit", type=int, default=None, help="only the first N items (the score and the set hash then cover only those)")
+    ap.add_argument("--sample", type=int, default=None, help="N questions drawn with --seed, the same for every run (mail/sampling.py); the score then covers only those")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--schema-in-prompt", action="store_true", help="also write the JSON Schema into the system message "
                     "(schema_prompt.py): for comparing with engines that put it into the prompt themselves. Recorded "
                     "under run.notes as schema_in_prompt=yes")
@@ -157,6 +160,9 @@ def main() -> None:
     if a.limit:                                    # a shorter set of its own: the set hash covers only these
         every = every[:a.limit]
         a.note.append(f"limit={a.limit}")
+    if a.sample:
+        every = sampling.pick(every, a.sample, a.seed)
+        a.note.append(f"sample={a.sample},seed={a.seed}")
     earlier = None
     if a.fill:
         with open(path, encoding="utf-8") as f:

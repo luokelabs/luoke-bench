@@ -18,7 +18,7 @@ This repository is exported from our development repository. It holds the questi
 | System scan | 180 | Judging firewall, settings and processes |
 | File management | 336 | Renaming and filing |
 | Meetings | 70 summaries · 155 cleanup · 167 Q&A · 2,209 transcription segments | Long audio to usable notes |
-| Photos & video | 825 | Photos, reading text in images, short videos |
+| Photos & video | 816 | Photos, reading text in images, short videos |
 | Screens | 694 + 526 restyled | Web pages, calendar and to-dos, prompt injection |
 
 ## Layout
@@ -31,7 +31,7 @@ scan/      System scan: how far the model's judgement is from the rules. Firewal
 files/     File management: naming files and filing them into the right folder. Rename 240, archive 96, three levels each
 meeting/   Meetings: transcription, summaries of 70 meetings (40 meetings, 30 forums and panels), cleanup of 155 spoken passages, 167 follow-up questions;
            audio in releases meeting-audio-v1 and meeting-audio2-v1
-vision/    Photos and short videos: understanding photos, reading text in images, short videos, 825 questions;
+vision/    Photos and short videos: understanding photos, reading text in images, short videos, 816 questions;
            images and clips in release vision-data-v1
 screen/    Web pages and screens: understanding pages, calendar and to-dos, account preferences, resisting prompt
            injection, 694 questions, plus 526 restyled variants; screenshots in release screen-data-v1

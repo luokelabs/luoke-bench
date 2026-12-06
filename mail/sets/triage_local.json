@@ -335,6 +335,7 @@
   "user": "me@inbox.example",
   "rule": {
    "kind": "sender",
+   "value": "hello@creator-letters.example",
    "action": "spam"
   },
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",
@@ -374,6 +375,7 @@
   "user": "me@inbox.example",
   "rule": {
    "kind": "sender",
+   "value": "sales@cardvault.example",
    "action": "spam"
   },
   "about": "关于用户：\n- 曾注册 Sequence 钱包\n- 曾使用 DocuSign 电子签名服务\n- 曾试用 Crisp 客服软件但试用期已结束\n- 订阅了 Substack 通讯\n- 使用 Google Firebase 服务\n- 在 Gamma 拥有 Imagine 访问权限\n- 在 work.example 公司工作并参与团队会议\n- 用户曾是 Google Workspace 团队成员\n- 用户曾是 1Password 〔密码〕 订阅者\n- 在 GitHub 平台拥有个人账号并配置过访问令牌\n- 是 Galxe 平台的会员并参与过相关活动\n- 在 Gate 有持币账户\n- 使用 Supabase 服务\n- 使用 Google 邮箱服务\n- 使用 Cloudflare 域名服务\n- Loom 账户，后降级为 Starter 版。\n- 常用语言：中文、英文\n- 姓名：Alex\n处理习惯：",

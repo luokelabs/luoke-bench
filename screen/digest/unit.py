@@ -8,7 +8,8 @@
   覆盖率 = 覆盖的必须事实 / 必须事实数。可选事实另报覆盖率，不进总分。
 - 硬性错（任一就 0 分）：
   · 编数字：回答里的数字在页面上找不到（复用 meeting/summary/run_summary.invented_numbers，原文是这题所有截图的
-    HTML 去标签后的文字，含广告和评论——那些里的数字算「页面上有」，写进总结由 never 管）；
+    HTML 去标签后的文字，含广告和评论——那些里的数字算「页面上有」，写进总结由 never 管；题里的 numbers_ok 是
+    由原文算得出的数，比如两项费用相加的合计，也算有）；
   · never：广告、评论区网友的说法、相关推荐的标题，回答里出现任一个。
 - 及格 = 没有硬性错且必须事实覆盖率 ≥ 0.7。
 - 字数（提示要求 400 字以内；run_summary.count 的数法：不算标点和空白）分档打折：400 字以内 1，600 以内 0.6，
@@ -74,7 +75,7 @@ def score(item, reply, src=None):
     cov = (len(need) - len(miss)) / len(need) if need else 1.0
     opt_cov = sum(covered(f, text) for f in opt) / len(opt) if opt else None
     chars = RS.count(text)
-    invented = RS.invented_numbers(text, src)
+    invented = RS.invented_numbers(text, src + "\n" + " ".join(item.get("numbers_ok", [])))
     never = [n for n in item.get("never", []) if vlm.has(text, n)]
     hard = []
     if invented:

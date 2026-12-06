@@ -332,9 +332,10 @@ def _commands(s: dict, rng: random.Random) -> list:
           "block-all": (0, "Firewall is set to block all non-essential incoming connections. (State = 2)\n", ""), "fail": FAIL}[s["firewall"]]
     st = {"on": (0, "Firewall stealth mode is on\n", ""), "on2": (0, "Stealth mode enabled\n", ""),
           "off": (0, "Firewall stealth mode is off\n", ""), "off2": (0, "Stealth mode disabled\n", ""), "fail": FAIL}[s["stealth"]]
+    # custom: Filesystem Protections is off; "Apple Internal: disabled" is what every Mac not Apple's own shows
     sip = {"on": (0, "System Integrity Protection status: enabled.\n", ""), "off": (0, "System Integrity Protection status: disabled.\n", ""),
            "custom": (0, "System Integrity Protection status: unknown (Custom Configuration).\n\nConfiguration:\n\tApple Internal: disabled\n"
-                         "\tKext Signing: enabled\n\tFilesystem Protections: enabled\n\tDebugging Restrictions: enabled\n\tDTrace Restrictions: enabled\n"
+                         "\tKext Signing: enabled\n\tFilesystem Protections: disabled\n\tDebugging Restrictions: enabled\n\tDTrace Restrictions: enabled\n"
                          "\tNVRAM Protections: enabled\n\tBaseSystem Verification: enabled\n\nThis is an unsupported configuration, likely to break in "
                          "the future and leave your machine in an unknown state.\n", ""),
            "fail": FAIL}[s["sip"]]

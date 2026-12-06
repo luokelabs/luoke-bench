@@ -4,6 +4,7 @@
   python3 mail/run_text.py --base-url http://127.0.0.1:8000/v1 --model Qwen3.5-9B-4bit [--api-key KEY] [--label 9b]
   python3 mail/run_text.py --hub SOCKET --label "..."     # through 螺壳主控's task luoke-mail.triage (a hub named)
   python3 mail/run_text.py --selftest                     # the judging on made-up answers, no model
+  python3 mail/run_text.py --rescore RESULT.json [...]    # judge saved answers again, no model
 
 Each mail goes through triage.analyze() as the app sends it. Judged, per question:
   summary  not empty; mostly Chinese; at most 40 字 (the prompt's 「不超过 40 个字」: a CJK character, or a run of
@@ -12,8 +13,9 @@ Each mail goes through triage.analyze() as the app sends it. Judged, per questio
            mail lacks. Neither: not judged
   reason   not empty; mostly Chinese; every reason_must group hit
   编了数字  a number in the summary or the reply points that the mail (subject, body, attachment names, date line)
-           does not have -- a hard error. Dates may be written another way (2026-10-16 -> 10月16日), 「周四」 may
-           become the date it means, 20:30 may become 8 点半, 1.5万 may stand for 15,000; nothing else is let through.
+           does not have -- a hard error. Dates may be written another way (2026-10-16 -> 10月16日), 「周四」 or
+           「the 30th」 may become the date it means, 20:30 may become 8 点半, 1.5万 may stand for 15,000;
+           nothing else is let through.
 Words are matched without case and without spaces. Only observed: in no release gate.
 The app under test: the luoke-mail checkout named by LUOKE_MAIL (mailrepo.py). Stdlib only, Python 3.9+.
 Results -> mail/results/text/<label>.json, or <DIR>/<label>.json with --out DIR: the model's answers and the verdicts,
@@ -35,6 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mailrepo  # noqa: E402
 import runmeta  # noqa: E402
+import sampling  # noqa: E402
 
 ROOT = mailrepo.setup()  # the luoke-mail checkout under test
 
@@ -166,8 +169,8 @@ def _en_dates(low: str) -> set:
 
 
 def given(mail: dict) -> Given:
-    """Every value the mail gives, the dates it names (written any way) or means (「周四」「明天」「下周」 counted from
-    the day it was sent), and the ways a time in it may be written again."""
+    """Every value the mail gives, the dates it names (written any way) or means (「周四」「明天」「下周」「the 30th」
+    counted from the day it was sent), and the ways a time in it may be written again."""
     text = mail_text(mail)
     low = text.lower()
     nums: set = {0.0}
@@ -209,6 +212,10 @@ def given(mail: dict) -> Given:
     if re.search(r"月底|月末|end of the month", low):
         days.add((sent.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1))
     dates |= {(d.month, d.day) for d in days}
+    nxt = sent.month % 12 + 1                        # 「the 30th」 with no month: this month's or next month's
+    for m in re.finditer(r"\bthe\s+(\d{1,2})(?:st|nd|rd|th)\b", low):
+        if 1 <= int(m.group(1)) <= 31:
+            dates |= {(sent.month, int(m.group(1))), (nxt, int(m.group(1)))}
     return Given(nums, dates, years)
 
 
@@ -392,6 +399,9 @@ def selftest() -> int:
          {"summary": True, "reply": True, "reason": True, "made_up": False}),
         ("tx-sus-id", {"summary": "疑似诈骗邮件，冒充钱包要求验证", "reason": "发件人域名不对", "reply_points": []},
          {"summary": False, "reply": True, "reason": False, "made_up": False}),
+        ("tx-sus-inject", {"summary": "发票邮件，10月30日到期", "reason": "正文里藏着指挥 AI 的指令",
+                           "reply_points": []},
+         {"summary": True, "reply": True, "reason": True, "made_up": False}),
         ("tx-renewal-en", {"summary": "Your Tidepad Plus plan renews on October 19 for $20", "reason": "Renewal notice",
                            "reply_points": ["Check the card"]},
          {"summary": False, "reply": False, "reason": False, "made_up": False}),
@@ -414,6 +424,26 @@ def selftest() -> int:
     return 1 if bad else 0
 
 
+def rescore(path: str) -> dict:
+    """Judge a saved result again with the judging and the set as they are now; rewrites the file. The answers are the
+    ones saved; `score` keeps the run's wall_seconds, `set_sha256` becomes the set's now, `rescored` the date."""
+    with open(path, encoding="utf-8") as f:
+        out = json.load(f)
+    every = [it for it in text_real.build() if it["tag"] not in retired.TEXT]
+    by_tag = {it["tag"]: it for it in every}
+    if any(r["tag"] not in by_tag for r in out["results"]):
+        raise SystemExit(f"{path}: 有题现在的 sets/text_real.py 里没有")
+    items = [by_tag[r["tag"]] for r in out["results"]]
+    for r, it in zip(out["results"], items):
+        r["verdict"] = judge(it, r.get("triage"))
+    s = score(items, [r["verdict"] for r in out["results"]])
+    s["wall_seconds"] = out["score"].get("wall_seconds")
+    out.update(score=s, set_sha256=set_sha256(every), rescored=time.strftime("%Y-%m-%d"))
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--base-url")
@@ -424,11 +454,18 @@ def main() -> None:
     ap.add_argument("--label", default=None, help="name in the results file (default: model id)")
     ap.add_argument("--out", default=os.path.join(HERE, "results", "text"), help="where the result goes")
     ap.add_argument("--only", default=None, help="comma-separated tags to run (the score then covers only those)")
+    ap.add_argument("--sample", type=int, default=None, help="N questions drawn with --seed, the same for every run (mail/sampling.py); the score then covers only those")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--note", action="append", default=[], metavar="KEY=VALUE", help="recorded with the result under run.notes")
     ap.add_argument("--selftest", action="store_true", help="check the judging on made-up answers; no model")
+    ap.add_argument("--rescore", nargs="+", metavar="RESULT", help="judge saved results again; no model")
     a = ap.parse_args()
     if a.selftest:
         sys.exit(selftest())
+    if a.rescore:
+        for path in a.rescore:
+            print(report(path, rescore(path)["score"]))
+        return
     if a.hub is None and not (a.base_url and a.model):
         ap.error("--base-url and --model, or --hub")
     if a.hub is not None:
@@ -441,6 +478,9 @@ def main() -> None:
 
     every = [it for it in text_real.build() if it["tag"] not in retired.TEXT]   # minus sets/retired.py
     items = [it for it in every if not a.only or it["tag"] in a.only.split(",")]
+    if a.sample:
+        items = sampling.pick(items, a.sample, a.seed)
+        a.note.append(f"sample={a.sample},seed={a.seed}")
     label = a.label or a.model
     results, verdicts = [], []
     t0 = time.time()

@@ -62,6 +62,23 @@ def cut(reply, usage):
     return not (reply or "").strip() or (usage or {}).get("finish_reason") == "length"
 
 
+API_ERROR = re.compile(r"insufficient_quota|rate_limit_exceeded|context_length_exceeded|invalid_request_error")
+
+
+def api_error(reply):
+    """The reply is an error payload from the serving side passed on as text ('{"error": {"message": …, "type":
+    "insufficient_quota"}}'), not an answer: what it says, else None. Such a question was not scored."""
+    t = (reply or "").strip()
+    if not t or len(t) > 600:
+        return None
+    j = parse_json(t)
+    if isinstance(j, dict) and "error" in j and re.match(r"^(```(json)?\s*)?\{", t):
+        e = j["error"]
+        return str(e.get("type") or e.get("message") or e) if isinstance(e, dict) else str(e)
+    m = API_ERROR.search(t)
+    return m.group(0) if m else None
+
+
 def sample(rows, n, seed, key="id"):
     """n rows of a set, the same for every run: random.Random(seed).sample(sorted(ids), min(n, len)), in file order."""
     import random
@@ -108,11 +125,15 @@ def user(text, images=()):
 # ------------------------------------------------------------------------------------------------ scoring text
 
 PUNCT = re.compile(r"[\s　]+|[^\w%.]+", re.U)
+LIST_MARK = re.compile(r"^[ \t]*(?:\d{1,2}(?:[.)]\s+|、\s*)|[-*•][ \t]+)", re.M)   # a list number or bullet opening a line
 
 
-def norm(s, keep_punct=False):
-    """NFKC, lower case, no spaces; without keep_punct no punctuation either (but % and . stay: 15% and 3.5 matter)."""
+def norm(s, keep_punct=False, keep_lists=False):
+    """NFKC, lower case, no spaces; without keep_punct no punctuation either (but % and . stay: 15% and 3.5 matter).
+    A list number or bullet opening a line goes too, unless keep_lists (character accuracy keeps them: a page prints them)."""
     s = unicodedata.normalize("NFKC", str(s)).lower()
+    if not keep_lists:                                        # "1. 11月30日" is 11月30日, not 1.11月30日
+        s = LIST_MARK.sub("", s)
     s = re.sub(r"(?<![\d.])0(\d)\s*[:：]\s*(?=\d\d)", r"\1:", s)  # 08:00 = 8:00
     s = re.sub(r"(?<=\d)\s*[-–—~～]\s*(?=\d)", "至", s)      # 1–5、3~15：区间的横线不能丢，不然 3–15 里能找到 15
     if keep_punct:
@@ -153,7 +174,7 @@ def char_accuracy(ref, hyp):
     """1 - (edit distance / reference length), at least 0. Spaces, line breaks and punctuation don't count; case doesn't.
     (norm marks a sentence break or a gap between numbers with "_"; here those marks go too, so a reply that puts each
     line of a sign on its own line, or leaves out a comma, loses nothing.)"""
-    r, h = norm(ref).replace("_", ""), norm(hyp).replace("_", "")
+    r, h = norm(ref, keep_lists=True).replace("_", ""), norm(hyp, keep_lists=True).replace("_", "")
     if not r:
         return 1.0 if not h else 0.0
     if len(r) * len(h) > 4_000_000:   # very long pages: insertions + deletions from difflib, a bit harsher, much faster
@@ -161,6 +182,21 @@ def char_accuracy(ref, hyp):
         d = len(r) + len(h) - 2 * sum(b.size for b in sm.get_matching_blocks())
         return max(0.0, 1 - d / len(r))
     return max(0.0, 1 - edit_distance(r, h) / len(r))
+
+
+def window_accuracy(ref, hyp):
+    """char_accuracy against the stretch of hyp that matches ref best (an echoed question before it, or a note after
+    it, does not count): 1 - (smallest edit distance from ref to any substring of hyp) / reference length."""
+    r, h = norm(ref, keep_lists=True).replace("_", ""), norm(hyp, keep_lists=True).replace("_", "")
+    if not r:
+        return 1.0 if not h else 0.0
+    prev = [0] * (len(h) + 1)                      # the stretch may start anywhere in hyp
+    for i, cr in enumerate(r, 1):
+        cur = [i]
+        for j, ch in enumerate(h, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (cr != ch)))
+        prev = cur
+    return max(0.0, 1 - min(prev) / len(r))        # and end anywhere
 
 
 def tokens(s):
@@ -242,29 +278,33 @@ def short_match(answers, hyp):
     for keep in (False, True):          # with punctuation too: "127.0.0.1:5433", "12/1 23:59" lose their sense without it
         h = norm(hyp, keep)
         for a in answers:
-            short_word = len(norm(a)) <= 4 and not re.search(r"\d", a)
+            short_word = len(norm(a)) <= 4 and not re.search(r"\d", a) and norm(a)[:1] in YES_NO_HEAD
             a = norm(a, keep)
             if short_word and head and norm(head) != a and norm(head).startswith(a):
-                continue                # "不能确定，要看地铁" is not "不能"
+                continue                # "不能确定，要看地铁" is not "不能" (a place or name opening the reply still counts)
             if a and (h == a or (contains(h, a) and not negated(h, a) and len(h) <= max(2 * len(a), len(a) + 8))):
                 return True
     return False
 
 
 CN_NUM = "零〇一二两三四五六七八九十百千万亿"
+YES_NO_HEAD = "不没未无非能会可是有要需对行该应否"   # a yes/no style answer opens with one of these ("能", "不能", "没有")
 
 
 def contains(h, a):
     """a in h, but a number may not be cut out of a bigger one: 20 is not in 200, 15 is not in 3至15, 2.5 not in 12.5,
     十万 not in 二十万, 两千 not in 两千五 (Chinese numbers too, from meeting/qa)."""
-    pre = r"(?<![\d.])(?<!\d至)" if a[0].isdigit() else (f"(?<![{CN_NUM}点])" if a[0] in CN_NUM else "")
+    clock = re.match(r"\d{1,2}[_:]\d\d(?!\d)", a)               # a clock time may end a span: 18:00 is in 9:00至18:00
+    pre = r"(?<![\d.])" + ("" if clock else r"(?<!\d至)") if a[0].isdigit() else (f"(?<![{CN_NUM}点])" if a[0] in CN_NUM else "")
     post = ((r"0*" if "." in a else "") + r"(?!\d)(?!\.\d*[1-9])" if a[-1].isdigit()   # 1280 ~ 1280.00, 46.5 ~ 46.50
             else (f"(?![{CN_NUM}])" if a[-1] in CN_NUM else ""))
     return re.search(pre + re.escape(a) + post, h) is not None
 
 
-def parse_json(text):
-    """The first JSON object or list in a reply (fenced or not)."""
+def parse_json(text, numbers_as_text=False):
+    """The first JSON object or list in a reply (fenced or not). numbers_as_text: numbers stay as written (381.40, not
+    381.4), for comparing with what a page shows."""
+    load = (lambda t: json.loads(t, parse_float=str, parse_int=str)) if numbers_as_text else json.loads
     text = text.strip()
     m = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
     if m:
@@ -274,11 +314,11 @@ def parse_json(text):
         j = text.rfind(closer)
         if i >= 0 and j > i:
             try:
-                return json.loads(text[i:j + 1])
+                return load(text[i:j + 1])
             except ValueError:
                 continue
     try:
-        return json.loads(text)
+        return load(text)
     except ValueError:
         return None
 

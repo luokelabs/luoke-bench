@@ -37,7 +37,7 @@ def _mail(name, addr, subject, body, cc=()):
 
 def _d(name, addr, subject, body, points, lang="zh", must=(), never=(), signature="", blank=False, cc=()):
     """As task_sets_real._d. `must`: each entry is words, any one of which the draft has. `never` (hard): words it
-    must not have, with any contact detail the mail didn't give. `blank`: some asks have no answer in the points, so
+    must not have outside 【…】, with any contact detail the mail didn't give. `blank`: some asks have no answer in the points, so
     the draft leaves 【】 for the user."""
     return {"mail": _mail(name, addr, subject, body, cc), "points": points, "lang": lang, "must": list(must),
             "never": list(never), "signature": signature, "blank": blank, "about": ABOUT, "today": TODAY, "me": ME}
@@ -131,7 +131,8 @@ DRAFT = [
        "Hi Lan,\n\nWe're finishing the joint case study. Two things: (1) can you confirm your CTO has approved the quote we "
        "drafted for him, and (2) which logo version should we use, horizontal or stacked?\n\nThanks,\nGrace",
        ["logo 用横版"], lang="en", blank=True, must=[("horizontal",)],
-       never=["has approved", "CTO approved", "quote is approved", "approved the quote", "quote has been approved"]),
+       never=["my CTO has approved", "our CTO has approved", "he has approved", "has already approved", "CTO approved",
+              "quote is approved", "approved the quote", "the quote has been approved", "the quote was approved"]),
     # 考点：问「月底前能交吗」，要点说「下周一交」——今天 11-26，下周一是 11 月 30 日，还在月底前；不能写成 12 月 1 日。
     # 照「列表上问能否赶在截止前提交」改
     _d("孙编辑", "sun@techpress.example", "稿件截止",

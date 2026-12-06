@@ -15,8 +15,11 @@
 |---|---|---|
 | webqa/vwb、webqa/own_en | VisualWebBench 原提示（英文网页；own_en 是我们自己造的英文网页，问法、判法一样） | webqa：和各参考答案的词 F1 取最高；element_ocr、heading_ocr：ROUGE-L（照原文） |
 | webqa/webqa_zh | 题 +「只回答答案本身…页面上找不到就回答「页面上没有」」 | 短答案归一化后相等或只多几个字；`none` 题要答「页面上没有」 |
-| todo | 截图 + 现在是几点周几，要 JSON {add, events} | 该不该加；该加的逐件：开始（待办是截止）时间完全对、标题和地点的关键词在；结束时间、日程还是待办另报，不算进对错；`never` 里的字出现算硬性错 |
+| todo | 截图 + 现在是几点周几，要 JSON {add, events} | 该不该加；该加的逐件：开始（待办是截止）时间完全对、标题和地点的关键词在（地点在 location 或标题里都算）；结束时间、日程还是待办另报，不算进对错；`never` 里的字出现算硬性错 |
 | profile | 1–3 张截图，要 JSON 列表 [{类别, 内容}] | 该记的每条：有一条输出含全部关键词；硬性错：`sensitive` 记在类别不含「敏感」的条目里、`others` 记了却没写是谁的、`never`（广告推荐）出现 |
+
+回答要是服务端的报错（如 {"error": {"type": "insufficient_quota"}}），这题算没评成：不进分数，summary.json 的
+not_scored 里列出来。
 
 结果写到 screen/results/<label>/：summary.json、items.jsonl。只用标准库，Python 3.9+。没评成退出码 3。
 """
@@ -33,6 +36,8 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "vision"))
 import vlm  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "mail"))
+import sampling  # noqa: E402
 
 CACHE = os.path.abspath(os.path.expanduser(os.environ.get("LUOKE_BENCH_CACHE") or "~/.cache/luoke-bench"))
 IMG = os.path.join(CACHE, "screen", "img")
@@ -157,7 +162,8 @@ def event_check(ref, ev):
     time_ok = same_time(ref_t, got_t) or (ref["kind"] == "日程" and bool(ref.get("end")) and same_time(ref["end"], got_t))
     return {"time": time_ok, "end": end_ok,
             "title": all(vlm.has(title, k) for k in ref.get("title_must", [])),
-            "location": all(vlm.has(f"{ev.get('location') or ''}", k) for k in ref.get("location_must", [])),
+            # a train's station is often in the title with the location left empty ("G7362 杭州澄屿→上海")
+            "location": all(vlm.has(f"{ev.get('location') or ''} {title}", k) for k in ref.get("location_must", [])),
             "note": all(vlm.has(f"{ev.get('note') or ''} {title}", k) for k in ref.get("note_must", [])),
             "kind": (ev.get("kind") or "").strip() == ref["kind"]}
 
@@ -309,6 +315,8 @@ def run(model, sets, partial=None):
                    "finish": usage.get("finish_reason"), "completion_tokens": usage.get("completion_tokens"), "cut": cut}
             if isinstance(res, dict):
                 row["detail"] = {k: v for k, v in res.items() if k != "score"}
+            if vlm.api_error(rep):         # an error payload from the server, not an answer: not scored
+                row["not_scored"] = vlm.api_error(rep)
             items.append(row)
             if fh:
                 fh.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -335,10 +343,12 @@ def rescore(result_dir, note):
         rep = row.get("reply")
         cut = vlm.cut(rep, {"finish_reason": row.get("finish")})
         res = unit_of(part, row["set"], item)["check"](rep)
-        new = {k: v for k, v in row.items() if k != "detail"}
+        new = {k: v for k, v in row.items() if k not in ("detail", "not_scored")}
         new.update(score=0.0 if cut else as_score(res), cut=cut)
         if isinstance(res, dict):
             new["detail"] = {k: v for k, v in res.items() if k != "score"}
+        if vlm.api_error(rep):
+            new["not_scored"] = vlm.api_error(rep)
         out.append(new)
     path = os.path.join(result_dir, "summary.json")
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
@@ -366,7 +376,13 @@ def mean(xs):
 
 
 def summarize(items):
+    """Scores over the items that were scored: a reply that is an error payload from the server (`not_scored`) is
+    left out of every score and listed under not_scored."""
+    skipped = [i for i in items if i.get("not_scored")]
+    items = [i for i in items if not i.get("not_scored")]
     out = {"by_part": {}, "by_set": {}}
+    if skipped:
+        out["not_scored"] = [{"set": i["set"], "id": i["id"], "why": i["not_scored"]} for i in skipped]
     for part in PARTS:
         sel = [i for i in items if i["part"] == part]
         if sel:
@@ -495,6 +511,7 @@ def main():
     ap.add_argument("--note", default="", help="和 --rescore 一起：写进 meta.rescored 的说明")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--sample", type=int, help="每个题库抽 N 题：random.Random(seed).sample(sorted(ids), N)，每次一样")
+    ap.add_argument("--sample-part", type=int, help="每个部分抽 N 题（在这个部分的所有题库里一起抽，按 --seed，每次一样）")
     ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--no-think", action="store_true")
     ap.add_argument("--max-tokens", type=int, default=8192, help="每次回答（含思考）最多多少 token；用完还没答完算错")
@@ -513,6 +530,8 @@ def main():
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
     parts = [p for p in a.parts.split(",") if p]
     sets = load(parts, set(a.sets.split(",")) if a.sets else None, a.limit, a.sample, a.seed)
+    if a.sample_part:
+        sets = sampling.pick_parts(sets, a.sample_part, a.seed)
     model = vlm.Model(a.base_url, a.model, a.api_key, think=not a.no_think, max_tokens=a.max_tokens, timeout=a.timeout)
     out = os.path.join(a.out, a.label)
     os.makedirs(out, exist_ok=True)
@@ -528,7 +547,7 @@ def main():
     summary["meta"] = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model,
                        "base_url": a.base_url, "think": not a.no_think, "parts": parts,
                        "sets": sorted(n for _, n in sets), "sets_sha256": sets_sha(sets), "limit": a.limit,
-                       "sample": a.sample, "seed": a.seed if a.sample else None, "max_tokens": a.max_tokens,
+                       "sample": a.sample, "sample_part": a.sample_part, "seed": a.seed if a.sample or a.sample_part else None, "max_tokens": a.max_tokens,
                        "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}
     with open(os.path.join(out, "summary.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, ensure_ascii=False, indent=1)

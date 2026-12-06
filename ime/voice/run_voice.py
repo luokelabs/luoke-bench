@@ -271,21 +271,51 @@ LATIN_NUMERAL = re.compile(r"([A-Za-z])\s*([零〇一二两三四五六七八九
 FILLERS_RE = re.compile(r"(^|[，。！？,.!?\s])[嗯呃啊额]+[，,]\s*")
 
 
+def _below_wan(part):
+    """一万以下的一段（「三千五」「两百零五」「十二」）；口语省掉末位单位的（三千五、一百五）末位按下一级单位算。"""
+    total = cur = 0
+    prev = None                      # 上一个字：单位的值，或者 "d"（数字）、"0"（零）
+    for c in part:
+        if c in CN_UNIT:
+            if c == "十" and (prev is None or prev == "0" or (prev in CN_UNIT.values() and prev > 10)):
+                cur = 1              # 「十二」「一百十」「一千零十」：十前面没数字就是一十
+            elif prev in CN_UNIT.values() or prev == "0":
+                return None          # 「千百」「零百」这种不是数
+            total += cur * CN_UNIT[c]
+            cur, prev = 0, CN_UNIT[c]
+        elif c in CN_DIGIT:
+            if prev == "d":
+                return None          # 单位写法里两个数字连着（「三千五五」）不认
+            cur, prev = CN_DIGIT[c], ("0" if CN_DIGIT[c] == 0 and c != "两" else "d")
+        else:
+            return None
+    if prev == "d" and len(part) >= 2 and part[-2] in CN_UNIT and CN_UNIT[part[-2]] > 10:
+        cur *= CN_UNIT[part[-2]] // 10   # 三千五 = 3500，一百五 = 150；「一千零五」前面是零，照 1005
+    return total + cur
+
+
 def cn_number(s):
+    """汉字数字换成阿拉伯数字（「三千五」→「3500」，「十二万三千」→「123000」，「三点五」→「3.5」），不是数就回 None。
+    带「万」、省掉末位单位的写法，luoke-ime 4b4cf59 的同名函数不认或算错（三千五 → 3005），这里不照它。"""
     def one(part):
         if not part:
             return None
-        if any(c in CN_UNIT for c in part):
-            total = cur = 0
-            for c in part:
-                if c in CN_DIGIT:
-                    cur = CN_DIGIT[c]
-                elif c in CN_UNIT:
-                    total += (1 if cur == 0 and CN_UNIT[c] == 10 else cur) * CN_UNIT[c]
-                    cur = 0
-                else:
-                    return None
-            return str(total + cur)
+        if any(c in CN_UNIT or c == "万" for c in part):
+            high, wan, low = part.partition("万")
+            if "万" in low:
+                return None
+            if not wan:
+                n = _below_wan(part)
+                return None if n is None else str(n)
+            h = _below_wan(high) if high else None
+            if h is None:
+                return None
+            if not low:
+                return str(h * 10000)
+            if len(low) == 1 and low in CN_DIGIT and CN_DIGIT[low]:
+                return str(h * 10000 + CN_DIGIT[low] * 1000)    # 三万五 = 35000
+            l = _below_wan(low)
+            return None if l is None else str(h * 10000 + l)
         return "".join(str(CN_DIGIT[c]) for c in part) if all(c in CN_DIGIT for c in part) else None
     head, dot, tail = s.partition("点")
     a = one(head)

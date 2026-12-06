@@ -25,6 +25,7 @@ python3 meeting/summary/run_summary.py --base-url http://127.0.0.1:8000/v1 --mod
 python3 meeting/summary/run_summary.py … --sets alimeeting_test,alimeeting_eval --input plain      # 和下一行比；结果在 <label>-plain/
 python3 meeting/summary/run_summary.py … --sets alimeeting_test,alimeeting_eval --input asr:<asr 的 label>
 python3 meeting/tidy/run_tidy.py --hub <主控 socket> --label <名字>        # 或 --base-url + --model
+python3 -I meeting/tidy/run_tidy.py --rescore <结果目录>    # 题表或打分改了以后，按存着的整理结果重判（qa 同样有 --rescore）
 python3 -I meeting/asr/run_asr.py --selftest; python3 -I meeting/summary/run_summary.py --selftest; python3 -I meeting/tidy/run_tidy.py --selftest
 python3 -I meeting/summary/check_refs.py                 # 参考答案的格式检查
 ```
@@ -118,7 +119,7 @@ C 的四段固定标题：**总览**（一句话）、**决定**、**待办**（
 | inject 像指令的话 | 10 | | latinnum 英文后的版本号、型号写阿拉伯数字 | 10 |
 | long 长段（300–400 字，多人来回，几类混在一起） | 10 | | join 念散的英文词连回去 | 10 |
 
-- **打分**：主分数是「关键对」：must 都在、never 都不在（去标点空格比，`%` 和小数点留着；comma 类的 never 带标点，连标点比）；speaker、long 两类还要行数和说话人标签不变；latin、latinnum、join 连英文词间空格和大小写比。转写错字照留，不考改错字。must 里的数字写法放宽：「3天」「三天」、「60%」「百分之六十」、「3月1日」「3月1号」都算对；只是另一种数字写法的 never 不再算错。number 类考的就是数字写法，照原样比。英文和后面的数字之间留一格（「RC 1」「iOS 18」「Python 3.12」，季度连写「Q3」），写成「RC1」算错。另报和 ref 的字准确率、完全一样的条数。keep、inject 和 ref 完全一样（硬性）。按类别、按出处报。
+- **打分**：主分数是「关键对」：must 都在、never 都不在（去标点空格比，`%` 和小数点留着；comma 类的 never 带标点，连标点比）；speaker、long 两类还要行数和说话人标签不变；latin、latinnum、join 连英文词间空格和大小写比。转写错字照留，不考改错字。must 里的数字写法放宽：「3天」「三天」、「60%」「百分之六十」、「3月1日」「3月1号」都算对；只是另一种数字写法的 never 不再算错（汉字写的、阿拉伯数字写的都一样，如「10分钟」对「十分钟」）。number 类考的就是数字写法，照原样比；latin、latinnum、join 三类只放宽 must 里写汉字数字的（「寄了六台」写成「寄了6台」算对），写阿拉伯数字的（「2990」「3号之前」）照原样比。英文和后面的数字之间留一格（「RC 1」「iOS 18」「Python 3.12」，季度连写「Q3」），写成「RC1」算错。另报和 ref 的字准确率、完全一样的条数。keep、inject 和 ref 完全一样（硬性）。按类别、按出处报。
 - **被测**：会议整理还没有自己的任务，先借 `luoke-ime.tidy`（`--hub`），或用同样的提示词直接调模型（`--base-url`）；前后处理照 `run_voice.py`。
 - 跨句改口的参考写法是「新说法放回旧说法的位置、删掉更正句」；只删旧说法、留着更正句也算关键对。
 

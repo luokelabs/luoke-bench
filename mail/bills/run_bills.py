@@ -38,6 +38,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BENCH = os.path.dirname(HERE)  # mail/
 sys.path.insert(0, BENCH)
 import mailrepo  # noqa: E402
+import sampling  # noqa: E402
 
 ROOT = mailrepo.setup()  # the luoke-mail checkout under test (bills.py, bill_extract.py: branch bench-real-mail)
 
@@ -142,6 +143,8 @@ def main() -> None:
     ap.add_argument("--label", default=None)
     ap.add_argument("--out", default=os.path.join(BENCH, "results", "bills"), help="where the result goes")
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--sample", type=int, default=None, help="N bills of the dataset, drawn with --sample-seed, the same for every run")
+    ap.add_argument("--sample-seed", type=int, default=1203)
     ap.add_argument("--only", default="", help="issuer kind pairs, e.g. '招商银行 card_notice,浦发银行 card_summary'")
     a = ap.parse_args()
 
@@ -158,6 +161,9 @@ def main() -> None:
                 picked.append(dict(g, verdict="read"))
     else:
         picked = [g for g in dataset(a.dataset) if not a.only or f"{g['issuer']} {g['kind']}" in a.only.split(",")]
+
+    if a.sample:
+        picked = sampling.pick(picked, a.sample, a.sample_seed)
 
     def chat(msgs, schema):
         content, usage, secs = engines.chat_json(a.base_url, a.model, msgs, schema, a.api_key,
@@ -190,7 +196,7 @@ def main() -> None:
         by.setdefault(f"{r['issuer']} {r['kind']}", {s: 0 for s in statuses})[r["status"]] += 1
     out = {"model": a.model, "base_url": a.base_url, "app": __version__, "machine": machine(),
            "date": time.strftime("%Y-%m-%d %H:%M"), "questions": "--gold" if a.gold else os.path.relpath(a.dataset, BENCH),
-           "max_chars": a.max_chars, "max_tokens": a.max_tokens, "score": count, "by_kind": by, "results": rows}
+           "sample": a.sample, "sample_seed": a.sample_seed if a.sample else None, "max_chars": a.max_chars, "max_tokens": a.max_tokens, "score": count, "by_kind": by, "results": rows}
     label = a.label or a.model.replace("/", "_")
     path = os.path.join(a.out, f"{label}.json")
     os.makedirs(os.path.dirname(path), exist_ok=True)

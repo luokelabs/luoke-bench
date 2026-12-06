@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""own_culture：中国文化单选题（50 道），五类照 CCBench：菜品服饰、景观建筑、文物、传统表演、书画，各 10。
+"""own_culture：中国文化单选题（49 道），五类照 CCBench：菜品服饰、景观建筑、文物、传统表演、书画，各 10 道，菜品服饰里 1 道停用。
 
     ~/.cache/luoke-bench/venv2/bin/python -I vision/photo/gen/gen_own_culture.py
 
@@ -8,6 +8,7 @@
 记下的地址取回来（commons.py fetch），检查每张图都有来源记录，然后写 sets/own_culture.jsonl。
 题里带 crop（{"from": 原图文件名, "box": [x0, y0, x1, y1]（原图像素）, "why": 裁掉什么}）的用裁过的图：从原图裁出来
 另存成题里的 image，attribution.json 里记成原图的条目加 crop_of 和 modified。
+题里带 retired（停用的原因）的不写进题表，编号照样占着，别的题的 id 不变。
 题面、选项、答案都是自己写的，没有用 CCBench 的题和图。跑分时循环评测。
 """
 import json
@@ -53,10 +54,12 @@ def main():
         commons.save_attr(attr)
     with open(SET, "w", encoding="utf-8") as fh:
         for i, r in enumerate(sorted(items, key=lambda r: CATS.index(r["category"])), 1):
+            if r.get("retired"):
+                continue
             fh.write(json.dumps({"id": f"ocu{i:03d}", "image": r["image"], "src": r["src"], "q": r["q"], "options": r["options"],
                                  "answer": r["answer"], "category": r["category"], "design": r["design"]},
                                 ensure_ascii=False) + "\n")
-    print(f"{len(items)} 题 -> {os.path.relpath(SET)}；{counts}")
+    print(f"{sum(not r.get('retired') for r in items)} 题 -> {os.path.relpath(SET)}；{counts}（含停用的）")
 
 
 if __name__ == "__main__":

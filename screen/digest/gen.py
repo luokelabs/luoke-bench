@@ -12,6 +12,7 @@
 正文用一种很简单的标记：空行分段；`## ` 小标题；`### ` 三级标题；`- ` 列表；`| a | b |` 表格（第一行是表头）；
 `> ` 提示框；`[[IMG:说明]]` 配图（色块加图注）；`[[AD:标题|一句话]]` 文中广告；`**粗体**`。
 ARTICLE = {id, kind, layout, site, url, title, author, time, body, ads, related, comments, hot, ask, ref, facts, never, design}
+（可选 numbers_ok：原文里没有、但由原文算得出的数，比如两项费用相加的合计，写进总结不算编数字。）
 facts 写成 (text, need, "关键词1|同义; 关键词2")。
 
 只用标准库（--measure 要 Playwright，和 render.py 一样）。
@@ -587,8 +588,11 @@ def row(a, pages):
     for f in a["facts"]:
         text, need, must = f
         facts.append({"text": text, "need": need, "must": [m.strip() for m in must.split(";") if m.strip()]})
-    return {"id": a["id"], "kind": a["kind"], "device": "desktop" if a["layout"] in DESK else "phone", "layout": a["layout"],
-            "pages": pages, "ask": a["ask"], "ref": a["ref"], "facts": facts, "never": a["never"], "design": a["design"]}
+    out = {"id": a["id"], "kind": a["kind"], "device": "desktop" if a["layout"] in DESK else "phone", "layout": a["layout"],
+           "pages": pages, "ask": a["ask"], "ref": a["ref"], "facts": facts, "never": a["never"], "design": a["design"]}
+    if a.get("numbers_ok"):
+        out["numbers_ok"] = a["numbers_ok"]
+    return out
 
 
 def main():

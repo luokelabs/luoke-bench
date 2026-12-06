@@ -20,10 +20,10 @@ data URL 放进 image_url；视频按 --frames 均匀抽帧（每段中间一帧
 | own_hallu（自己出的是非题）| 题 +「请回答是或不是。」 | 是否对 |
 | pope | 「这张照片里有 X 吗？请回答有或没有。」 | 准确率，另报 F1 和答「有」的比例（偏高就是爱说有） |
 | own（照片，自己出的）| 题里写的问法 | 短答案：归一化后相等或只多几个字；`none` 题要答「图上没有」 |
-| own_text（ccocr_text） | CC-OCR 的提示 | 字准确率 = 1 − 编辑距离 / 答案字数（去空格、换行、标点，不分大小写） |
+| own_text（ccocr_text） | CC-OCR 的提示 | 字准确率 = 1 − 编辑距离 / 答案字数（去空格、换行、标点，不分大小写）；own_text 竖排不管各块（一副对联、门牌、告示）的先后：回答的每行按它最像的那块排好再算，和原样算的取高的 |
 | own_kie（ccocr_kie） | CC-OCR 的提示（给 JSON 模板） | 字段完全对的比例（去空格）；全对的题数另报 |
-| own_doc（ccocr_doc） | CC-OCR 的提示（转 LaTeX） | 去掉 LaTeX、Markdown 记号后的字准确率 |
-| own_qa（ocrbench_v2_zh） | OCRBench v2 的问法 | 问答、判断题：答案在回答里（OCRBench v2 的判法）；手写的单选、多选：选项字母一模一样；整页识别、长的手写答案：字准确率；抽取：字段完全对的比例 |
+| own_doc（ccocr_doc） | CC-OCR 的提示（转 LaTeX） | 去掉 LaTeX、Markdown 记号，导言区和排版命令（`\\documentclass`、`\\usepackage`、`\\vspace{1em}`……），行首的列表序号（「1.」「一、」和 `\\item` 一样），两边都去，再算字准确率 |
+| own_qa（ocrbench_v2_zh） | OCRBench v2 的问法 | 问答、判断题：答案在回答里（OCRBench v2 的判法）；手写的单选、多选：选项字母一模一样；整页识别：字准确率；长的手写答案：字准确率，对着回答里最像答案的那一段算（前面复述题目、后面加的说明不扣分）；抽取：字段完全对的比例（题里没要 JSON，所以也认「字段：值」一行一个、只问一个字段时只给值；值后面带单位或括号里的注释也算，如「36.80 元」「贰元整（2.00元）」） |
 
 own_* 是自己做的页面，题型、问法、判法照括号里的公开集；括号里的公开集图片不能再分发，只在私有库，--sets 点名才跑。
 | screens（截图读字，自己出的）| 题 +「只回答答案本身…图上找不到就回答「图上没有」」 | 同 own |
@@ -38,6 +38,7 @@ Python 3.9+；视频要 ffmpeg。没评成（连不上模型）退出码 3。
 """
 import argparse
 import datetime as dt
+import difflib
 import hashlib
 import json
 import os
@@ -50,6 +51,8 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import vlm  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "mail"))
+import sampling  # noqa: E402
 
 CACHE = os.path.abspath(os.path.expanduser(os.environ.get("LUOKE_BENCH_CACHE") or "~/.cache/luoke-bench"))
 DATA = os.path.join(CACHE, "vision")
@@ -137,19 +140,36 @@ def own_units(item, suffix):
              "check": lambda rep: float(vlm.short_match(item["answers"], rep))}]
 
 
-LATEX = [(re.compile(r"\\(?:section|subsection|subsubsection|textbf|textit|title|paragraph)\*?\{([^{}]*)\}"), r"\1"),
+LENGTH = r"-?\d*\.?\d+\s*(?:em|ex|cm|mm|pt|bp|in|pc|sp)"
+LATEX = [(re.compile(r"^\s*```[A-Za-z]*\s*$", re.M), ""),                         # a code fence and its "latex" tag
+         # the preamble and layout commands, with their arguments: nothing on the page ("articleutf8inputenc", "enumi5")
+         (re.compile(r"\\(?:documentclass|usepackage|geometry|setlength|addtolength|setcounter|addtocounter|pagestyle|"
+                     r"thispagestyle|renewcommand|newcommand|linespread|setstretch|setCJK\w*font|set\w*font|fontsize|"
+                     r"vspace|hspace|vskip|hskip|rule)\*?(?:\s*\[[^\]]*\])*(?:\s*\{(?:[^{}]|\{[^{}]*\})*\})*"), ""),
+         (re.compile(r"\\item\s*\[\s*[（(]?(?:\d{1,2}|[一二三四五六七八九十]{1,3})[.．、)）]?\s*\]"), ""),  # \item[14.]: a list number
+         (re.compile(r"\\item\s*\[([^\]]*)\]"), r"\1"),                                # \item[第一条 房屋基本情况]: text
+         (re.compile(r"\\\\\s*\[\s*" + LENGTH + r"\s*\]"), ""),                     # \\[1em]
+         (re.compile(r"[{\[]\s*" + LENGTH + r"\s*[}\]]"), ""),                        # any other length argument: p{3cm}
+         (re.compile(r"\\(?:section|subsection|subsubsection|textbf|textit|title|paragraph)\*?\{([^{}]*)\}"), r"\1"),
          (re.compile(r"\\begin\{(?:tabular|array)\*?\}(?:\{[^{}]*\})?"), ""),
-         (re.compile(r"\\(?:begin|end)\{[^{}]*\}"), ""), (re.compile(r"\\[a-zA-Z]+\*?"), ""),
-         (re.compile(r"^#+\s*", re.M), ""), (re.compile(r"[*_`|$&{}\\]"), "")]
+         (re.compile(r"\\(?:begin|end)\{[^{}]*\}(?:\[[^\]]*\])?"), ""), (re.compile(r"\\[a-zA-Z]+\*?"), ""),
+         (re.compile(r"^#+\s*", re.M), ""), (re.compile(r"[*_`|$&{}\\]"), ""),
+         # list numbers opening a line: the page prints "1." or "一、", a reply writes \item (only at a line's start, so
+         # "3.2秒" or "第1.5条" inside a line stays)
+         (re.compile(r"^[ \t　]*(?:[（(]?\d{1,2}[.．、)）](?!\d)|[（(]?[一二三四五六七八九十]{1,3}[、）)])[ \t　]*", re.M), "")]
 
 
 def plain(text):
+    """LaTeX or Markdown down to the text a page shows: markup, preamble, spacing and list numbers out."""
     for pat, rep in LATEX:
         text = pat.sub(rep, text)
     return text
 
 
 def ocr_units(item, kind):
+    if kind == "text" and item.get("category") == "竖排":
+        return [{"text": item["q"], "media": "image", "expect": item["answer"],
+                 "check": lambda rep: any_order_accuracy(item["answer"], rep)}]
     if kind == "text":
         return [{"text": item["q"], "media": "image", "expect": item["answer"],
                  "check": lambda rep: vlm.char_accuracy(item["answer"], rep)}]
@@ -163,9 +183,67 @@ def ocr_units(item, kind):
     raise KeyError(kind)
 
 
-def kie_score(ref, rep):
-    ok, n = vlm.fields_score(ref, vlm.parse_json(rep))
-    return ok / max(1, n)
+def any_order_accuracy(ref, reply):
+    """Vertical text: the page's blocks (the reference's parts between spaces: a couplet, a door number, a notice) may be
+    read in any order. The reply's lines are put in the order of the block each matches best, and the better of that and
+    the reply as written counts."""
+    blocks = [vlm.norm(b).replace("_", "") for b in ref.split(" ") if vlm.norm(b)]
+    lines = [l for l in reply.splitlines() if vlm.norm(l)]
+
+    def place(line):
+        t = vlm.norm(line).replace("_", "")
+        best = max(range(len(blocks)), key=lambda i: (sum(m.size for m in difflib.SequenceMatcher(
+            None, blocks[i], t, autojunk=False).get_matching_blocks()), -i))
+        m = max(difflib.SequenceMatcher(None, blocks[best], t, autojunk=False).get_matching_blocks(), key=lambda m: m.size)
+        return best, m.a
+
+    ordered = "\n".join(l for _, l in sorted(((place(l), k), l) for k, l in enumerate(lines))) if blocks else reply
+    return max(vlm.char_accuracy(ref, reply), vlm.char_accuracy(ref, ordered))
+
+
+KV = re.compile(r"^\s*(?:[-*•]|\d{1,2}[.、)])?\s*\**\s*([^:：*\n]{1,20}?)\s*\**\s*[:：]\s*\**\s*(.*?)\s*\**\s*$")
+NOTE = re.compile(r"\s*[(（][^()（）]*[)）]\s*$")                    # "贰元整（即 2.00 元）": the note after the value
+UNIT = re.compile(r"\s*(?:元|km|公里|升|L)$")
+
+
+def kv_lines(reply):
+    """Fields a reply gives as lines instead of JSON: "金额: 36.80", "- **车号**：赣F T3628", "* **上车：** 08:42"."""
+    out = {}
+    for line in reply.splitlines():
+        m = KV.match(line)
+        if m and m.group(1).strip() not in out:
+            out[m.group(1).strip()] = m.group(2).strip("*“”\"' ")
+    return out
+
+
+def kie_score(ref, rep, loose=False):
+    """Share of the reference's fields the reply gives exactly. The fields come as JSON (numbers as written: 381.40 stays
+    381.40). With loose (own_qa: the question does not ask for JSON) they may also come as "字段：值" lines, a JSON list
+    of one-field objects, or for a one-field question the value alone; and a value may carry a unit or a note in
+    brackets after it ("36.80 元", "贰元整（2.00元）")."""
+    parsed = vlm.parse_json(rep, numbers_as_text=True)
+    ok, n = vlm.fields_score(ref, parsed)
+    if not loose or ok == n:
+        return ok / max(1, n)
+    want = [(k, v) for k, v in vlm.leaves(ref) if v.strip()]
+    if isinstance(parsed, list) and all(isinstance(x, dict) for x in parsed):    # [{"油品": …}, {"升数": …}]
+        parsed = {k: v for x in parsed for k, v in x.items()}
+    best = ok
+    for got in (dict(vlm.leaves(parsed)) if parsed is not None else {}, kv_lines(rep)):
+        if len(want) == 1 and not same_value(want[0][1], got.get(want[0][0], "")):
+            # one field: the value alone on a line, or after a colon in it ("单号为：**2611270093**")
+            cands = [l[m.end():] for l in rep.splitlines() for m in re.finditer(r"^|[:：]", l)]
+            got = {want[0][0]: next((c for c in cands if same_value(want[0][1], c)), "")}
+        best = max(best, sum(same_value(v, got.get(k, "")) for k, v in want))
+    return best / max(1, n)
+
+
+def same_value(ref, got):
+    lit = lambda s: vlm.norm(s, keep_punct=True)  # noqa: E731
+    trim = lambda s: re.sub(r"^[*\s“”\"']+|[*\s“”\"'。.]+$", "", s)  # noqa: E731  bold marks, quotes, a full stop
+    got = trim(str(got))
+    bare = trim(NOTE.sub("", got))
+    return bool(lit(ref)) and lit(ref) in (lit(got), lit(bare), lit(trim(UNIT.sub("", bare))))
 
 
 def ocrbench_units(item):
@@ -190,8 +268,11 @@ def ownqa_units(item):
     accuracy; vqa and short handwritten answers → an answer appears in the reply, not negated."""
     if item["kind"] == "kie":
         return [{"text": item["q"], "media": "image", "expect": item["answers"][0],
-                 "check": lambda rep: kie_score(item["fields"], rep)}]
-    if item["kind"] == "page" or (item["kind"] == "hand" and len(item["answers"][0]) > 12):
+                 "check": lambda rep: kie_score(item["fields"], rep, loose=True)}]
+    if item["kind"] == "hand" and len(item["answers"][0]) > 12:   # the stretch of the reply that is the transcription
+        return [{"text": item["q"], "media": "image", "expect": item["answers"][0],
+                 "check": lambda rep: max(vlm.window_accuracy(a, rep) for a in item["answers"])}]
+    if item["kind"] == "page":
         return [{"text": item["q"], "media": "image", "expect": item["answers"][0],
                  "check": lambda rep: max(vlm.char_accuracy(a, rep) for a in item["answers"])}]
     if item["kind"] == "hand" and re.fullmatch(r"[A-E]+", item["answers"][0]):   # chosen options: the same set of letters
@@ -509,6 +590,22 @@ def selftest():
         ("letters", letters_picked("考生选择的是 B、C、D"), {"B", "C", "D"}), ("letters all", letters_picked("ABCD") == {"B", "C", "D"}, False),
         ("kie", vlm.fields_score({"a": "1", "b": {"c": "x y"}, "d": ""}, {"a": "1", "b": {"c": "xy"}}), (2, 2)),
         ("plain", plain("\\section*{第一章 总 则}\n**加粗**"), "第一章 总 则\n加粗"), ("plain tabular", plain("\\begin{tabular}{l|r}\n项目 & 合计 \\\\\n\\end{tabular}").split(), ["项目", "合计"]),
+        ("plain preamble", plain("```latex\n\\documentclass[12pt]{article}\n\\usepackage[utf8]{inputenc}\n\\geometry{a4paper, margin=2cm}\n"
+                                 "\\begin{enumerate}\n\\item 第一条\n\\item[2.] 第二条\n\\end{enumerate}\n\\vspace{1em}\n```").split(), ["第一条", "第二条"]),
+        ("plain list", plain("1.第一条\n一、总则\n3.2秒内"), "第一条\n总则\n3.2秒内"), ("plain item text", plain("\\item[第一条 租期] 一年").split(), ["第一条", "租期", "一年"]),
+        ("kie lines", kie_score({"车号": "赣F T3628", "金额": "36.80"}, "提取如下：\n- **车号**：赣F T3628\n- **金额**：36.80 元", loose=True), 1.0),
+        ("kie lines strict", kie_score({"车号": "赣F T3628"}, "车号：赣F T3628"), 0.0),
+        ("kie one value", kie_score({"单号": "2611270093"}, "单号为：\n\n**2611270093**", loose=True), 1.0),
+        ("kie note", kie_score({"金额": "贰元整"}, "* **金额**：贰元整 (即 2.00 元)", loose=True), 1.0),
+        ("kie not amount", kie_score({"金额": "贰元整"}, "金额：2.00元", loose=True), 0.0),
+        ("kie number as written", kie_score({"合计": "381.40"}, '{"合计": 381.40}'), 1.0),
+        ("window", vlm.window_accuracy("答：在一定时间内消费递减。", "考生的手写内容是：\n**答：在一定时间内消费递减。**\n（注：照原文转录）"), 1.0),
+        ("any order", any_order_accuracy("家和业兴 春回大地 福满人间", "福满人间\n春回大地\n家和业兴"), 1.0),
+        ("short place", vlm.short_match(["木棉健身"], "木棉健身·西溪店，最省"), True),
+        ("short not sure", vlm.short_match(["不能"], "不能确定，要看地铁"), False),
+        ("clock span", vlm.has("工作日 9:00-18:00", "18:00"), True), ("list number", vlm.has("1. 11月30日 截止", "11月30日"), True),
+        ("api error", vlm.api_error('{\n  "error": {"message": "stopped", "type": "insufficient_quota"}\n}'), "insufficient_quota"),
+        ("api error not", vlm.api_error('{"add": false, "events": []}'), None),
     ]
     for label, got, want in checks:
         if got != want:
@@ -530,6 +627,7 @@ def main():
     ap.add_argument("--note", default="", help="和 --rescore 一起：写进 meta.rescored 的说明")
     ap.add_argument("--limit", type=int, help="每个题库只跑前 N 题（试跑用）")
     ap.add_argument("--sample", type=int, help="每个题库抽 N 题：random.Random(seed).sample(sorted(ids), N)，每次一样")
+    ap.add_argument("--sample-part", type=int, help="每个部分抽 N 题（在这个部分的所有题库里一起抽，按 --seed，每次一样）")
     ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--frames", type=int, default=16)
     ap.add_argument("--no-think", action="store_true")
@@ -549,6 +647,8 @@ def main():
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
     parts = [p for p in a.parts.split(",") if p]
     sets = load(parts, set(a.sets.split(",")) if a.sets else None, a.limit, a.sample, a.seed)
+    if a.sample_part:
+        sets = sampling.pick_parts(sets, a.sample_part, a.seed)
     model = vlm.Model(a.base_url, a.model, a.api_key, think=not a.no_think, max_tokens=a.max_tokens, timeout=a.timeout)
     out = os.path.join(a.out, a.label)
     os.makedirs(out, exist_ok=True)
@@ -564,7 +664,7 @@ def main():
     summary["meta"] = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model,
                        "base_url": a.base_url, "think": not a.no_think, "frames": a.frames, "parts": parts,
                        "sets": sorted(n for _, n in sets), "sets_sha256": sets_sha(sets), "limit": a.limit,
-                       "sample": a.sample, "seed": a.seed if a.sample else None, "max_tokens": a.max_tokens,
+                       "sample": a.sample, "sample_part": a.sample_part, "seed": a.seed if a.sample or a.sample_part else None, "max_tokens": a.max_tokens,
                        "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}
     with open(os.path.join(out, "summary.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, ensure_ascii=False, indent=1)

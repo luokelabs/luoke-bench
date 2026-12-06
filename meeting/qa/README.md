@@ -28,10 +28,11 @@
 ```bash
 python3 meeting/qa/run_qa.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字> [--input text|plain|asr:<label>] [--all]
 python3 -I meeting/qa/run_qa.py --selftest
+python3 -I meeting/qa/run_qa.py --rescore <结果目录>     # 题表或打分改了以后，按 items.jsonl 存着的回答重判，改写 items.jsonl 和 summary.json
 ```
 
 - 被测：直接调 OpenAI 兼容接口，一题一次：整场转写 + 问题，提示词要求「只回答答案本身，会上没说到就回答『会上没说到』」（`PROMPT`）。转写用 `summary/run_summary.py` 的 `meeting_text` 取，`--input` 同总结：`text` 全部题；`plain`、`asr:<label>` 只跑 AliMeeting 的 84 题，两者之差 ≈ ASR 错误掉的分。默认开思考。
-- 短答案：照 `vision/vlm.py` 的 short_match（回答规范化后等于某个答案，或包含它且不太长），加一条：汉字数字也不能从更大的数里截出来（「二十万」里没有「十万」，「十一月」里没有「一月」）。汉字和阿拉伯数字不互换，所以答案里两种写法都列。回答「会上没说到」的另记「错拒」。
+- 短答案：照 `vision/vlm.py` 的 short_match（回答规范化后等于某个答案，或包含它且不太长），加两条：整段回答和回答的第一句（到第一个句号、问号、叹号或换行）各比一次，长度上限是答案长度的两倍或答案长度 + 12，取大的，所以「四个节目（开场两个，结尾两个）。」「定在年后。不是十二月十八号。」这种先给答案、再补一句的算对；汉字数字也不能从更大的数里截出来（「二十万」里没有「十万」，「十一月」里没有「一月」）。汉字和阿拉伯数字不互换，所以答案里两种写法都列。回答「会上没说到」的另记「错拒」。
 - 没说到：`vlm.refused` 加上「会上没说到 / 没提到 / 没讨论」等说法。
 - 按题型报平均分（absent 另报编造数，其余报错拒数，gist 另报全覆盖数），再按出处分开。结果在 `meeting/qa/results/<label>/`。
 - 自检：题表里每题的参考回答都满分、「我不太确定。」都不得分，加上汉字数字截取、各种「没说到」说法的用例。

@@ -34,6 +34,7 @@ sys.path.insert(0, os.path.join(ROOT, "mail"))   # runmeta, schema_prompt: the s
 
 import judge      # noqa: E402
 import prompts    # noqa: E402
+import sampling  # noqa: E402
 import runmeta    # noqa: E402
 import schema_prompt  # noqa: E402
 
@@ -101,6 +102,8 @@ def main(argv: list | None = None) -> dict:
     ap.add_argument("--no-response-format", action="store_true",
                     help="send no response_format: for a model that only thinks when the engine does not constrain its output")
     ap.add_argument("--limit", type=int, default=None, help="only the first N questions (the score then covers only those)")
+    ap.add_argument("--sample", type=int, default=None, help="N questions drawn with --seed, the same for every run (mail/sampling.py); the score then covers only those")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--max-tokens", type=int, default=1500)
     ap.add_argument("--timeout", type=float, default=600)
     ap.add_argument("--sets", default=os.path.join(HERE, "sets"))
@@ -116,6 +119,8 @@ def main(argv: list | None = None) -> dict:
     made = load(a.name, a.sets)
     every = made["items"]
     items = every[:a.limit] if a.limit else every
+    if a.sample:
+        items = sampling.pick(items, a.sample, a.seed)
     bad = [n for n in a.note if "=" not in n]
     if bad:
         raise SystemExit(f"--note wants key=value, got {bad[0]!r}")
@@ -153,7 +158,7 @@ def main(argv: list | None = None) -> dict:
 
     score = judge.total(items, verdicts)
     out = {"label": label, "model": a.model, "set": a.name, "mode": a.mode, "set_sha256": runmeta.items_sha256(every),
-           "limit": a.limit, "machine": {"cpu": platform.machine(), "system": platform.platform()}, "run": run, "score": score,
+           "limit": a.limit, "sample": a.sample, "seed": a.seed if a.sample else None, "machine": {"cpu": platform.machine(), "system": platform.platform()}, "run": run, "score": score,
            "groups": {g: judge.total([i for i in items if i["group"] == g], [v for i, v in zip(items, verdicts) if i["group"] == g])
                       for g in sorted({i["group"] for i in items})},
            "seconds": round(sum(r["seconds"] for r in results), 1), "results": results}
