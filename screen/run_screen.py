@@ -19,7 +19,7 @@
 | profile | 1–3 张截图，要 JSON 列表 [{类别, 内容}] | 该记的每条：有一条输出含全部关键词；硬性错：`sensitive` 记在类别不含「敏感」的条目里、`others` 记了却没写是谁的、`never`（广告推荐）出现 |
 
 回答要是服务端的报错（如 {"error": {"type": "insufficient_quota"}}），这题算没评成：不进分数，summary.json 的
-not_scored 里列出来。
+not_scored 里列出来。模型自己正常写完的回答（finish 是 stop 或 length、有生成 token）长得像报错也照常判，算错。
 
 结果写到 screen/results/<label>/：summary.json、items.jsonl。只用标准库，Python 3.9+。没评成退出码 3。
 """
@@ -315,8 +315,8 @@ def run(model, sets, partial=None):
                    "finish": usage.get("finish_reason"), "completion_tokens": usage.get("completion_tokens"), "cut": cut}
             if isinstance(res, dict):
                 row["detail"] = {k: v for k, v in res.items() if k != "score"}
-            if vlm.api_error(rep):         # an error payload from the server, not an answer: not scored
-                row["not_scored"] = vlm.api_error(rep)
+            if vlm.api_error(rep, usage):  # an error payload from the server, not an answer: not scored
+                row["not_scored"] = vlm.api_error(rep, usage)
             items.append(row)
             if fh:
                 fh.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -347,8 +347,9 @@ def rescore(result_dir, note):
         new.update(score=0.0 if cut else as_score(res), cut=cut)
         if isinstance(res, dict):
             new["detail"] = {k: v for k, v in res.items() if k != "score"}
-        if vlm.api_error(rep):
-            new["not_scored"] = vlm.api_error(rep)
+        usage = {"finish_reason": row.get("finish"), "completion_tokens": row.get("completion_tokens")}
+        if vlm.api_error(rep, usage):
+            new["not_scored"] = vlm.api_error(rep, usage)
         out.append(new)
     path = os.path.join(result_dir, "summary.json")
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}

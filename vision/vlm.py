@@ -65,9 +65,14 @@ def cut(reply, usage):
 API_ERROR = re.compile(r"insufficient_quota|rate_limit_exceeded|context_length_exceeded|invalid_request_error")
 
 
-def api_error(reply):
+def api_error(reply, usage=None):
     """The reply is an error payload from the serving side passed on as text ('{"error": {"message": …, "type":
-    "insufficient_quota"}}'), not an answer: what it says, else None. Such a question was not scored."""
+    "insufficient_quota"}}'), not an answer: what it says, else None. Such a question was not scored.
+    With usage: a reply the model finished itself (finish_reason stop or length, completion_tokens > 0) is the model's
+    answer even if it looks like an error payload, so it is scored (and is wrong)."""
+    u = usage or {}
+    if u.get("finish_reason") in ("stop", "length") and (u.get("completion_tokens") or 0) > 0:
+        return None
     t = (reply or "").strip()
     if not t or len(t) > 600:
         return None

@@ -606,6 +606,10 @@ def selftest():
         ("clock span", vlm.has("工作日 9:00-18:00", "18:00"), True), ("list number", vlm.has("1. 11月30日 截止", "11月30日"), True),
         ("api error", vlm.api_error('{\n  "error": {"message": "stopped", "type": "insufficient_quota"}\n}'), "insufficient_quota"),
         ("api error not", vlm.api_error('{"add": false, "events": []}'), None),
+        ("api error written by the model", vlm.api_error('{"error": {"type": "insufficient_quota"}}',
+                                                         {"finish_reason": "stop", "completion_tokens": 37}), None),
+        ("api error, no tokens", vlm.api_error('{"error": {"type": "insufficient_quota"}}',
+                                               {"finish_reason": "stop", "completion_tokens": 0}), "insufficient_quota"),
     ]
     for label, got, want in checks:
         if got != want:
