@@ -3,8 +3,9 @@
 The model is reached through an OpenAI-compatible /chat/completions (oMLX, or luoke-core's endpoint for advanced
 users, V1 §2b): luoke-core's task layer has no task that takes pictures yet. Pictures go as data URLs in
 `image_url` parts; a video goes as N frames taken evenly through it (ffmpeg), since the servers we run take
-pictures, not video. Thinking is on unless --no-think; whatever is between <think> and </think> is dropped before
-scoring. Standard library only (and ffmpeg for video).
+pictures, not video. Thinking is on unless --think says otherwise (mail/thinking.py: off, on or a level, and
+--think-budget); whatever is between <think> and </think> is dropped before scoring, and each reply's usage carries
+`reasoning_tokens` (None when the engine does not report it). Standard library only (and ffmpeg for video).
 """
 import base64
 import difflib
@@ -12,11 +13,15 @@ import json
 import os
 import re
 import subprocess
+import sys
 import tempfile
 import time
 import unicodedata
 import urllib.error
 import urllib.request
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "mail"))
+import thinking  # noqa: E402
 
 MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif"}
 
@@ -92,14 +97,16 @@ def sample(rows, n, seed, key="id"):
 
 
 class Model:
-    def __init__(self, base_url, model, api_key=None, think=True, max_tokens=8192, timeout=900):
+    def __init__(self, base_url, model, api_key=None, think=True, max_tokens=8192, timeout=900, think_budget=0):
+        """think: True / False, or a level of mail/thinking.py (off, on, low, medium, high, xhigh)."""
         self.base_url, self.model, self.api_key = base_url.rstrip("/"), model, api_key
-        self.think, self.max_tokens, self.timeout = think, max_tokens, timeout
+        self.think = {True: "on", False: "off", None: "on"}.get(think, think)
+        self.think_budget, self.max_tokens, self.timeout = think_budget, max_tokens, timeout
 
     def __call__(self, messages, json_mode=False):
         body = {"model": self.model, "messages": messages, "max_tokens": self.max_tokens, "temperature": 0}
-        # 两种都显式发：不发时有的服务按模板默认来（gemma-4 默认不思考）
-        body["chat_template_kwargs"] = {"enable_thinking": bool(self.think)}
+        # 开和关都显式发：不发时有的服务按模板默认来（gemma-4 默认不思考）
+        thinking.apply(body, self.think, self.think_budget)
         if json_mode:
             body["response_format"] = {"type": "json_object"}
         headers = {"Content-Type": "application/json"}
@@ -119,6 +126,7 @@ class Model:
         ms = (time.perf_counter() - t) * 1000
         choice = out["choices"][0]
         usage = dict(out.get("usage") or {}, finish_reason=choice.get("finish_reason"))
+        usage["reasoning_tokens"] = thinking.reasoning_tokens(out.get("usage"))
         return strip_think(choice["message"].get("content") or ""), ms, usage
 
 

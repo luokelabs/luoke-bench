@@ -2,14 +2,16 @@
 """看网页、看屏幕的 benchmark：网页问答（webqa）、日程待办（todo）、账号偏好（profile），三类分开报分。
 
   python3 screen/run_screen.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
-        [--parts webqa,todo,profile] [--sets vwb,todo] [--limit N | --sample N --seed 1203] [--no-think]
+        [--parts webqa,todo,profile] [--sets vwb,todo] [--limit N | --sample N --seed 1203]
+        [--think off|on|low|medium|high|xhigh] [--think-budget N]
         [--max-tokens 8192] [--timeout 900] [--resume]
   python3 screen/run_screen.py --selftest           # 用参考答案当回答、再用错的回答，检查出题和打分，不连模型
 
 截图先用 screen/get_data.py 放到 <cache>/screen/img/（自己造的页面也可以用 screen/render.py 从 HTML 现渲染）。
 
 被测：主控的任务层现在没有收图片的任务，直连 OpenAI 兼容接口（同 vision/run_vision.py，共用 vision/vlm.py）。
-思考模式默认开。这期只看不操作。
+思考模式默认开（--think 指定档位、--no-think 关，--think-budget 限思考 token；mail/thinking.py）。这期只看不操作。
+每次回答的思考 token 记在 items.jsonl 的 reasoning_tokens，summary.json 的 thinking 是汇总。
 
 | 题库 | 问法 | 判法 |
 |---|---|---|
@@ -38,6 +40,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(HERE), "vision"))
 import vlm  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "mail"))
 import sampling  # noqa: E402
+import thinking  # noqa: E402
 
 CACHE = os.path.abspath(os.path.expanduser(os.environ.get("LUOKE_BENCH_CACHE") or "~/.cache/luoke-bench"))
 IMG = os.path.join(CACHE, "screen", "img")
@@ -312,7 +315,8 @@ def run(model, sets, partial=None):
             res = u["check"](rep)
             row = {"part": part, "set": name, "id": item["id"], "category": category_of(part, name, item),
                    "score": 0.0 if cut else as_score(res), "reply": rep, "ms": round(ms),   # cut (no answer): wrong
-                   "finish": usage.get("finish_reason"), "completion_tokens": usage.get("completion_tokens"), "cut": cut}
+                   "finish": usage.get("finish_reason"), "completion_tokens": usage.get("completion_tokens"),
+                   "reasoning_tokens": usage.get("reasoning_tokens"), "cut": cut}
             if isinstance(res, dict):
                 row["detail"] = {k: v for k, v in res.items() if k != "score"}
             if vlm.api_error(rep, usage):  # an error payload from the server, not an answer: not scored
@@ -354,6 +358,8 @@ def rescore(result_dir, note):
     path = os.path.join(result_dir, "summary.json")
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
     summary = summarize(out)
+    summary["thinking"] = thinking.summarize([r.get("reasoning_tokens") for r in out],
+                                             thinking.level_from(old.get("meta"), "on"), quiet=True)
     summary["meta"] = dict(old.get("meta") or {}, rescored=note)
     with open(os.path.join(result_dir, "items.jsonl"), "w", encoding="utf-8") as fh:
         for r in out:
@@ -514,7 +520,7 @@ def main():
     ap.add_argument("--sample", type=int, help="每个题库抽 N 题：random.Random(seed).sample(sorted(ids), N)，每次一样")
     ap.add_argument("--sample-part", type=int, help="每个部分抽 N 题（在这个部分的所有题库里一起抽，按 --seed，每次一样）")
     ap.add_argument("--seed", type=int, default=1203)
-    ap.add_argument("--no-think", action="store_true")
+    thinking.add_args(ap, default="on", aliases=("--no-think",))
     ap.add_argument("--max-tokens", type=int, default=8192, help="每次回答（含思考）最多多少 token；用完还没答完算错")
     ap.add_argument("--timeout", type=int, default=900, help="每次请求最多等几秒")
     ap.add_argument("--resume", action="store_true", help="接着上次没跑完的（<out>/<label>/items.partial.jsonl）跑")
@@ -529,11 +535,12 @@ def main():
         sys.exit(0)
     if not (a.base_url and a.model and a.label):
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
+    thinking.check(ap, a)
     parts = [p for p in a.parts.split(",") if p]
     sets = load(parts, set(a.sets.split(",")) if a.sets else None, a.limit, a.sample, a.seed)
     if a.sample_part:
         sets = sampling.pick_parts(sets, a.sample_part, a.seed)
-    model = vlm.Model(a.base_url, a.model, a.api_key, think=not a.no_think, max_tokens=a.max_tokens, timeout=a.timeout)
+    model = vlm.Model(a.base_url, a.model, a.api_key, think=a.think, think_budget=a.think_budget, max_tokens=a.max_tokens, timeout=a.timeout)
     out = os.path.join(a.out, a.label)
     os.makedirs(out, exist_ok=True)
     partial = os.path.join(out, "items.partial.jsonl")
@@ -545,8 +552,9 @@ def main():
         print("没评成：" + str(e), file=sys.stderr)
         sys.exit(NOT_EVALUATED)
     summary = summarize(items)
+    summary["thinking"] = thinking.summarize([i.get("reasoning_tokens") for i in items], a.think)
     summary["meta"] = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model,
-                       "base_url": a.base_url, "think": not a.no_think, "parts": parts,
+                       "base_url": a.base_url, "think": a.think != "off", "thinking": thinking.run_meta(a.think, a.think_budget), "parts": parts,
                        "sets": sorted(n for _, n in sets), "sets_sha256": sets_sha(sets), "limit": a.limit,
                        "sample": a.sample, "sample_part": a.sample_part, "seed": a.seed if a.sample or a.sample_part else None, "max_tokens": a.max_tokens,
                        "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}

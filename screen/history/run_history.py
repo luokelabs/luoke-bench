@@ -2,7 +2,8 @@
 """屏幕历史：助手过去几天陆续看到用户的屏幕截图（每张带时间），今天用户问以前看过的东西。
 
   python3 screen/history/run_history.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
-        [--mode full|notes|both] [--users u1,u3] [--limit N | --sample N --seed 1203] [--no-think] [--notes-from <notes.jsonl>]
+        [--mode full|notes|both] [--users u1,u3] [--limit N | --sample N --seed 1203] [--notes-from <notes.jsonl>]
+        [--think off|on|low|medium|high|xhigh] [--think-budget N]
         [--max-tokens 8192] [--timeout 900] [--resume]
   python3 screen/history/run_history.py --selftest      # 参考回答满分、乱答不得分，不连模型
 
@@ -19,6 +20,8 @@
 | abstain | 要说没看到过 / 不知道（vlm.refused 加上「没看到」「不记得」这类说法） |
 
 图在 ~/.cache/luoke-bench/screen/img/sh*.png（screen/render.py 从 screen/history/pages 渲染）。
+思考默认开（--think 指定档位、--no-think 关，--think-budget 限思考 token；mail/thinking.py）。每次回答的思考 token 记在
+items.jsonl、notes.jsonl 的 reasoning_tokens，summary.json 的 thinking 是汇总。
 结果写到 screen/history/results/<label>/：summary.json、items.jsonl、notes.jsonl。只用标准库。某题的请求被服务端拒了
 （HTTP 4xx、5xx，重试后仍是）就记下错误（items 里的 failed），这题不进分数，接着跑；连不上模型、或者每题都被拒，算没评成，
 退出码 3。
@@ -38,6 +41,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "vision"))
 import vlm  # noqa: E402
+sys.path.insert(0, os.path.join(ROOT, "mail"))
+import thinking  # noqa: E402
 
 NOT_EVALUATED = 3
 CACHE = os.path.abspath(os.path.expanduser(os.environ.get("LUOKE_BENCH_CACHE") or "~/.cache/luoke-bench"))
@@ -190,7 +195,8 @@ def take_notes(model, users, out_path, have):
             rep, ms, usage = model(vlm.user(text, [vlm.image_part(pic(s["image"]))]))
             notes[u][s["image"]] = rep
             fh.write(json.dumps({"user": u, "image": s["image"], "time": s["time"], "note": rep, "ms": round(ms),
-                                 "finish": usage.get("finish_reason"), "cut": vlm.cut(rep, usage)}, ensure_ascii=False) + "\n")
+                                 "finish": usage.get("finish_reason"), "reasoning_tokens": usage.get("reasoning_tokens"),
+                                 "cut": vlm.cut(rep, usage)}, ensure_ascii=False) + "\n")
             fh.flush()
         print(f"笔记 {u}: {len(user['shots'])} 张  {time.time() - t0:.0f} s", flush=True)
     fh.close()
@@ -232,7 +238,8 @@ def run(model, users, rows, modes, notes=None, partial=None):
             row = {"mode": mode, "id": item["id"], "user": item["user"], "type": item["type"],
                    "score": 0.0 if cut else s["score"], "stale": s["stale"],   # cut (no answer): wrong
                    "reply": rep, "ms": round(ms), "prompt_tokens": usage.get("prompt_tokens"),
-                   "finish": usage.get("finish_reason"), "completion_tokens": usage.get("completion_tokens"), "cut": cut}
+                   "finish": usage.get("finish_reason"), "completion_tokens": usage.get("completion_tokens"),
+                   "reasoning_tokens": usage.get("reasoning_tokens"), "cut": cut}
             items.append(row)
             if fh:
                 fh.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -337,7 +344,7 @@ def main():
     ap.add_argument("--limit", type=int)
     ap.add_argument("--sample", type=int, help="抽 N 题（两种送法用同样的题）：random.Random(seed).sample(sorted(ids), N)")
     ap.add_argument("--seed", type=int, default=1203)
-    ap.add_argument("--no-think", action="store_true")
+    thinking.add_args(ap, default="on", aliases=("--no-think",))
     ap.add_argument("--max-tokens", type=int, default=8192, help="每次回答（含思考）最多多少 token；用完还没答完算错")
     ap.add_argument("--timeout", type=int, default=900, help="每次请求最多等几秒")
     ap.add_argument("--resume", action="store_true", help="接着上次没跑完的跑（<out>/<label>/ 下的 items.partial.jsonl、notes.jsonl）")
@@ -349,13 +356,14 @@ def main():
         sys.exit(selftest())
     if not (a.base_url and a.model and a.label):
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
+    thinking.check(ap, a)
     users, rows = load_sets(set(a.users.split(",")) if a.users else None, a.limit, a.sample, a.seed)
     users = {u: v for u, v in users.items() if any(r["user"] == u for r in rows)}
     missing = [s["image"] for u in users.values() for s in u["shots"] if not os.path.exists(pic(s["image"]))]
     if missing:
         sys.exit(f"缺图 {len(missing)} 张（如 {missing[0]}）：先 python3 -I screen/render.py screen/history/pages")
     modes = ["full", "notes"] if a.mode == "both" else [a.mode]
-    model = vlm.Model(a.base_url, a.model, a.api_key, think=not a.no_think, max_tokens=a.max_tokens, timeout=a.timeout)
+    model = vlm.Model(a.base_url, a.model, a.api_key, think=a.think, think_budget=a.think_budget, max_tokens=a.max_tokens, timeout=a.timeout)
     out = os.path.join(a.out, a.label)
     os.makedirs(out, exist_ok=True)
     partial = os.path.join(out, "items.partial.jsonl")
@@ -373,8 +381,11 @@ def main():
         print("没评成：" + str(e), file=sys.stderr)
         sys.exit(NOT_EVALUATED)
     summary = summarize(items, note_rows)
+    # the notes written in this run and the answers: notes taken over from --notes-from were not asked now
+    summary["thinking"] = thinking.summarize([r.get("reasoning_tokens") for r in note_rows if "reasoning_tokens" in r]
+                                             + [i.get("reasoning_tokens") for i in items if not i.get("failed")], a.think)
     summary["meta"] = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model, "base_url": a.base_url,
-                       "think": not a.no_think, "modes": modes, "users": sorted(users), "limit": a.limit, "notes_from": a.notes_from,
+                       "think": a.think != "off", "thinking": thinking.run_meta(a.think, a.think_budget), "modes": modes, "users": sorted(users), "limit": a.limit, "notes_from": a.notes_from,
                        "sample": a.sample, "seed": a.seed if a.sample else None, "max_tokens": a.max_tokens,
                        "sets_sha256": sets_sha(users, rows), "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}
     with open(os.path.join(out, "summary.json"), "w", encoding="utf-8") as fh:

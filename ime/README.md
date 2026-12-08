@@ -50,7 +50,7 @@ python3 ime/voice/run_voice.py --hub <主控 socket> --label <名字>
 LUOKE_API_KEY=<引擎的密钥> python3 ime/voice/run_tidy_latency.py --base-url http://127.0.0.1:<端口>/v1 --model <模型> --label <名字> --ime <luoke-ime 的 checkout>
 ```
 
-- **请求和输入法发的一样**：luoke-ime 的整理提示词和 5 轮示例、`<<< >>>` 包着的原文、JSON Schema、流式、`temperature` 0、不思考。
+- **请求和输入法发的一样**：luoke-ime 的整理提示词和 5 轮示例、`<<< >>>` 包着的原文、JSON Schema、流式、`temperature` 0、不思考。要看开思考慢多少，`--think on|low|medium|high|xhigh`、`--think-budget N`（`mail/thinking.py`），只改整理的请求，占着引擎的那条别的任务照旧不思考。每条记思考 token（`reasoning_tokens`），结果的 `thinking` 是档位、实际发的字段和汇总。
 - **原文是脚本里写死的 9 段**（编的口述，带语气词和改口）：短（一句回复）、中（一条消息）、长（口述一段话）各 3 段。不是整理题，不看对错，只看答复是不是合格的 JSON。
 - **四种情形**，每种每段 3 遍：
 

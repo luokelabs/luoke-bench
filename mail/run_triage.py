@@ -19,6 +19,9 @@ The questions: sets/triage_real.py, sets/triage_rewrite*.py and sets/triage_loca
 LUOKE_MAIL (default ../luoke-mail next to this repository, mailrepo.py). Stdlib only.
 Results -> mail/results/triage/<set>/<label>.json, or <DIR>/<set>/<label>.json with --out DIR, with the set's sha256 and
 what was run (runmeta.py: app and bench commits, the engine as it reports itself). Compare two with compare.py.
+Thinking is the app's to decide (luoke-mail asks with it off), so there is no --think here: run.thinking says so, each
+item keeps the thinking tokens its requests reported (reasoning_tokens, None when the engine reports none) and
+`thinking` counts this run's requests (thinking.py).
 """
 from __future__ import annotations
 
@@ -35,6 +38,7 @@ import mailrepo  # noqa: E402
 import runmeta  # noqa: E402
 import sampling  # noqa: E402
 import schema_prompt  # noqa: E402
+import thinking  # noqa: E402
 
 ROOT = mailrepo.setup()  # the luoke-mail checkout under test
 
@@ -148,6 +152,7 @@ def main() -> None:
     if a.schema_in_prompt:
         link = schema_prompt.wrap(link)
         a.note.append("schema_in_prompt=yes")
+    watch = thinking.Watch(link)
 
     label = a.label or a.model
     out_dir = os.path.join(a.out, a.set)
@@ -177,6 +182,7 @@ def main() -> None:
             triage.analyze(items[0]["mail"], link, today=samples.TODAY, user_address=samples.ME)
         except Exception as e:  # noqa: BLE001
             print("warmup failed:", e)
+        watch.reset()                              # the warm-up is not a question
     results = []
     t0 = time.time()
     for i, it in enumerate(items, 1):
@@ -193,6 +199,7 @@ def main() -> None:
         except Exception as e:  # noqa: BLE001
             r["error"] = str(e)[:300]
             print(f"{i:2d} ERR {it['tag']:18s} {r['error'][:100]}", flush=True)
+        r["reasoning_tokens"] = watch.take()
         results.append(r)
     wall = round(time.time() - t0, 1)
     filled = None
@@ -214,8 +221,9 @@ def main() -> None:
     out = {"label": label, "model": link.name if a.hub is not None else a.model, "base_url": a.base_url, "machine": engines.machine_summary(),
            "python": platform.python_version(), "date": time.strftime("%Y-%m-%d"), "set": a.set,
            "set_sha256": runmeta.items_sha256(every),
-           "run": runmeta.collect(app_root=ROOT, bench_root=os.path.dirname(HERE), base_url=a.base_url, api_key=a.api_key, notes=a.note),
-           "score": s, "results": results}
+           "run": dict(runmeta.collect(app_root=ROOT, bench_root=os.path.dirname(HERE), base_url=a.base_url, api_key=a.api_key, notes=a.note),
+                       thinking=thinking.APP_META),
+           "score": s, "thinking": thinking.summarize(watch.values, thinking.APP), "results": results}
     if earlier:                                    # first run's date and machine stay; the fill is recorded
         out.update({k: earlier[k] for k in ("model", "base_url", "machine", "python", "date") if k in earlier})
         out.update({k: earlier[k] for k in ("source",) if k in earlier}, filled=filled)

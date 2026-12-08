@@ -30,6 +30,8 @@ python3 -I meeting/asr/run_asr.py --selftest; python3 -I meeting/summary/run_sum
 python3 -I meeting/summary/check_refs.py                 # 参考答案的格式检查
 ```
 
+总结、问答和直连的整理（`--base-url`）都有同一套思考参数（`mail/thinking.py`）：不给就不发思考开关，按模板默认；`--think off|on|low|medium|high|xhigh` 指定档位（low 到 xhigh 另发 `reasoning_effort`），`--think-budget N` 限思考 token（发 `thinking_budget`），`--no-think` 等于 `--think off`。每题的思考 token 记在 `items.jsonl` 的 `reasoning_tokens`；`summary.json` 的 `thinking` 是汇总（思考了的请求数、比例、思考 token 中位，开着思考却一条都没思考时有 `warning`），`meta.thinking` 是档位、上限和实际发的字段。经主控（`--hub`）的整理由主控的任务决定思考，不记。
+
 AliMeeting 的转写（总结的「从现成文字」输入）从下载的原包现排，要先把 `Test_Ali.tar.gz`、`Eval_Ali.tar.gz` 的远场 TextGrid 解到 `~/.cache/luoke-bench/meeting/raw/`（见下）。缓存位置都可以用 `LUOKE_BENCH_CACHE` 改。
 
 ## asr：会议录音转写

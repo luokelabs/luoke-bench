@@ -27,7 +27,7 @@ python3 -I screen/run_screen.py --selftest
 python3 -I screen/run_screen.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
 ```
 
-接口同 vision（直连 OpenAI 兼容接口，共用 `vision/vlm.py`）。结果在 `screen/results/<label>/`。
+接口同 vision（直连 OpenAI 兼容接口，共用 `vision/vlm.py`）。思考的参数也同 vision：默认开，`--think off|on|low|medium|high|xhigh`、`--think-budget N`，`--no-think` 等于 `--think off`；屏幕历史（`history/run_history.py`）一样。结果在 `screen/results/<label>/`，`summary.json` 的 `thinking`、`meta.thinking` 和 `items.jsonl` 的 `reasoning_tokens` 同 vision。
 
 ## 怎么判
 

@@ -120,4 +120,4 @@ python3 files/run_files.py --base-url http://127.0.0.1:8000/v1 --model Qwen3.5-9
 python3 -m unittest discover -s files/tests
 ```
 
-结果在 `results/<题>/<考法>/<标签>.json`，写法和 `scan/` 的一样（`set_sha256`、`run`、`score`、逐题的 `results`），`stats/paired.py` 可以拿两份来比。
+结果在 `results/<题>/<考法>/<标签>.json`，写法和 `scan/` 的一样（`set_sha256`、`run`、`score`、逐题的 `results`、思考的 `run.thinking` 和 `thinking`），`stats/paired.py` 可以拿两份来比。思考的参数也和 `scan/` 的一样：`--think off|on|low|medium|high|xhigh`、`--think-budget N`，`--no-thinking` 等于 `--think off`，不给就按模板默认（见 `scan/README.md`）。

@@ -2,13 +2,16 @@
 """会议文字整理的 benchmark：一段会议口语（几十到几百字），整理成书面文字，打分。
 
   python3 meeting/tidy/run_tidy.py --hub <主控的 socket> --label <名字> [--limit N] [--ime ../luoke-ime] [--ime-ref …]
-  python3 meeting/tidy/run_tidy.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字> [--no-think]
+  python3 meeting/tidy/run_tidy.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
+        [--think off|on|low|medium|high|xhigh] [--think-budget N]
   python3 meeting/tidy/run_tidy.py --selftest         # 用参考答案和故意改坏的答案检查打分，不连模型
   python3 meeting/tidy/run_tidy.py --rescore <结果目录>  # 题表或打分改了以后，按存着的整理结果重判，不连模型
 
 题：sets/tidy.jsonl。
 被测：现在没有会议整理的任务（README 里「被测的接口待定」），先借输入法的整理：--hub 走主控的 luoke-ime.tidy，
---base-url 直接调 OpenAI 兼容接口；两种都用 --ime 的 luoke-ime 的提示词、示例和前后处理（照 ime/voice/run_voice.py 的
+--base-url 直接调 OpenAI 兼容接口（默认不发思考开关，按模板默认；--no-think 关，--think 指定 on 或档位，--think-budget
+限思考 token，mail/thinking.py；每题的思考 token 记在 items.jsonl 的 reasoning_tokens，summary.json 的 thinking 是汇总；
+--hub 时思考由主控的任务决定，不记）；两种都用 --ime 的 luoke-ime 的提示词、示例和前后处理（照 ime/voice/run_voice.py 的
 run_tidy：5 位以上汉字数字、英文后的汉字数字先由代码换，单独成段的语气词先去掉，结果长短离谱就用原文）。
 speaker 类的题是几行「说话人N：……」，整段一起送。
 
@@ -42,6 +45,7 @@ sys.path.insert(0, os.path.join(BENCH, "ime", "voice"))
 import run_voice as rv  # noqa: E402
 sys.path.insert(0, os.path.join(BENCH, "mail"))
 import sampling  # noqa: E402
+import thinking  # noqa: E402
 
 SET = os.path.join(HERE, "sets", "tidy.jsonl")
 RESULTS = os.path.join(HERE, "results")
@@ -150,20 +154,23 @@ def summarize(items):
 class Direct:
     """OpenAI 兼容接口，送和 luoke-ime.tidy 一样的消息。"""
 
-    def __init__(self, base_url, model, api_key=None, think=True):
-        self.base_url, self.model, self.api_key, self.think = base_url.rstrip("/"), model, api_key, think
+    def __init__(self, base_url, model, api_key=None, think=True, think_budget=0):
+        """think: True or None sends nothing (the template's default), False is off, or a level of mail/thinking.py."""
+        self.base_url, self.model, self.api_key = base_url.rstrip("/"), model, api_key
+        self.think = None if think is True else "off" if think is False else think
+        self.think_budget, self.last_reasoning = think_budget, None
 
     def tidy(self, prompt, examples, text):
         body = {"model": self.model, "messages": rv.tidy_messages(prompt, examples, text), "temperature": 0,
                 "max_tokens": 4096, "response_format": rv.TIDY_SCHEMA}
-        if not self.think:
-            body["chat_template_kwargs"] = {"enable_thinking": False}
+        thinking.apply(body, self.think, self.think_budget)
         req = urllib.request.Request(self.base_url + "/chat/completions", json.dumps(body).encode(),
                                      {"Content-Type": "application/json", **({"Authorization": "Bearer " + self.api_key} if self.api_key else {})})
         t = time.perf_counter()
         with urllib.request.urlopen(req, timeout=600) as r:
             out = json.loads(r.read())
         ms = (time.perf_counter() - t) * 1000
+        self.last_reasoning = thinking.reasoning_tokens(out.get("usage"))
         content = re.sub(r"<think>.*?</think>", "", out["choices"][0]["message"].get("content") or "", flags=re.S).strip()
         try:
             return json.loads(content)["text"], ms, self.model
@@ -177,7 +184,8 @@ MEETING_NOTE = ("这段是会议转写，每行开头是「说话人N：」。�
                 "只整理每行冒号后面的话；不要合并或拆分行，不要改写成摘要或列表。")
 
 
-def run(call, ime, rows):
+def run(call, ime, rows, reasoning=None):
+    """reasoning: what the request just made thought (Direct.last_reasoning), recorded with each item; None: not known."""
     base = ime.read("engines/voice/tidy_prompt.txt")
     examples = json.loads(ime.read("engines/voice/tidy_examples.json"))
     items, model = [], None
@@ -187,7 +195,8 @@ def run(call, ime, rows):
         raw, ms, model = call(prompt, examples, pre)
         got = rv.guarded(pre, raw)
         j = judge(r, got)
-        items.append(dict(id=r["id"], cat=r["cat"], source=r["source"], text=got, ms=round(ms), guarded=got != raw, **j))
+        items.append(dict(id=r["id"], cat=r["cat"], source=r["source"], text=got, ms=round(ms), guarded=got != raw,
+                          **({"reasoning_tokens": reasoning()} if reasoning else {}), **j))
         print(f"{r['id']} {r['cat']}: {'对' if j['key_ok'] else '错'}{'' if j['key_ok'] else ' 缺' + str(j['missing']) + ' 多' + str(j['leaked'])}", flush=True)
     return items, model, hashlib.sha256((base + MEETING_NOTE).encode()).hexdigest()[:16]
 
@@ -237,12 +246,15 @@ def rescore(path):
     if gone:
         sys.exit("题表里没有这些题：" + ",".join(gone))
     items = [dict(id=i["id"], cat=rows[i["id"]]["cat"], source=i["source"], text=i["text"], ms=i["ms"], guarded=i["guarded"],
-                  **judge(rows[i["id"]], i["text"])) for i in old]
+                  **{k: i[k] for k in ("reasoning_tokens",) if k in i}, **judge(rows[i["id"]], i["text"])) for i in old]
     sp = os.path.join(path, "summary.json")
     meta = json.load(open(sp, encoding="utf-8")).get("meta", {}) if os.path.exists(sp) else {"label": os.path.basename(os.path.normpath(path))}
     meta["rescored"] = {"date": dt.datetime.now().isoformat(timespec="seconds"),
                         "set_sha256": hashlib.sha256(open(SET, "rb").read()).hexdigest()[:16]}
     summary = {"scores": summarize(items), "meta": meta}
+    if meta.get("via") != "hub":
+        summary["thinking"] = thinking.summarize([i.get("reasoning_tokens") for i in items],
+                                                 thinking.level_from(meta, on=None), quiet=True)
     json.dump(summary, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(os.path.join(path, "items.jsonl"), "w", encoding="utf-8") as fh:
         for i in items:
@@ -263,7 +275,7 @@ def main():
     ap.add_argument("--api-key")
     ap.add_argument("--sample", type=int, help="抽 N 题：按 --seed 抽，每次抽到的一样（mail/sampling.py）")
     ap.add_argument("--seed", type=int, default=1203)
-    ap.add_argument("--no-think", action="store_true")
+    thinking.add_args(ap, default=None, aliases=("--no-think",))
     ap.add_argument("--label")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--cats", help="只跑这几类，逗号隔开（如 speaker,long）")
@@ -280,6 +292,9 @@ def main():
         return
     if not a.label or not (a.hub or (a.base_url and a.model)):
         ap.error("要 --label，和 --hub 或 --base-url + --model（或者 --selftest）")
+    thinking.check(ap, a)
+    if a.hub and (a.think or a.think_budget):
+        ap.error("--hub 时思考由主控的任务决定，不能指定 --think / --think-budget")
     rows = load(a.limit)
     if not rows:
         sys.exit("没有可跑的题")
@@ -302,15 +317,19 @@ def main():
             meta.update(via="hub", task=listing["tasks"][rv.TIDY].get("model_name"), tier=listing.get("tier"),
                         hub_version=listing.get("hub_version"))
         else:
-            call = Direct(a.base_url, a.model, a.api_key, not a.no_think).tidy
-            meta.update(via="direct", base_url=a.base_url, model=a.model, think=not a.no_think)
-        items, model, prompt_sha = run(call, ime, rows)
+            direct = Direct(a.base_url, a.model, a.api_key, a.think, a.think_budget)
+            call = direct.tidy
+            meta.update(via="direct", base_url=a.base_url, model=a.model, think=a.think != "off",
+                        thinking=thinking.run_meta(a.think, a.think_budget))
+        items, model, prompt_sha = run(call, ime, rows, None if a.hub else (lambda: direct.last_reasoning))
     except rv.NotEvaluated as e:
         print("没评成：" + str(e), file=sys.stderr)
         sys.exit(rv.NOT_EVALUATED)
     commit, dirty = ime.commit()
     meta.update(model_reported=model, prompt_sha256=prompt_sha, luoke_ime={"commit": commit, "ref": a.ime_ref, "dirty": dirty})
     summary = {"scores": summarize(items), "meta": meta}
+    if not a.hub:
+        summary["thinking"] = thinking.summarize([i["reasoning_tokens"] for i in items], a.think)
     out = os.path.join(a.out, a.label)
     os.makedirs(out, exist_ok=True)
     json.dump(summary, open(os.path.join(out, "summary.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

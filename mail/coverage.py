@@ -116,8 +116,11 @@ def machine(m) -> str:
 
 def thinking(d: dict) -> bool:
     """A run with the model's thinking on: its own column, since the app asks with it off (recipe: think false)."""
-    notes = ((d.get("run") or {}).get("notes") or {}) if isinstance(d.get("run"), dict) else {}
-    return str(notes.get("thinking", "")).lower() in ("on", "true", "1") or d.get("think") is True
+    run = d.get("run") if isinstance(d.get("run"), dict) else {}
+    notes = run.get("notes") or {}
+    level = (run.get("thinking") or {}).get("level") if isinstance(run.get("thinking"), dict) else None
+    on = ("on", "true", "1", "low", "medium", "high", "xhigh")      # the levels of thinking.py
+    return str(notes.get("thinking", "")).lower() in on or level in on or d.get("think") is True
 
 
 def collect(results_dir: str) -> dict:

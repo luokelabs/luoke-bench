@@ -30,7 +30,8 @@ python3 -I vision/run_vision.py --base-url http://127.0.0.1:8000/v1 --model <模
 
 - **接口**：主控的任务层现在没有收图片的任务，所以直连 OpenAI 兼容接口（oMLX，或主控给高级用户的本机端点 V1 §2b）。以后主控有了看图任务，再加 `--hub`。
 - 图片用 data URL 送；视频按 `--frames`（默认 16）均匀抽帧，当一串图片送，题里写明是按顺序的 N 帧、视频多长。
-- 结果在 `vision/results/<label>/`：`summary.json`（每类、每个题库、每个小类的分，用时），`items.jsonl`（每题的回答和得分）。
+- **思考**：默认开（发 `enable_thinking: true`）。`--think off|on|low|medium|high|xhigh` 换档位，low 到 xhigh 另发 `reasoning_effort`；`--think-budget N` 限思考 token（发 `thinking_budget`）；`--no-think` 等于 `--think off`。字段的写法见 `mail/thinking.py`。
+- 结果在 `vision/results/<label>/`：`summary.json`（每类、每个题库、每个小类的分，用时；`thinking` 是思考了的请求数、比例、思考 token 中位，开着思考却一条都没思考时有 `warning`；`meta.thinking` 是档位、上限和实际发的字段），`items.jsonl`（每题的回答、得分和每次回答的思考 token `reasoning_tokens`）。`--rescore` 照存着的 `reasoning_tokens` 重算 `thinking`。
 
 ## 怎么判
 

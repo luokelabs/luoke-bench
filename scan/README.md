@@ -74,7 +74,8 @@ python3 -m unittest discover -s scan/tests
 
 - 一道题一个请求：`/v1/chat/completions`，`response_format` 带 JSON Schema，`temperature` 0。模型答 `{"findings": [{"target", "kind", "severity", "verdict"}]}`，没有该报的给空数组。
 - `--schema-in-prompt`：把 JSON Schema 的文字也写进系统提示词，用法和 `mail/run_triage.py` 的一样（见 `mail/README.md`）。
-- `--no-thinking`：请求里带 `chat_template_kwargs: {"enable_thinking": false}`（Qwen 这类默认先想一段的模型）。不认这个字段的引擎别加。
+- `--think off|on|low|medium|high|xhigh`：思考的档位（`mail/thinking.py`）。off、on 发 `chat_template_kwargs.enable_thinking`；low 到 xhigh 另发 `reasoning_effort`（请求顶层和 `chat_template_kwargs` 里各一份）。不给就什么都不发，按模板默认。`--no-thinking` 等于 `--think off`。
+- `--think-budget N`：思考最多 N 个 token，发 `thinking_budget`（同样两处各一份）。引擎认哪个字段各家不同，结果里记下实际发了什么。
 - `--no-response-format`：请求里不带 `response_format`。有的引擎带 `response_format` 时直接从 JSON 开始出字，只有先思考才答得出的模型（Inkling 2 Mini）这时会交白卷；用这个选项让它先想，输出上限要跟着放宽（`--max-tokens`）。结果里记 `response_format=off`。
 - `--limit N` 只跑前 N 道（分数只算这 N 道）；`--note key=value` 记进结果。
 - 结果在 `results/<题>/<考法>/<label>.json`，同名的已经在时停下，要覆盖加 `--overwrite`。
@@ -85,10 +86,12 @@ python3 -m unittest discover -s scan/tests
 - `run.app`：给出答案的 luoke-scan 的提交、版本和出题的种子（从题集里读的）。
 - `run.bench`：这个仓库的提交，有没有没提交的改动。
 - `run.engine`：直接问引擎问出来的（`Server` 头、它列出的模型、有 `/v1/status` 的再记版本）。
-- `run.notes`：`--note` 给的，以及 `schema_in_prompt=yes`、`thinking=off`、`response_format=off`。
+- `run.notes`：`--note` 给的，以及 `schema_in_prompt=yes`、`thinking=<档位>`、`response_format=off`。
+- `run.thinking`：思考的档位、上限和实际发的字段（`sent`）。
+- `thinking`：这一轮有几条请求、几条报了思考 token、几条真的思考了（比例）、思考 token 的中位。开着思考（或没指定、按模板默认）却一条都没思考，`warning` 写明，跑的时候也打到 stderr：带 `response_format` 时引擎没给这个模型配思考的语法，思考会被整段丢掉，分数照常出。关了思考却有请求思考了，也给 `warning`。
 - `score`：整套的分数；`groups`：按 `single`、`multi`、`near`… 分开的；`score.kinds`：每一种结论该报几条、漏了几条、误报几条。
-- `results`：每道题模型报了什么（`reported`）、判成什么（`verdict`）、用时和 token 数。
-- 比两次结果先看 `set_sha256`、`mode`、`run.notes` 是不是一样。
+- `results`：每道题模型报了什么（`reported`）、判成什么（`verdict`）、用时和 token 数，思考 token 是 `reasoning_tokens`（引擎没报时是 null）。
+- 比两次结果先看 `set_sha256`、`mode`、`run.notes`、`run.thinking` 是不是一样，再看 `thinking` 里真的思考了没有。
 
 ## 文件
 

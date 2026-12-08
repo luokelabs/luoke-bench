@@ -3,10 +3,13 @@
 
   python3 ime/voice/run_tidy_latency.py --base-url http://127.0.0.1:8000/v1 --model Qwen3.5-9B-4bit --label <名字>
           [--ime ../luoke-ime] [--reps 3] [--parts warm,after-other,busy,cold] [--out ime/voice/results/latency]
+          [--think off|on|low|medium|high|xhigh] [--think-budget N]
 
 换底座模型时，答得对不对由整理题（run_voice.py --parts tidy）看；这里只看快慢。请求和输入法发的一样：
 system 是 luoke-ime 的 engines/voice/tidy_prompt.txt，接着 tidy_examples.json 的几轮示例，user 是 <<< >>> 包着的原文，
-带 JSON Schema，流式，temperature 0，不思考（chat_template_kwargs 里 enable_thinking 为假）。原文是这里写死的 9 段（短、中、长各 3 段，都是编的），不是整理题，不看对错。
+带 JSON Schema，流式，temperature 0，不思考（chat_template_kwargs 里 enable_thinking 为假；--think 可以换成开或某一档、
+--think-budget 限思考 token，只管整理的请求，见 mail/thinking.py）。每条整理记下思考 token（reasoning_tokens），结果的
+thinking 是档位、上限、实际发的字段和汇总。原文是这里写死的 9 段（短、中、长各 3 段，都是编的），不是整理题，不看对错。
 
 量四种情形，每种每段 --reps 遍：
 
@@ -35,6 +38,8 @@ import time
 import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "mail"))
+import thinking  # noqa: E402
 SCHEMA = {"type": "json_schema", "json_schema": {"name": "tidy", "schema": {
     "type": "object", "properties": {"text": {"type": "string"}}, "required": ["text"], "additionalProperties": False}}}
 
@@ -107,10 +112,12 @@ class Engine:
         c.close()
         return r.status, raw
 
-    def chat(self, messages: list, response_format=None, max_tokens: int = 1024, started: threading.Event | None = None) -> dict:
+    def chat(self, messages: list, response_format=None, max_tokens: int = 1024, started: threading.Event | None = None,
+             think: str = "off", think_budget: int = 0) -> dict:
         """一条流式请求。记从发出到第一个字、到最后一个字的秒数。started 在第一个字出来时置上。"""
         body = {"model": self.model, "messages": messages, "stream": True, "temperature": 0, "max_tokens": max_tokens,
-                "chat_template_kwargs": {"enable_thinking": False}, "stream_options": {"include_usage": True}}
+                "stream_options": {"include_usage": True}}
+        thinking.apply(body, think, think_budget)
         if response_format:
             body["response_format"] = response_format
         c = self.conn()
@@ -140,7 +147,7 @@ class Engine:
         if started:
             started.set()
         return {"first": first, "total": total, "text": text, "prompt_tokens": usage.get("prompt_tokens"),
-                "completion_tokens": usage.get("completion_tokens"),
+                "completion_tokens": usage.get("completion_tokens"), "reasoning_tokens": thinking.reasoning_tokens(usage),
                 "cached_tokens": (usage.get("prompt_tokens_details") or {}).get("cached_tokens")}
 
 
@@ -164,7 +171,7 @@ def row(part: str, size: str, i: int, rep: int, r: dict, **more) -> dict:
         ok = False
     out = {"part": part, "size": size, "text": i, "rep": rep, "first_s": round(r["first"], 3) if r["first"] is not None else None,
            "total_s": round(r["total"], 3), "prompt_tokens": r["prompt_tokens"], "completion_tokens": r["completion_tokens"],
-           "cached_tokens": r["cached_tokens"], "json_ok": ok, "answer": r["text"]}
+           "reasoning_tokens": r["reasoning_tokens"], "cached_tokens": r["cached_tokens"], "json_ok": ok, "answer": r["text"]}
     out.update(more)
     return out
 
@@ -214,7 +221,9 @@ def main() -> None:
     ap.add_argument("--parts", default="warm,after-other,busy,cold")
     ap.add_argument("--out", default=os.path.join(HERE, "results", "latency"))
     ap.add_argument("--note", action="append", default=[])
+    thinking.add_args(ap, default="off", aliases=())
     a = ap.parse_args()
+    thinking.check(ap, a)
     parts = a.parts.split(",")
 
     with open(os.path.join(a.ime, "engines", "voice", "tidy_prompt.txt"), encoding="utf-8") as f:
@@ -232,7 +241,7 @@ def main() -> None:
         meta["engine"] = json.loads(eng.get("/status")[1])
     except (ValueError, OSError):
         meta["engine"] = None
-    tidy = lambda text, **kw: eng.chat(tidy_messages(prompt, examples, text), SCHEMA, **kw)  # noqa: E731
+    tidy = lambda text, **kw: eng.chat(tidy_messages(prompt, examples, text), SCHEMA, think=a.think, think_budget=a.think_budget, **kw)  # noqa: E731
     items = [(size, i, t) for size, ts in TEXTS.items() for i, t in enumerate(ts)]
     rows = []
 
@@ -276,7 +285,9 @@ def main() -> None:
             rows.append(row("cold", "medium", rep % 3, rep, r, load_s=round(load_s, 3)))
 
     meta["machine_after"] = machine()
-    out = dict(meta, summary=summarize(rows), results=rows)
+    out = dict(meta, summary=summarize(rows), thinking=dict(thinking.run_meta(a.think, a.think_budget),
+                                                              **thinking.summarize([r["reasoning_tokens"] for r in rows], a.think)),
+               results=rows)
     os.makedirs(a.out, exist_ok=True)
     path = os.path.join(a.out, a.label + ".json")
     with open(path, "w", encoding="utf-8") as f:

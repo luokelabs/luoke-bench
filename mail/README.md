@@ -76,6 +76,8 @@ python3 -m unittest discover -s mail/tests
 `--task` 的名字是程序里用的，和 luoke-mail 的任务名一致，不跟着类别名改。
 
 - `run_triage.py --schema-in-prompt` 把 JSON Schema 的文字也写进系统提示词。有的引擎（ax-engine、mlx-serve）自己会把 `response_format` 里的 Schema 写进提示词，有的只管约束输出；同一个模型读到的提示词不一样，分数就不是一回事。和前一种引擎比时，给后一种加上这个开关；已经自己写进去的引擎不要加。结果的 `run.notes` 里记 `schema_in_prompt=yes`。
+- 思考由 app 决定（直连引擎时 luoke-mail 发 `enable_thinking: false`；经主控时按任务的配方），所以 `run_triage.py`、`run_tasks.py`、`run_text.py` 没有 `--think`。它们只记 app 每条请求报回来的思考 token：分类和邮件文本记在每题的 `reasoning_tokens`，邮件任务一条请求可能带好几题，记在结果的 `reasoning_tokens`（每条请求一个数）；引擎没报时是 null。结果的 `thinking` 是汇总，`run.thinking` 写明由 app 决定。
+- `thinking.py`：别的评测程序共用的思考参数和统计。`--think off|on|low|medium|high|xhigh`、`--think-budget N`（旧的 `--no-thinking`、`--no-think` 等于 `--think off`）；off、on 发 `chat_template_kwargs.enable_thinking`，low 到 xhigh 另发 `reasoning_effort`，上限发 `thinking_budget`，后两个在请求顶层和 `chat_template_kwargs` 里各一份，引擎认哪个不一定，结果里记实际发的。每条请求取 `usage.completion_tokens_details.reasoning_tokens`，汇总成思考了的请求数、比例、思考 token 中位；开着思考却一条都没思考，或关了思考却思考了，给 `warning` 并打到 stderr。
 - 账单要 `luoke_mail/bills.py`、`bill_extract.py`，这些 app 代码还只在 luoke-mail 的 `bench-real-mail` 分支上，所以要指向那个分支。
 - `run_decide.py`：`--arm G|G3` 生成，`--arm D` 走 oMLX 的 `/v1/decisions`，`--arm A` 走 AnyDecisionModel（`decide-adm/`，要用 xcodebuild 编，SwiftPM 命令行编出来的找不到 metallib）。引擎由脚本自己起（`--omlx <app>`、`--adm <程序>`），模型放在 `--models` 目录下。`decide_report.py` 在一套上定可疑的阈值、出表；`--match G` 另按「误报不多于生成式」定一个。同名的结果已经在时停下，要覆盖加 `--overwrite`。
 

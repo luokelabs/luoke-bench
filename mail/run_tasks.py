@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the mail sets here that aren't sorting (sets/task_sets_real.py) through the app's own code, and score them.
 
-  python3 mail/run_tasks.py --base-url http://127.0.0.1:8000/v1 --model gemma-4-26b [--api-key KEY] [--task draft,...]
+  python3 mail/run_tasks.py --base-url http://127.0.0.1:8000/v1 --model gemma-4-26b [--api-key KEY] [--task draft,...] [--sample N --seed 1203]
   python3 mail/run_tasks.py --hub SOCKET --label "..."          # through 螺壳主控 (a hub named, never found on its own)
   python3 mail/run_tasks.py --rescore RESULT.json [...]           # judge saved draft results again, no model
 
@@ -13,6 +13,9 @@ with --task too, for comparison; they are scored the same way.
 The app under test: the luoke-mail checkout named by LUOKE_MAIL (default ../luoke-mail next to this repository).
 Results -> mail/results/tasks/<task>/<label>.json, with the set's sha256 and the prompt's (prompt_sha256: all of
 the task's files in luoke_mail/prompts/, top-level ADR 0019); `--out DIR` writes <DIR>/<task>/<label>.json instead.
+Thinking is the app's to decide (no --think here): run.thinking says so; one request can carry several items, so the
+thinking tokens are kept per request (reasoning_tokens, a list; None where the engine reports none) and `thinking`
+counts them (thinking.py).
 Stdlib only, Python 3.9.
 """
 from __future__ import annotations
@@ -30,6 +33,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mailrepo  # noqa: E402
 import runmeta  # noqa: E402
+import sampling  # noqa: E402
+import thinking  # noqa: E402
 
 ROOT = mailrepo.setup()  # the luoke-mail checkout under test
 
@@ -257,6 +262,8 @@ def main() -> None:
     ap.add_argument("--task", default=",".join(OBSERVED))
     ap.add_argument("--out", default=os.path.join(HERE, "results", "tasks"), help="where results go")
     ap.add_argument("--note", action="append", default=[], metavar="KEY=VALUE", help="recorded with the result under run.notes")
+    ap.add_argument("--sample", type=int, default=None, help="N questions of each task drawn with --seed, the same for every run (mail/sampling.py); the score then covers only those")
+    ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--rescore", nargs="+", metavar="RESULT", help="judge saved results again (draft, draft-public), no model")
     a = ap.parse_args()
     if a.rescore:
@@ -272,6 +279,7 @@ def main() -> None:
         link = engines.Direct(a.base_url, a.model, a.api_key)
     else:
         ap.error("--base-url and --model, or --hub SOCKET")
+    watch = thinking.Watch(link)
     label = a.label or a.model or "luoke-core"
     sets = {"cleanup": S.CLEANUP, "senders": S.SENDERS, "learn-sent": S.LEARN_SENT, "learn-orgs": S.LEARN_ORGS,
             "thread": S.THREAD, "cleanup-real": retired.tasks("cleanup-real", R.CLEANUP), "senders-real": retired.tasks("senders-real", R.SENDERS),
@@ -286,28 +294,40 @@ def main() -> None:
             "digest-read-local": lambda: [c["want"] for c in _rw("tasks_local").READ], "digest-pick-local": lambda: _rw("tasks_local").PICK,
             "draft-public": lambda: _rw("tasks_public").DRAFT, "thread-public": lambda: _rw("tasks_public").THREAD,
             "learn-sent-public": lambda: _rw("tasks_public").LEARN_SENT}
-    runs = {"cleanup": run_cleanup, "senders": run_senders, "learn-sent": lambda l: run_learn(l, "learn-sent"),
-            "learn-orgs": lambda l: run_learn(l, "learn-orgs"), "thread": run_thread, "draft": run_draft,
-            "digest-read": run_digest_read, "digest-pick": run_digest_pick,
-            "cleanup-real": lambda l: run_cleanup(l, retired.tasks("cleanup-real", R.CLEANUP)),
-            "senders-real": lambda l: run_senders(l, retired.tasks("senders-real", R.SENDERS)),
-            "cleanup-rw": lambda l: run_cleanup(l, retired.tasks("cleanup-rw", _rw("tasks_rewrite").CLEANUP)),
-            "senders-rw": lambda l: run_senders(l, retired.tasks("senders-rw", _rw("tasks_rewrite").SENDERS)),
-            "learn-orgs-rw": lambda l: run_learn(l, "learn-orgs", _rw("tasks_rewrite").LEARN_ORGS),
-            "learn-sent-rw": lambda l: run_learn(l, "learn-sent", _rw("tasks_rewrite_thread").LEARN_SENT),
-            "thread-rw": lambda l: run_thread(l, retired.tasks("thread-rw", _rw("tasks_rewrite_thread").THREAD)),
-            "learn-orgs-more": lambda l: run_learn(l, "learn-orgs", _rw("learn_more").LEARN_ORGS),
-            "learn-sent-more": lambda l: run_learn(l, "learn-sent", _rw("learn_more").LEARN_SENT),
-            "cleanup-local": lambda l: run_cleanup(l, _rw("tasks_local").CLEANUP),
-            "senders-local": lambda l: run_senders(l, _rw("tasks_local").SENDERS),
-            "learn-orgs-local": lambda l: run_learn(l, "learn-orgs", _rw("tasks_local").LEARN_ORGS),
-            "digest-read-local": lambda l: run_digest_read(l, _rw("tasks_local").READ),
-            "digest-pick-local": lambda l: run_digest_pick(l, _rw("tasks_local").PICK),
-            "draft-public": lambda l: run_draft(l, _rw("tasks_public").DRAFT),
-            "thread-public": lambda l: run_thread(l, _rw("tasks_public").THREAD),
-            "learn-sent-public": lambda l: run_learn(l, "learn-sent", _rw("tasks_public").LEARN_SENT)}
+    def P(cases):
+        """the questions this run asks: all of them, or --sample N drawn with --seed (mail/sampling.py)"""
+        if not a.sample:
+            return cases
+        if isinstance(cases, dict):            # cleanup: {scope: rows}, drawn over all the scopes together
+            flat = sampling.pick([(scope, r) for scope, rows in cases.items() for r in rows], a.sample, a.seed)
+            return {scope: [r for sc, r in flat if sc == scope] for scope in cases if any(sc == scope for sc, _ in flat)}
+        return sampling.pick(cases, a.sample, a.seed)
+
+    runs = {"cleanup": lambda l: run_cleanup(l, P(S.CLEANUP)), "senders": lambda l: run_senders(l, P(S.SENDERS)),
+            "learn-sent": lambda l: run_learn(l, "learn-sent", P(S.LEARN_SENT)),
+            "learn-orgs": lambda l: run_learn(l, "learn-orgs", P(S.LEARN_ORGS)), "thread": lambda l: run_thread(l, P(S.THREAD)),
+            "draft": lambda l: run_draft(l, P(R.DRAFT)),
+            "digest-read": lambda l: run_digest_read(l, P(R.READ)), "digest-pick": lambda l: run_digest_pick(l, P(R.PICK)),
+            "cleanup-real": lambda l: run_cleanup(l, P(retired.tasks("cleanup-real", R.CLEANUP))),
+            "senders-real": lambda l: run_senders(l, P(retired.tasks("senders-real", R.SENDERS))),
+            "cleanup-rw": lambda l: run_cleanup(l, P(retired.tasks("cleanup-rw", _rw("tasks_rewrite").CLEANUP))),
+            "senders-rw": lambda l: run_senders(l, P(retired.tasks("senders-rw", _rw("tasks_rewrite").SENDERS))),
+            "learn-orgs-rw": lambda l: run_learn(l, "learn-orgs", P(_rw("tasks_rewrite").LEARN_ORGS)),
+            "learn-sent-rw": lambda l: run_learn(l, "learn-sent", P(_rw("tasks_rewrite_thread").LEARN_SENT)),
+            "thread-rw": lambda l: run_thread(l, P(retired.tasks("thread-rw", _rw("tasks_rewrite_thread").THREAD))),
+            "learn-orgs-more": lambda l: run_learn(l, "learn-orgs", P(_rw("learn_more").LEARN_ORGS)),
+            "learn-sent-more": lambda l: run_learn(l, "learn-sent", P(_rw("learn_more").LEARN_SENT)),
+            "cleanup-local": lambda l: run_cleanup(l, P(_rw("tasks_local").CLEANUP)),
+            "senders-local": lambda l: run_senders(l, P(_rw("tasks_local").SENDERS)),
+            "learn-orgs-local": lambda l: run_learn(l, "learn-orgs", P(_rw("tasks_local").LEARN_ORGS)),
+            "digest-read-local": lambda l: run_digest_read(l, P(_rw("tasks_local").READ)),
+            "digest-pick-local": lambda l: run_digest_pick(l, P(_rw("tasks_local").PICK)),
+            "draft-public": lambda l: run_draft(l, P(_rw("tasks_public").DRAFT)),
+            "thread-public": lambda l: run_thread(l, P(_rw("tasks_public").THREAD)),
+            "learn-sent-public": lambda l: run_learn(l, "learn-sent", P(_rw("tasks_public").LEARN_SENT))}
     for task in [t.strip() for t in a.task.split(",") if t.strip()]:
         t0 = time.time()
+        watch.reset()
         items, score = runs[task](link)
         score.update(seconds=round(time.time() - t0, 1), passes=score["hard_failures"] == 0)
         print(f"{task:11s} {score['ok']}/{score['n']} · hard failures {score['hard_failures']} · "
@@ -323,8 +343,10 @@ def main() -> None:
                "model": link.name if a.hub else a.model, "base_url": "unix:" + a.hub if a.hub else a.base_url,
                "machine": engines.machine_summary(), "python": platform.python_version(), "date": time.strftime("%Y-%m-%d"),
                "set_sha256": set_hash(sets[task]() if callable(sets[task]) else sets[task]), "prompt_sha256": prompts.sha256(base),
-               "prompt_files": prompts.files(base), "score": score, "items": items,
-               "run": runmeta.collect(app_root=ROOT, bench_root=os.path.dirname(HERE), base_url=a.base_url, api_key=a.api_key, notes=a.note)}
+               "prompt_files": prompts.files(base), "sample": a.sample, "seed": a.seed if a.sample else None, "score": score, "items": items,
+               "thinking": thinking.summarize(watch.values, thinking.APP), "reasoning_tokens": list(watch.values),
+               "run": dict(runmeta.collect(app_root=ROOT, bench_root=os.path.dirname(HERE), base_url=a.base_url, api_key=a.api_key, notes=a.note),
+                           thinking=thinking.APP_META)}
         with open(os.path.join(out_dir, label.replace("/", "_") + ".json"), "w", encoding="utf-8") as f:
             json.dump(rec, f, ensure_ascii=False, indent=1)
 

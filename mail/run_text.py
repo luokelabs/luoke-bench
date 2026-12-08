@@ -19,7 +19,8 @@ Each mail goes through triage.analyze() as the app sends it. Judged, per questio
 Words are matched without case and without spaces. Only observed: in no release gate.
 The app under test: the luoke-mail checkout named by LUOKE_MAIL (mailrepo.py). Stdlib only, Python 3.9+.
 Results -> mail/results/text/<label>.json, or <DIR>/<label>.json with --out DIR: the model's answers and the verdicts,
-with the sha256 of the question set; no mail text.
+with the sha256 of the question set; no mail text. Thinking is the app's to decide (no --think here): run.thinking
+says so, each item keeps reasoning_tokens (None when the engine reports none), `thinking` counts the requests (thinking.py).
 """
 from __future__ import annotations
 
@@ -37,6 +38,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mailrepo  # noqa: E402
 import runmeta  # noqa: E402
+import thinking  # noqa: E402
 import sampling  # noqa: E402
 
 ROOT = mailrepo.setup()  # the luoke-mail checkout under test
@@ -475,6 +477,7 @@ def main() -> None:
         a.model, a.base_url = a.model or "luoke-core", "unix:" + link.path
     else:
         link = engines.Direct(a.base_url, a.model, a.api_key)
+    watch = thinking.Watch(link)
 
     every = [it for it in text_real.build() if it["tag"] not in retired.TEXT]   # minus sets/retired.py
     items = [it for it in every if not a.only or it["tag"] in a.only.split(",")]
@@ -490,6 +493,7 @@ def main() -> None:
             r["triage"] = triage.analyze(it["mail"], link, today=samples.TODAY, user_address=samples.ME)
         except Exception as e:  # noqa: BLE001
             r["error"] = str(e)[:300]
+        r["reasoning_tokens"] = watch.take()
         v = judge(it, r.get("triage"))
         r["verdict"] = v
         results.append(r)
@@ -504,8 +508,9 @@ def main() -> None:
     path = os.path.join(a.out, label.replace("/", "_") + ".json")
     out = {"label": label, "model": link.name if a.hub is not None else a.model, "base_url": a.base_url,
            "machine": engines.machine_summary(), "python": platform.python_version(), "date": time.strftime("%Y-%m-%d"),
-           "set": "sets/text_real.py", "set_sha256": set_sha256(every), "only": a.only, "score": s, "results": results,
-               "run": runmeta.collect(app_root=ROOT, bench_root=os.path.dirname(HERE), base_url=a.base_url, api_key=a.api_key, notes=a.note)}
+           "set": "sets/text_real.py", "set_sha256": set_sha256(every), "only": a.only, "score": s, "thinking": thinking.summarize(watch.values, thinking.APP), "results": results,
+           "run": dict(runmeta.collect(app_root=ROOT, bench_root=os.path.dirname(HERE), base_url=a.base_url, api_key=a.api_key, notes=a.note),
+                       thinking=thinking.APP_META)}
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print("saved", path)

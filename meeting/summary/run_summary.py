@@ -6,7 +6,7 @@
 
   python3 meeting/summary/run_summary.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
         [--input text|plain|asr:<asr 的 label>] [--formats A,C] [--sets alimeeting_test,alimeeting_eval] [--ids …] [--limit N]
-        [--judge-base-url … --judge-model …] [--no-think] [--api-key …]
+        [--judge-base-url … --judge-model …] [--think off|on|low|medium|high|xhigh] [--think-budget N] [--api-key …]
   python3 meeting/summary/run_summary.py --selftest     # 用伪造的总结检查解析和规则打分，不连模型
 
 题：sets/*.jsonl 里的参考。
@@ -17,8 +17,9 @@
   asr:L   meeting/asr/results/L/items.jsonl 的转写，按段拼起来。这是「从录音」。plain 和 asr:L 的分差 ≈ ASR 错误
           传到总结里掉的分。
 被测：现在主控里没有会议总结的任务，就直接调 OpenAI 兼容接口（--base-url，例如 oMLX），提示词是这里写的（PROMPT_A、
-PROMPT_C，照 README 的格式规矩）；产品有了自己的任务和提示词以后改成走主控。默认开思考，回答里的
-<think>…</think> 去掉再判；--no-think 关。
+PROMPT_C，照 README 的格式规矩）；产品有了自己的任务和提示词以后改成走主控。默认不发思考开关（按模板默认，
+Qwen 是开），回答里的 <think>…</think> 去掉再判；--no-think 关，--think 指定 on 或档位，--think-budget 限思考 token
+（mail/thinking.py）。每场的思考 token 记在 items.jsonl 的 reasoning_tokens，summary.json 的 thinking 是汇总。
 
 打分（每场每种格式一份判定）：
 - 格式（规则）：A 一段（不换行）、150–250 字；C 四个标题（总览、决定、待办、没定的）都在，标题后的内容合计 200 字以内。
@@ -52,6 +53,7 @@ import transcripts  # noqa: E402
 import vcsum  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "mail"))
 import sampling  # noqa: E402
+import thinking  # noqa: E402
 
 RESULTS = os.path.join(HERE, "results")
 HEADS = ("总览", "决定", "待办", "没定的")
@@ -168,10 +170,11 @@ def meeting_text(row, mode, asr=None):
 
 # ---------------------------------------------------------------- 模型
 
-def chat(base_url, model, messages, api_key=None, think=True, max_tokens=8192, json_mode=False, timeout=900):
+def chat(base_url, model, messages, api_key=None, think=True, max_tokens=8192, json_mode=False, timeout=900, think_budget=0):
+    """think: True or None sends nothing (the template's default), False is off, or a level of mail/thinking.py. The usage
+    returned carries reasoning_tokens (None when the engine does not report it)."""
     body = {"model": model, "messages": messages, "max_tokens": max_tokens, "temperature": 0}
-    if not think:
-        body["chat_template_kwargs"] = {"enable_thinking": False}
+    thinking.apply(body, None if think is True else "off" if think is False else think, think_budget)
     if json_mode:
         body["response_format"] = {"type": "json_object"}
     req = urllib.request.Request(base_url.rstrip("/") + "/chat/completions", json.dumps(body).encode(),
@@ -181,7 +184,8 @@ def chat(base_url, model, messages, api_key=None, think=True, max_tokens=8192, j
         out = json.loads(r.read())
     ms = (time.perf_counter() - t) * 1000
     msg = out["choices"][0]["message"]
-    return strip_think(msg.get("content") or ""), ms, out.get("usage") or {}
+    usage = out.get("usage") or {}
+    return strip_think(msg.get("content") or ""), ms, dict(usage, reasoning_tokens=thinking.reasoning_tokens(usage))
 
 
 def strip_think(text):
@@ -469,9 +473,10 @@ def run(args, rows, mode, asr):
         for fmt in args.formats:
             fmt = "F" if forum and fmt == "C" else fmt
             msgs = [{"role": "system", "content": prompts[fmt]}, {"role": "user", "content": source}]
-            text, ms, usage = chat(args.base_url, args.model, msgs, args.api_key, not args.no_think)
+            text, ms, usage = chat(args.base_url, args.model, msgs, args.api_key, args.think, think_budget=args.think_budget)
             it = {"id": row["id"], "set": row["_set"], "format": fmt, "input": mode, "source_chars": len(source),
-                  "text": text, "ms": round(ms), "usage": usage, "rule": rule_judge(fmt, text, source)}
+                  "text": text, "ms": round(ms), "usage": usage, "reasoning_tokens": usage["reasoning_tokens"],
+                  "rule": rule_judge(fmt, text, source)}
             if fmt == "A" and row.get("A_source") == "vcsum":
                 it["rouge_l"] = rouge_l(row["A"], text)
             if args.judge_base_url:
@@ -561,7 +566,7 @@ def main():
     ap.add_argument("--limit", type=int)
     ap.add_argument("--sample", type=int, help="抽 N 题：按 --seed 抽，每次抽到的一样（mail/sampling.py）")
     ap.add_argument("--seed", type=int, default=1203)
-    ap.add_argument("--no-think", action="store_true")
+    thinking.add_args(ap, default=None, aliases=("--no-think",))
     ap.add_argument("--judge-base-url")
     ap.add_argument("--judge-model")
     ap.add_argument("--judge-api-key")
@@ -575,6 +580,7 @@ def main():
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
     if a.judge_base_url and not a.judge_model:
         ap.error("--judge-base-url 要配 --judge-model")
+    thinking.check(ap, a)
     a.formats = [f for f in a.formats.split(",") if f]
     mode, asr = a.input, None
     if mode.startswith("asr:"):
@@ -591,9 +597,10 @@ def main():
     h = hashlib.sha256()
     for s in sets:
         h.update(open(os.path.join(HERE, "sets", s + ".jsonl"), "rb").read())
-    summary = {"scores": summarize(items), "meta": {
+    summary = {"scores": summarize(items), "thinking": thinking.summarize([i["reasoning_tokens"] for i in items], a.think), "meta": {
         "label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model, "base_url": a.base_url,
-        "input": a.input, "formats": a.formats, "sets": sets, "sets_sha256": h.hexdigest()[:16], "think": not a.no_think,
+        "input": a.input, "formats": a.formats, "sets": sets, "sets_sha256": h.hexdigest()[:16], "think": a.think != "off",
+        "thinking": thinking.run_meta(a.think, a.think_budget),
         "judge_model": a.judge_model, "judge_think": bool(a.judge_model) and not a.judge_no_think, "meetings": len(rows), "sample": a.sample, "seed": a.seed if a.sample else None,
         "prompt_sha256": hashlib.sha256((PROMPT_A + PROMPT_C + PROMPT_F + JUDGE_PROMPT).encode()).hexdigest()[:16],
         "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}}

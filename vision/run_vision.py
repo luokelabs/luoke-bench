@@ -2,7 +2,8 @@
 """看图、看视频的 benchmark：照片（photo）、读字（ocr）、短视频（video），三类分开报分。
 
   python3 vision/run_vision.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
-        [--parts photo,ocr,video] [--sets pope,ccocr_kie] [--limit N | --sample N --seed 1203] [--frames 16] [--no-think]
+        [--parts photo,ocr,video] [--sets pope,ccocr_kie] [--limit N | --sample N --seed 1203] [--frames 16]
+        [--think off|on|low|medium|high|xhigh] [--think-budget N]
         [--max-tokens 8192] [--timeout 900] [--resume] [--api-key …]
   python3 vision/run_vision.py --selftest          # 用参考答案当回答、再用错的回答，检查出题和打分，不连模型
 
@@ -10,7 +11,9 @@
 
 被测：主控的任务层现在没有收图片的任务，所以直连 OpenAI 兼容接口（oMLX，或主控给高级用户的本机端点）。图片用
 data URL 放进 image_url；视频按 --frames 均匀抽帧（每段中间一帧，最高 448 px）当一串图片送，每帧前标它在视频里的时间
-（[00:05]），题里说明视频多长。思考模式默认开，<think> 里的不判。temperature 0。
+（[00:05]），题里说明视频多长。思考模式默认开（--think 指定档位、--no-think 关，--think-budget 限思考 token；mail/thinking.py），<think> 里的不判。temperature 0。
+每次回答的思考 token（usage 里的 reasoning_tokens）记在 items.jsonl 的 reasoning_tokens，summary.json 的 thinking 是汇总：
+思考了的请求数和比例、思考 token 中位；开着思考却一条都没思考时有 warning。
 
 每个题库的问法和判法（照各公开集自己的做法，方便和公开分对表）：
 
@@ -53,6 +56,7 @@ sys.path.insert(0, HERE)
 import vlm  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "mail"))
 import sampling  # noqa: E402
+import thinking  # noqa: E402
 
 CACHE = os.path.abspath(os.path.expanduser(os.environ.get("LUOKE_BENCH_CACHE") or "~/.cache/luoke-bench"))
 DATA = os.path.join(CACHE, "vision")
@@ -365,7 +369,7 @@ def run(model, sets, frames, partial=None):
                 items.append(done_before[(name, item["id"])])
                 continue
             us = units_of(part, name, item)
-            replies, scores, ms, finish, tokens = [], [], [], [], []
+            replies, scores, ms, finish, tokens, thought = [], [], [], [], [], []
             for u in us:
                 rep, t, usage = model(messages_for(u, item, frames, part))
                 replies.append(rep)
@@ -376,8 +380,9 @@ def run(model, sets, frames, partial=None):
                 ms.append(round(t))
                 finish.append(usage.get("finish_reason"))
                 tokens.append(usage.get("completion_tokens"))
+                thought.append(usage.get("reasoning_tokens"))
             row = score_item(part, name, item, replies, scores, ms)
-            row.update(finish=finish, completion_tokens=tokens, cut=sum(vlm.cut(r, {"finish_reason": f}) for r, f in zip(replies, finish)))
+            row.update(finish=finish, completion_tokens=tokens, reasoning_tokens=thought, cut=sum(vlm.cut(r, {"finish_reason": f}) for r, f in zip(replies, finish)))
             items.append(row)
             if fh:
                 fh.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -425,11 +430,13 @@ def rescore(result_dir, note):
                 res = dict(res, score=0.0) if isinstance(res, dict) else 0.0
             scores.append(res)
         new = score_item(part, row["set"], item, row["replies"], scores, row.get("ms", []))
-        new.update({k: row[k] for k in ("finish", "completion_tokens", "cut") if k in row})
+        new.update({k: row[k] for k in ("finish", "completion_tokens", "reasoning_tokens", "cut") if k in row})
         out.append(new)
     path = os.path.join(result_dir, "summary.json")
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
     summary = summarize(out)
+    summary["thinking"] = thinking.summarize([r.get("reasoning_tokens") or [None] * len(r["replies"]) for r in out],
+                                             thinking.level_from(old.get("meta"), "on"), quiet=True)
     summary["meta"] = dict(old.get("meta") or {}, rescored=note)
     with open(os.path.join(result_dir, "items.jsonl"), "w", encoding="utf-8") as fh:
         for r in out:
@@ -634,7 +641,7 @@ def main():
     ap.add_argument("--sample-part", type=int, help="每个部分抽 N 题（在这个部分的所有题库里一起抽，按 --seed，每次一样）")
     ap.add_argument("--seed", type=int, default=1203)
     ap.add_argument("--frames", type=int, default=16)
-    ap.add_argument("--no-think", action="store_true")
+    thinking.add_args(ap, default="on", aliases=("--no-think",))
     ap.add_argument("--max-tokens", type=int, default=8192, help="每次回答（含思考）最多多少 token；用完还没答完算错")
     ap.add_argument("--timeout", type=int, default=900, help="每次请求最多等几秒")
     ap.add_argument("--resume", action="store_true", help="接着上次没跑完的（<out>/<label>/items.partial.jsonl）跑")
@@ -649,11 +656,12 @@ def main():
         sys.exit(0)
     if not (a.base_url and a.model and a.label):
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
+    thinking.check(ap, a)
     parts = [p for p in a.parts.split(",") if p]
     sets = load(parts, set(a.sets.split(",")) if a.sets else None, a.limit, a.sample, a.seed)
     if a.sample_part:
         sets = sampling.pick_parts(sets, a.sample_part, a.seed)
-    model = vlm.Model(a.base_url, a.model, a.api_key, think=not a.no_think, max_tokens=a.max_tokens, timeout=a.timeout)
+    model = vlm.Model(a.base_url, a.model, a.api_key, think=a.think, think_budget=a.think_budget, max_tokens=a.max_tokens, timeout=a.timeout)
     out = os.path.join(a.out, a.label)
     os.makedirs(out, exist_ok=True)
     partial = os.path.join(out, "items.partial.jsonl")
@@ -665,8 +673,9 @@ def main():
         print("没评成：" + str(e), file=sys.stderr)
         sys.exit(NOT_EVALUATED)
     summary = summarize(items)
+    summary["thinking"] = thinking.summarize([i.get("reasoning_tokens") for i in items], a.think)
     summary["meta"] = {"label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model,
-                       "base_url": a.base_url, "think": not a.no_think, "frames": a.frames, "parts": parts,
+                       "base_url": a.base_url, "think": a.think != "off", "thinking": thinking.run_meta(a.think, a.think_budget), "frames": a.frames, "parts": parts,
                        "sets": sorted(n for _, n in sets), "sets_sha256": sets_sha(sets), "limit": a.limit,
                        "sample": a.sample, "sample_part": a.sample_part, "seed": a.seed if a.sample or a.sample_part else None, "max_tokens": a.max_tokens,
                        "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}

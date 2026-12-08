@@ -3,7 +3,7 @@
 
   python3 meeting/qa/run_qa.py --base-url http://127.0.0.1:8000/v1 --model <模型> --label <名字>
         [--input text|plain|asr:<asr 的 label>] [--sets alimeeting_test,alimeeting_eval,own,vcsum_test] [--types num,who,…]
-        [--ids …] [--limit N] [--no-think] [--api-key …]
+        [--ids …] [--limit N] [--think off|on|low|medium|high|xhigh] [--think-budget N] [--api-key …]
   python3 meeting/qa/run_qa.py --selftest     # 参考回答满分、乱答不得分；不连模型
   python3 meeting/qa/run_qa.py --rescore <结果目录>   # 题表或打分改了以后，按存着的回答重判，不连模型
 
@@ -13,7 +13,9 @@
   plain   AliMeeting 人工转写按 asr 切段拼起来、没有说话人；只跑 AliMeeting 的题。
   asr:L   meeting/asr/results/L 的转写；只跑 AliMeeting 的题。plain 和 asr:L 的分差 ≈ ASR 错误掉的分。
 被测：直接调 OpenAI 兼容接口（--base-url），一题一次：系统提示 PROMPT，用户消息是整场转写 + 问题（转写在前，同一场的几题
-能复用前缀缓存）。默认开思考，<think> 去掉再判。
+能复用前缀缓存）。默认不发思考开关（按模板默认，Qwen 是开），<think> 去掉再判；--no-think 关，--think 指定 on 或档位，
+--think-budget 限思考 token（mail/thinking.py）。每题的思考 token 记在 items.jsonl 的 reasoning_tokens，summary.json 的
+thinking 是汇总。
 
 打分（都是规则，不用裁判）：
 - num 找数、who 找人、final 最后结论：short_match（照 vision/vlm.py 的，加两条：整段回答和第一句各比一次；汉字数字也不能从
@@ -43,6 +45,7 @@ sys.path.insert(0, os.path.join(ROOT, "vision"))
 sys.path.insert(0, os.path.join(ROOT, "mail"))
 import sampling  # noqa: E402
 import run_summary  # noqa: E402
+import thinking  # noqa: E402  (mail/, put on the path by run_summary)
 import vlm  # noqa: E402
 
 SETS = tuple(n for n in ("alimeeting_test", "alimeeting_eval", "own", "vcsum_test")   # vcsum_test: private copy only
@@ -179,9 +182,9 @@ def run(args, qs, refs, mode, asr):
         source = cache[q["meeting"]]
         msgs = [{"role": "system", "content": PROMPT},
                 {"role": "user", "content": f"会议记录：\n{source}\n\n问题：{q['q']}"}]
-        reply, ms, usage = run_summary.chat(args.base_url, args.model, msgs, args.api_key, not args.no_think)
+        reply, ms, usage = run_summary.chat(args.base_url, args.model, msgs, args.api_key, args.think, think_budget=args.think_budget)
         it = {"id": q["id"], "meeting": q["meeting"], "set": q["_set"], "type": q["type"], "input": mode, "q": q["q"],
-              "reply": reply, "ms": round(ms), "usage": usage, **score(q, reply)}
+              "reply": reply, "ms": round(ms), "usage": usage, "reasoning_tokens": usage["reasoning_tokens"], **score(q, reply)}
         items.append(it)
         print(f"{q['id']} [{TYPE_NAMES[q['type']]}] {it['score']:.2f}  {reply[:60]!r}  {ms / 1000:.0f} s", flush=True)
     return items
@@ -267,10 +270,13 @@ def rescore(path):
     sp = os.path.join(path, "summary.json")
     summary = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {"meta": {"label": os.path.basename(os.path.normpath(path))}}
     summary["scores"] = summarize(items)
+    # results from before reasoning_tokens was kept: read it from the usage they saved
+    summary["thinking"] = thinking.summarize([i.get("reasoning_tokens", thinking.reasoning_tokens(i.get("usage"))) for i in items],
+                                             thinking.level_from(summary["meta"], on=None), quiet=True)
     summary["meta"]["rescored"] = {"date": dt.datetime.now().isoformat(timespec="seconds"),
                                    "qa_sha256": hashlib.sha256(open(os.path.join(HERE, "sets", "qa.jsonl"), "rb").read()).hexdigest()[:16]}
     with open(sp, "w", encoding="utf-8") as fh:
-        json.dump({"scores": summary["scores"], "meta": summary["meta"]}, fh, ensure_ascii=False, indent=1)
+        json.dump({"scores": summary["scores"], "thinking": summary["thinking"], "meta": summary["meta"]}, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(path, "items.jsonl"), "w", encoding="utf-8") as fh:
         for it in items:
             fh.write(json.dumps(it, ensure_ascii=False) + "\n")
@@ -294,7 +300,7 @@ def main():
     ap.add_argument("--limit", type=int)
     ap.add_argument("--sample", type=int, help="抽 N 题：按 --seed 抽，每次抽到的一样（mail/sampling.py）")
     ap.add_argument("--seed", type=int, default=1203)
-    ap.add_argument("--no-think", action="store_true")
+    thinking.add_args(ap, default=None, aliases=("--no-think",))
     ap.add_argument("--out", default=RESULTS)
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--rescore", metavar="DIR", help="按现在的题表和打分重判 DIR 里存着的回答（items.jsonl），改写 items.jsonl 和 summary.json")
@@ -306,6 +312,7 @@ def main():
         return
     if not (a.base_url and a.model and a.label):
         ap.error("要 --base-url、--model、--label（或者 --selftest）")
+    thinking.check(ap, a)
     mode, asr = a.input, None
     if mode.startswith("asr:"):
         asr, mode = run_summary.asr_results(mode[4:]), "asr"
@@ -320,9 +327,10 @@ def main():
     if not qs:
         sys.exit("没有可跑的题：--sets、--types、--ids 选出来是空的")
     items = run(a, qs, refs, mode, asr)
-    summary = {"scores": summarize(items), "meta": {
+    summary = {"scores": summarize(items), "thinking": thinking.summarize([i["reasoning_tokens"] for i in items], a.think), "meta": {
         "label": a.label, "date": dt.datetime.now().isoformat(timespec="seconds"), "model": a.model, "base_url": a.base_url,
-        "input": a.input, "sets": sets, "questions": len(qs), "sample": a.sample, "seed": a.seed if a.sample else None, "think": not a.no_think,
+        "input": a.input, "sets": sets, "questions": len(qs), "sample": a.sample, "seed": a.seed if a.sample else None, "think": a.think != "off",
+        "thinking": thinking.run_meta(a.think, a.think_budget),
         "qa_sha256": hashlib.sha256(open(os.path.join(HERE, "sets", "qa.jsonl"), "rb").read()).hexdigest()[:16],
         "prompt_sha256": hashlib.sha256(PROMPT.encode()).hexdigest()[:16],
         "host": f"{platform.machine()} macOS {platform.mac_ver()[0]}"}}
